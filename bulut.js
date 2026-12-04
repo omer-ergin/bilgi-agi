@@ -8,7 +8,7 @@ const METIN = {
   sonucYok: 'Eşleşen düğüm yok',
   gruplar: 'Gruplar',
   paketDugme: 'Rise',
-  hazirDugme: n => `Hazır dersler (${n})`,
+  hazirDugme: n => (matchMedia('(max-width: 760px)').matches ? `Dersler (${n})` : `Hazır dersler (${n})`),
   dersVar: 'ders',
   seviyeIlk: (n, sa) => `${n} düğüm · ${sa} sa`,
   seviyeEk: (n, sa) => `+${n} düğüm · +${sa} sa`,
@@ -60,6 +60,7 @@ const METIN = {
   yenidenDene: 'Yeniden dene',
   bulutaDon: 'Buluta dön',
   sayac: (d, a, b) => `${d} düğüm · ${a} alan · ${b} bağlantı`,
+  dokunIpucu: 'Açmak için tekrar dokun',
   ipucu: 'Sürükle: döndür · Tekerlek: yakınlaş · Tıkla: incele · /: ara',
   webglYok: 'Tarayıcın 3B çizimi desteklemiyor.',
   yuklenemedi: '3B kitaplıkları yüklenemedi; internet bağlantısını denetle.',
@@ -119,6 +120,10 @@ const paket = V.paketler[0];
 // ---------- durum ----------
 const durum = { hover: null, secili: null, suzgec: null };
 const odak = () => durum.hover || durum.secili;
+// Dokunmatikte üzerine gelme yok: ilk dokunuş önizler (durum.hover + yakınlaşma), ikinci dokunuş açar.
+let sonTur = 'mouse';
+window.addEventListener('pointerdown', o => { sonTur = o.pointerType; }, true);
+const dokunmatik = () => sonTur !== 'mouse';
 
 function suzgecKur(tur, id) {
   if (durum.suzgec && durum.suzgec.tur === tur && durum.suzgec.id === id) { durum.suzgec = null; return; }
@@ -391,13 +396,13 @@ async function sahneKur() {
   window.addEventListener('pointermove', o => {
     if (!basili || surukleniyor || Math.hypot(o.clientX - basili.x, o.clientY - basili.y) < 4) return;
     surukleniyor = true;
-    if (durum.hover) { durum.hover = null; yenile(); }
+    if (durum.hover && !dokunmatik()) { durum.hover = null; yenile(); }
   });
   const birak = () => {
     basili = null;
     if (!surukleniyor) return;
     surukleniyor = false;
-    if (sonHover !== durum.hover) { durum.hover = sonHover; yenile(); }
+    if (!dokunmatik() && sonHover !== durum.hover) { durum.hover = sonHover; yenile(); }
   };
   window.addEventListener('pointerup', birak);
   window.addEventListener('pointercancel', birak);
@@ -423,15 +428,24 @@ async function sahneKur() {
     .linkDirectionalParticleThreeObject(l => (pakette(dugumById.get(ucAd(l)[0])) ? kivilcim.paket : kivilcim.odak))
     .onNodeHover(d => {
       // İşaretçi hiç kımıldamadan kitaplık (0,0) noktasını sınar; o sahte üzerine gelme yok sayılır.
-      if (!isaretciOynadi) return;
+      if (!isaretciOynadi || dokunmatik()) return;
       sonHover = d || null;
       if (surukleniyor || sonHover === durum.hover) return;
       durum.hover = sonHover;
       if (d) atim(d);
       yenile();
     })
-    .onNodeClick(d => sec(d))
-    .onBackgroundClick(() => kapat());
+    .onNodeClick(d => {
+      if (!dokunmatik() || durum.hover === d || durum.secili === d) { sec(d); return; }
+      durum.hover = d;
+      atim(d);
+      ucus(d);
+      yenile();
+    })
+    .onBackgroundClick(() => {
+      if (dokunmatik() && durum.hover) { durum.hover = null; if (!durum.secili) sifirla(); yenile(); return; }
+      kapat();
+    });
 
   // Konumlar derlemede hesaplandı; d3 hiç adım atmasın diye sabitlenir.
   for (const d of V.dugumler) { d.fx = d.x; d.fy = d.y; d.fz = d.z; }
@@ -535,6 +549,12 @@ function etiketleriKur() {
     e.className = `dugum-etiket ${ana ? 'ana' : 'komsu'}`;
     if (ana) {
       e.append(el('b', null, d.ad), el('span', null, [alanByKod.get(d.alan).ad, METIN.katman[d.katman], METIN.sure(d.sure_dk)].join(' · ')));
+      if (dokunmatik() && d === durum.hover) {
+        // Küçük düğüme yeniden isabet etmek zor; etiketin kendisi de açar.
+        e.append(el('i', 'dokun-ipucu', METIN.dokunIpucu));
+        e.classList.add('dokunulur');
+        e.addEventListener('click', () => sec(d));
+      }
     } else e.textContent = d.ad;
     etiketKatmani.append(e);
     dugumEtiketleri.push({ el: e, d });
@@ -650,7 +670,10 @@ function etiketleriYerlestir() {
     const c = ekranda(d.x, d.y, d.z);
     // Etiket düğümün ekrandaki yarıçapı kadar sağa itilir, ışımayla çakışmasın.
     const rPx = ekranR(d.r * 0.7 * (d.__g ? d.__g.s : 1), z);
-    e2.style.transform = `translate(${(c.x + rPx + 8).toFixed(1)}px, ${c.y.toFixed(1)}px) translateY(-50%)`;
+    // Sağdan taşacaksa sola geçer (telefonda düğüm ekran ortasında durur). Genişlik bir kez ölçülür.
+    const w = e2._w || (e2._w = e2.offsetWidth);
+    const x = c.x + rPx + 8 + w > innerWidth - 8 ? c.x - rPx - 8 - w : c.x + rPx + 8;
+    e2.style.transform = `translate(${x.toFixed(1)}px, ${c.y.toFixed(1)}px) translateY(-50%)`;
   }
 }
 
