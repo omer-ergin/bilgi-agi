@@ -8,6 +8,8 @@ const METIN = {
   sonucYok: 'Eşleşen düğüm yok',
   gruplar: 'Gruplar',
   paketDugme: 'Rise',
+  hazirDugme: n => `Hazır dersler (${n})`,
+  dersVar: 'ders',
   seviyeIlk: (n, sa) => `${n} düğüm · ${sa} sa`,
   seviyeEk: (n, sa) => `+${n} düğüm · +${sa} sa`,
   kapat: 'Paneli kapat',
@@ -123,6 +125,7 @@ function suzgecKur(tur, id) {
   let kume;
   if (tur === 'grup') kume = new Set(V.dugumler.filter(d => d.grup === id).map(d => d.id));
   if (tur === 'alan') kume = new Set(V.dugumler.filter(d => d.alan === id).map(d => d.id));
+  if (tur === 'hazir') kume = new Set(V.dugumler.filter(d => d.icerik).map(d => d.id));
   if (tur === 'paket' && paket) {
     const i = paket.seviyeler.findIndex(s => s.id === id);
     if (i < 0) return;
@@ -763,6 +766,8 @@ const sonuclar = $('sonuclar');
 let bulunan = [];
 let etkin = -1;
 const katla = s => s.toLocaleLowerCase('tr').replace(/[çğıöşü]/g, c => 'cgiosu'['çğıöşü'.indexOf(c)]);
+// "Hazır dersler" süzgeci açıkken boş arama kutusu içeriği hazır düğümlerin tam listesini gösterir.
+const hazirListe = () => !!durum.suzgec && durum.suzgec.tur === 'hazir';
 const aranacak = V.dugumler.map(d => ({ d, ad: katla(d.ad), terim: d.terimler.map(katla), id: d.id }));
 
 function aramaYap() {
@@ -777,11 +782,13 @@ function aramaYap() {
       else if (a.id.includes(q)) puan = 1;
       if (puan) bulunan.push({ d: a.d, puan });
     }
-    bulunan.sort((x, y) => y.puan - x.puan || y.d.acar - x.d.acar);
+    bulunan.sort((x, y) => y.puan - x.puan || y.d.icerik - x.d.icerik || y.d.acar - x.d.acar);
     bulunan = bulunan.slice(0, 8).map(x => x.d);
+  } else if (hazirListe()) {
+    bulunan = V.dugumler.filter(d => d.icerik).sort((x, y) => x.alan.localeCompare(y.alan) || x.ad.localeCompare(y.ad, 'tr'));
   }
   etkin = bulunan.length ? 0 : -1;
-  sonuclariCiz(q);
+  sonuclariCiz(q || hazirListe());
 }
 function sonuclariCiz(q) {
   sonuclar.replaceChildren();
@@ -792,7 +799,9 @@ function sonuclariCiz(q) {
     li.id = `sonuc-${i}`;
     li.setAttribute('role', 'option');
     li.setAttribute('aria-selected', String(i === etkin));
-    li.append(el('span', 's-ad', d.ad), el('span', 's-alan', alanByKod.get(d.alan).ad));
+    li.append(el('span', 's-ad', d.ad));
+    if (d.icerik) li.append(el('span', 's-ders', METIN.dersVar));
+    li.append(el('span', 's-alan', alanByKod.get(d.alan).ad));
     li.addEventListener('mousedown', e => { e.preventDefault(); aramaSec(i); });
     sonuclar.append(li);
   });
@@ -817,7 +826,8 @@ ara.addEventListener('keydown', e => {
     if (!bulunan.length) return;
     e.preventDefault();
     etkin = (etkin + (e.key === 'ArrowDown' ? 1 : -1) + bulunan.length) % bulunan.length;
-    sonuclariCiz(ara.value.trim());
+    sonuclariCiz(ara.value.trim() || hazirListe());
+    $(`sonuc-${etkin}`)?.scrollIntoView({ block: 'nearest' });
   } else if (e.key === 'Enter') {
     e.preventDefault();
     aramaSec(etkin);
@@ -908,13 +918,25 @@ else {
   });
 }
 
+// ---------- hazır dersler ----------
+const hazirDugme = $('hazirDugme');
+const hazirSayi = V.dugumler.filter(d => d.icerik).length;
+hazirDugme.hidden = !hazirSayi;
+hazirDugme.textContent = METIN.hazirDugme(hazirSayi);
+hazirDugme.addEventListener('click', () => {
+  suzgecKur('hazir', '1');
+  yenile();
+  if (hazirListe()) { ara.focus(); aramaYap(); } else sonuclariCiz('');
+});
+
 // Arayüz ve adres çubuğu aynı durumu göstersin (paylaşılabilir bağlantı).
 function arayuzuEsle() {
   const s = durum.suzgec;
   grupNav.querySelectorAll('button[data-tur]').forEach(b => {
     b.setAttribute('aria-pressed', String(!!s && s.tur === b.dataset.tur && s.id === b.dataset.id));
   });
-  grupNav.classList.toggle('suzgecli', !!s && s.tur !== 'paket');
+  grupNav.classList.toggle('suzgecli', !!s && s.tur !== 'paket' && s.tur !== 'hazir');
+  hazirDugme.setAttribute('aria-pressed', String(!!s && s.tur === 'hazir'));
   seviyeKutusu.querySelectorAll('.seviye').forEach(b => {
     b.setAttribute('aria-pressed', String(!!s && s.tur === 'paket' && s.id === b.dataset.id));
   });
@@ -1243,7 +1265,7 @@ window.addEventListener('hashchange', () => {
 });
 
 // ---------- adres durumu ----------
-for (const tur of ['grup', 'alan', 'paket']) {
+for (const tur of ['grup', 'alan', 'paket', 'hazir']) {
   if (param.has(tur)) suzgecKur(tur, param.get(tur));
 }
 if (durum.suzgec && durum.suzgec.tur === 'paket') { seviyeKutusu.hidden = false; paketDugme.setAttribute('aria-expanded', 'true'); }

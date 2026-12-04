@@ -74,11 +74,13 @@ button { cursor: pointer; background: none; border: 0; padding: 0; text-align: l
   font: 500 11px/18px var(--mono-yuz); text-align: center; color: var(--cok-soluk);
   border: 1px solid var(--cizgi);
 }
-#sonuclar { position: absolute; top: 42px; left: -1px; right: -1px; margin: 0; padding: 4px 0; list-style: none; }
+#sonuclar { position: absolute; top: 42px; left: -1px; right: -1px; margin: 0; padding: 4px 0; list-style: none; max-height: min(60vh, 520px); overflow-y: auto; overflow-x: hidden; }
+#sonuclar .s-ders { font: 500 10.5px var(--mono-yuz); color: var(--gecti); border: 1px solid rgba(109, 255, 176, 0.4); padding: 0 5px; }
 #sonuclar li { display: flex; gap: 10px; align-items: baseline; padding: 7px 14px; cursor: pointer; }
 #sonuclar li[aria-selected="true"] { background: var(--yuzey-2); box-shadow: inset 2px 0 var(--isik); }
 #sonuclar .s-ad { flex: 1; min-width: 0; }
-#sonuclar .s-alan { font: 400 11px var(--mono-yuz); color: var(--cok-soluk); white-space: nowrap; }
+#sonuclar .s-alan { font: 400 11px var(--mono-yuz); color: var(--cok-soluk); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 40%; }
+#sonuclar .s-ders { flex: none; }
 #sonuclar .s-yok { color: var(--soluk); cursor: default; }
 
 .paket { justify-self: end; }
@@ -88,6 +90,9 @@ button { cursor: pointer; background: none; border: 0; padding: 0; text-align: l
 }
 #paketDugme::before { content: ""; width: 7px; height: 7px; background: var(--altin); transform: rotate(45deg); box-shadow: 0 0 8px var(--altin); }
 #paketDugme:hover { border-color: var(--cizgi-guclu); }
+#hazirDugme { height: 36px; padding: 0 14px; font: 600 13px/1 var(--baslik-yuz); letter-spacing: 0.04em; color: var(--gecti); white-space: nowrap; }
+#hazirDugme:hover { border-color: rgba(109, 255, 176, 0.5); }
+#hazirDugme[aria-pressed="true"] { border-color: var(--gecti); background: rgba(109, 255, 176, 0.12); color: var(--odak); }
 #paketDugme[aria-expanded="true"] { color: var(--altin); border-color: rgba(255, 201, 74, 0.5); }
 
 .seviyeler { position: fixed; top: 70px; right: 24px; display: flex; gap: 8px; }
@@ -329,6 +334,9 @@ body.panel-acik #etiketler { clip-path: inset(68px 404px 0 268px); }
 @media (max-width: 760px) {
   .ust { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 0 16px; }
   .marka, .gruplar, .ipucu, .arama kbd { display: none; }
+  #sonuclar { position: fixed; top: 60px; left: 16px; right: 16px; }
+  #sonuclar .s-alan { display: none; }
+  #hazirDugme { padding: 0 10px; }
   .seviyeler { left: 16px; right: 16px; overflow-x: auto; }
   .panel { top: 0; right: 0; bottom: 0; width: 100%; padding: 18px 16px 24px; }
   #etiketler, body.panel-acik #etiketler { clip-path: inset(68px 0 0 0); }
