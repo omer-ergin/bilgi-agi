@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 146" role="img" aria-labelledby="baslik">
+  <title id="baslik">NPN BJT ve MOSFET uçları</title>
+  <rect width="420" height="146" fill="#fff"/>
+  <g fill="none" stroke="#18232f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 64h41 M85 39v50 M85 53l45-29V14 M85 75l45 29v14"/>
+    <path d="M118 96l-14-1 7-10z" fill="#18232f" stroke="none"/>
+    <path d="M235 64h32 M267 36v56 M283 30v20 M283 55v20 M283 80v20"/>
+    <path d="M283 40h42V14 M283 90h42v28 M290 65h35v25"/>
+    <path d="M287 65l12-6v12z" fill="#18232f" stroke="none"/>
+    <circle cx="325" cy="90" r="2.7" fill="#18232f" stroke="none"/>
+  </g>
+  <g fill="#18232f" font-family="sans-serif" font-size="16" font-weight="600">
+    <text x="23" y="69">B</text>
+    <text x="139" y="23">C</text>
+    <text x="139" y="119">E</text>
+    <text x="213" y="69">G</text>
+    <text x="334" y="23">D</text>
+    <text x="334" y="119">S</text>
+    <text x="88" y="136">BJT</text>
+    <text x="257" y="136">MOSFET</text>
+  </g>
+</svg>

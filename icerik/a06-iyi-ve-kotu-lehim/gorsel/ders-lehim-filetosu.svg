@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 224" role="img" aria-labelledby="title desc">
+  <title id="title">Lehim filetosunun üç görünümü</title>
+  <desc id="desc">İyi yayılan lehim, eksik fileto ve bacak çevresinde toplanan lehim için özgün kesit şeması.</desc>
+  <rect width="888" height="224" fill="#fff"/>
+  <g stroke="#c4ccd3" fill="#f2f6f8">
+    <rect x="8" y="8" width="280" height="174" rx="8"/>
+    <rect x="304" y="8" width="280" height="174" rx="8"/>
+    <rect x="600" y="8" width="280" height="174" rx="8"/>
+  </g>
+  <g stroke="#275042" fill="#9fbea8">
+    <path d="M28 126h108v26H28z M160 126h108v26H160z"/>
+    <path d="M324 126h108v26H324z M456 126h108v26H456z"/>
+    <path d="M620 126h108v26H620z M752 126h108v26H752z"/>
+  </g>
+  <g stroke="#8a4d24" fill="#ce945d">
+    <path d="M78 118h58v8H78z M160 118h58v8h-58z"/>
+    <path d="M374 118h58v8h-58z M456 118h58v8h-58z"/>
+    <path d="M670 118h58v8h-58z M752 118h58v8h-58z"/>
+  </g>
+  <g stroke="#2c526e" fill="#9ebad0" stroke-width="2">
+    <path d="M81 118c32-4 48-17 55-52v52z M160 66c7 35 23 48 55 52h-55z"/>
+    <path d="M377 118c32-4 48-17 55-52v52z"/>
+    <path d="M728 64c-35 4-36 48 0 50z M752 64c35 4 36 48 0 50z"/>
+  </g>
+  <g stroke="#3f4850" fill="#89949d" stroke-width="2">
+    <rect x="136" y="38" width="24" height="114" rx="3"/>
+    <rect x="432" y="38" width="24" height="114" rx="3"/>
+    <rect x="728" y="38" width="24" height="114" rx="3"/>
+  </g>
+  <g fill="#1e2830" font-family="sans-serif" font-size="19" text-anchor="middle">
+    <text x="148" y="211">Kesintisiz fileto</text>
+    <text x="444" y="211">Eksik fileto</text>
+    <text x="740" y="211">Islanmamış pad</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilgi Bulutu</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="bulut.css">
+</head>
+<body>
+<div id="kok" lang="tr">
+<div id="sahne" aria-hidden="true"></div>
+<div id="etiketler" aria-hidden="true"></div>
+
+<header class="ust">
+  <div class="marka">
+    <span class="marka-ad" data-metin="baslik"></span>
+    <span class="marka-alt" data-metin="altBaslik"></span>
+  </div>
+  <div class="arama hud">
+    <label for="ara" class="gizli" data-metin="araEtiket"></label>
+    <input id="ara" type="text" autocomplete="off" spellcheck="false"
+           role="combobox" aria-expanded="false" aria-controls="sonuclar" aria-autocomplete="list">
+    <kbd>/</kbd>
+    <ul id="sonuclar" class="hud" role="listbox" hidden></ul>
+  </div>
+  <div class="paket">
+    <button id="paketDugme" class="hud" type="button" aria-expanded="false" aria-controls="seviyeler"></button>
+  </div>
+</header>
+<div id="seviyeler" class="seviyeler" role="group" hidden></div>
+
+<nav id="gruplar" class="gruplar"></nav>
+
+<aside id="panel" class="panel hud" hidden tabindex="-1"></aside>
+
+<footer class="alt">
+  <span><span id="sayac"></span><span id="gecilen"></span></span>
+  <span class="ipucu" data-metin="ipucu"></span>
+</footer>
+
+<!-- Ders ve test görünümü: bulutun üstünde açılır; adres #d/<id> ya da #t/<id> -->
+<section id="sayfa" class="sayfa" role="dialog" aria-modal="true" aria-labelledby="sayfaBaslik" hidden>
+  <div class="sayfa-kagit">
+    <header class="sayfa-ust">
+      <div class="sayfa-baslik">
+        <span id="sayfaAlan" class="sayfa-alan"></span>
+        <h1 id="sayfaBaslik" tabindex="-1"></h1>
+      </div>
+      <button id="sayfaKapat" class="kapat" type="button"></button>
+    </header>
+    <div id="sayfaGovde"></div>
+  </div>
+</section>
+
+<p id="webglYok" class="webgl-yok" hidden data-metin="webglYok"></p>
+
+<!-- jsDelivr'in +esm paketleri three'yi farklı adreslerden çeker (0.186.1, 0.187.0, webgpu);
+     hepsi aynı three.core'u paylaşan tek bir three örneğine yönlendirilir. -->
+<script type="importmap">
+{
+  "imports": {
+    "https://cdn.jsdelivr.net/npm/three@0.187.0/+esm": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js",
+    "https://cdn.jsdelivr.net/npm/three@0.186.1/+esm": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js",
+    "https://cdn.jsdelivr.net/npm/three@0.187.0/webgpu/+esm": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.webgpu.min.js",
+    "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.min.js",
+    "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.tsl.js": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.tsl.min.js"
+  }
+}
+</script>
+<script src="veri.js"></script>
+<script src="ilerleme.js"></script>
+<script src="test_motoru.js"></script>
+<script src="bulut.js"></script>
+<script type="module" src="hesap.js"></script>
+</div>
+</body>
+</html>

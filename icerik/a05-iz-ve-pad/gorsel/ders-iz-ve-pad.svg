@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 252" role="img" aria-labelledby="title desc">
+  <title id="title">İz ve pad yerleşimi</title>
+  <desc id="desc">A bakır şeridi, B yüzey montaj alanını, C delikli montaj alanını ve D delik çevresindeki bakır halkayı gösterir.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#f2f4f6"/>
+    </marker>
+  </defs>
+  <rect width="640" height="252" rx="16" fill="#182232"/>
+  <g fill="none" stroke="#aabccf" stroke-width="2" stroke-dasharray="6 5">
+    <rect x="91" y="99" width="118" height="56" rx="4"/>
+    <rect x="472" y="78" width="60" height="99" rx="4"/>
+  </g>
+  <path d="M200 127 H351 L385 93 H502" fill="none" stroke="#f8a86a" stroke-width="11" stroke-linejoin="round"/>
+  <g fill="#f8a86a">
+    <rect x="69" y="111" width="43" height="32" rx="4"/>
+    <rect x="188" y="111" width="43" height="32" rx="4"/>
+    <circle cx="502" cy="93" r="18"/>
+    <circle cx="502" cy="161" r="18"/>
+  </g>
+  <g fill="#182232">
+    <circle cx="502" cy="93" r="8"/>
+    <circle cx="502" cy="161" r="8"/>
+  </g>
+  <g stroke="#f2f4f6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M306 68 L332 127"/>
+    <path d="M157 208 L199 138"/>
+    <path d="M548 42 L510 81"/>
+    <path d="M560 214 L514 169"/>
+  </g>
+  <g fill="#f2f4f6" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="299" y="58">A</text>
+    <text x="149" y="229">B</text>
+    <text x="560" y="41">C</text>
+    <text x="570" y="229">D</text>
+  </g>
+</svg>

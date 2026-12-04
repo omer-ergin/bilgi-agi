@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 510" role="img" aria-labelledby="title description">
+  <title id="title">Via yapılarını karşılaştıran kart kesitleri</title>
+  <desc id="description">Through-hole üst ve alt katman arasında uzanır. Kör via üstten içe, gömülü via içten başka bir iç katmana gider. Maskeyle örtülü örnek, ağzı iki yüzden kapalı bir through-hole via gösterir.</desc>
+  <defs>
+    <rect id="zemin" width="342" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect id="yalitkan" x="25" y="47" width="292" height="100" rx="2" fill="#dbe5f0" stroke="#64748b"/>
+  </defs>
+  <rect width="750" height="510" fill="#ffffff"/>
+  <text x="26" y="32" fill="#172b45" font-family="sans-serif" font-size="22" font-weight="700">Via kesitleri</text>
+  <g font-family="sans-serif" font-size="18" font-weight="700" fill="#172b45">
+    <g transform="translate(24 51)">
+      <use href="#zemin"/>
+      <text x="24" y="28">Through-hole via</text>
+      <use href="#yalitkan"/>
+      <path d="M25 47H158M184 47H317M25 147H158M184 147H317M25 81H140M201 81H317M25 113H140M201 113H317" fill="none" stroke="#a95118" stroke-width="5"/>
+      <rect x="158" y="47" width="26" height="100" fill="#f8fafc"/>
+      <path d="M158 47V147M184 47V147" fill="none" stroke="#a95118" stroke-width="5"/>
+    </g>
+    <g transform="translate(384 51)">
+      <use href="#zemin"/>
+      <text x="24" y="28">Kör via</text>
+      <use href="#yalitkan"/>
+      <path d="M25 47H158M184 47H317M25 81H158M184 81H317M25 113H317M25 147H317" fill="none" stroke="#a95118" stroke-width="5"/>
+      <rect x="158" y="47" width="26" height="34" fill="#f8fafc"/>
+      <path d="M158 47V81H184V47" fill="none" stroke="#a95118" stroke-width="5"/>
+    </g>
+    <g transform="translate(24 242)">
+      <use href="#zemin"/>
+      <text x="24" y="28">Gömülü via</text>
+      <use href="#yalitkan"/>
+      <path d="M25 47H317M25 147H317M25 81H158M184 81H317M25 113H158M184 113H317" fill="none" stroke="#a95118" stroke-width="5"/>
+      <rect x="158" y="81" width="26" height="32" fill="#f8fafc"/>
+      <path d="M158 81V113M184 81V113" fill="none" stroke="#a95118" stroke-width="5"/>
+    </g>
+    <g transform="translate(384 242)">
+      <use href="#zemin"/>
+      <text x="24" y="28">Maskeyle örtülü via</text>
+      <use href="#yalitkan"/>
+      <path d="M25 47H158M184 47H317M25 147H158M184 147H317M25 81H140M201 81H317M25 113H140M201 113H317" fill="none" stroke="#a95118" stroke-width="5"/>
+      <rect x="158" y="47" width="26" height="100" fill="#f8fafc"/>
+      <path d="M158 47V147M184 47V147" fill="none" stroke="#a95118" stroke-width="5"/>
+      <path d="M139 42H203M139 152H203" fill="none" stroke="#16774d" stroke-width="5"/>
+    </g>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#172b45">
+    <path d="M28 449H58" stroke="#a95118" stroke-width="5"/>
+    <text x="68" y="455">Bakır</text>
+    <rect x="157" y="441" width="28" height="15" fill="#dbe5f0" stroke="#64748b"/>
+    <text x="196" y="455">Yalıtkan</text>
+    <path d="M308 449H338" stroke="#16774d" stroke-width="5"/>
+    <text x="349" y="455">Lehim maskesi</text>
+    <text x="28" y="486" fill="#475569">Kesitler ölçeksizdir.</text>
+  </g>
+</svg>

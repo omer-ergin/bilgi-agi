@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yönetici · Stajyer Bilgi Ağı</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="bulut.css">
+<style>
+  html, body { overflow: auto; height: auto; }
+  .yon { max-width: 1040px; margin: 0 auto; padding: 24px 16px 64px; }
+  .yon header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 24px; }
+  .yon h1 { margin: 0; font: 600 22px var(--baslik-yuz); }
+  .yon h2 { margin: 32px 0 12px; font: 600 15px var(--baslik-yuz); letter-spacing: 0.06em; color: var(--soluk); text-transform: uppercase; }
+  .yon a { color: var(--isik); }
+  .tablo-kap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--cizgi); white-space: nowrap; }
+  th { font: 500 11px var(--mono-yuz); color: var(--cok-soluk); letter-spacing: 0.06em; }
+  td.sayi, th.sayi { text-align: right; font-family: var(--mono-yuz); }
+  tbody tr.secilebilir { cursor: pointer; }
+  tbody tr.secilebilir:hover, tbody tr[aria-selected="true"] { background: var(--yuzey-2); }
+  .gecti { color: var(--gecti); }
+  .kalmadi { color: var(--cok-soluk); }
+  form.davet { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+  form.davet label { display: flex; flex-direction: column; gap: 4px; font: 500 11px var(--mono-yuz); color: var(--soluk); }
+  form.davet input, form.davet select { height: 36px; padding: 0 10px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); color: var(--metin); font: 400 14px var(--govde-yuz); }
+  .durum { color: var(--soluk); }
+  .durum.hata { color: var(--hata); }
+  code { font-family: var(--mono-yuz); }
+</style>
+</head>
+<body>
+<main class="yon">
+  <header><h1>Yönetici</h1><a href="./">← Bilgi bulutu</a></header>
+  <p id="durum" class="durum" role="status">Yükleniyor…</p>
+  <div id="icerik" hidden>
+    <h2>Kullanıcılar</h2>
+    <div class="tablo-kap"><table id="kullanicilar"></table></div>
+    <div id="detay"></div>
+
+    <h2>Davet kodları</h2>
+    <form class="davet" id="davetForm">
+      <label>Açıklama<input name="aciklama" maxlength="80" placeholder="ör. 2027 yaz stajı"></label>
+      <label>Kullanım sayısı<input name="kullanim" type="number" min="1" max="500" value="1"></label>
+      <label>Son tarih<input name="son" type="date"></label>
+      <label>Rol<select name="rol"><option value="ogrenci">Öğrenci</option><option value="yonetici">Yönetici</option></select></label>
+      <button class="dugme birincil" type="submit">Kod üret</button>
+    </form>
+    <p id="davetDurum" class="durum" role="status"></p>
+    <div class="tablo-kap"><table id="kodlar"></table></div>
+  </div>
+</main>
+<script src="veri.js"></script>
+<script type="module" src="yonetici.js"></script>
+</body>
+</html>
