@@ -6,7 +6,7 @@
 <title>Yönetici · Mühendis Bilgi Ağı</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="bulut.css?v=4a52c09b94">
+<link rel="stylesheet" href="bulut.css?v=ce190a2ea7">
 <style>
   html, body { overflow: auto; height: auto; }
   .yon { max-width: 1040px; margin: 0 auto; padding: 24px 16px 64px; }
@@ -29,6 +29,9 @@
   .durum { color: var(--soluk); }
   .durum.hata { color: var(--hata); }
   code { font-family: var(--mono-yuz); }
+  .yon h3 { margin: 20px 0 8px; font: 600 13px var(--baslik-yuz); color: var(--metin); }
+  .islem { display: flex; flex-wrap: wrap; gap: 10px; }
+  td .serbest { white-space: normal; display: block; min-width: 240px; max-width: 520px; }
 </style>
 </head>
 <body>
@@ -40,11 +43,18 @@
     <div class="tablo-kap"><table id="kullanicilar"></table></div>
     <div id="detay"></div>
 
+    <h2>İçgörü</h2>
+    <div id="icgoru"><p class="durum">Yükleniyor…</p></div>
+
+    <h2>Hata bildirimleri</h2>
+    <div id="bildirimler"><p class="durum">Yükleniyor…</p></div>
+
     <h2>Davet kodları</h2>
     <form class="davet" id="davetForm">
       <label>Açıklama<input name="aciklama" maxlength="80" placeholder="ör. 2027 yaz stajı"></label>
       <label>Kullanım sayısı<input name="kullanim" type="number" min="1" max="500" value="1"></label>
       <label>Son tarih<input name="son" type="date"></label>
+      <label>Kurum<input name="kurum" maxlength="80" placeholder="isteğe bağlı"></label>
       <label>Rol<select name="rol"><option value="ogrenci">Öğrenci</option><option value="yonetici">Yönetici</option></select></label>
       <button class="dugme birincil" type="submit">Kod üret</button>
     </form>
@@ -52,7 +62,7 @@
     <div class="tablo-kap"><table id="kodlar"></table></div>
   </div>
 </main>
-<script src="veri.js?v=4a52c09b94"></script>
-<script type="module" src="yonetici.js?v=4a52c09b94"></script>
+<script src="veri.js?v=ce190a2ea7"></script>
+<script type="module" src="yonetici.js?v=ce190a2ea7"></script>
 </body>
 </html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300">
+  <title>mkdir klasör açar, cd seni taşır</title>
+  <desc>İki klasör ağacı yan yana. Solda mkdir olcum_01 sonrası: olcum_01 klasörü oluşmuş, ama "sen buradasın" işareti hâlâ Desktop klasöründe ve istem Desktop yolunu gösteriyor. Sağda cd olcum_01 sonrası: işaret olcum_01 klasörüne geçmiş, istemdeki yol da olcum_01 ile bitiyor.</desc>
+  <rect width="700" height="300" fill="#fff"/>
+  <defs>
+    <g id="agac" font-family="sans-serif" font-size="15" fill="#0f172a">
+      <g fill="none" stroke="#334155" stroke-width="2">
+        <rect x="20" y="52" width="190" height="32" rx="4"/>
+        <rect x="60" y="112" width="130" height="32" rx="4"/>
+        <rect x="100" y="172" width="130" height="32" rx="4"/>
+        <path d="M40 84V128H60M80 144V188H100"/>
+      </g>
+      <text x="30" y="73">C:\Users\kullanici</text>
+      <text x="70" y="133">Desktop</text>
+      <text x="110" y="193">olcum_01</text>
+    </g>
+  </defs>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- sol: mkdir sonrası -->
+    <text x="20" y="30" font-weight="bold">1. mkdir olcum_01 yazdın</text>
+    <use href="#agac"/>
+    <text x="242" y="193" fill="#075985">yeni klasör</text>
+    <circle cx="210" cy="128" r="7" fill="#075985"/>
+    <text x="224" y="133" fill="#075985">sen buradasın</text>
+    <text x="20" y="245">İstem: PS C:\Users\kullanici\Desktop&gt;</text>
+    <text x="20" y="268">Klasör doğdu, sen yerinde kaldın.</text>
+    <!-- sağ: cd sonrası -->
+    <g transform="translate(360 0)">
+      <text x="20" y="30" font-weight="bold">2. cd olcum_01 yazdın</text>
+      <use href="#agac"/>
+      <circle cx="250" cy="188" r="7" fill="#075985"/>
+      <text x="264" y="193" fill="#075985">sen</text>
+      <text x="264" y="211" fill="#075985">buradasın</text>
+      <text x="20" y="245">İstem: PS C:\...\Desktop\olcum_01&gt;</text>
+      <text x="20" y="268">İstemdeki yol değişti, artık içindesin.</text>
+    </g>
+  </g>
+</svg>

@@ -523,6 +523,10 @@ body.giris-acik #kok > :not(#sahne) { visibility: hidden; }
 .giris-kart input { height: 40px; padding: 0 12px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); font: 400 15px var(--govde-yuz); letter-spacing: 0; }
 .giris-kart input:focus { outline: none; border-color: var(--isik); }
 .giris-kart small { margin-top: -6px; font-size: 11.5px; color: var(--cok-soluk); }
+.giris-kart label.giris-onay { flex-direction: row; align-items: flex-start; gap: 10px; font: 400 12.5px/1.45 var(--govde-yuz); letter-spacing: 0; color: var(--metin); }
+.giris-kart label.giris-onay input { height: auto; width: 18px; min-width: 18px; margin: 2px 0 0; accent-color: var(--isik); }
+.giris-kart p { margin: 0; font-size: 14px; line-height: 1.5; }
+.giris-kart a { color: var(--isik); }
 .giris-hata { margin: 0; min-height: 1.2em; color: var(--hata); font-size: 13px; }
 .giris-hata:empty { min-height: 0; }
 .paket { display: flex; align-items: center; gap: 8px; }
@@ -558,6 +562,24 @@ body.giris-acik #kok > :not(#sahne) { visibility: hidden; }
 .profil-sifre input { height: 40px; padding: 0 12px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); color: var(--metin); font: 400 16px var(--govde-yuz); }
 .profil-sifre input:focus { outline: none; border-color: var(--isik); }
 .profil-sifre .dugme { justify-self: start; }
+.profil-sil { margin-top: 18px; }
+.profil-eylem { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.dugme.tehlike { border-color: rgba(255, 107, 107, 0.5); color: var(--hata); }
+.dugme.tehlike:hover:not(:disabled) { border-color: var(--hata); color: var(--hata); background: rgba(255, 107, 107, 0.08); }
+/* Hata bildir: ders sonunda ve cevap açıklamasının altında, göze batmayan bağlantı */
+.bildir { margin-top: 14px; }
+.bildir-ac { padding: 0; border: 0; background: none; font: 500 12px var(--mono-yuz); color: var(--cok-soluk); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.bildir-ac:hover { color: var(--isik); }
+.bildir-form { display: grid; gap: 10px; max-width: 560px; }
+.bildir-form textarea { padding: 10px 12px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); color: var(--metin); font: 400 16px/1.45 var(--govde-yuz); resize: vertical; }
+.bildir-form textarea:focus { outline: none; border-color: var(--isik); }
+.bildir-eylem { display: flex; flex-wrap: wrap; gap: 10px; }
+/* Sunucuya gönderilemeyen kayıt bandı (web/ilerleme.js kuyruğu) */
+.bekleyen-bant { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 12px;
+  padding: 8px 8px 8px 14px; background: #0e182e; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5); border: 1px solid rgba(255, 201, 74, 0.5); font-size: 13px; line-height: 1.35; }
+.bekleyen-bant span { flex: 1; min-width: 0; }
+.bekleyen-bant[hidden] { display: none; }
+.bekleyen-bant .dugme { flex: none; }
 @media (max-width: 760px) {
   .profil-kartlar { grid-template-columns: repeat(2, 1fr); }
   .profil-cubuk-satir .yol-cubuk { flex-basis: 70px; }

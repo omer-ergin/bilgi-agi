@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="sans-serif" font-size="14">
+  <title>Üretim paketindeki dosyaların kartta karşılığı</title>
+  <desc>İki katmanlı kartın katmanları üstten alta sıralı: üst baskı yazısı, üst lehim maskesi, üst bakır, taban malzemesi, alt bakır, alt lehim maskesi, alt baskı yazısı. Taban dışındaki her katman ayrı bir Gerber dosyasıdır. Kartın iki kenarındaki kesikli çizgiler profil dosyasını, bütün katmanları dikine kesen iki çizgi drill dosyasındaki delikleri gösterir. Üst yüzdeki R1 parçası sağda BOM ve CPL satırlarına aynı referansla bağlanır: BOM ne takılacağını, CPL nereye ve hangi yönde takılacağını söyler.</desc>
+  <rect width="680" height="400" fill="#ffffff"/>
+
+  <!-- katmanlar -->
+  <g fill="#ffffff" stroke="#555555" stroke-width="1.5">
+    <rect x="70" y="60" width="300" height="16"/>
+    <rect x="70" y="86" width="300" height="16"/>
+    <rect x="70" y="112" width="300" height="16" fill="#c0632b"/>
+    <rect x="70" y="138" width="300" height="40" fill="#eeeeee"/>
+    <rect x="70" y="188" width="300" height="16" fill="#c0632b"/>
+    <rect x="70" y="214" width="300" height="16"/>
+    <rect x="70" y="240" width="300" height="16"/>
+  </g>
+  <g fill="#222222" font-size="13" text-anchor="end">
+    <text x="62" y="73">üst baskı</text>
+    <text x="62" y="99">üst maske</text>
+    <text x="62" y="125">üst bakır</text>
+    <text x="62" y="163">taban</text>
+    <text x="62" y="201">alt bakır</text>
+    <text x="62" y="227">alt maske</text>
+    <text x="62" y="253">alt baskı</text>
+  </g>
+
+  <!-- parça R1 -->
+  <rect x="200" y="40" width="40" height="18" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="220" y="54" text-anchor="middle" fill="#1f5fa8" font-size="13">R1</text>
+
+  <!-- delikler -->
+  <g stroke="#1f5fa8" stroke-width="3">
+    <line x1="120" y1="52" x2="120" y2="264"/>
+    <line x1="320" y1="52" x2="320" y2="264"/>
+  </g>
+
+  <!-- profil -->
+  <g stroke="#222222" stroke-width="2" stroke-dasharray="6 4">
+    <line x1="70" y1="36" x2="70" y2="280"/>
+    <line x1="370" y1="36" x2="370" y2="280"/>
+  </g>
+
+  <!-- sağdaki açıklama -->
+  <text x="390" y="125" fill="#222222">← 6 katman = 6 Gerber dosyası</text>
+  <text x="390" y="145" fill="#222222" font-size="13">(taban için dosya yok)</text>
+
+  <text x="20" y="300" fill="#222222">Kesikli kenar: profil, ayrı bir Gerber dosyası</text>
+  <text x="20" y="322" fill="#1f5fa8">Dikey mavi çizgiler: drill dosyası (yer ve çap)</text>
+
+  <!-- BOM ve CPL -->
+  <rect x="420" y="190" width="240" height="56" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="430" y="210" fill="#222222" font-weight="bold">BOM: ne takılacak?</text>
+  <text x="430" y="232" fill="#222222" font-size="13">R1, R4 → 10 kΩ direnç, 2 adet</text>
+
+  <rect x="420" y="270" width="240" height="56" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="430" y="290" fill="#222222" font-weight="bold">CPL: nereye, hangi yönde?</text>
+  <text x="430" y="312" fill="#222222" font-size="13">R1 → X, Y, açı, yüz: üst</text>
+
+  <g stroke="#1f5fa8" stroke-width="1.5" fill="none">
+    <path d="M240 49 C 400 49, 400 218, 420 218"/>
+    <path d="M240 49 C 390 60, 390 298, 420 298"/>
+  </g>
+  <text x="392" y="42" fill="#1f5fa8" font-size="13">aynı referans: R1</text>
+</svg>

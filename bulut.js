@@ -77,7 +77,27 @@ const METIN = {
   gecilen: n => `${n} ders tamamlandı`,
   sayfaKapat: 'Kapat ve buluta dön (Esc)',
   yukleniyor: 'Yükleniyor…',
-  icerikYuklenemedi: 'İçerik yüklenemedi. Site bir sunucudan açılmalı (ör. python -m http.server -d site).',
+  icerikYuklenemedi: 'İçerik yüklenemedi. Bağlantını kontrol edip yeniden dene.',
+  yenidenYukle: 'Yeniden dene',
+  bildir: 'Hata bildir',
+  bildirSoru: 'Bu soruda hata bildir',
+  bildirYer: 'Ne yanlış? (ör. cevap anahtarı hatalı, cümle anlaşılmıyor, görsel eksik)',
+  bildirGonder: 'Gönder',
+  bildirVazgec: 'Vazgeç',
+  bildirKisa: 'Birkaç kelimeyle ne gördüğünü yaz.',
+  bildirTamam: 'Teşekkürler, bildirimin iletildi.',
+  bildirHesapsiz: 'Bildirim için giriş yapmalısın.',
+  bekleyen: n => `${n} kayıt gönderilemedi; bağlantı gelince kendiliğinden gider.`,
+  simdiDene: 'Şimdi dene',
+  seriAna: n => `${n} günlük seri`,
+  verilerBolum: 'Verilerin',
+  verilerAciklama: 'Test denemelerin, ders okuma kayıtların ve hesap bilgin.',
+  aydinlatma: 'Aydınlatma metni',
+  verileriIndir: 'Verilerimi indir (JSON)',
+  hesapSil: 'Hesabımı ve verilerimi sil',
+  hesapSilOnay: ad => `Silmek geri alınamaz. Onaylamak için kullanıcı adını yaz: ${ad}`,
+  hesapSilDugme: 'Kalıcı olarak sil',
+  hesapSilYanlis: 'Kullanıcı adı eşleşmedi.',
   gorev: 'Pratik görev',
   testBilgi: (n, g) => `${n} soru · ${g} doğru geçer · her cevaptan sonra açıklama gelir`,
   soruNo: (i, n) => `Soru ${i} / ${n}`,
@@ -912,6 +932,7 @@ const katla = s => s.toLocaleLowerCase('tr').replace(/[çğıöşü]/g, c => 'cg
 const hazirListe = () => !!durum.suzgec && durum.suzgec.tur === 'hazir';
 const aranacak = V.dugumler.map(d => ({ d, ad: katla(d.ad), terim: d.terimler.map(katla), id: d.id }));
 
+let aramaZamani = null; // sonuçsuz arama olayı: yazmayı bırakınca bir kez
 function aramaYap() {
   const q = katla(ara.value.trim());
   bulunan = [];
@@ -931,6 +952,8 @@ function aramaYap() {
   }
   etkin = bulunan.length ? 0 : -1;
   sonuclariCiz(q || hazirListe());
+  clearTimeout(aramaZamani);
+  if (q.length >= 3 && !bulunan.length) aramaZamani = setTimeout(() => Ilerleme.olayYaz('arama_bos', null, { q: q.slice(0, 60) }), 1500);
 }
 function sonuclariCiz(q) {
   sonuclar.replaceChildren();
@@ -1188,9 +1211,11 @@ function siradakiCiz() {
   const ad = el('p', 'siradaki-ad', d.ad);
   ad.id = 'siradakiAd';
   eylem.append(dugme('birincil', METIN.dersiAc, () => dersAc(d)), yolGor);
+  const { denemeler, okumalar } = Ilerleme.gecmis();
+  const seri = globalThis.Profil ? Profil.ozet(denemeler, okumalar).seri : 0;
   siradakiKart.replaceChildren(
     el('p', 'siradaki-ust', gecilenHalkalar.size ? METIN.siradakiDers : METIN.buradanBasla), ad,
-    el('p', 'siradaki-bilgi', `${METIN.siradakiBilgi(paket.ad, seviyeKisa(s.seviye), g, n)} · ${METIN.sure(d.sure_dk)}`),
+    el('p', 'siradaki-bilgi', `${METIN.siradakiBilgi(paket.ad, seviyeKisa(s.seviye), g, n)} · ${METIN.sure(d.sure_dk)}${seri > 1 ? ` · ${METIN.seriAna(seri)}` : ''}`),
     eylem);
 }
 
@@ -1396,6 +1421,54 @@ function profilCiz() {
       } catch (e) { not.textContent = e.message; } finally { gonder.disabled = false; }
     });
     parcalar.push(profilBolum(METIN.hesapBolum, f));
+
+    // KVKK md. 11: işlenen veriyi öğrenme ve silinmesini isteme.
+    const bilgi = el('p', 'sayfa-bilgi', METIN.verilerAciklama);
+    if (globalThis.Hesap.aydinlatma) {
+      const a = el('a', null, METIN.aydinlatma);
+      Object.assign(a, { href: 'aydinlatma.html', target: '_blank', rel: 'noopener' });
+      bilgi.append(' ', a);
+    }
+    const indir = dugme(null, METIN.verileriIndir, async () => {
+      indir.disabled = true;
+      // Sunucudaki tam kayıt (soru ayrıntısı, olaylar); sunucuya ulaşılamazsa bu tarayıcıdaki geçmiş.
+      const sunucu = await globalThis.Hesap.verilerim?.().catch(() => null);
+      indir.disabled = false;
+      const veri = { indirme: new Date().toISOString(), ...(sunucu || { hesap: h, ...Ilerleme.gecmis() }) };
+      delete veri.okumaSunucuda;
+      const url = URL.createObjectURL(new Blob([JSON.stringify(veri, null, 2)], { type: 'application/json' }));
+      const l = Object.assign(document.createElement('a'), { href: url, download: `bilgi-agi-verilerim-${P.gun(Date.now())}.json` });
+      document.body.append(l);
+      l.click();
+      l.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+    const silKap = el('div', 'profil-sil');
+    const silAc = dugme('tehlike', METIN.hesapSil, () => {
+      const sf = el('form', 'profil-sifre');
+      const l = el('label', null, METIN.hesapSilOnay(h?.kullanici_adi || ''));
+      const i = el('input');
+      Object.assign(i, { name: 'ad', autocomplete: 'off', spellcheck: false });
+      i.setAttribute('autocapitalize', 'none');
+      l.append(i);
+      const sn = el('p', 'sayfa-bilgi');
+      sn.setAttribute('role', 'status');
+      const sd = el('button', 'dugme tehlike', METIN.hesapSilDugme);
+      sd.type = 'submit';
+      sf.append(l, sd, sn);
+      sf.addEventListener('submit', async ev => {
+        ev.preventDefault();
+        if (i.value.trim().toLowerCase() !== h?.kullanici_adi) { sn.textContent = METIN.hesapSilYanlis; return; }
+        sd.disabled = true;
+        try { await globalThis.Hesap.hesabiSil(); location.reload(); } catch (e) { sn.textContent = e.message; sd.disabled = false; }
+      });
+      silKap.replaceChildren(sf);
+      i.focus();
+    });
+    silKap.append(silAc);
+    const eylem = el('div', 'profil-eylem');
+    eylem.append(indir);
+    parcalar.push(profilBolum(METIN.verilerBolum, bilgi, eylem, silKap));
   }
   sayfaGovde.replaceChildren(...parcalar);
 }
@@ -1568,13 +1641,55 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden) okumaDuraklat();
   else if (okuma) okuma.son = performance.now();
 });
-window.addEventListener('pagehide', okumaBitir);
+window.addEventListener('pagehide', () => { okumaBitir(); testBirak(); });
+
+// Test olayları ve soru düzeyinde kayıt (supabase/05-veri.sql: denemeler.ayrinti, olaylar).
+let aktifTest = null;
+function testBirak() {
+  const t = aktifTest;
+  aktifTest = null;
+  if (t && t.sonuclar.length < t.sorular.length) {
+    Ilerleme.olayYaz('test_birakildi', t.d.id, { cevaplanan: t.sonuclar.length, toplam: t.sorular.length, sure_sn: Math.round((performance.now() - t.basla) / 1000) });
+  }
+}
+const istemciSinifi = () => `${dar() ? 'dar' : 'genis'}-${matchMedia('(pointer: coarse)').matches ? 'dokunmatik' : 'fare'}`;
+
+// Ders ya da soru altında küçük bildirim formu; kayıt olay günlüğüne gider, yönetici sayfasında listelenir.
+function bildirimDugmesi(d, soru = null) {
+  const kap = el('div', 'bildir');
+  const ac = dugme('bildir-ac', soru ? METIN.bildirSoru : METIN.bildir, () => {
+    if (!globalThis.Hesap) { kap.replaceChildren(el('p', 'sayfa-bilgi', METIN.bildirHesapsiz)); return; }
+    const f = el('form', 'bildir-form');
+    const metin = el('textarea');
+    Object.assign(metin, { rows: 3, maxLength: 1000, placeholder: METIN.bildirYer });
+    metin.setAttribute('aria-label', METIN.bildirYer);
+    const not = el('p', 'sayfa-bilgi');
+    not.setAttribute('role', 'status');
+    const gonder = el('button', 'dugme birincil', METIN.bildirGonder);
+    gonder.type = 'submit';
+    const eylem = el('div', 'bildir-eylem');
+    eylem.append(gonder, dugme(null, METIN.bildirVazgec, () => kap.replaceChildren(ac)));
+    f.append(metin, eylem, not);
+    f.addEventListener('submit', ev => {
+      ev.preventDefault();
+      const m = metin.value.trim();
+      if (m.length < 3) { not.textContent = METIN.bildirKisa; return; }
+      Ilerleme.olayYaz('bildirim', d.id, { metin: m, soru, yer: soru ? 'soru' : 'ders', surum: V.surum || null });
+      kap.replaceChildren(el('p', 'sayfa-bilgi', METIN.bildirTamam));
+    });
+    kap.replaceChildren(f);
+    metin.focus();
+  });
+  kap.append(ac);
+  return kap;
+}
 
 const SAYFA_MOD = new Set(['yol', 'profil']); // düğüme bağlı olmayan sayfalar
 
 async function sayfaAc(mod, d = null) {
   if (!SAYFA_MOD.has(mod) && (!d.icerik || (mod === 't' && !d.soru_sayisi))) return;
   okumaBitir();
+  testBirak();
   if (!sayfaDurum) {
     donusOdak = document.activeElement;
     sayfa.hidden = false;
@@ -1604,7 +1719,9 @@ async function sayfaAc(mod, d = null) {
   let c;
   try { c = await icerikGetir(d.id); } catch (hata) {
     console.warn('içerik yüklenemedi', d.id, hata);
-    if (no === sayfaNo) sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi));
+    if (no === sayfaNo) {
+      sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi), dugme('birincil', METIN.yenidenYukle, () => sayfaAc(mod, d)));
+    }
     return;
   }
   if (no !== sayfaNo) return;
@@ -1614,6 +1731,7 @@ async function sayfaAc(mod, d = null) {
 function sayfaKapat() {
   if (!sayfaDurum) return;
   okumaBitir();
+  testBirak();
   sayfaDurum = null;
   sayfaNo++;
   sayfa.hidden = true;
@@ -1650,7 +1768,7 @@ function dersCiz(d, c) {
     son.append(dugme('birincil', METIN.testeBasla, () => sayfaAc('t', d)), el('span', 'sayfa-bilgi', METIN.testBilgi(n, gerekenDogru(n))));
   }
   son.append(dugme(null, METIN.bulutaDon, sayfaKapat));
-  sayfaGovde.replaceChildren(...parcalar, son);
+  sayfaGovde.replaceChildren(...parcalar, son, bildirimDugmesi(d));
 }
 
 function cevapMetni(o, cevap) {
@@ -1662,7 +1780,9 @@ function cevapMetni(o, cevap) {
 }
 
 function testBaslat(d, c) {
-  const t = { d, sorular: M.soruSec(c.sorular).map(s => M.hazirla(s)), sonuclar: [] };
+  const t = { d, sorular: M.soruSec(c.sorular).map(s => M.hazirla(s)), sonuclar: [], basla: performance.now() };
+  aktifTest = t;
+  Ilerleme.olayYaz('test_basladi', d.id, { soru: t.sorular.length });
   soruCiz(t);
 }
 
@@ -1670,6 +1790,7 @@ function soruCiz(t) {
   const i = t.sonuclar.length;
   const o = t.sorular[i];
   const s = o.soru;
+  const soruBasla = performance.now();
   const kutu = el('div', 'test');
   const ust = el('div', 'test-ust');
   const cubuk = el('div', 'cubuk');
@@ -1773,7 +1894,7 @@ function soruCiz(t) {
   function cevapIsle(cevap) {
     if (t.sonuclar.length !== i) return; // çift tık
     const sonuc = M.denetle(o, cevap);
-    t.sonuclar.push({ o, cevap, ...sonuc });
+    t.sonuclar.push({ o, cevap, ...sonuc, sure_ms: Math.round(performance.now() - soruBasla) });
     form.querySelectorAll('input, button').forEach(x => { x.disabled = true; });
     form.querySelectorAll('.secenek').forEach(e => {
       if (e.dataset.anahtar === o.dogru) e.dataset.durum = 'dogru';
@@ -1788,7 +1909,7 @@ function soruCiz(t) {
     }
     const aciklama = el('p', 'aciklama');
     aciklama.append(el('b', null, `${METIN.aciklama}: `), satirIci(s.aciklama));
-    parca.push(aciklama);
+    parca.push(aciklama, bildirimDugmesi(t.d, s.id));
     geri.replaceChildren(...parca);
     const son = t.sonuclar.length === t.sorular.length;
     const ileri = dugme('birincil', son ? METIN.sonucuGor : METIN.sonraki, () => (son ? sonucCiz(t) : soruCiz(t)));
@@ -1804,8 +1925,17 @@ function soruCiz(t) {
 
 function sonucCiz(t) {
   const p = M.puanla(t.sonuclar);
+  aktifTest = null;
   // Her deneme geçmişe yazılır; geçilmiş düğümün geri kapanmaması kuralı Ilerleme'de.
-  Ilerleme.dugumSonucuYaz(t.d.id, { ...p, tarih: new Date().toISOString() });
+  // ayrinti: hangi soru, hangi sürüm, verilen cevap, şık sırası ve üretilen değerler; sonradan yeniden üretilemez.
+  const ayrinti = t.sonuclar.map(x => ({
+    soru: x.o.soru.id, hash: x.o.soru.soru_hash || null, cevap: x.cevap, dogru: x.dogru, sure_ms: x.sure_ms,
+    ...(x.o.sira ? { sira: x.o.sira } : {}), ...(x.o.degerler ? { degerler: x.o.degerler } : {}),
+  }));
+  Ilerleme.dugumSonucuYaz(t.d.id, {
+    ...p, tarih: new Date().toISOString(), ayrinti, icerik_surumu: V.surum || null,
+    sure_sn: Math.min(86400, Math.round((performance.now() - t.basla) / 1000)), istemci: istemciSinifi(),
+  });
   const kutu = el('div', `sonuc ${p.gecti ? 'gecti' : 'gecmedi'}`);
   const baslik = el('h2', null, METIN.sonuc);
   baslik.tabIndex = -1;
@@ -1862,6 +1992,15 @@ function ilerlemeEsle(kayit) {
 }
 Ilerleme.dinle(ilerlemeEsle);
 ilerlemeEsle(Ilerleme.oku());
+// Sunucuya gönderilemeyen kayıt varsa alt bant; kayıt kuyrukta güvende, kullanıcı yalnız bilgilendirilir.
+const bekleyenBant = el('div', 'bekleyen-bant');
+bekleyenBant.setAttribute('role', 'status');
+bekleyenBant.hidden = true;
+document.body.append(bekleyenBant);
+Ilerleme.bekleyenDinle(n => {
+  bekleyenBant.hidden = !n;
+  if (n) bekleyenBant.replaceChildren(el('span', null, METIN.bekleyen(n)), dugme(null, METIN.simdiDene, () => Ilerleme.bosalt()));
+});
 // Ders içindeki [[id]] bağlantısı adres gezinmesi yapmadan açılır: dar ekranda gezinme, geri tuşu
 // korumasına (popstate) takılıp dersi kapatıyordu.
 sayfaGovde.addEventListener('click', o => {
@@ -1869,6 +2008,7 @@ sayfaGovde.addEventListener('click', o => {
   const d = a && dugumById.get(a.getAttribute('href').slice(3));
   if (!d) return;
   o.preventDefault();
+  if (sayfaDurum?.d) Ilerleme.olayYaz('ders_bag', sayfaDurum.d.id, { hedef: d.id });
   if (d.icerik) dersAc(d); else { sayfaKapat(); sec(d); }
 });
 window.addEventListener('hashchange', () => {

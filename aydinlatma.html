@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aydınlatma metni · Mühendis Bilgi Ağı</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="bulut.css?v=ce190a2ea7">
+<style>
+  html, body { overflow: auto; height: auto; }
+  .metin { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; }
+  .metin h1 { font: 600 24px var(--baslik-yuz); margin: 0 0 4px; }
+  .metin h2 { font: 600 16px var(--baslik-yuz); margin: 28px 0 8px; }
+  .metin a { color: var(--isik); }
+  .metin table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .metin th, .metin td { padding: 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--cizgi); }
+  .surum { color: var(--soluk); font: 400 12px var(--mono-yuz); }
+  .taslak { padding: 10px 14px; border: 1px solid rgba(255, 201, 74, 0.6); color: #ffc94a; }
+</style>
+</head>
+<body>
+<main class="metin">
+<!--
+  TASLAK. Yayına almadan önce:
+  1. [DOLDURULACAK] yerlerini doldur, hukuk görüşü al (özellikle §3 hukuki sebepler ve §4 yurt dışı aktarım).
+  2. Supabase projesinin bölgesini Supabase panelinden (Project Settings) öğrenip §4'e yaz.
+  3. Aşağıdaki "taslak" kutusunu sil, sürüm satırını güncelle.
+  4. web/hesap.js'te AYDINLATMA_SURUMU = '<buradaki sürüm>' yap. Bundan sonra kayıtta onay kutusu çıkar,
+     eski kullanıcılar girişte bir kez onaylar; onay sürümü ve tarihi profiller tablosuna yazılır (supabase/05-veri.sql).
+-->
+<p class="taslak">Taslak: bu metin henüz hukuki incelemeden geçmedi.</p>
+<h1>Kişisel verilerin işlenmesine ilişkin aydınlatma metni</h1>
+<p class="surum">Sürüm 1 · [DOLDURULACAK: yürürlük tarihi]</p>
+
+<p>Bu metin, Mühendis Bilgi Ağı'nı (bundan sonra "platform") kullanırken hangi kişisel verilerinin, hangi amaçla ve ne kadar süre işlendiğini 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca anlatır.</p>
+
+<h2>1. Veri sorumlusu</h2>
+<p>[DOLDURULACAK: kurumun unvanı, adresi ve iletişim adresi]. Platform bu kurumun stajyer eğitimi için işletilir.</p>
+
+<h2>2. Hangi veriler işlenir</h2>
+<table>
+  <tr><th>Veri</th><th>Ne zaman</th></tr>
+  <tr><td>Kullanıcı adı, şifrenin tek yönlü özeti, kayıtta kullanılan davet kodu, kurum etiketi, rol</td><td>Kayıtta</td></tr>
+  <tr><td>Test denemeleri: hangi ders, doğru sayısı, geçti mi, tarih; her soru için verilen cevap, doğru mu, cevap süresi, şıkların gösterim sırası, içerik sürümü, test süresi</td><td>Her test sonunda</td></tr>
+  <tr><td>Ders okuma kayıtları: hangi ders, açılış zamanı, sayfanın görünür kaldığı süre</td><td>Ders sayfasından çıkınca</td></tr>
+  <tr><td>Kullanım olayları: test başlatma ve yarıda bırakma, sonuç vermeyen arama metni, ders içi bağlantı tıklaması, gönderdiğin hata bildirimleri</td><td>Olay anında</td></tr>
+  <tr><td>Cihaz sınıfı (dar ya da geniş ekran, dokunmatik ya da fare)</td><td>Her test sonunda</td></tr>
+</table>
+<p>Platform ad soyad, e-posta ve telefon istemez; hesap kullanıcı adıyla açılır. Öğrenme kayıtlarına IP adresi ve tarayıcı kimliği yazılmaz. Kimlik doğrulama hizmeti (Supabase Auth) oturum güvenliği için oturum kayıtlarında IP adresini ve tarayıcı bilgisini tutar: [DOLDURULACAK: bu kayıtların saklama süresi].</p>
+
+<h2>3. Amaçlar ve hukuki sebepler</h2>
+<ul>
+  <li>Hesabını açmak, ilerlemeni kaydetmek ve sana kaldığın yeri, sıradaki dersi ve geçmişini göstermek.</li>
+  <li>Staj eğitimini yürüten yöneticinin ilerlemeni izlemesi.</li>
+  <li>Hatalı ya da anlaşılmayan soruları ve dersleri bulup düzeltmek; öğrencilerin hangi konularda zorlandığını görmek.</li>
+  <li>Anonimleştirilmiş, kişiyle ilişkilendirilemeyen toplu istatistik üretmek (ör. bir sorunun doğru cevaplanma oranı). Anonim veri kişisel veri değildir; platformu geliştirmek ve başka kurumlarla kıyas için kullanılabilir.</li>
+</ul>
+<p>Hukuki sebep: [DOLDURULACAK, hukuk görüşüyle: ör. KVKK md. 5/2-c sözleşmenin kurulması ve ifası, md. 5/2-f veri sorumlusunun meşru menfaati].</p>
+
+<h2>4. Aktarım</h2>
+<ul>
+  <li>Veritabanı ve kimlik doğrulama: Supabase (bulut hizmeti). Sunucu bölgesi: [DOLDURULACAK]. Türkiye dışındaysa yurt dışına aktarım KVKK md. 9'a göre yapılır: [DOLDURULACAK, hukuk görüşüyle: standart sözleşme bildirimi ya da açık rıza].</li>
+  <li>Sayfaların barındırılması: GitHub Pages. Sayfa, yazı tipi ve kitaplık dosyaları açılırken IP adresin bu hizmetlere ve içerik dağıtım ağlarına (jsDelivr, Google Fonts) gider; platform bu kayıtları tutmaz.</li>
+  <li>Kurumun yöneticileri, platformdaki ilerlemeni ve kayıtlarını görebilir.</li>
+</ul>
+
+<h2>5. Saklama süresi</h2>
+<ul>
+  <li>Hesap ve öğrenme kayıtları: hesap silinene kadar, en çok [DOLDURULACAK: ör. stajın bitişinden sonra 2 yıl].</li>
+  <li>Sonuç vermeyen arama metinleri: 90 gün. Daha eskileri, yönetim panelinin olağan kullanımı sırasında silinir.</li>
+  <li>Hesap silinince bütün kayıtlar (denemeler, okumalar, olaylar) aynı anda silinir. Daha önce üretilmiş anonim toplu istatistikler kalır.</li>
+</ul>
+
+<h2>6. Hakların (KVKK md. 11)</h2>
+<p>Verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zararın giderilmesini isteme hakların var.</p>
+<ul>
+  <li><strong>Verilerini görmek ve indirmek:</strong> Profil sayfasında "Verilerimi indir": hesap bilgin, bütün test denemelerin soru ayrıntısıyla, ders okuma kayıtların ve kullanım olayların.</li>
+  <li><strong>Hesabını ve bütün verilerini silmek:</strong> Profil sayfasında "Hesabımı ve verilerimi sil". Silme hemen ve kalıcı olarak yapılır.</li>
+  <li>Diğer talepler için: [DOLDURULACAK: başvuru adresi].</li>
+</ul>
+
+<p><a href="./">← Bilgi bulutuna dön</a></p>
+</main>
+</body>
+</html>

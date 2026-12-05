@@ -1,35 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 224" role="img" aria-labelledby="title desc">
-  <title id="title">Lehim filetosunun üç görünümü</title>
-  <desc id="desc">İyi yayılan lehim, eksik fileto ve bacak çevresinde toplanan lehim için özgün kesit şeması.</desc>
-  <rect width="888" height="224" fill="#fff"/>
-  <g stroke="#c4ccd3" fill="#f2f6f8">
-    <rect x="8" y="8" width="280" height="174" rx="8"/>
-    <rect x="304" y="8" width="280" height="174" rx="8"/>
-    <rect x="600" y="8" width="280" height="174" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+  <title>Altı lehim görünümü, kesit</title>
+  <desc>Delikli parça bacağının kesitinde altı görünüm. 1 iyi: lehim iki yanda pad'e incelerek yayılıyor, içbükey fileto. 2 yetersiz: bir yanda fileto var, öbür yanda pad açık. 3 fazla: dışbükey yığın bacağı ve filetoyu örtüyor. 4 ıslanmamış: lehim bacak çevresinde top olmuş, kenarı pad'e yayılmadan yuvarlanıyor. 5 köprü: iki bacağın lehimi aradaki boşluğu kapatmış. 6 soğuk: gözenekli, yumrulu yüzey ve pad kenarında zayıf yayılma.</desc>
+  <rect width="760" height="380" fill="#fff"/>
+  <defs>
+    <g id="taban" stroke="#334155" stroke-width="2">
+      <rect x="20" y="90" width="200" height="18" fill="#fff"/>
+      <rect x="50" y="84" width="60" height="6" fill="#d97706"/>
+      <rect x="130" y="84" width="60" height="6" fill="#d97706"/>
+    </g>
+    <rect id="bacak" x="110" y="20" width="20" height="100" fill="#fff" stroke="#334155" stroke-width="2"/>
+  </defs>
+  <g stroke="#334155" stroke-width="2" stroke-linejoin="round">
+    <!-- 1 iyi -->
+    <g>
+      <use href="#taban"/><use href="#bacak"/>
+      <path d="M52 84Q106 82 110 40V84ZM188 84Q134 82 130 40V84Z" fill="#bfdbfe"/>
+    </g>
+    <!-- 2 yetersiz -->
+    <g transform="translate(250 0)">
+      <use href="#taban"/><use href="#bacak"/>
+      <path d="M52 84Q106 82 110 40V84Z" fill="#bfdbfe"/>
+    </g>
+    <!-- 3 fazla -->
+    <g transform="translate(500 0)">
+      <use href="#taban"/><use href="#bacak"/>
+      <path d="M50 84C36 14 204 14 190 84Z" fill="#bfdbfe"/>
+    </g>
+    <!-- 4 ıslanmamış -->
+    <g transform="translate(0 190)">
+      <use href="#taban"/><use href="#bacak"/>
+      <path d="M110 84C80 84 84 40 110 38ZM130 84C160 84 156 40 130 38Z" fill="#bfdbfe"/>
+    </g>
+    <!-- 5 köprü: iki bacak -->
+    <g transform="translate(250 190)">
+      <rect x="20" y="90" width="200" height="18" fill="#fff"/>
+      <rect x="30" y="84" width="60" height="6" fill="#d97706"/>
+      <rect x="150" y="84" width="60" height="6" fill="#d97706"/>
+      <rect x="50" y="20" width="20" height="100" fill="#fff"/>
+      <rect x="170" y="20" width="20" height="100" fill="#fff"/>
+      <path d="M32 84Q48 82 50 52V84ZM70 52Q74 70 120 72Q166 70 170 52V84H70ZM190 84V52Q192 82 208 84Z" fill="#bfdbfe"/>
+    </g>
+    <!-- 6 soğuk -->
+    <g transform="translate(500 190)">
+      <use href="#taban"/><use href="#bacak"/>
+      <path d="M72 84Q70 74 82 72Q78 60 96 58Q92 46 110 44V84ZM168 84Q170 74 158 72Q162 60 144 58Q148 46 130 44V84Z" fill="#bfdbfe"/>
+      <g fill="#fff" stroke-width="1.5">
+        <circle cx="96" cy="70" r="3"/><circle cx="102" cy="56" r="2.5"/><circle cx="86" cy="78" r="2"/>
+        <circle cx="146" cy="68" r="3"/><circle cx="140" cy="56" r="2.5"/><circle cx="154" cy="78" r="2"/>
+      </g>
+    </g>
   </g>
-  <g stroke="#275042" fill="#9fbea8">
-    <path d="M28 126h108v26H28z M160 126h108v26H160z"/>
-    <path d="M324 126h108v26H324z M456 126h108v26H456z"/>
-    <path d="M620 126h108v26H620z M752 126h108v26H752z"/>
-  </g>
-  <g stroke="#8a4d24" fill="#ce945d">
-    <path d="M78 118h58v8H78z M160 118h58v8h-58z"/>
-    <path d="M374 118h58v8h-58z M456 118h58v8h-58z"/>
-    <path d="M670 118h58v8h-58z M752 118h58v8h-58z"/>
-  </g>
-  <g stroke="#2c526e" fill="#9ebad0" stroke-width="2">
-    <path d="M81 118c32-4 48-17 55-52v52z M160 66c7 35 23 48 55 52h-55z"/>
-    <path d="M377 118c32-4 48-17 55-52v52z"/>
-    <path d="M728 64c-35 4-36 48 0 50z M752 64c35 4 36 48 0 50z"/>
-  </g>
-  <g stroke="#3f4850" fill="#89949d" stroke-width="2">
-    <rect x="136" y="38" width="24" height="114" rx="3"/>
-    <rect x="432" y="38" width="24" height="114" rx="3"/>
-    <rect x="728" y="38" width="24" height="114" rx="3"/>
-  </g>
-  <g fill="#1e2830" font-family="sans-serif" font-size="19" text-anchor="middle">
-    <text x="148" y="211">Kesintisiz fileto</text>
-    <text x="444" y="211">Eksik fileto</text>
-    <text x="740" y="211">Islanmamış pad</text>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <text x="20" y="140">1 İyi: içbükey fileto,</text>
+    <text x="20" y="160">pad'e incelerek yayılır</text>
+    <text x="270" y="140">2 Yetersiz: bir yanda</text>
+    <text x="270" y="160">fileto yok, pad açık</text>
+    <text x="520" y="140">3 Fazla: yığın bacağı</text>
+    <text x="520" y="160">ve filetoyu örter</text>
+    <text x="20" y="330">4 Islanmamış: lehim top</text>
+    <text x="20" y="350">olur, pad'e yayılmaz</text>
+    <text x="270" y="330">5 Köprü: iki bacak</text>
+    <text x="270" y="350">lehimle birleşmiş</text>
+    <text x="520" y="330">6 Soğuk: gözenekli, yumrulu,</text>
+    <text x="520" y="350">pad kenarında zayıf yayılma</text>
   </g>
 </svg>

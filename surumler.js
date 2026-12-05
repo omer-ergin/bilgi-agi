@@ -2,6 +2,17 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '0.7',
+    tarih: '2026-12-05',
+    baslik: 'Kayıt güvencesi ve hata bildirimi',
+    maddeler: [
+      'Bağlantın koparsa test sonucun kaybolmaz; bağlantı gelince kendiliğinden kaydedilir.',
+      'Ders sonunda ve her sorunun açıklamasında "Hata bildir": gördüğün yanlışı birkaç kelimeyle yaz.',
+      'Profilde verilerini indirebilir, istersen hesabını ve bütün kayıtlarını silebilirsin.',
+      'Şifreni unutursan yöneticin sana geçici şifre verir.',
+    ],
+  },
+  {
     no: '0.6',
     tarih: '2026-12-05',
     baslik: 'Profil',

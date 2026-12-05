@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla } from './hesap.js?v=4a52c09b94';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=ce190a2ea7';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -40,16 +40,18 @@ function tablo(el, basliklar, satirlar, secilince) {
   });
 }
 
-async function hepsi(sorgu) {
-  // Supabase bir istekte en çok 1000 satır döndürür.
-  const satirlar = [];
-  for (let bas = 0; ; bas += 1000) {
-    const { data, error } = await sorgu().range(bas, bas + 999);
-    if (error) throw error;
-    satirlar.push(...data);
-    if (data.length < 1000) return satirlar;
-  }
-}
+const dugme = (metin, tikla, sinif = '') => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = `dugme ${sinif}`.trim();
+  b.textContent = metin;
+  b.onclick = tikla;
+  return b;
+};
+const paragraf = (metin, sinif = 'durum') => Object.assign(document.createElement('p'), { className: sinif, textContent: metin });
+// 05-veri.sql çalıştırılmadıysa RPC ve görünümler yoktur; yönetici ne yapacağını görsün.
+const semaYok = e => /PGRST202|PGRST205|42P01|42883|could not find/i.test(`${e?.code} ${e?.message}`);
+const semaMetni = e => (semaYok(e) ? 'Sunucuda yok: supabase/05-veri.sql çalıştırılmalı.' : e.message);
 
 async function kullanicilariGoster() {
   const [profiller, denemeler] = await Promise.all([
@@ -75,6 +77,7 @@ async function kullanicilariGoster() {
       tr.setAttribute('aria-selected', 'true');
       detayGoster(s.p, s.k);
     });
+  return profiller;
 }
 
 function detayGoster(p, k) {
@@ -96,7 +99,33 @@ function detayGoster(p, k) {
     sinif: [null, null, r.gecti ? 'gecti' : 'kalmadi'],
   })));
   const sar = t => { const d = document.createElement('div'); d.className = 'tablo-kap'; d.append(t); return d; };
-  kap.append(h, sar(sev), h2, kayitlar.length ? sar(dt) : Object.assign(document.createElement('p'), { className: 'durum', textContent: 'Henüz deneme yok.' }));
+  kap.append(h, sar(sev), h2, kayitlar.length ? sar(dt) : paragraf('Henüz deneme yok.'));
+
+  // Hesap işlemleri: e-posta yapay olduğu için şifre kurtarma yalnız buradan (05-veri.sql sifre_sifirla).
+  const h3 = document.createElement('h2');
+  h3.textContent = `${p.kullanici_adi}: hesap`;
+  const not = paragraf('');
+  not.setAttribute('role', 'status');
+  const islem = document.createElement('div');
+  islem.className = 'islem';
+  islem.append(
+    dugme('Geçici şifre ver', async () => {
+      if (!confirm(`${p.kullanici_adi} için yeni geçici şifre üretilsin mi? Eski şifresi geçersiz olur.`)) return;
+      const sifre = yeniKod() + yeniKod().slice(0, 2);
+      const { error } = await sb.rpc('sifre_sifirla', { hedef: p.id, yeni: sifre });
+      not.textContent = error ? `Şifre verilemedi: ${semaMetni(error)}`
+        : `Geçici şifre: ${sifre}. Kullanıcıya ilet; girişten sonra Profil → Hesap'tan değiştirsin. Bu şifre bir daha gösterilmez.`;
+    }),
+    dugme('Kullanıcıyı ve verilerini sil', async () => {
+      const yaz = prompt(`Geri alınamaz: ${p.kullanici_adi} ve bütün kayıtları silinecek. Onaylamak için kullanıcı adını yaz.`);
+      if (yaz !== p.kullanici_adi) { not.textContent = 'Silinmedi.'; return; }
+      const { error } = await sb.rpc('kullanici_sil', { hedef: p.id });
+      if (error) { not.textContent = `Silinemedi: ${semaMetni(error)}`; return; }
+      kap.replaceChildren(paragraf(`${p.kullanici_adi} silindi.`));
+      kullanicilariGoster();
+    }, 'tehlike'),
+  );
+  kap.append(h3, islem, not);
 }
 
 function yeniKod() {
@@ -145,12 +174,71 @@ $('davetForm').onsubmit = async ev => {
     aciklama: f.aciklama.value.trim() || null,
     kalan_kullanim: Math.max(1, Math.min(500, Number(f.kullanim.value) || 1)),
     rol: f.rol.value,
+    ...(f.kurum.value.trim() ? { kurum: f.kurum.value.trim() } : {}),
     son_tarih: f.son.value ? new Date(`${f.son.value}T23:59:59`).toISOString() : null,
   };
   const { error } = await sb.from('davet_kodlari').insert(satir);
-  $('davetDurum').textContent = error ? `Kod üretilemedi: ${error.message}` : `Yeni kod: ${satir.kod}`;
+  $('davetDurum').textContent = error ? `Kod üretilemedi: ${satir.kurum && /kurum/.test(error.message) ? semaMetni({ code: 'PGRST205' }) : error.message}` : `Yeni kod: ${satir.kod}`;
   if (!error) kodlariGoster();
 };
+
+// İçgörü: soru düzeyindeki kayıtlardan (denemeler.ayrinti) en çok yanlış yapılan sorular ve en zor düğümler.
+const icerikOnbellek = new Map();
+const icerikGetir = id => {
+  if (!icerikOnbellek.has(id)) icerikOnbellek.set(id, fetch(`icerik/${id}.json`).then(c => (c.ok ? c.json() : null)).catch(() => null));
+  return icerikOnbellek.get(id);
+};
+const kisalt = (m, n = 90) => { m = typeof m === 'string' ? m : ''; return m.length > n ? `${m.slice(0, n - 1)}…` : m; };
+
+async function icgoruGoster() {
+  const kap = $('icgoru');
+  const [sorular, dugumler] = await Promise.all([
+    sb.from('soru_istatistigi').select('*').gte('cevap', 5).order('dogru_orani').limit(20),
+    sb.from('dugum_istatistigi').select('*').gte('deneme', 3).order('ort_oran').limit(15),
+  ]);
+  if (sorular.error || dugumler.error) { kap.replaceChildren(paragraf(semaMetni(sorular.error || dugumler.error))); return; }
+  kap.replaceChildren();
+  const h1 = document.createElement('h3');
+  h1.textContent = 'En çok yanlış yapılan sorular (en az 5 cevap)';
+  const t1 = document.createElement('table');
+  const satirlar = await Promise.all(sorular.data.map(async r => {
+    const c = await icerikGetir(r.dugum_id);
+    const s = c?.sorular.find(x => x.id === r.soru_id);
+    const k = r.sik_yanlis == null ? null : String(r.sik_yanlis);
+    // Şık anahtarı istemciden gelir: yalnız sorunun gerçekten sahip olduğu anahtar metne çevrilir.
+    const yanlis = k === null ? '–' : s?.secenekler && Object.hasOwn(s.secenekler, k) ? `${k}: ${kisalt(s.secenekler[k], 50)}` : k;
+    return { hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, kisalt(s?.kok) || r.soru_id, r.cevap, `%${Math.round(r.dogru_orani * 100)}`, yanlis, r.bilmiyorum, r.ort_sure_sn ?? '–'] };
+  }));
+  tablo(t1, [['Düğüm'], ['Soru'], ['Cevap', 1], ['Doğru', 1], ['En sık yanlış'], ['Bilmiyorum', 1], ['Ort. sn', 1]], satirlar);
+  const h2 = document.createElement('h3');
+  h2.textContent = 'En zor düğümler (en az 3 deneme)';
+  const t2 = document.createElement('table');
+  tablo(t2, [['Düğüm'], ['Deneme', 1], ['Kişi', 1], ['Geçen', 1], ['Ort. doğru', 1]], dugumler.data.map(r => ({
+    hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, r.deneme, r.kisi, r.gecen, `%${Math.round(r.ort_oran * 100)}`],
+  })));
+  const sar = t => { const d = document.createElement('div'); d.className = 'tablo-kap'; d.append(t); return d; };
+  kap.append(h1, sorular.data.length ? sar(t1) : paragraf('Henüz yeterli soru düzeyinde kayıt yok; testler çözüldükçe dolar.'),
+    h2, dugumler.data.length ? sar(t2) : paragraf('Henüz yeterli deneme yok.'));
+}
+
+async function bildirimleriGoster(profiller) {
+  const ad = new Map(profiller.map(p => [p.id, p.kullanici_adi]));
+  const { data, error } = await sb.from('olaylar').select('kullanici_id, dugum_id, veri, zaman').eq('tur', 'bildirim')
+    .order('zaman', { ascending: false }).limit(100);
+  if (error) { $('bildirimler').replaceChildren(paragraf(semaMetni(error))); return; }
+  if (!data.length) { $('bildirimler').replaceChildren(paragraf('Bildirim yok.')); return; }
+  const t = document.createElement('table');
+  tablo(t, [['Zaman'], ['Kullanıcı'], ['Düğüm'], ['Yer'], ['Bildirim']], data.map(b => {
+    const m = document.createElement('span');
+    m.className = 'serbest';
+    m.textContent = b.veri?.metin || '';
+    return { hucreler: [tarih(b.zaman), ad.get(b.kullanici_id) || '–', dugumAdi.get(b.dugum_id) || b.dugum_id || '–', b.veri?.soru || b.veri?.yer || '', m] };
+  }));
+  const d = document.createElement('div');
+  d.className = 'tablo-kap';
+  d.append(t);
+  $('bildirimler').replaceChildren(d);
+}
 
 const { data: { session } } = await sb.auth.getSession();
 if (!session) {
@@ -161,9 +249,12 @@ if (!session) {
     durum('Bu sayfa yalnız yöneticiler içindir.', true);
   } else {
     try {
-      await kullanicilariGoster();
+      const profiller = await kullanicilariGoster();
       $('icerik').hidden = false;
       durum('');
+      icgoruGoster().catch(e => $('icgoru').replaceChildren(paragraf(e.message)));
+      bildirimleriGoster(profiller).catch(e => $('bildirimler').replaceChildren(paragraf(e.message)));
+      sb.rpc('eski_olaylari_temizle').then(({ error }) => { if (error && !semaYok(error)) console.warn('olay temizliği:', error.message); });
       await kodlariGoster().catch(e => { $('davetDurum').textContent = `Kodlar okunamadı (supabase/02-yonetici.sql çalıştırıldı mı?): ${e.message}`; });
     } catch (e) {
       durum(`Yüklenemedi: ${e.message}`, true);

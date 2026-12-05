@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="sans-serif" font-size="14">
+  <title>SMT hattında kartın istasyondan istasyona değişimi</title>
+  <desc>Soldan sağa dört istasyon: pasta basma, dizgi, reflow ve AOI. Her istasyonun üstünde girdisi, altında kartın o istasyondan çıkış hâli yandan görünüşle çizili. Pasta basmadan sonra pedin üstünde gri pasta tümseği var. Dizgiden sonra mavi parça pastanın üstüne oturmuş. Reflow'dan sonra pasta erimiş, parça ucuyla ped arasında katı lehim kavisi oluşmuş. AOI kartı değiştirmez, kusur şüphesi olan yerlerin raporunu verir. İstasyonlar arasındaki küçük etiketler baskı sonrası ve reflow öncesi kontrol noktalarını gösteriyor.</desc>
+  <rect width="760" height="330" fill="#ffffff"/>
+
+  <!-- girdiler -->
+  <g fill="#222222" font-size="12" text-anchor="middle">
+    <text x="105" y="22">çıplak kart</text>
+    <text x="105" y="38">+ lehim pastası + stencil</text>
+    <text x="290" y="22">pastalı kart</text>
+    <text x="290" y="38">+ parçalar + CPL</text>
+    <text x="475" y="22">dizilmiş kart</text>
+    <text x="475" y="38">+ sıcaklık profili</text>
+    <text x="660" y="22">lehimli kart</text>
+    <text x="660" y="38">+ muayene programı</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5">
+    <line x1="105" y1="44" x2="105" y2="58"/>
+    <line x1="290" y1="44" x2="290" y2="58"/>
+    <line x1="475" y1="44" x2="475" y2="58"/>
+    <line x1="660" y1="44" x2="660" y2="58"/>
+  </g>
+
+  <!-- istasyonlar -->
+  <g fill="#ffffff" stroke="#222222" stroke-width="2">
+    <rect x="30" y="60" width="150" height="44" rx="6"/>
+    <rect x="215" y="60" width="150" height="44" rx="6"/>
+    <rect x="400" y="60" width="150" height="44" rx="6"/>
+    <rect x="585" y="60" width="150" height="44" rx="6"/>
+  </g>
+  <g fill="#222222" text-anchor="middle" font-weight="bold">
+    <text x="105" y="87">1 Pasta basma</text>
+    <text x="290" y="87">2 Dizgi</text>
+    <text x="475" y="87">3 Reflow</text>
+    <text x="660" y="87">4 AOI</text>
+  </g>
+  <g stroke="#222222" stroke-width="2" fill="#222222">
+    <line x1="180" y1="82" x2="208" y2="82"/><path d="M215 82 l-8 -5 v10 z"/>
+    <line x1="365" y1="82" x2="393" y2="82"/><path d="M400 82 l-8 -5 v10 z"/>
+    <line x1="550" y1="82" x2="578" y2="82"/><path d="M585 82 l-8 -5 v10 z"/>
+  </g>
+
+  <!-- kontrol noktaları -->
+  <g fill="#666666" font-size="11" text-anchor="middle">
+    <text x="197" y="122">baskı sonrası</text>
+    <text x="197" y="135">kontrol</text>
+    <text x="382" y="122">reflow öncesi</text>
+    <text x="382" y="135">kontrol</text>
+  </g>
+
+  <!-- çıkış hâlleri: kart, ped -->
+  <g fill="#cccccc" stroke="#666666">
+    <rect x="45" y="230" width="120" height="14"/>
+    <rect x="230" y="230" width="120" height="14"/>
+    <rect x="415" y="230" width="120" height="14"/>
+    <rect x="600" y="230" width="120" height="14"/>
+  </g>
+  <g fill="#c0632b">
+    <rect x="60" y="224" width="30" height="6"/><rect x="120" y="224" width="30" height="6"/>
+    <rect x="245" y="224" width="30" height="6"/><rect x="305" y="224" width="30" height="6"/>
+    <rect x="430" y="224" width="30" height="6"/><rect x="490" y="224" width="30" height="6"/>
+    <rect x="615" y="224" width="30" height="6"/><rect x="675" y="224" width="30" height="6"/>
+  </g>
+
+  <!-- 1: pasta tümseği -->
+  <g fill="#888888">
+    <rect x="62" y="214" width="26" height="10" rx="3"/><rect x="122" y="214" width="26" height="10" rx="3"/>
+    <rect x="247" y="214" width="26" height="10" rx="3"/><rect x="307" y="214" width="26" height="10" rx="3"/>
+  </g>
+
+  <!-- 2: parça pastanın üstünde -->
+  <rect x="255" y="196" width="70" height="18" fill="#1f5fa8"/>
+
+  <!-- 3: lehim kavisi -->
+  <rect x="440" y="200" width="70" height="18" fill="#1f5fa8"/>
+  <g fill="#888888">
+    <path d="M430 224 L440 224 L440 206 Q 436 216 430 224 Z"/>
+    <path d="M520 224 L510 224 L510 206 Q 514 216 520 224 Z"/>
+  </g>
+  <rect x="625" y="200" width="70" height="18" fill="#1f5fa8"/>
+  <g fill="#888888">
+    <path d="M615 224 L625 224 L625 206 Q 621 216 615 224 Z"/>
+    <path d="M705 224 L695 224 L695 206 Q 699 216 705 224 Z"/>
+  </g>
+
+  <!-- çıkış etiketleri -->
+  <g fill="#222222" font-size="12" text-anchor="middle">
+    <text x="105" y="266">pedlerde pasta,</text>
+    <text x="105" y="281">parça yok</text>
+    <text x="290" y="266">parça yaş pastanın</text>
+    <text x="290" y="281">üstünde, lehimsiz</text>
+    <text x="475" y="266">lehim eridi, soğudu:</text>
+    <text x="475" y="281">katı bağlantı</text>
+    <text x="660" y="266">kart aynı; çıktı:</text>
+    <text x="660" y="281">kusur şüphesi raporu</text>
+  </g>
+  <text x="380" y="315" fill="#666666" font-size="12" text-anchor="middle">Kartın yandan görünüşü: gri şerit kart, turuncu ped, koyu gri pasta ya da lehim, mavi parça</text>
+</svg>

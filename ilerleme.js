@@ -1,70 +1,175 @@
 // İlerleme deposu. Uygulama yalnız bu arayüzü kullanır.
 //   oku()                          → { <dugum_id>: { dogru, toplam, gecti, tarih } } (düğüm başına geçerli sonuç)
 //   dugumSonucuYaz(id, sonuc)      → her denemeyi geçmişe ve sunucuya yazar, dinleyicilere haber verir
+//                                    sonuc: { dogru, toplam, gecti, tarih, ayrinti?, icerik_surumu?, sure_sn?, istemci? }
 //   okumaYaz(id, acilis, sure_sn)  → ders okuma kaydı (profil: kaldığın yer, okuma süresi)
+//   olayYaz(tur, dugum_id, veri)   → olay günlüğü (yalnız hesapla; supabase/05-veri.sql)
 //   gecmis()                       → { denemeler: [...], okumalar: [...], okumaSunucuda }
 //   dinle(fn)                      → fn(oku()) her değişimde; dönen işlev aboneliği bitirir
-//   baglan({ kayitlar, yaz, denemeler, okumalar, okumaYaz, kimlik }) → hesap girişinden sonra
+//   bekleyenDinle(fn)              → fn(n): sunucuya gönderilemeyip bekleyen kayıt sayısı (gönderim denemesinden sonra)
+//   bosalt()                       → bekleyenleri yeniden göndermeyi dener
+//   baglan({ kayitlar, denemeler, okumalar, kimlik, yazicilar: { denemeler, okumalar, olaylar } }) → hesap girişinden sonra
 // Hesap yokken ilerleme bu tarayıcıda (localStorage, yoksa sayfa belleği) tutulur.
-// Sunucuda okuma tablosu yoksa (okumalar: null; supabase/04-profil.sql çalıştırılmamış) okumalar
-// kullanıcıya özel anahtarla tarayıcıda tutulur; tablo gelince ilk girişte sunucuya taşınır.
+// Hesapla her kayıt önce kullanıcıya özel bir kuyruğa (localStorage) yazılır, sonra sunucuya gönderilir. Ağ yoksa ya da
+// sekme kapanırken istek yarıda kalırsa kayıt kuyrukta kalır; sonraki girişte ya da bağlantı gelince gönderilir.
+// Her satırın istemci_kimlik'i var: yarıda kalıp yeniden gönderilen satır sunucuda iki kez yazılmaz.
+// Okuma tablosu yoksa (okumalar: null; 04-profil.sql çalıştırılmamış) okumalar kuyrukta bekler, tablo gelince gider.
 globalThis.Ilerleme = (() => {
   'use strict';
   const ANAHTAR = 'stajyer-bilgi-agi.ilerleme.v1';
   const OKUMA_ANAHTAR = 'muhendis-bilgi-agi.okumalar.v1';
+  const KUYRUK_ANAHTAR = 'muhendis-bilgi-agi.kuyruk.v1';
+  const KUYRUK_SINIR = 2000;
+  const PARTI = 200;
+  const TABLOLAR = ['denemeler', 'okumalar', 'olaylar'];
   const yerelOku = (a, bos) => { try { return JSON.parse(localStorage.getItem(a)) || bos; } catch { return bos; } };
   const yerelYaz = (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); } catch { /* gizli pencere ya da kapalı depo: bellekte kalır */ } };
+  const yerelSil = a => { try { localStorage.removeItem(a); } catch { /* yok say */ } };
+  const kimlikUret = () => globalThis.crypto?.randomUUID?.() ?? null;
+  // Yalnız veri ve kısıt hataları (SQLSTATE 22xxx, 23xxx) kalıcıdır: satırın kendisi bozuk, yeniden göndermek düzeltmez.
+  // Geri kalan her şey geçicidir ve satır kuyrukta kalır: ağ, oturum düşmesi (42501), zaman aşımı, PGRST…
+  const kalici = e => typeof e?.code === 'string' && /^2[23][0-9A-Z]{3}$/.test(e.code);
+
   let kayit = yerelOku(ANAHTAR, {});
   // Hesapsız geçmiş yalnız düğüm başına son sonuçtan ibarettir.
   let denemeler = Object.entries(kayit).map(([dugum_id, k]) => ({ dugum_id, ...k }));
   let okumaAnahtari = OKUMA_ANAHTAR;
   let okumalar = yerelOku(okumaAnahtari, []);
-  let uzakYaz = null;
-  let uzakOkumaYaz = null;
+  let yazicilar = null;
+  let kuyrukAnahtari = null;
+  let kuyruk = []; // [{ tablo, satir }]
+  let bosaltiliyor = null;
+  let yeniGeldi = false;
+  const gonderilen = new Set(); // bu sekmenin sunucuya yazdığı istemci_kimlik'ler
+  // Aynı hesap iki sekmede açıksa ikisi de aynı kuyruğu yazar: yazmadan önce depodakiyle birleştir, gönderileni çıkar.
+  const anahtarOf = k => k.satir.istemci_kimlik || JSON.stringify(k);
+  function kuyrukKaydet() {
+    const bilinen = new Set(kuyruk.map(anahtarOf));
+    const disari = yerelOku(kuyrukAnahtari, []).filter(k => !bilinen.has(anahtarOf(k)) && !gonderilen.has(anahtarOf(k)));
+    kuyruk = kuyruk.concat(disari);
+    if (kuyruk.length > KUYRUK_SINIR) kuyruk = kuyruk.slice(-KUYRUK_SINIR);
+    yerelYaz(kuyrukAnahtari, kuyruk);
+  }
   const dinleyiciler = new Set();
+  const bekleyenDinleyiciler = new Set();
   const kopya = v => JSON.parse(JSON.stringify(v));
   const oku = () => kopya(kayit);
   const haberVer = () => { const anlik = oku(); dinleyiciler.forEach(fn => fn(anlik)); };
+  // Kullanıcıya yalnız kendi kayıtları (deneme, okuma) sayılır; olaylar sayılmaz. Yazıcısı olmayan tablo
+  // (okuma tablosu yok) "gönderilemedi" sayılmaz; bilerek bekletiliyor.
+  const bekleyen = () => kuyruk.filter(k => k.tablo !== 'olaylar' && yazicilar?.[k.tablo]).length;
+  const bekleyenHaber = () => { const n = bekleyen(); bekleyenDinleyiciler.forEach(fn => fn(n)); };
+
+  const gecmisSatiri = s => ({ dugum_id: s.dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih });
+  // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5; hesap.js kayitlariTopla aynı kural).
+  function kayitIsle(s) {
+    const o = kayit[s.dugum_id];
+    if (!o || !o.gecti || s.gecti) kayit[s.dugum_id] = { dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih };
+  }
+
+  function kuyrugaEkle(tablo, satir) {
+    kuyruk.push({ tablo, satir: { istemci_kimlik: kimlikUret(), ...satir } });
+    kuyrukKaydet();
+    yeniGeldi = true;
+    bosalt();
+  }
+
+  async function gonder(tablo, ogeler) {
+    try {
+      await yazicilar[tablo](ogeler.map(k => k.satir));
+      return ogeler;
+    } catch (e) {
+      if (!kalici(e)) { console.error(`${tablo}: sunucuya yazılamadı, kuyrukta bekliyor:`, e); return []; }
+      // Partide tek bozuk satır bütün partiyi düşürmesin: teker teker dene, yalnız reddedileni at.
+      if (ogeler.length > 1) {
+        const biten = [];
+        for (const k of ogeler) biten.push(...await gonder(tablo, [k]));
+        return biten;
+      }
+      console.error(`${tablo}: sunucu kaydı reddetti, atıldı:`, e, ogeler[0].satir);
+      return ogeler;
+    }
+  }
+
+  function bosalt() {
+    if (bosaltiliyor) return bosaltiliyor;
+    if (!yazicilar || !kuyruk.length) return Promise.resolve();
+    bosaltiliyor = (async () => {
+      let hata = false;
+      do {
+        yeniGeldi = false; // gönderim sürerken eklenen kayıt bunu yeniden açar
+        for (const tablo of TABLOLAR) {
+          if (!yazicilar[tablo]) continue;
+          const parti = kuyruk.filter(k => k.tablo === tablo).slice(0, PARTI);
+          if (!parti.length) continue;
+          const biten = new Set(await gonder(tablo, parti));
+          if (biten.size) {
+            biten.forEach(k => gonderilen.add(anahtarOf(k)));
+            kuyruk = kuyruk.filter(k => !biten.has(k));
+            // Depodan, bu sekmenin gönderdiklerini de sil (kuyrukKaydet yalnız eklemez, gönderileni de ayıklar).
+            yerelYaz(kuyrukAnahtari, yerelOku(kuyrukAnahtari, []).filter(k => !gonderilen.has(anahtarOf(k))));
+            kuyrukKaydet();
+          }
+          if (biten.size < parti.length) hata = true; // geçici hata: bir sonraki tetiklemeye kadar bekle
+          else if (kuyruk.some(k => k.tablo === tablo)) yeniGeldi = true; // parti sınırı: kalanı da gönder
+        }
+      } while (yeniGeldi && !hata);
+    })().finally(() => { bosaltiliyor = null; bekleyenHaber(); });
+    return bosaltiliyor;
+  }
+  globalThis.addEventListener?.('online', () => bosalt());
+
   return {
     oku,
-    gecmis: () => ({ denemeler: kopya(denemeler), okumalar: kopya(okumalar), okumaSunucuda: !!uzakOkumaYaz }),
-    dugumSonucuYaz(id, { dogru, toplam, gecti, tarih }) {
-      denemeler.push({ dugum_id: id, dogru, toplam, gecti, tarih });
-      const o = kayit[id];
-      // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5; hesap.js kayitlariTopla aynı kural).
-      if (!o || !o.gecti || gecti) kayit[id] = { dogru, toplam, gecti, tarih };
-      if (uzakYaz) uzakYaz(id, { dogru, toplam, gecti, tarih }).catch(e => console.error('İlerleme sunucuya yazılamadı:', e));
+    gecmis: () => ({ denemeler: kopya(denemeler), okumalar: kopya(okumalar), okumaSunucuda: !!yazicilar?.okumalar }),
+    dugumSonucuYaz(id, sonuc) {
+      const satir = { ...sonuc, dugum_id: id };
+      denemeler.push(gecmisSatiri(satir));
+      kayitIsle(satir);
+      if (yazicilar) kuyrugaEkle('denemeler', satir);
       else yerelYaz(ANAHTAR, kayit);
       haberVer();
     },
     okumaYaz(dugum_id, acilis, sure_sn) {
       const o = { dugum_id, acilis, sure_sn };
       okumalar.push(o);
-      if (uzakOkumaYaz) uzakOkumaYaz([o]).catch(e => console.error('Okuma kaydı sunucuya yazılamadı:', e));
+      if (yazicilar) kuyrugaEkle('okumalar', o);
       else yerelYaz(okumaAnahtari, okumalar.slice(-1000));
+    },
+    olayYaz(tur, dugum_id = null, veri = null) {
+      if (yazicilar) kuyrugaEkle('olaylar', { tur, dugum_id, veri, istemci_zamani: new Date().toISOString() });
     },
     dinle(fn) {
       dinleyiciler.add(fn);
       return () => dinleyiciler.delete(fn);
     },
-    baglan({ kayitlar, yaz, denemeler: dn = [], okumalar: ok = null, okumaYaz = null, kimlik = 'yerel' }) {
-      kayit = kayitlar;
-      uzakYaz = yaz;
-      denemeler = dn;
+    bekleyenDinle(fn) {
+      bekleyenDinleyiciler.add(fn);
+      return () => bekleyenDinleyiciler.delete(fn);
+    },
+    bosalt,
+    baglan({ kayitlar, denemeler: dn = [], okumalar: ok = null, kimlik = 'yerel', yazicilar: y = {} }) {
+      yazicilar = { denemeler: y.denemeler || null, okumalar: ok ? y.okumalar || null : null, olaylar: y.olaylar || null };
+      kuyrukAnahtari = `${KUYRUK_ANAHTAR}.${kimlik}`;
+      kuyruk = yerelOku(kuyrukAnahtari, []);
+      // Önceki sürüm, okuma tablosu yokken okumaları ayrı anahtarda tutuyordu: kuyruğa taşı.
       okumaAnahtari = `${OKUMA_ANAHTAR}.${kimlik}`;
-      const bekleyen = yerelOku(okumaAnahtari, []);
-      if (ok && okumaYaz) {
-        uzakOkumaYaz = okumaYaz;
-        okumalar = ok.concat(bekleyen);
-        if (bekleyen.length) {
-          okumaYaz(bekleyen).then(() => { try { localStorage.removeItem(okumaAnahtari); } catch { /* yok say */ } },
-            e => console.error('Tarayıcıdaki okuma kayıtları sunucuya taşınamadı:', e));
-        }
-      } else {
-        uzakOkumaYaz = null;
-        okumalar = bekleyen;
+      const eski = yerelOku(okumaAnahtari, []);
+      if (eski.length) {
+        eski.forEach(o => kuyruk.push({ tablo: 'okumalar', satir: { istemci_kimlik: kimlikUret(), ...o } }));
+        yerelYaz(kuyrukAnahtari, kuyruk);
+        yerelSil(okumaAnahtari);
+      }
+      kayit = kayitlar;
+      denemeler = dn;
+      okumalar = ok || [];
+      // Gönderilmemiş kayıtlar da sayılır: ağ hatasında geçilen test, sayfa yenilenince geri kapanmaz.
+      for (const { tablo, satir } of kuyruk) {
+        if (tablo === 'denemeler') { denemeler.push(gecmisSatiri(satir)); kayitIsle(satir); }
+        if (tablo === 'okumalar') okumalar.push({ dugum_id: satir.dugum_id, acilis: satir.acilis, sure_sn: satir.sure_sn });
       }
       haberVer();
+      bosalt();
     },
   };
 })();

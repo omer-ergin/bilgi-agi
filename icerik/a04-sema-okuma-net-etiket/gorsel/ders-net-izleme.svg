@@ -1,41 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-labelledby="baslik aciklama">
-  <title id="baslik">Eğitim şemasında LED kontrol neti</title>
-  <desc id="aciklama">U1 pin 7, J1 pin 2 ve R1 pin 1 LED_KONTROL netindedir. AUD hattıyla noktasız kesişim bağlantı kurmaz. R1 pin 2 LED_A netine ve LED anoduna gider.</desc>
-  <rect x="0" y="0" width="760" height="310" rx="12" fill="#fff"/>
-  <g fill="none" stroke="#226043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M111 121h195M184 121v56"/>
-    <path d="M254 71v132"/>
-    <path d="M437 121h94m44 0h89v54m0 27v53"/>
-    <path d="M652 255h24m-19 7h14m-10 7h6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+  <title>LED_KONTROL netini izleme</title>
+  <desc>U1 pin 7'den çıkan çizgi dolu noktada J1 pin 2'ye dallanıyor, AUD çizgisiyle noktasız kesişiyor ve LED_KONTROL etiketinde bitiyor. Sağda ayrı çizilmiş ikinci LED_KONTROL etiketi R1 pin 1'e gidiyor. R1 pin 2 LED_A netiyle D1 anoduna, D1 katodu GND sembolüne bağlı.</desc>
+  <rect width="760" height="330" fill="#fff"/>
+  <g fill="none" stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+    <!-- teller -->
+    <path d="M110 120H300M180 120V180"/>
+    <path d="M245 60V215"/>
+    <path d="M530 120H570M610 120H680V170M680 195V240"/>
+    <!-- GND sembolü -->
+    <path d="M660 240H700M667 248H693M674 256H686"/>
+    <!-- parçalar -->
+    <rect x="30" y="90" width="80" height="60" rx="3"/>
+    <rect x="140" y="180" width="80" height="40" rx="3"/>
+    <rect x="570" y="110" width="40" height="20"/>
+    <path d="M668 170H692L680 195ZM668 195H692"/>
+    <!-- net etiketi bayrakları: sivri uç tele değen bağlantı ucudur -->
+    <path d="M300 120L310 108H398V132H310Z"/>
+    <path d="M530 120L520 108H432V132H520Z"/>
   </g>
-  <g fill="#226043">
-    <circle cx="184" cy="121" r="5"/>
-    <circle cx="306" cy="121" r="4"/>
-    <circle cx="437" cy="121" r="4"/>
-    <circle cx="254" cy="71" r="4"/>
-    <circle cx="254" cy="203" r="4"/>
+  <circle cx="180" cy="120" r="5.5" fill="#334155"/>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <text x="58" y="125">U1</text>
+    <text x="114" y="112">7</text>
+    <text x="170" y="206">J1</text>
+    <text x="186" y="174">2</text>
+    <text x="578" y="102">R1</text>
+    <text x="556" y="146">1</text>
+    <text x="614" y="146">2</text>
+    <text x="700" y="178">anot</text>
+    <text x="700" y="197">D1</text>
+    <text x="700" y="215">katot</text>
+    <text x="706" y="253">GND</text>
   </g>
-  <g fill="none" stroke="#803c2f" stroke-width="2.5" stroke-linejoin="round">
-    <rect x="31" y="96" width="80" height="50" rx="3"/>
-    <rect x="148" y="177" width="72" height="41" rx="3"/>
-    <rect x="531" y="110" width="44" height="22"/>
-    <path d="M652 175h24l-12 24zM652 202h24M682 177l15-12m-6 1 6-1-2 6m-9 17 15-12m-6 1 6-1-2 6"/>
+  <g font-family="monospace" font-size="12" fill="#0f172a">
+    <text x="314" y="124">LED_KONTROL</text>
+    <text x="440" y="124">LED_KONTROL</text>
+    <text x="253" y="70">AUD</text>
+    <text x="626" y="112">LED_A</text>
   </g>
-  <g fill="#1c261f" font-family="sans-serif" font-size="16">
-    <text x="54" y="126">U1</text>
-    <text x="118" y="113">7</text>
-    <text x="169" y="203">J1</text>
-    <text x="195" y="170">2</text>
-    <text x="543" y="97">R1</text>
-    <text x="510" y="147">1</text>
-    <text x="584" y="147">2</text>
-    <text x="626" y="195">D1</text>
-  </g>
-  <g fill="#173e2d" font-family="monospace" font-size="16">
-    <text x="266" y="78">AUD</text>
-    <text x="295" y="107">LED_KONTROL</text>
-    <text x="421" y="147">LED_KONTROL</text>
-    <text x="600" y="107">LED_A</text>
-    <text x="684" y="261">GND</text>
+  <g font-family="sans-serif" font-size="14" fill="#075985">
+    <text x="30" y="285">Dolu nokta: J1 pin 2 aynı nette.</text>
+    <text x="30" y="307">AUD ile noktasız kesişim: bağlantı yok.</text>
+    <text x="390" y="285">Aynı ad: arada çizgi yok ama aynı net.</text>
+    <text x="390" y="307">R1'in iki ucu iki ayrı nettir.</text>
   </g>
 </svg>

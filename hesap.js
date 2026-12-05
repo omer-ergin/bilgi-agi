@@ -9,12 +9,32 @@ export const sb = createClient(SUPABASE_URL, SUPABASE_ANAHTAR);
 
 const AD_RE = /^[a-z0-9_.-]{3,32}$/;
 export const eposta = ad => `${ad}@bilgi-agi.invalid`;
+// Aydınlatma metninin (aydinlatma.html) yürürlükteki sürümü. null: metin henüz onaylanmadı; kayıtta onay kutusu ve
+// girişten sonra onay penceresi çıkmaz. Metni doldurup hukuken onaylatınca buraya metindeki sürümü yaz (ör. '1').
+export const AYDINLATMA_SURUMU = null;
+
+// Supabase bir istekte en çok 1000 satır döndürür; sayfa sayfa çeker.
+export async function hepsi(sorgu) {
+  const satirlar = [];
+  for (let bas = 0; ; bas += 1000) {
+    const { data, error } = await sorgu().range(bas, bas + 999);
+    if (error) throw error;
+    satirlar.push(...data);
+    if (data.length < 1000) return satirlar;
+  }
+}
 
 const METIN = {
   baslik: 'Mühendis Bilgi Ağı',
   girisSekme: 'Giriş', kayitSekme: 'Davet koduyla kayıt',
   ad: 'Kullanıcı adı', sifre: 'Şifre', sifre2: 'Şifre (tekrar)', davet: 'Davet kodu',
   adIpucu: '3–32 karakter: küçük harf, rakam, nokta, tire, alt çizgi',
+  sifreIpucu: 'En az 8 karakter. Unutursan yöneticin geçici şifre verir.',
+  onayKutu: 'Kişisel verilerimin işlenmesine ilişkin aydınlatma metnini okudum.',
+  onayMetin: 'Aydınlatma metni',
+  onayBaslik: 'Aydınlatma metni güncellendi',
+  onayAciklama: 'Devam etmek için kişisel verilerinin nasıl işlendiğini anlatan metni oku.',
+  onayDugme: 'Okudum',
   girisDugme: 'Giriş yap', kayitDugme: 'Hesap aç',
   bekle: 'Bekle…', cikis: 'Çıkış', yonetici: 'Yönetici', profil: 'Profilin: geçmişin, kaldığın yer, ilerlemen',
   hata: {
@@ -22,6 +42,7 @@ const METIN = {
     sifre: 'Şifre en az 8 karakter olmalı.',
     eslesme: 'İki şifre aynı değil.',
     davetBos: 'Davet kodunu yaz.',
+    onay: 'Devam etmek için aydınlatma metnini okuduğunu işaretle.',
     yanlis: 'Kullanıcı adı ya da şifre yanlış.',
     davet: 'Davet kodu geçersiz, süresi dolmuş ya da kullanılmış.',
     alinmis: 'Bu kullanıcı adı alınmış.',
@@ -69,7 +90,9 @@ function girisEkrani() {
       <label><span data-m="ad"></span><input name="ad" autocomplete="username" spellcheck="false" autocapitalize="none"></label>
       <small data-kayit hidden data-m="adIpucu"></small>
       <label><span data-m="sifre"></span><input name="sifre" type="password" autocomplete="current-password"></label>
+      <small data-kayit hidden data-m="sifreIpucu"></small>
       <label data-kayit hidden><span data-m="sifre2"></span><input name="sifre2" type="password" autocomplete="new-password"></label>
+      <label class="giris-onay" data-kayit data-onay hidden><input name="onay" type="checkbox"><span><span data-m="onayKutu"></span> <a href="aydinlatma.html" target="_blank" rel="noopener" data-m="onayMetin"></a></span></label>
       <p class="giris-hata" role="alert"></p>
       <button class="dugme birincil" type="submit"></button>
     </form>`;
@@ -90,7 +113,7 @@ function girisEkrani() {
     kip = yeni;
     sGiris.setAttribute('aria-selected', String(kip === 'giris'));
     sKayit.setAttribute('aria-selected', String(kip === 'kayit'));
-    f.querySelectorAll('[data-kayit]').forEach(el => { el.hidden = kip !== 'kayit'; });
+    f.querySelectorAll('[data-kayit]').forEach(el => { el.hidden = kip !== 'kayit' || (el.hasAttribute('data-onay') && !AYDINLATMA_SURUMU); });
     f.sifre.autocomplete = kip === 'kayit' ? 'new-password' : 'current-password';
     gonder.textContent = kip === 'kayit' ? METIN.kayitDugme : METIN.girisDugme;
   }
@@ -108,6 +131,7 @@ function girisEkrani() {
     else if (sifre.length < 8) hata = METIN.hata.sifre;
     else if (kip === 'kayit' && !f.davet.value.trim()) hata = METIN.hata.davetBos;
     else if (kip === 'kayit' && sifre !== f.sifre2.value) hata = METIN.hata.eslesme;
+    else if (kip === 'kayit' && AYDINLATMA_SURUMU && !f.onay.checked) hata = METIN.hata.onay;
     hataYeri.textContent = hata;
     if (hata) return;
     gonder.disabled = true;
@@ -115,7 +139,8 @@ function girisEkrani() {
     try {
       const { error } = kip === 'kayit'
         ? await sb.auth.signUp({ email: eposta(ad), password: sifre,
-            options: { data: { davet_kodu: f.davet.value.trim(), kullanici_adi: ad } } })
+            options: { data: { davet_kodu: f.davet.value.trim(), kullanici_adi: ad,
+              ...(AYDINLATMA_SURUMU ? { aydinlatma_surumu: AYDINLATMA_SURUMU } : {}) } } })
         : await sb.auth.signInWithPassword({ email: eposta(ad), password: sifre });
       if (error) throw error;
       if (location.hash.startsWith('#davet/')) history.replaceState(null, '', location.pathname);
@@ -154,37 +179,112 @@ function hesapCipi(profil) {
   return kap;
 }
 
+// supabase/05-veri.sql çalıştırılmadıysa yeni sütunlar (ayrinti, istemci_kimlik…) ve olay tablosu yoktur.
+// Yazıcı o durumda temel sütunlarla yazar, olayları sessizce atar; giriş ve ilerleme bozulmaz.
+const SUTUN_YOK = new Set(['PGRST204', '42703', '42P10']);
+const TABLO_YOK = new Set(['PGRST205', '42P01']);
+function yazici(tablo, temel, uid) {
+  let zengin = true;
+  return async satirlar => {
+    // Kuyruk bu kullanıcınındır; oturum düştüyse ya da başka hesaba geçildiyse gönderme (kayıt kuyrukta kalır).
+    const { data } = await sb.auth.getSession();
+    if (data.session?.user.id !== uid) throw Object.assign(new Error('oturum bu kullanıcıya ait değil'), { code: '' });
+    if (zengin) {
+      // istemci_kimlik benzersiz: yarıda kalıp yeniden gönderilen satır ikinci kez yazılmaz.
+      const { error } = await sb.from(tablo).upsert(satirlar, { onConflict: 'istemci_kimlik', ignoreDuplicates: true });
+      if (!error) return;
+      // Kod ya da metin eksik şemayı gösteriyorsa (sürüm farkıyla kod değişebilir) geri düş.
+      const sema = SUTUN_YOK.has(error.code) || TABLO_YOK.has(error.code) || /column|on conflict|schema cache|relation/i.test(error.message || '');
+      if (!temel && sema) return; // olay tablosu yok: olay atılır
+      if (!temel || !sema) throw error;
+      zengin = false;
+      console.warn(`${tablo}: yeni sütunlar yok (supabase/05-veri.sql çalıştırılmadı); temel sütunlarla yazılıyor.`);
+    }
+    const { error } = await sb.from(tablo).insert(satirlar.map(s => Object.fromEntries(temel.map(k => [k, s[k]]))));
+    if (error) throw error;
+  };
+}
+
+function onayPenceresi() {
+  return new Promise(tamam => {
+    const kap = document.createElement('div');
+    kap.className = 'giris';
+    kap.setAttribute('role', 'dialog');
+    kap.setAttribute('aria-modal', 'true');
+    kap.setAttribute('aria-labelledby', 'onayBaslik');
+    kap.innerHTML = `<div class="giris-kart hud"><h1 id="onayBaslik"></h1><p></p>
+      <p><a href="aydinlatma.html" target="_blank" rel="noopener"></a></p>
+      <p class="giris-hata" role="alert"></p><button class="dugme birincil" type="button"></button></div>`;
+    kap.querySelector('h1').textContent = METIN.onayBaslik;
+    kap.querySelector('p').textContent = METIN.onayAciklama;
+    kap.querySelector('a').textContent = METIN.onayMetin;
+    const d = kap.querySelector('button');
+    d.textContent = METIN.onayDugme;
+    d.onclick = async () => {
+      d.disabled = true;
+      const { error } = await sb.rpc('aydinlatma_onayla', { surum: AYDINLATMA_SURUMU });
+      d.disabled = false;
+      if (error) { kap.querySelector('.giris-hata').textContent = hataMetni(error); return; }
+      kap.remove();
+      document.body.classList.remove('giris-acik');
+      tamam();
+    };
+    document.body.append(kap);
+    document.body.classList.add('giris-acik');
+    d.focus();
+  });
+}
+
 async function oturumuKur(oturum) {
   const uid = oturum.user.id;
   const [p, d, o] = await Promise.all([
-    sb.from('profiller').select('kullanici_adi, rol, olusturma').eq('id', uid).single(),
-    sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih').eq('kullanici_id', uid).order('tarih'),
-    sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'),
+    // '*': 05-veri.sql'in eklediği sütunlar (kurum, aydinlatma_surumu) varsa gelir, yoksa sorgu bozulmaz.
+    sb.from('profiller').select('*').eq('id', uid).single(),
+    hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih').eq('kullanici_id', uid).order('tarih')),
+    hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'))
+      .then(data => ({ data }), error => ({ error })),
   ]);
-  if (p.error || d.error) throw p.error || d.error;
-  // Okuma tablosu yoksa (supabase/04-profil.sql çalıştırılmadı) okumalar tarayıcıda tutulur; giriş bozulmaz.
+  if (p.error) throw p.error;
+  // Okuma tablosu yoksa (supabase/04-profil.sql çalıştırılmadı) okumalar tarayıcıda bekler; giriş bozulmaz.
   if (o.error) console.warn('Okuma kayıtları sunucudan okunamadı:', o.error.message);
+  // Metin yürürlükteyse ve sütun varsa (05-veri.sql), onaylamamış kullanıcı önce onaylar.
+  if (AYDINLATMA_SURUMU && 'aydinlatma_surumu' in p.data && p.data.aydinlatma_surumu !== AYDINLATMA_SURUMU) {
+    document.getElementById('giris')?.remove();
+    await onayPenceresi();
+  }
   // Profil sayfası (bulut.js) hesap bilgisini buradan okur.
   globalThis.Hesap = {
     profil: p.data,
+    aydinlatma: AYDINLATMA_SURUMU, // null: metin yürürlükte değil, bağlantısı gösterilmez
     async sifreDegistir(sifre) {
       const { error } = await sb.auth.updateUser({ password: sifre });
       if (error) throw new Error(hataMetni(error));
     },
+    // KVKK md. 11: sunucudaki bütün kayıtlar (soru ayrıntısı ve olaylar dahil); tablo yoksa o bölüm boş gelir.
+    async verilerim() {
+      const al = (t, sira) => hepsi(() => sb.from(t).select('*').eq('kullanici_id', uid).order(sira)).catch(() => null);
+      const [denemeler, okumalar, olaylar] = await Promise.all([al('denemeler', 'tarih'), al('okumalar', 'acilis'), al('olaylar', 'zaman')]);
+      return { hesap: p.data, denemeler, okumalar, olaylar };
+    },
+    // Hesap ve bütün kayıtlar silinir (supabase/05-veri.sql hesabimi_sil; cascade).
+    async hesabiSil() {
+      const { error } = await sb.rpc('hesabimi_sil');
+      if (error) throw new Error(/hesabimi_sil|PGRST202/i.test(`${error.message} ${error.code}`)
+        ? 'Silme sunucuda henüz açık değil; yöneticine yaz.' : hataMetni(error));
+      try { Object.keys(localStorage).filter(a => a.endsWith(uid)).forEach(a => localStorage.removeItem(a)); } catch { /* yok say */ }
+      await sb.auth.signOut();
+    },
   };
   globalThis.Ilerleme.baglan({
-    kayitlar: kayitlariTopla(d.data),
-    denemeler: d.data,
-    yaz: async (dugum_id, s) => {
-      const { error } = await sb.from('denemeler').insert({ dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih });
-      if (error) throw error;
-    },
+    kayitlar: kayitlariTopla(d),
+    denemeler: d,
     okumalar: o.error ? null : o.data,
-    okumaYaz: async satirlar => {
-      const { error } = await sb.from('okumalar').insert(satirlar);
-      if (error) throw error;
-    },
     kimlik: uid,
+    yazicilar: {
+      denemeler: yazici('denemeler', ['dugum_id', 'dogru', 'toplam', 'gecti', 'tarih'], uid),
+      okumalar: yazici('okumalar', ['dugum_id', 'acilis', 'sure_sn'], uid),
+      olaylar: yazici('olaylar', null, uid),
+    },
   });
   // Geniş ekranda üst şeritte, dar ekranda Keşfet menüsünün sonunda görünür (bulut.css).
   // Üst şeritte sağ grubun sonuna: [Yol] [Hazır dersler] [Rise] [hesap].
@@ -217,7 +317,11 @@ if (document.getElementById('kok')) {
   };
   const { data } = await sb.auth.getSession();
   await durumaGore(data.session);
+  let uid = data.session?.user.id || null;
   sb.auth.onAuthStateChange((olay, oturum) => {
-    if (olay === 'SIGNED_IN') setTimeout(() => durumaGore(oturum)); // geri çağrı içinde sb çağrısı kilitlenir; sonraya bırak
+    // Başka sekmede çıkış ya da hesap değişimi: bu sekme eski kullanıcının kuyruğunu yeni oturumla göndermesin.
+    if (olay === 'SIGNED_OUT' && uid) { location.reload(); return; }
+    if (olay === 'SIGNED_IN' && uid && oturum?.user.id !== uid) { location.reload(); return; }
+    if (olay === 'SIGNED_IN') { uid = oturum.user.id; setTimeout(() => durumaGore(oturum)); } // geri çağrı içinde sb çağrısı kilitlenir; sonraya bırak
   });
 }
