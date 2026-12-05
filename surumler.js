@@ -3,6 +3,14 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.11',
+    tarih: '2026-12-05',
+    baslik: 'Daha adil sorular',
+    maddeler: [
+      'Kırka yakın test sorusunda cevabı ele veren ya da iki doğru şıkkı olan seçenekler düzeltildi.',
+    ],
+  },
+  {
     no: '1.1',
     tarih: '2026-12-05',
     baslik: 'Bugünün tekrarı',
