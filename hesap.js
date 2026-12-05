@@ -30,6 +30,7 @@ const METIN = {
   ad: 'Kullanıcı adı', sifre: 'Şifre', sifre2: 'Şifre (tekrar)', davet: 'Davet kodu',
   adIpucu: '3–32 karakter: küçük harf, rakam, nokta, tire, alt çizgi',
   sifreIpucu: 'En az 8 karakter. Unutursan yöneticin geçici şifre verir.',
+  yardim: 'Şifreni unuttuysan ya da davet kodun yoksa yöneticine yaz.',
   onayKutu: 'Kişisel verilerimin işlenmesine ilişkin aydınlatma metnini okudum.',
   onayMetin: 'Aydınlatma metni',
   onayBaslik: 'Aydınlatma metni güncellendi',
@@ -95,6 +96,7 @@ function girisEkrani() {
       <label class="giris-onay" data-kayit data-onay hidden><input name="onay" type="checkbox"><span><span data-m="onayKutu"></span> <a href="aydinlatma.html" target="_blank" rel="noopener" data-m="onayMetin"></a></span></label>
       <p class="giris-hata" role="alert"></p>
       <button class="dugme birincil" type="submit"></button>
+      <small class="giris-yardim" data-m="yardim"></small>
     </form>`;
   const f = kap.querySelector('form');
   kap.querySelector('#girisBaslik').textContent = METIN.baslik;

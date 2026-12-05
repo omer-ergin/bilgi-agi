@@ -76,6 +76,9 @@ const METIN = {
   sonDeneme: (d, t) => `Son deneme ${d}/${t} · geçmek için %80`,
   gecilen: n => `${n} ders tamamlandı`,
   sayfaKapat: 'Kapat ve buluta dön (Esc)',
+  testCikis: 'Test yarıda kalacak, cevapların kaydedilmeyecek. Çıkılsın mı?',
+  gorselBuyut: 'Görseli büyüt',
+  gorselKapat: 'Görseli kapat',
   yukleniyor: 'Yükleniyor…',
   icerikYuklenemedi: 'İçerik yüklenemedi. Bağlantını kontrol edip yeniden dene.',
   yenidenYukle: 'Yeniden dene',
@@ -276,19 +279,31 @@ let graph = null;
 let THREE = null;
 const KAMERA_UZAK = V.disR * 3.0;
 // Dar (dikey) ekranda bulut sığsın diye kamera geri çekilir.
+// Dar ekranda sıradaki ders şeridi görünürken bulut üst şerit ile şeridin arasındaki banda sığacak kadar uzaklaşır
+// (geniş ekranda kart sağ altta küçük durur, banda girmez).
 const acilis = (k = 1) => {
-  const m = k * Math.max(1, 0.75 / (innerWidth / innerHeight));
+  // Giriş ekranı açıkken kart CSS ile gizli ve ölçülemez; yüksekliği yaklaşık alınır (şerit + sayaç).
+  const bant = innerHeight - (!dar() || $('siradaki').hidden ? 0 : 120) - (dar() ? 56 : 68);
+  const m = k * Math.max(1, 0.75 / (innerWidth / innerHeight)) * Math.max(1, (0.82 * innerHeight) / bant);
   return { x: KAMERA_UZAK * 0.55 * m, y: KAMERA_UZAK * 0.55 * m, z: KAMERA_UZAK * -0.63 * m };
 };
 // Sahne merkezi sol liste ile (panel açıksa) sağ panel arasındaki boşluğa kaydırılır.
 const SAHNE_KAYMA = { kapali: -110, acik: 60 };
-// Dar ekranda panel alttan açılır: merkez, üst şerit (56 px) ile panelin üst kenarı arasına kayar.
+// Dikeyde merkez, üst şeridin altı ile alttaki örtünün (dar ekranda alttan açılan panel ya da sıradaki
+// ders şeridi) üstü arasındaki boşluğun ortasına kayar; bulut iki şeridin arasında ortalı durur.
 function kaydir() {
   if (!graph) return;
   const acik = document.body.classList.contains('panel-acik');
-  const x = dar() ? 0 : SAHNE_KAYMA[acik ? 'acik' : 'kapali'];
-  const y = dar() && acik ? Math.round(innerHeight / 2 - (56 + panel.getBoundingClientRect().top) / 2) : 0;
+  const hedefX = dar() ? 0 : SAHNE_KAYMA[acik ? 'acik' : 'kapali'];
+  const ust = dar() ? 56 : 68;
+  const kart = $('siradaki');
+  const alt = dar() && acik ? panel.getBoundingClientRect().top
+    : dar() && kart.getClientRects().length ? kart.getBoundingClientRect().top - 8 : innerHeight;
   const k = graph.camera();
+  // Kayma her karede hedefe yumuşakça yaklaşır: panel ya da kart açılıp kapanınca bulut zıplamaz.
+  const yaklas = (simdi, hedef) => (simdi === undefined || Math.abs(hedef - simdi) < 0.5 ? hedef : simdi + (hedef - simdi) * 0.25);
+  const x = yaklas(k.view?.enabled ? k.view.offsetX : undefined, hedefX);
+  const y = yaklas(k.view?.enabled ? k.view.offsetY : undefined, Math.round(innerHeight / 2 - (ust + alt) / 2));
   // Kitaplık ilk güncellemede ve boyut değişiminde kaymayı silebiliyor; her karede denetlenir.
   if (k.view && k.view.enabled && k.view.offsetX === x && k.view.offsetY === y && k.view.fullWidth === innerWidth && k.view.fullHeight === innerHeight) return;
   k.setViewOffset(innerWidth, innerHeight, x, y, innerWidth, innerHeight);
@@ -725,15 +740,27 @@ function etiketleriYerlestir() {
   }
 
   const darEkran = dar();
+  // Alan etiketleri üst üste binmesin: öndeki (kameraya yakın) önce yerleşir, ona çarpan arkadaki gizlenir.
+  // "Sıradaki ders" kartı da dolu yer sayılır; yarı saydam kartın arkasından yazı görünmesin.
+  const dolu = [];
+  if (siradakiKart.getClientRects().length) { const k = siradakiKart.getBoundingClientRect(); dolu.push({ x1: k.left, x2: k.right, y1: k.top, y2: k.bottom }); }
+  const adaylar = [];
   for (const { el: e2, p } of alanEtiketleri) {
     const z = derinlik(p[0], p[1], p[2]);
     if (z > -1) { e2.style.opacity = 0; continue; }
-    const c = ekranda(p[0], p[1], p[2]);
+    adaylar.push({ e2, z, c: ekranda(p[0], p[1], p[2]) });
+  }
+  adaylar.sort((a, b) => b.z - a.z);
+  for (const { e2, z, c } of adaylar) {
+    const w = e2._w ||= e2.offsetWidth;
     // Telefonda etiket ekran kenarından taşmasın.
-    if (darEkran) { const yw = (e2._w ||= e2.offsetWidth) / 2 + 6; c.x = Math.min(Math.max(c.x, yw), innerWidth - yw); }
+    if (darEkran) { const yw = w / 2 + 6; c.x = Math.min(Math.max(c.x, yw), innerWidth - yw); }
+    const k = { x1: c.x - w / 2 - 4, x2: c.x + w / 2 + 4, y1: c.y - 9, y2: c.y + 9 };
+    if (dolu.some(o => k.x1 < o.x2 && k.x2 > o.x1 && k.y1 < o.y2 && k.y2 > o.y1)) { e2.style.opacity = 0; continue; }
+    dolu.push(k);
     // Bulutun arkasında kalan etiketler soluklaşır: derinlik ipucu.
     const t = Math.max(-1, Math.min(1, (z - merkezDerinlik) / V.disR));
-    const op = durum.secili ? 0 : (0.5 + 0.4 * t) * (f || durum.suzgec ? 0.35 : 1) * bagCarpan;
+    const op = durum.secili ? 0 : (0.78 + 0.22 * t) * (f || durum.suzgec ? 0.35 : 1) * bagCarpan;
     e2.style.opacity = op.toFixed(2);
     e2.style.transform = `translate(${c.x.toFixed(1)}px, ${c.y.toFixed(1)}px) translate(-50%, -50%)`;
   }
@@ -1062,7 +1089,10 @@ if (paket) {
   menuUst.append(el('h2', null, paket.ad));
   paket.seviyeler.forEach((s, i) => { const b = seviyeDugmesi(s, i); b.dataset.tur = 'paket'; menuUst.append(b); });
 }
-grupNav.append(menuUst, el('h2', null, METIN.gruplar));
+// Dar ekran menüsünde hesap (ad, profil, çıkış) grup listesinin altında kaybolmasın: listenin üstünde durur.
+const menuHesap = el('div');
+menuHesap.id = 'menuHesap'; // hesap.js çipi buraya da koyar
+grupNav.append(menuUst, menuHesap, el('h2', null, METIN.gruplar));
 const grupListe = el('ul');
 for (const g of V.gruplar) {
   const li = el('li');
@@ -1088,9 +1118,7 @@ for (const g of V.gruplar) {
   li.append(b, alt);
   grupListe.append(li);
 }
-const menuHesap = el('div');
-menuHesap.id = 'menuHesap'; // hesap.js çipi buraya da koyar
-grupNav.append(grupListe, menuHesap); // sürüm düğmesi aşağıda (sürüm ve yenilikler) eklenir
+grupNav.append(grupListe); // sürüm düğmesi aşağıda (sürüm ve yenilikler) eklenir
 grupNav.addEventListener('click', e => {
   const b = e.target.closest('button[data-tur]');
   if (!b) return;
@@ -1231,11 +1259,15 @@ function yolCiz() {
     cubuk.firstChild.style.width = `${n ? (g / n) * 100 : 0}%`;
     ozet.append(el('span', null, METIN.yolOzet(seviye.ad, g, n)), cubuk);
     const ol = el('ol', 'yol-liste');
+    let oncekiAlan = null;
     idler.forEach((id, i) => {
       const d = dugumById.get(id);
       if (!d) return;
       const satir = el(d.icerik ? 'button' : 'div', 'yol-satir');
-      satir.append(el('span', 'yol-no', String(i + 1)), el('span', 'yol-ad', d.ad), el('span', 'yol-alan', alanByKod.get(d.alan).ad));
+      satir.append(el('span', 'yol-no', String(i + 1)), el('span', 'yol-ad', d.ad));
+      // Alan adı yalnız alan değişince yazılır; art arda aynı alan satırları kalabalıklaştırmasın.
+      if (d.alan !== oncekiAlan) satir.append(el('span', 'yol-alan', alanByKod.get(d.alan).ad));
+      oncekiAlan = d.alan;
       if (gecti(d)) satir.append(el('span', 'yol-durum tik', '✓'));
       else if (d === sira) satir.append(el('span', 'yol-durum', METIN.yolSiradaki));
       else if (!d.icerik) satir.append(el('span', 'yol-durum', METIN.yolHazirlaniyor));
@@ -1541,6 +1573,9 @@ function katmanEsle() {
   else if (!acik && korunuyor && !geriBekle) { geriBekle = true; history.back(); }
 }
 window.addEventListener('popstate', () => {
+  // Görsel büyüteci kendi geçmiş kaydını tutar: geri tuşu önce onu kapatır, dersi değil.
+  if (buyutecGeri) { buyutecGeri = false; return; }
+  if (!buyutec.hidden) { buyutecGizle(true); return; }
   if (geriBekle) geriBekle = false;
   else if (!dar()) return;
   else if (sayfaDurum) sayfaKapat();
@@ -1692,6 +1727,7 @@ async function sayfaAc(mod, d = null) {
   testBirak();
   if (!sayfaDurum) {
     donusOdak = document.activeElement;
+    sayfa.classList.remove('kapaniyor');
     sayfa.hidden = false;
     document.body.classList.add('sayfa-acik');
     for (const e of $('kok').children) if (e !== sayfa && e.tagName !== 'SCRIPT') e.inert = true;
@@ -1710,7 +1746,7 @@ async function sayfaAc(mod, d = null) {
     $('sayfaBaslik').focus();
     return;
   }
-  alan.replaceChildren(renkNokta(d), `${d.alan} · ${alanByKod.get(d.alan).ad}`);
+  alan.replaceChildren(renkNokta(d), el('span', 'sayfa-alan-ad', `${d.alan} · ${alanByKod.get(d.alan).ad}`));
   if (METIN.icerikDurumu[d.icerik_durumu]) alan.append(el('span', 'rozet taslak', METIN.icerikDurumu[d.icerik_durumu]));
   $('sayfaBaslik').textContent = d.ad;
   sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.yukleniyor));
@@ -1730,11 +1766,21 @@ async function sayfaAc(mod, d = null) {
 
 function sayfaKapat() {
   if (!sayfaDurum) return;
+  const t = aktifTest;
+  if (t && t.sonuclar.length && t.sonuclar.length < t.sorular.length && !confirm(METIN.testCikis)) {
+    // Vazgeçildi: geri tuşu ya da adres değişimi gelmiş olabilir; adres ve geri koruması geri kurulur.
+    hashYaz(`#${sayfaDurum.mod}/${sayfaDurum.d.id}`);
+    katmanEsle();
+    return;
+  }
   okumaBitir();
   testBirak();
   sayfaDurum = null;
   sayfaNo++;
-  sayfa.hidden = true;
+  // Kısa çıkış geçişi; bu sırada sayfa yeniden açılırsa (sayfaNo değişir) gizlenmez.
+  const no = sayfaNo;
+  sayfa.classList.add('kapaniyor');
+  setTimeout(() => { sayfa.classList.remove('kapaniyor'); if (no === sayfaNo && !sayfaDurum) sayfa.hidden = true; }, SABIT ? 0 : 150);
   document.body.classList.remove('sayfa-acik');
   for (const e of $('kok').children) e.inert = false;
   hashYaz('');
@@ -2011,7 +2057,57 @@ Ilerleme.bekleyenDinle(n => {
 });
 // Ders içindeki [[id]] bağlantısı adres gezinmesi yapmadan açılır: dar ekranda gezinme, geri tuşu
 // korumasına (popstate) takılıp dersi kapatıyordu.
+// Ders görseline dokununca büyüteç açılır: görsel ekrana sığar; dokununca gerçek boyutuna büyür ve iki yönde
+// kaydırılır. İki parmakla yakınlaşma da çalışır. Geri tuşu ve Esc büyüteci kapatır, dersi değil.
+const buyutec = el('div', 'buyutec');
+buyutec.hidden = true;
+buyutec.setAttribute('role', 'dialog');
+buyutec.setAttribute('aria-modal', 'true');
+buyutec.setAttribute('aria-label', METIN.gorselBuyut);
+const buyutecKapat = el('button', 'kapat');
+buyutecKapat.type = 'button';
+buyutecKapat.innerHTML = KAPAT_SVG;
+buyutecKapat.setAttribute('aria-label', METIN.gorselKapat);
+buyutec.tabIndex = -1; // görsele tıklayınca odak büyüteçte kalsın, Esc dersi kapatmasın
+document.body.append(buyutec);
+let buyutecDonus = null;
+let buyutecGeri = false; // büyüteci arayüzden kapatınca yapılan history.back(); o popstate yok sayılır
+function buyutecAc(img) {
+  const kopya = el('img');
+  kopya.src = img.currentSrc || img.src;
+  kopya.alt = img.alt;
+  // Gerçek boyut ekrandan küçükse büyütülmüş hali ekranın iki katı genişlikte gösterilir.
+  buyutec.style.setProperty('--w', Math.max(img.naturalWidth || 0, innerWidth * 2));
+  buyutec.classList.remove('buyuk');
+  buyutec.replaceChildren(kopya, buyutecKapat);
+  buyutec.hidden = false;
+  buyutecDonus = img;
+  history.pushState({ buyutec: 1 }, '');
+  buyutecKapat.focus();
+}
+function buyutecGizle(geriden = false) {
+  if (buyutec.hidden) return;
+  buyutec.hidden = true;
+  buyutec.replaceChildren();
+  if (!geriden && history.state?.buyutec) { buyutecGeri = true; history.back(); }
+  buyutecDonus?.focus?.();
+}
+buyutec.addEventListener('click', o => {
+  if (o.target === buyutec || o.target.closest('.kapat')) { buyutecGizle(); return; }
+  if (o.target.tagName !== 'IMG') return;
+  // Büyütülen noktayı ekranın ortasında tut.
+  const r = o.target.getBoundingClientRect();
+  const fx = (o.clientX - r.left) / r.width, fy = (o.clientY - r.top) / r.height;
+  buyutec.classList.toggle('buyuk');
+  if (buyutec.classList.contains('buyuk')) {
+    const b = o.target.getBoundingClientRect();
+    buyutec.scrollTo(b.width * fx - innerWidth / 2 + 12, b.height * fy - innerHeight / 2 + 12);
+  }
+});
+buyutec.addEventListener('keydown', o => { if (o.key === 'Escape') { o.stopPropagation(); o.preventDefault(); buyutecGizle(); } });
 sayfaGovde.addEventListener('click', o => {
+  const img = o.target.closest('.ders img');
+  if (img) { buyutecAc(img); return; }
   const a = o.target.closest('a[href^="#d/"]');
   const d = a && dugumById.get(a.getAttribute('href').slice(3));
   if (!d) return;

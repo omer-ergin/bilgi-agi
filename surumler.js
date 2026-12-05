@@ -2,6 +2,17 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '1.0',
+    tarih: '2026-12-05',
+    baslik: 'Rise 1. seviye tamam',
+    maddeler: [
+      'Rise paketinin 1. seviyesindeki bütün derslerin içeriği ve soruları hazır.',
+      'Sıradaki ders kartı geniş ekranda sağ altta küçük duruyor; bulut ekranın ortasında, üst şerit ile kartın arasında açılıyor.',
+      'Ders sayfası artık yana kaymıyor; görsele dokununca büyüyor, iki parmakla yakınlaşıp kaydırılabiliyor.',
+      'Telefonda yumuşak sayfa geçişleri, sabit ders başlığı ve panel düğmeleri; yarıda bırakılan test için onay sorusu.',
+    ],
+  },
+  {
     no: '0.9',
     tarih: '2026-12-05',
     baslik: 'Akıl yürütme ve arıza bulma',
