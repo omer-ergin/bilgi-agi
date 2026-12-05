@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="14">
+  <title>Aynı 6,8 kΩ değerin renk koduyla ve SMD koduyla yazılışı</title>
+  <desc>Üstte dört bantlı bir direnç: soldan mavi, gri, kırmızı, sağda biraz ayrık altın bant. Etiketler: birinci rakam 6, ikinci rakam 8, çarpan ×100, tolerans ±%5; sonuç 68 × 100 Ω = 6,8 kΩ. Altta üzerinde 682 yazan SMD direnç: 68 ve iki sıfır, sonuç yine 6,8 kΩ.</desc>
+  <rect width="640" height="300" fill="#ffffff"/>
+  <!-- THT direnç -->
+  <line x1="60" y1="80" x2="190" y2="80" stroke="#555" stroke-width="4"/>
+  <line x1="450" y1="80" x2="580" y2="80" stroke="#555" stroke-width="4"/>
+  <rect x="190" y="55" width="260" height="50" rx="22" fill="#e8d9b5" stroke="#555" stroke-width="2"/>
+  <rect x="225" y="55" width="18" height="50" fill="#1f5fbf"/>
+  <rect x="265" y="55" width="18" height="50" fill="#8a8a8a"/>
+  <rect x="305" y="55" width="18" height="50" fill="#c62828"/>
+  <rect x="395" y="55" width="18" height="50" fill="#c9a227"/>
+  <text x="234" y="40" text-anchor="middle">mavi</text>
+  <text x="274" y="40" text-anchor="middle">gri</text>
+  <text x="314" y="40" text-anchor="middle">kırmızı</text>
+  <text x="404" y="40" text-anchor="middle">altın</text>
+  <text x="234" y="128" text-anchor="middle">6</text>
+  <text x="274" y="128" text-anchor="middle">8</text>
+  <text x="314" y="128" text-anchor="middle">×100</text>
+  <text x="404" y="128" text-anchor="middle">±%5</text>
+  <text x="234" y="146" text-anchor="middle" font-size="12">1. rakam</text>
+  <text x="274" y="160" text-anchor="middle" font-size="12">2. rakam</text>
+  <text x="314" y="146" text-anchor="middle" font-size="12">çarpan</text>
+  <text x="404" y="146" text-anchor="middle" font-size="12">tolerans</text>
+  <text x="60" y="185" font-weight="bold">68 × 100 Ω = 6 800 Ω = 6,8 kΩ</text>
+  <text x="60" y="160" font-size="12">okuma yönü →</text>
+  <!-- SMD direnç -->
+  <rect x="60" y="215" width="20" height="50" fill="#b0b0b0" stroke="#555"/>
+  <rect x="80" y="215" width="100" height="50" fill="#222222"/>
+  <rect x="180" y="215" width="20" height="50" fill="#b0b0b0" stroke="#555"/>
+  <text x="130" y="248" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">682</text>
+  <text x="225" y="235">68 ve iki sıfır: 68 × 10² Ω</text>
+  <text x="225" y="258" font-weight="bold">= 6,8 kΩ</text>
+</svg>

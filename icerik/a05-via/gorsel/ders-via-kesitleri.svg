@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 510" role="img" aria-labelledby="title description">
   <title id="title">Via yapılarını karşılaştıran kart kesitleri</title>
-  <desc id="description">Through-hole üst ve alt katman arasında uzanır. Kör via üstten içe, gömülü via içten başka bir iç katmana gider. Maskeyle örtülü örnek, ağzı iki yüzden kapalı bir through-hole via gösterir.</desc>
+  <desc id="description">Dört bakır katmanlı kart kesitleri. Through-hole via 1. katmandan 4. katmana uzanır; iç katman bakırı delikten bir açıklıkla ayrıldığı için via'ya bağlı değildir. Kör via 1. katmandan 2. katmana iner ve alt yüze çıkmaz. Gömülü via 2. ile 3. katman arasında kalır. Maskeyle örtülü örnek, ağzı iki yüzden lehim maskesiyle kapatılmış ama içi boş bir through-hole via'dır.</desc>
   <defs>
     <rect id="zemin" width="342" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
     <rect id="yalitkan" x="25" y="47" width="292" height="100" rx="2" fill="#dbe5f0" stroke="#64748b"/>
@@ -15,6 +15,13 @@
       <path d="M25 47H158M184 47H317M25 147H158M184 147H317M25 81H140M201 81H317M25 113H140M201 113H317" fill="none" stroke="#a95118" stroke-width="5"/>
       <rect x="158" y="47" width="26" height="100" fill="#f8fafc"/>
       <path d="M158 47V147M184 47V147" fill="none" stroke="#a95118" stroke-width="5"/>
+      <g font-size="13" font-weight="400">
+        <text x="8" y="52">1</text>
+        <text x="8" y="86">2</text>
+        <text x="8" y="118">3</text>
+        <text x="8" y="152">4</text>
+        <text x="205" y="102">← açıklık</text>
+      </g>
     </g>
     <g transform="translate(384 51)">
       <use href="#zemin"/>

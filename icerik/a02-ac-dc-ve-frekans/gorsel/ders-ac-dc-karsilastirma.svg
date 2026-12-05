@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230">
+  <title>DC, AC ve tek kutuplu kare darbe</title>
+  <desc>Üç zaman grafiği yan yana. Solda DC: çizgi sıfırın üstünde düz durur. Ortada AC: sinüs sıfır çizgisinin bir üstüne bir altına geçer. Sağda 0 ile 5 V arasında kare darbe: iner ve çıkar ama sıfırın altına hiç geçmez, kutbu dönmez.</desc>
+  <rect width="740" height="230" fill="#fff"/>
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <path d="M40 40v140M270 40v140M500 40v140"/>
+  </g>
+  <g fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4">
+    <path d="M40 110h205M270 110h205M500 110h205"/>
+  </g>
+  <g fill="none" stroke="#075985" stroke-width="4" stroke-linejoin="round">
+    <path d="M40 70h200"/>
+    <path d="M270 110Q295 10 320 110T370 110T420 110T470 110"/>
+    <path d="M500 110h25V60h40v50h40V60h40v50h40V60h15"/>
+  </g>
+  <g fill="#0f172a" font-family="sans-serif" font-size="15">
+    <text x="140" y="28" text-anchor="middle" font-weight="bold">DC</text>
+    <text x="370" y="28" text-anchor="middle" font-weight="bold">AC</text>
+    <text x="600" y="28" text-anchor="middle" font-weight="bold">Kare darbe (0–5 V)</text>
+    <text x="30" y="115" text-anchor="end">0</text>
+    <text x="260" y="115" text-anchor="end">0</text>
+    <text x="490" y="115" text-anchor="end">0</text>
+    <text x="30" y="55" text-anchor="end">+</text>
+    <text x="260" y="55" text-anchor="end">+</text>
+    <text x="490" y="55" text-anchor="end">+</text>
+    <text x="30" y="175" text-anchor="end">−</text>
+    <text x="260" y="175" text-anchor="end">−</text>
+    <text x="490" y="175" text-anchor="end">−</text>
+    <text x="140" y="210" text-anchor="middle">Hep sıfırın üstünde</text>
+    <text x="370" y="210" text-anchor="middle">Sıfırın iki yanına geçer</text>
+    <text x="600" y="210" text-anchor="middle">İner, çıkar; altına geçmez</text>
+  </g>
+</svg>

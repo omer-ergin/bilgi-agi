@@ -16,7 +16,7 @@ const METIN = {
   ad: 'Kullanıcı adı', sifre: 'Şifre', sifre2: 'Şifre (tekrar)', davet: 'Davet kodu',
   adIpucu: '3–32 karakter: küçük harf, rakam, nokta, tire, alt çizgi',
   girisDugme: 'Giriş yap', kayitDugme: 'Hesap aç',
-  bekle: 'Bekle…', cikis: 'Çıkış', yonetici: 'Yönetici',
+  bekle: 'Bekle…', cikis: 'Çıkış', yonetici: 'Yönetici', profil: 'Profilin: geçmişin, kaldığın yer, ilerlemen',
   hata: {
     ad: 'Kullanıcı adı 3–32 karakter olmalı; yalnız küçük harf, rakam, nokta, tire ve alt çizgi.',
     sifre: 'Şifre en az 8 karakter olmalı.',
@@ -132,9 +132,13 @@ function girisEkrani() {
 function hesapCipi(profil) {
   const kap = document.createElement('div');
   kap.className = 'hesap';
-  const ad = document.createElement('span');
+  // Kullanıcı adı profil sayfasını açar (bulut.js).
+  const ad = document.createElement('button');
+  ad.type = 'button';
   ad.className = 'hesap-ad';
   ad.textContent = profil.kullanici_adi;
+  ad.title = METIN.profil;
+  ad.onclick = () => window.bulut?.profilAc();
   kap.append(ad);
   if (profil.rol === 'yonetici') {
     const a = document.createElement('a');
@@ -152,17 +156,35 @@ function hesapCipi(profil) {
 
 async function oturumuKur(oturum) {
   const uid = oturum.user.id;
-  const [p, d] = await Promise.all([
-    sb.from('profiller').select('kullanici_adi, rol').eq('id', uid).single(),
+  const [p, d, o] = await Promise.all([
+    sb.from('profiller').select('kullanici_adi, rol, olusturma').eq('id', uid).single(),
     sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih').eq('kullanici_id', uid).order('tarih'),
+    sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'),
   ]);
   if (p.error || d.error) throw p.error || d.error;
+  // Okuma tablosu yoksa (supabase/04-profil.sql çalıştırılmadı) okumalar tarayıcıda tutulur; giriş bozulmaz.
+  if (o.error) console.warn('Okuma kayıtları sunucudan okunamadı:', o.error.message);
+  // Profil sayfası (bulut.js) hesap bilgisini buradan okur.
+  globalThis.Hesap = {
+    profil: p.data,
+    async sifreDegistir(sifre) {
+      const { error } = await sb.auth.updateUser({ password: sifre });
+      if (error) throw new Error(hataMetni(error));
+    },
+  };
   globalThis.Ilerleme.baglan({
     kayitlar: kayitlariTopla(d.data),
+    denemeler: d.data,
     yaz: async (dugum_id, s) => {
       const { error } = await sb.from('denemeler').insert({ dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih });
       if (error) throw error;
     },
+    okumalar: o.error ? null : o.data,
+    okumaYaz: async satirlar => {
+      const { error } = await sb.from('okumalar').insert(satirlar);
+      if (error) throw error;
+    },
+    kimlik: uid,
   });
   // Geniş ekranda üst şeritte, dar ekranda Keşfet menüsünün sonunda görünür (bulut.css).
   // Üst şeritte sağ grubun sonuna: [Yol] [Hazır dersler] [Rise] [hesap].

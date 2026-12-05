@@ -531,3 +531,36 @@ body.giris-acik #kok > :not(#sahne) { visibility: hidden; }
 .hesap a, .hesap button { color: var(--isik); text-decoration: none; }
 .hesap a:hover, .hesap button:hover { color: var(--odak); }
 @media (max-width: 760px) { .hesap-ad { display: none; } }
+.hesap button.hesap-ad { color: var(--metin); }
+.hesap button.hesap-ad:hover { color: var(--odak); text-decoration: underline; text-decoration-color: var(--isik); text-underline-offset: 3px; }
+
+/* profil sayfası */
+.profil-kim { margin: 0 0 18px; }
+.profil-kal { padding: 16px 18px; border: 1px solid var(--cizgi); background: rgba(127, 230, 255, 0.05); }
+.profil-kal .siradaki-eylem { margin-top: 10px; }
+.profil-ara { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--cizgi); }
+.profil-kartlar { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; margin: 18px 0 8px; }
+.profil-kart { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid var(--cizgi); }
+.profil-kart b { font: 600 22px var(--baslik-yuz); color: var(--metin); }
+.profil-kart span { font: 400 11.5px var(--mono-yuz); color: var(--soluk); }
+.profil-bolum { margin-top: 30px; }
+.profil-bolum h2 { margin: 0 0 12px; font: 600 15px var(--baslik-yuz); letter-spacing: 0.05em; color: var(--metin); }
+.profil-gun { margin: 16px 0 4px; font: 500 12px var(--mono-yuz); color: var(--soluk); }
+.profil-bolum .yol-no { width: 3.4em; }
+.profil-gunler { display: flex; align-items: flex-end; gap: 4px; height: 64px; }
+.profil-gunler span { flex: 1; min-width: 6px; background: var(--cizgi); }
+.profil-gunler span.dolu { background: var(--isik); opacity: 0.75; }
+.profil-cubuk-satir { display: flex; align-items: center; gap: 12px; padding: 6px 0; font-size: 14px; }
+.profil-cubuk-ad { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profil-cubuk-sayi { flex: none; min-width: 4em; text-align: right; font: 400 12px var(--mono-yuz); color: var(--soluk); }
+.profil-sifre { display: grid; gap: 12px; max-width: 360px; }
+.profil-sifre label { display: flex; flex-direction: column; gap: 5px; font: 500 11px var(--mono-yuz); color: var(--soluk); letter-spacing: 0.06em; }
+.profil-sifre input { height: 40px; padding: 0 12px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); color: var(--metin); font: 400 16px var(--govde-yuz); }
+.profil-sifre input:focus { outline: none; border-color: var(--isik); }
+.profil-sifre .dugme { justify-self: start; }
+@media (max-width: 760px) {
+  .profil-kartlar { grid-template-columns: repeat(2, 1fr); }
+  .profil-cubuk-satir .yol-cubuk { flex-basis: 70px; }
+  .profil-sifre .dugme { justify-self: stretch; }
+  .profil-bolum .yol-alan { padding-left: calc(3.4em + 10px); }
+}

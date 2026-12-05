@@ -2,6 +2,17 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '0.6',
+    tarih: '2026-12-05',
+    baslik: 'Profil',
+    maddeler: [
+      'Kullanıcı adına dokun, profilin açılsın: kaldığın ders ve sıradaki adım tek yerde.',
+      'Tamamladığın dersler, doğru cevap oranın, okuma süren ve kaç gündür aralıksız çalıştığın.',
+      'Geçmişin gün gün: hangi dersi okudun, hangi testi çözdün, kaç aldın.',
+      'Geçemediğin testler bir listede; şifreni de buradan değiştirirsin.',
+    ],
+  },
+  {
     no: '0.5',
     tarih: '2026-12-05',
     baslik: 'Yeni ad: Mühendis Bilgi Ağı',

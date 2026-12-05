@@ -19,6 +19,38 @@ const METIN = {
   hepsiBitti: 'Hazır dersleri bitirdin; yenileri yazılıyor.',
   siradakiDugme: ad => `Sıradaki ders: ${ad}`,
   dersTamamlandi: '✓ Ders tamamlandı',
+  profilBaslik: 'Profil',
+  profilKim: (rol, tarih) => `${rol}${tarih ? ` · ${tarih} tarihinden beri` : ''}`,
+  rol: { yonetici: 'Yönetici', ogrenci: 'Öğrenci' },
+  kart: { tamam: 'tamamlanan ders', deneme: 'test denemesi', oran: 'doğru cevap oranı', acilan: 'açılan ders', okuma: 'okuma süresi', gun: 'çalışılan gün', seri: 'günlük seri' },
+  kaldigin: 'Kaldığın yer',
+  kaldiginYok: 'Henüz ders açmadın.',
+  dersDurum: { gecti: '✓ tamamlandı', gecmedi: (d, t) => `son test ${d}/${t}, geçilmedi`, yok: 'testi henüz çözülmedi', soruYok: 'testi hazırlanıyor' },
+  derseDon: 'Derse dön',
+  testeGec: 'Teste geç',
+  basla: 'Başla',
+  sonIkiHafta: 'Son 14 gün',
+  gunOlay: (g, n) => `${g}: ${n} kayıt`,
+  seviyeler: 'Rise seviyeleri',
+  alanlar: 'Alanlara göre',
+  alanOzet: (g, n) => `${g}/${n}`,
+  yenidenDene: 'Yeniden dene',
+  yenidenYok: 'Geçemediğin test yok.',
+  gecmis: 'Geçmiş',
+  gecmisYok: 'Henüz kayıt yok. Bir ders aç ya da test çöz; burada görünür.',
+  olayTest: (d, t, g) => `test ${d}/${t} · ${g ? 'geçti' : 'geçmedi'}`,
+  olayDers: sure => `ders okundu · ${sure}`,
+  dahaFazla: 'Daha fazla göster',
+  bugun: 'Bugün',
+  dun: 'Dün',
+  okumaYerel: 'Ders okuma kayıtların şimdilik yalnız bu tarayıcıda tutuluyor.',
+  hesapBolum: 'Hesap',
+  sifreYeni: 'Yeni şifre',
+  sifreTekrar: 'Yeni şifre (tekrar)',
+  sifreDegistir: 'Şifreyi değiştir',
+  sifreKisa: 'Şifre en az 8 karakter olmalı.',
+  sifreEslesmez: 'İki şifre aynı değil.',
+  sifreTamam: 'Şifren değişti.',
   araEtiket: 'Düğüm ara',
   araYer: 'Ara: ad, terim ya da kimlik',
   sonucYok: 'Eşleşen düğüm yok',
@@ -1194,6 +1226,180 @@ function yolCiz() {
   sayfaGovde.replaceChildren(...parcalar);
 }
 
+// ---------- profil: kaldığın yer, özet, seviye ve alan ilerlemesi, geçmiş, hesap ----------
+const tarihMetni = t => new Date(t).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+const saatMetni = t => new Date(t).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+const sureMetni = sn => (sn < 60 ? `${sn} sn` : METIN.sure(Math.round(sn / 60)));
+let profilGoster = 30; // geçmişte gösterilen kayıt sayısı; "Daha fazla" artırır
+
+function profilBolum(baslik, ...icerik) {
+  const b = el('section', 'profil-bolum');
+  b.append(el('h2', null, baslik), ...icerik);
+  return b;
+}
+function cubukSatir(etiket, g, n) {
+  const s = el('div', 'profil-cubuk-satir');
+  const cubuk = el('span', 'yol-cubuk');
+  cubuk.append(el('span'));
+  cubuk.firstChild.style.width = `${n ? (g / n) * 100 : 0}%`;
+  s.append(el('span', 'profil-cubuk-ad', etiket), cubuk, el('span', 'profil-cubuk-sayi', n ? METIN.alanOzet(g, n) : METIN.yolHazirlaniyor));
+  return s;
+}
+function dersDurumu(d) {
+  const k = kayitlar[d.id];
+  if (k && k.gecti) return METIN.dersDurum.gecti;
+  if (k) return METIN.dersDurum.gecmedi(k.dogru, k.toplam);
+  return d.soru_sayisi ? METIN.dersDurum.yok : METIN.dersDurum.soruYok;
+}
+
+function profilCiz() {
+  const P = globalThis.Profil;
+  const h = globalThis.Hesap?.profil;
+  const { denemeler, okumalar, okumaSunucuda } = Ilerleme.gecmis();
+  const oz = P.ozet(denemeler, okumalar);
+  const parcalar = [];
+  if (h) parcalar.push(el('p', 'sayfa-bilgi profil-kim', METIN.profilKim(METIN.rol[h.rol] || h.rol, h.olusturma && tarihMetni(h.olusturma))));
+
+  // Kaldığın yer ve sıradaki
+  const kal = el('div', 'profil-kal');
+  const son = dugumById.get(P.sonDers(okumalar));
+  const sira = paket ? siradaki() : null;
+  if (son) {
+    const eylem = el('div', 'siradaki-eylem');
+    eylem.append(dugme('birincil', METIN.derseDon, () => dersAc(son)));
+    if (son.soru_sayisi && !gecti(son)) eylem.append(dugme(null, METIN.testeGec, () => sayfaAc('t', son)));
+    kal.append(el('p', 'siradaki-ust', METIN.kaldigin), el('p', 'siradaki-ad', son.ad), el('p', 'siradaki-bilgi', dersDurumu(son)), eylem);
+  } else kal.append(el('p', 'siradaki-ust', METIN.kaldigin), el('p', 'siradaki-bilgi', METIN.kaldiginYok));
+  if (sira && sira !== son) {
+    const eylem = el('div', 'siradaki-eylem');
+    eylem.append(dugme(son ? null : 'birincil', METIN.basla, () => dersAc(sira)));
+    kal.append(el('p', 'siradaki-ust profil-ara', METIN.siradakiDers), el('p', 'siradaki-ad', sira.ad), eylem);
+  }
+  parcalar.push(kal);
+
+  // Özet kartları
+  const hazir = [...dugumById.values()].filter(d => d.icerik && d.soru_sayisi).length;
+  const kartlar = el('div', 'profil-kartlar');
+  [
+    [`${gecilenHalkalar.size}/${hazir}`, METIN.kart.tamam],
+    [oz.deneme, METIN.kart.deneme],
+    [oz.dogruOrani === null ? '—' : `%${Math.round(oz.dogruOrani * 100)}`, METIN.kart.oran],
+    [oz.acilanDers, METIN.kart.acilan],
+    [sureMetni(oz.okumaSn), METIN.kart.okuma],
+    [oz.gun, METIN.kart.gun],
+    [oz.seri, METIN.kart.seri],
+  ].forEach(([deger, etiket]) => {
+    const k = el('div', 'profil-kart');
+    k.append(el('b', null, String(deger)), el('span', null, etiket));
+    kartlar.append(k);
+  });
+  parcalar.push(kartlar);
+
+  // Son 14 gün
+  const olaylar = P.akis(denemeler, okumalar);
+  const gunler = P.sonGunler(olaylar);
+  const enCok = Math.max(1, ...gunler.map(g => g.sayi));
+  const serit = el('div', 'profil-gunler');
+  for (const g of gunler) {
+    const s = el('span', g.sayi ? 'dolu' : null);
+    s.style.height = `${8 + (g.sayi / enCok) * 52}px`;
+    s.title = METIN.gunOlay(tarihMetni(`${g.gun}T12:00:00`), g.sayi);
+    serit.append(s);
+  }
+  serit.setAttribute('role', 'img');
+  serit.setAttribute('aria-label', gunler.map(g => METIN.gunOlay(g.gun, g.sayi)).join(', '));
+  parcalar.push(profilBolum(METIN.sonIkiHafta, serit));
+
+  // Rise seviyeleri ve alanlar
+  if (paket) parcalar.push(profilBolum(METIN.seviyeler, ...YOL.map(({ seviye, idler }) => { const { g, n } = seviyeSay(idler); return cubukSatir(seviye.ad, g, n); })));
+  const alanSay = new Map();
+  for (const d of dugumById.values()) {
+    if (!d.icerik) continue;
+    const s = alanSay.get(d.alan) || { g: 0, n: 0 };
+    s.n++;
+    if (gecti(d)) s.g++;
+    alanSay.set(d.alan, s);
+  }
+  parcalar.push(profilBolum(METIN.alanlar, ...[...alanSay].sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([kod, { g, n }]) => cubukSatir(`${kod} · ${alanByKod.get(kod).ad}`, g, n))));
+
+  // Yeniden dene: son geçerli sonucu "geçmedi" olan dersler
+  const kalanlar = Object.entries(kayitlar).filter(([id, k]) => !k.gecti && dugumById.get(id)?.soru_sayisi)
+    .sort((a, b) => Date.parse(b[1].tarih) - Date.parse(a[1].tarih));
+  const tekrarListe = el('ol', 'yol-liste');
+  for (const [id, k] of kalanlar) {
+    const d = dugumById.get(id);
+    const satir = el('button', 'yol-satir');
+    satir.type = 'button';
+    satir.append(el('span', 'yol-ad', d.ad), el('span', 'yol-alan', `${k.dogru}/${k.toplam} · ${tarihMetni(k.tarih)}`));
+    satir.addEventListener('click', () => sayfaAc('t', d));
+    const li = el('li');
+    li.append(satir);
+    tekrarListe.append(li);
+  }
+  parcalar.push(profilBolum(METIN.yenidenDene, kalanlar.length ? tekrarListe : el('p', 'sayfa-bilgi', METIN.yenidenYok)));
+
+  // Geçmiş: günlere bölünmüş akış
+  const gecmis = profilBolum(METIN.gecmis);
+  if (!olaylar.length) gecmis.append(el('p', 'sayfa-bilgi', METIN.gecmisYok));
+  const bugun = P.gun(Date.now());
+  const dun = P.gun(Date.now() - 864e5);
+  let sonGun = null;
+  let liste = null;
+  for (const o of olaylar.slice(0, profilGoster)) {
+    const g = P.gun(o.tarih);
+    if (g !== sonGun) {
+      sonGun = g;
+      gecmis.append(el('h3', 'profil-gun', g === bugun ? METIN.bugun : g === dun ? METIN.dun : tarihMetni(o.tarih)));
+      liste = el('ol', 'yol-liste');
+      gecmis.append(liste);
+    }
+    const d = dugumById.get(o.id);
+    const satir = el(d && d.icerik ? 'button' : 'div', 'yol-satir');
+    const ne = o.tur === 'test' ? METIN.olayTest(o.dogru, o.toplam, o.gecti) : METIN.olayDers(sureMetni(o.sure_sn));
+    satir.append(el('span', 'yol-no', saatMetni(o.tarih)), el('span', 'yol-ad', d ? d.ad : o.id), el('span', 'yol-alan', ne));
+    if (o.tur === 'test' && o.gecti) satir.append(el('span', 'yol-durum tik', '✓'));
+    if (d && d.icerik) { satir.type = 'button'; satir.addEventListener('click', () => dersAc(d)); }
+    const li = el('li');
+    li.append(satir);
+    liste.append(li);
+  }
+  if (olaylar.length > profilGoster) gecmis.append(dugme(null, METIN.dahaFazla, () => { profilGoster += 30; profilCiz(); }));
+  if (!okumaSunucuda && globalThis.Hesap) gecmis.append(el('p', 'sayfa-bilgi', METIN.okumaYerel));
+  parcalar.push(gecmis);
+
+  // Hesap: şifre değiştirme
+  if (globalThis.Hesap) {
+    const f = el('form', 'profil-sifre');
+    const alan = (ad, etiket) => {
+      const l = el('label', null, etiket);
+      const i = el('input');
+      Object.assign(i, { type: 'password', name: ad, autocomplete: 'new-password', minLength: 8, required: true });
+      l.append(i);
+      return l;
+    };
+    const not = el('p', 'sayfa-bilgi');
+    not.setAttribute('role', 'status');
+    const gonder = el('button', 'dugme', METIN.sifreDegistir);
+    gonder.type = 'submit';
+    f.append(alan('s1', METIN.sifreYeni), alan('s2', METIN.sifreTekrar), gonder, not);
+    f.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      const s1 = f.elements.s1.value;
+      if (s1.length < 8) { not.textContent = METIN.sifreKisa; return; }
+      if (s1 !== f.elements.s2.value) { not.textContent = METIN.sifreEslesmez; return; }
+      gonder.disabled = true;
+      try {
+        await globalThis.Hesap.sifreDegistir(s1);
+        f.reset();
+        not.textContent = METIN.sifreTamam;
+      } catch (e) { not.textContent = e.message; } finally { gonder.disabled = false; }
+    });
+    parcalar.push(profilBolum(METIN.hesapBolum, f));
+  }
+  sayfaGovde.replaceChildren(...parcalar);
+}
+
 // ---------- dar ekran: arama katmanı, Keşfet menüsü, süzgeç çipi, geri tuşu ----------
 // Bir anda tek katman: menü açılınca panel kapanır; arama katmanı hepsinin üstündedir.
 const araDugme = $('araDugme');
@@ -1312,6 +1518,7 @@ const M = window.TestMotoru;
 
 function hashOku() {
   if (location.hash === '#yol' && paket) return { mod: 'yol', d: null };
+  if (location.hash === '#profil') return { mod: 'profil', d: null };
   const m = location.hash.match(/^#([dt])\/([a-z0-9-]+)$/);
   const d = m && dugumById.get(m[2]);
   return d && d.icerik ? { mod: m[1], d } : null;
@@ -1341,8 +1548,33 @@ function satirIci(metin) {
 const satirIciEl = (etiket, sinif, metin) => { const e = el(etiket, sinif); e.append(satirIci(metin)); return e; };
 const gerekenDogru = n => Math.ceil((n * 4) / 5);
 
+// Ders okuma süresi: yalnız sekme görünürken sayılır; ders sayfasından çıkınca (5 sn'den uzunsa) kaydedilir.
+let okuma = null; // { id, acilis, ms, son }
+function okumaDuraklat() {
+  if (okuma && okuma.son !== null) { okuma.ms += performance.now() - okuma.son; okuma.son = null; }
+}
+function okumaBitir() {
+  if (!okuma) return;
+  okumaDuraklat();
+  const sn = Math.round(okuma.ms / 1000);
+  if (sn >= 5) Ilerleme.okumaYaz(okuma.id, okuma.acilis, Math.min(sn, 14400));
+  okuma = null;
+}
+function okumaBasla(d) {
+  okumaBitir();
+  okuma = { id: d.id, acilis: new Date().toISOString(), ms: 0, son: document.hidden ? null : performance.now() };
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) okumaDuraklat();
+  else if (okuma) okuma.son = performance.now();
+});
+window.addEventListener('pagehide', okumaBitir);
+
+const SAYFA_MOD = new Set(['yol', 'profil']); // düğüme bağlı olmayan sayfalar
+
 async function sayfaAc(mod, d = null) {
-  if (mod !== 'yol' && (!d.icerik || (mod === 't' && !d.soru_sayisi))) return;
+  if (!SAYFA_MOD.has(mod) && (!d.icerik || (mod === 't' && !d.soru_sayisi))) return;
+  okumaBitir();
   if (!sayfaDurum) {
     donusOdak = document.activeElement;
     sayfa.hidden = false;
@@ -1352,13 +1584,13 @@ async function sayfaAc(mod, d = null) {
   }
   sayfaDurum = { mod, d };
   const no = ++sayfaNo;
-  hashYaz(mod === 'yol' ? '#yol' : `#${mod}/${d.id}`);
+  hashYaz(SAYFA_MOD.has(mod) ? `#${mod}` : `#${mod}/${d.id}`);
   katmanEsle();
   const alan = $('sayfaAlan');
-  if (mod === 'yol') {
+  if (SAYFA_MOD.has(mod)) {
     alan.replaceChildren();
-    $('sayfaBaslik').textContent = METIN.yolBaslik;
-    yolCiz();
+    $('sayfaBaslik').textContent = mod === 'yol' ? METIN.yolBaslik : globalThis.Hesap?.profil?.kullanici_adi || METIN.profilBaslik;
+    if (mod === 'yol') yolCiz(); else profilCiz();
     sayfa.scrollTop = 0;
     $('sayfaBaslik').focus();
     return;
@@ -1376,11 +1608,12 @@ async function sayfaAc(mod, d = null) {
     return;
   }
   if (no !== sayfaNo) return;
-  if (mod === 'd') dersCiz(d, c); else testBaslat(d, c);
+  if (mod === 'd') { dersCiz(d, c); okumaBasla(d); } else testBaslat(d, c);
 }
 
 function sayfaKapat() {
   if (!sayfaDurum) return;
+  okumaBitir();
   sayfaDurum = null;
   sayfaNo++;
   sayfa.hidden = true;
@@ -1571,9 +1804,8 @@ function soruCiz(t) {
 
 function sonucCiz(t) {
   const p = M.puanla(t.sonuclar);
-  const onceki = Ilerleme.oku()[t.d.id];
-  // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5'in ruhu).
-  if (!onceki || !onceki.gecti || p.gecti) Ilerleme.dugumSonucuYaz(t.d.id, { ...p, tarih: new Date().toISOString() });
+  // Her deneme geçmişe yazılır; geçilmiş düğümün geri kapanmaması kuralı Ilerleme'de.
+  Ilerleme.dugumSonucuYaz(t.d.id, { ...p, tarih: new Date().toISOString() });
   const kutu = el('div', `sonuc ${p.gecti ? 'gecti' : 'gecmedi'}`);
   const baslik = el('h2', null, METIN.sonuc);
   baslik.tabIndex = -1;
@@ -1625,6 +1857,7 @@ function ilerlemeEsle(kayit) {
   $('gecilen').replaceChildren(' · ', el('span', 'tik', METIN.gecilen(gecilenHalkalar.size)));
   if (durum.secili) paneliCiz(durum.secili);
   siradakiCiz();
+  if (sayfaDurum?.mod === 'profil') profilCiz(); // giriş sonrası sunucu kayıtları geldi
   if (graph) yenile(); // tamamlanan düğüm rengi ve etiketteki ✓
 }
 Ilerleme.dinle(ilerlemeEsle);
@@ -1659,7 +1892,8 @@ if (durum.suzgec && durum.suzgec.tur === 'paket') { seviyeKutusu.hidden = false;
 arayuzuEsle();
 // Konsoldan inceleme ve otomatik deneme için.
 // surumDugmesi: hesap.js giriş ekranına aynı "yenilikler" düğmesini koyar.
-window.bulut = { durum, dugumById, surumDugmesi, get graph() { return graph; } };
+// profilAc: hesap.js kullanıcı adına bağlar. Adres (#profil) atamak dar ekranda geri tuşu korumasına takılır; doğrudan açılır.
+window.bulut = { durum, dugumById, surumDugmesi, profilAc: () => { menuKapat(false); sayfaAc('profil'); }, get graph() { return graph; } };
 const ilkSayfa = hashOku();
 if (ilkSayfa) sayfaAc(ilkSayfa.mod, ilkSayfa.d);
 sahneKur().then(() => {
