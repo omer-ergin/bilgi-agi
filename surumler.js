@@ -2,6 +2,17 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '0.9',
+    tarih: '2026-12-05',
+    baslik: 'Akıl yürütme ve arıza bulma',
+    maddeler: [
+      'Yeni alan: olasılık ve Bayes, korelasyon ile nedensellik, küçük örneklemin tuzakları, kontrol grubu ve deney tasarımı.',
+      'Hızlı ve yavaş düşünme, sık düşünme tuzakları, gözlemi yorumdan ayırma, bir iddiayı doğrulama.',
+      'Arıza bulma: elektronik kartta hangi sırayla bakılır, kodda hata nasıl daraltılır, ara sıra olan arıza nasıl yakalanır.',
+      'Ölçüm ve insan hataları, kontrol listesi ve hata önleyici tasarım; tekniker, mühendis ve mimar bakışı.',
+    ],
+  },
+  {
     no: '0.8',
     tarih: '2026-12-05',
     baslik: 'Üç yeni alan',
