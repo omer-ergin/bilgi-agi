@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <title>Delik içinde iç ölçme çeneleri</title>
+  <desc>Üstten görünüş. Plakadaki dairesel deliğin merkezi küçük bir artı işaretiyle gösterilmiş. İç ölçme çenelerinin iki ucu delik duvarına karşılıklı değiyor; çeneleri birleştiren çizgi deliğin ortasından değil, alt kenara yakın bir yerden geçiyor.</desc>
+  <rect width="360" height="300" fill="#fff"/>
+  <!-- plaka ve delik -->
+  <rect x="30" y="20" width="300" height="260" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="180" cy="150" r="100" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+  <path d="M172 150H188M180 142V158" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- iç çeneler: uçlar y=210 kirişinde duvara değiyor -->
+  <g stroke="#0f172a" stroke-width="2" fill="#cbd5e1" stroke-linejoin="round">
+    <polygon points="100,210 114,199 152,199 152,221 114,221"/>
+    <polygon points="260,210 246,199 208,199 208,221 246,221"/>
+  </g>
+</svg>

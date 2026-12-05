@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" font-family="sans-serif" font-size="15">
+  <title>Bacaklı alüminyum elektrolitik kondansatör</title>
+  <desc>Yandan görülen siyah silindirik bacaklı alüminyum elektrolitik kondansatör. Gövdenin sağ kenarında boydan boya açık gri bir şerit var. Altta aynı boyda iki bacak çıkıyor.</desc>
+  <rect width="380" height="280" fill="#ffffff"/>
+  <rect x="130" y="30" width="120" height="170" rx="12" fill="#333333" stroke="#222222" stroke-width="2"/>
+  <path d="M216 31 H238 A11 11 0 0 1 249 42 V188 A11 11 0 0 1 238 199 H216 Z" fill="#cccccc"/>
+  <line x1="160" y1="200" x2="160" y2="260" stroke="#222222" stroke-width="3"/>
+  <line x1="220" y1="200" x2="220" y2="260" stroke="#222222" stroke-width="3"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300">
+  <title>İkiye ayrılmış PLA klips</title>
+  <desc>C biçimli bir klips iki parçaya ayrılmış hâlde görülür. Klipsin kendi iki ucu yuvarlaktır. Kırılma yüzeyleri düz ve keskin bir çizgidir; iki parça da klipsin ilk eğrisini aynen korur, parçalarda kalıcı bükülme, incelme ya da uzama yoktur. Küçük parça kırık yerinden biraz uzaklaşmıştır.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+  <path d="M145 237.9 A90 90 0 1 1 265.5 111 L245.4 124.1 A66 66 0 1 0 157 217.2 A12 12 0 0 1 145 237.9 Z" fill="#c2611a" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+  <g transform="translate(14 -4)">
+    <path d="M270.2 119.1 A90 90 0 0 1 235 237.9 A12 12 0 0 1 223 217.2 A66 66 0 0 0 248.8 130 Z" fill="#c2611a" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+</svg>

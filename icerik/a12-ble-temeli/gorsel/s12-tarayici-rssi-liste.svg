@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" font-family="sans-serif" font-size="15">
+  <title>BLE tarayıcı listesi</title>
+  <desc>Telefondaki bir BLE tarayıcı ekranı. Bulunan cihazlar listesinde alt alta üç satır: KART-A yanında −49 dBm, KART-B yanında −78 dBm, KART-C yanında −91 dBm.</desc>
+  <rect width="380" height="230" fill="#ffffff"/>
+  <rect x="20" y="10" width="340" height="210" rx="16" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <path d="M21 50 V26 A15 15 0 0 1 36 11 H344 A15 15 0 0 1 359 26 V50 Z" fill="#eef3fb"/>
+  <line x1="21" y1="50" x2="359" y2="50" stroke="#555555"/>
+  <text x="40" y="36" font-weight="bold" fill="#222222">Bulunan cihazlar</text>
+
+  <text x="40" y="86" fill="#222222">KART-A</text>
+  <text x="340" y="86" text-anchor="end" fill="#222222">−49 dBm</text>
+  <line x1="36" y1="106" x2="344" y2="106" stroke="#bbbbbb"/>
+  <text x="40" y="142" fill="#222222">KART-B</text>
+  <text x="340" y="142" text-anchor="end" fill="#222222">−78 dBm</text>
+  <line x1="36" y1="162" x2="344" y2="162" stroke="#bbbbbb"/>
+  <text x="40" y="198" fill="#222222">KART-C</text>
+  <text x="340" y="198" text-anchor="end" fill="#222222">−91 dBm</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+  <title>İşaretli bağlantının kesiti</title>
+  <desc>Kart kesitinde yan yana iki delikli bacak, pad'leri ve lehimleri. Soldaki bacağı alttan bir ok işaretliyor.</desc>
+  <rect width="360" height="250" fill="#fff"/>
+  <g stroke="#334155" stroke-width="2" stroke-linejoin="round">
+    <rect x="20" y="130" width="320" height="24" fill="#fff"/>
+    <rect x="50" y="122" width="90" height="8" fill="#d97706"/>
+    <rect x="220" y="122" width="90" height="8" fill="#d97706"/>
+    <rect x="82" y="24" width="26" height="146" fill="#fff"/>
+    <rect x="252" y="24" width="26" height="146" fill="#fff"/>
+    <path d="M52 122Q78 120 82 70V122Z" fill="#bfdbfe"/>
+    <path d="M222 122Q248 120 252 70V122ZM308 122Q282 120 278 70V122Z" fill="#bfdbfe"/>
+  </g>
+  <g stroke="#0f172a" stroke-width="2.5" fill="#0f172a">
+    <line x1="95" y1="208" x2="95" y2="186"/>
+    <polygon points="88,188 95,176 102,188"/>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <rect x="20" y="222" width="18" height="12" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+    <text x="44" y="233">lehim</text>
+    <rect x="110" y="224" width="18" height="8" fill="#d97706" stroke="#334155" stroke-width="1.5"/>
+    <text x="134" y="233">pad (bakır)</text>
+    <rect x="236" y="220" width="10" height="16" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <text x="252" y="233">bacak</text>
+  </g>
+</svg>

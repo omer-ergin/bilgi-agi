@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <title>Okla işaretli kumpas parçası</title>
+  <desc>Yarı açık dijital kumpas yandan, üzerinde yazı yok. Kırmızı ok, gövdenin arka ucundan dışarı uzanan ince parçayı gösteriyor.</desc>
+  <rect width="360" height="300" fill="#fff"/>
+  <g stroke="#0f172a" stroke-width="2" fill="#cbd5e1">
+    <!-- ana cetvel ve sabit çeneler -->
+    <rect x="10" y="110" width="270" height="26"/>
+    <polygon points="10,136 50,136 50,232 35,242 10,220"/>
+    <polygon points="28,110 50,110 50,55 42,50"/>
+    <!-- sürgü ve hareketli çeneler -->
+    <rect x="100" y="96" width="130" height="54" rx="6"/>
+    <polygon points="100,150 140,150 140,223 118,246 100,236"/>
+    <polygon points="100,96 122,96 108,50 100,55"/>
+    <!-- arka uçtan çıkan çubuk -->
+    <rect x="280" y="120" width="70" height="6"/>
+  </g>
+  <rect x="110" y="106" width="76" height="34" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="208" cy="123" r="9" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- işaret oku -->
+  <path d="M325 215V142" stroke="#dc2626" stroke-width="4"/>
+  <polygon points="325,130 315,148 335,148" fill="#dc2626"/>
+</svg>

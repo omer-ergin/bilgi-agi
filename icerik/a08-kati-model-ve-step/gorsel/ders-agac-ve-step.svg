@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="sans-serif" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 504" font-family="sans-serif" font-size="16">
   <title>Yerel dosyada özellik ağacı, STEP'te tek gövde</title>
-  <desc>Solda yerel CAD dosyasının yan paneli: Eskiz1, Ekstrüzyon1, Kabuk1, Delik1, Pah1 adımları sırayla listeli ve Delik1 satırında çap 3,0 mm yazıyor. Ortada "STEP olarak dışa aktar" oku. Sağda aynı kutu başka programda açılmış: panelde yalnız Gövde1 satırı var; altında "şekil ve birim geldi, adımlar gelmedi" notu.</desc>
-  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+  <desc>Üstte yerel CAD dosyasının yan paneli: Eskiz1, Ekstrüzyon1, Kabuk1, Delik1, Pah1 adımları sırayla listeli ve Delik1 satırında çap 3,0 mm yazıyor. Ortada "STEP olarak dışa aktar" oku. Altta aynı kutu başka programda açılmış: panelde yalnız Gövde1 satırı var; altında "şekil ve birim geldi, adımlar gelmedi" notu.</desc>
+  <rect x="0" y="0" width="360" height="504" fill="#ffffff"/>
 
-  <!-- Sol panel -->
-  <rect x="20" y="20" width="260" height="250" fill="none" stroke="#222222" stroke-width="2"/>
-  <text x="34" y="48" font-weight="bold" fill="#1f5fa8">Yerel dosya: kutu</text>
-  <line x1="20" y1="60" x2="280" y2="60" stroke="#999999"/>
+  <!-- Üst panel -->
+  <rect x="10" y="10" width="340" height="230" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="24" y="38" font-weight="bold" fill="#1f5fa8">Yerel dosya: kutu</text>
+  <line x1="10" y1="50" x2="350" y2="50" stroke="#999999"/>
   <g fill="#222222">
-    <text x="40" y="88">1 · Eskiz1 (80 × 50 mm)</text>
-    <text x="40" y="118">2 · Ekstrüzyon1 (30 mm)</text>
-    <text x="40" y="148">3 · Kabuk1 (duvar 2 mm)</text>
-    <text x="40" y="178">4 · Delik1 (çap 3,0 mm)</text>
-    <text x="40" y="208">5 · Pah1 (0,5 mm)</text>
+    <text x="30" y="78">1 · Eskiz1 (80 × 50 mm)</text>
+    <text x="30" y="106">2 · Ekstrüzyon1 (30 mm)</text>
+    <text x="30" y="134">3 · Kabuk1 (duvar 2 mm)</text>
+    <text x="30" y="162">4 · Delik1 (çap 3,0 mm)</text>
+    <text x="30" y="190">5 · Pah1 (0,5 mm)</text>
   </g>
-  <text x="34" y="252" fill="#1f5fa8">özellik ağacı: tarif</text>
+  <text x="24" y="224" fill="#1f5fa8">özellik ağacı: tarif</text>
 
   <!-- Ok -->
-  <line x1="295" y1="145" x2="410" y2="145" stroke="#222222" stroke-width="3"/>
-  <polygon points="425,145 405,135 405,155" fill="#222222"/>
-  <text x="358" y="128" text-anchor="middle" fill="#222222">STEP olarak</text>
-  <text x="358" y="176" text-anchor="middle" fill="#222222">dışa aktar</text>
+  <line x1="100" y1="248" x2="100" y2="310" stroke="#222222" stroke-width="3"/>
+  <polygon points="100,326 90,306 110,306" fill="#222222"/>
+  <text x="120" y="281" fill="#222222">STEP olarak</text>
+  <text x="120" y="301" fill="#222222">dışa aktar</text>
 
-  <!-- Sağ panel -->
-  <rect x="440" y="20" width="260" height="250" fill="none" stroke="#222222" stroke-width="2"/>
-  <text x="454" y="48" font-weight="bold" fill="#1f5fa8">Başka program: kutu.step</text>
-  <line x1="440" y1="60" x2="700" y2="60" stroke="#999999"/>
-  <text x="460" y="88" fill="#222222">1 · Gövde1</text>
-  <text x="454" y="230" fill="#1f5fa8">şekil ve birim geldi,</text>
-  <text x="454" y="252" fill="#1f5fa8">adımlar gelmedi</text>
+  <!-- Alt panel -->
+  <rect x="10" y="334" width="340" height="160" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="24" y="362" font-weight="bold" fill="#1f5fa8">Başka program: kutu.step</text>
+  <line x1="10" y1="374" x2="350" y2="374" stroke="#999999"/>
+  <text x="30" y="402" fill="#222222">1 · Gövde1</text>
+  <text x="24" y="456" fill="#1f5fa8">şekil ve birim geldi,</text>
+  <text x="24" y="478" fill="#1f5fa8">adımlar gelmedi</text>
 </svg>

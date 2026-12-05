@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260">
+  <title>THT eklemi kesiti</title>
+  <desc>Yandan kesit çizimi. Bacak karttaki delikten lehim yüzüne çıkıyor ve lehimin hemen üstünden kesilmiş. Lehim deliği dolduruyor; pad'in iki dış kenarından bacağa doğru içe kavisli bir yamaçla yükseliyor.</desc>
+  <rect width="380" height="260" fill="#fff"/>
+  <g fill="#fff" stroke="#334155" stroke-width="2">
+    <rect x="40" y="150" width="142" height="40"/>
+    <rect x="198" y="150" width="142" height="40"/>
+  </g>
+  <g fill="#d97706">
+    <rect x="140" y="144" width="44" height="6"/>
+    <rect x="196" y="144" width="44" height="6"/>
+    <rect x="140" y="190" width="44" height="6"/>
+    <rect x="196" y="190" width="44" height="6"/>
+    <rect x="182" y="150" width="2" height="40"/>
+    <rect x="196" y="150" width="2" height="40"/>
+  </g>
+  <rect x="184" y="150" width="12" height="40" fill="#94a3b8"/>
+  <path d="M140 144Q186 144 186 98H194Q194 144 240 144Z" fill="#94a3b8"/>
+  <rect x="186" y="90" width="8" height="150" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+  <g fill="#0f172a" font-family="sans-serif" font-size="16">
+    <text x="56" y="176">kart</text>
+    <text x="56" y="126">pad</text>
+  </g>
+  <path d="M90 130L140 146" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="250" y="80" fill="#0f172a" font-family="sans-serif" font-size="16">bacak</text>
+  <path d="M246 76L198 94" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>

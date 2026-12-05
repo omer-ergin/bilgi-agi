@@ -1,37 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 416" font-family="sans-serif" font-size="15">
   <title>3,3 V girişin gerilim bölgeleri ve 5 V çıkışın HIGH seviyesi</title>
   <desc>Dikey gerilim ekseni 0 ile 5,5 V arası. Soldaki sütun bir 3,3 V girişi gösterir: 0–0,8 V LOW garantili, 0,8–2,0 V garanti yok, 2,0–3,6 V HIGH garantili, 3,6 V üstü izin verilen giriş aralığının dışı. Sağdaki sütun 5 V'luk bir çıkışın HIGH seviyesini gösterir: 4,4–5,0 V. Bu aralık girişin izin verilen bölgesinin üstüne düşer.</desc>
-  <rect width="640" height="320" fill="#ffffff"/>
-  <!-- eksen -->
-  <line x1="90" y1="285" x2="90" y2="25" stroke="#333" stroke-width="2"/>
-  <g text-anchor="end" font-size="13">
-    <text x="82" y="289">0 V</text>
-    <text x="82" y="253">0,8 V</text>
-    <text x="82" y="199">2,0 V</text>
-    <text x="82" y="127">3,6 V</text>
-    <text x="82" y="91">4,4 V</text>
-    <text x="82" y="64">5,0 V</text>
-    <text x="82" y="37">5,5 V</text>
+  <rect width="360" height="416" fill="#ffffff"/>
+  <!-- eksen: 0 V = y380, 64 birim/V -->
+  <line x1="62" y1="380" x2="62" y2="22" stroke="#333" stroke-width="2"/>
+  <g text-anchor="end" font-size="14">
+    <text x="56" y="385">0 V</text>
+    <text x="56" y="334">0,8 V</text>
+    <text x="56" y="257">2,0 V</text>
+    <text x="56" y="155">3,6 V</text>
+    <text x="56" y="103">4,4 V</text>
+    <text x="56" y="65">5,0 V</text>
+    <text x="56" y="33">5,5 V</text>
   </g>
   <!-- 3,3 V giriş sütunu -->
-  <rect x="110" y="244" width="150" height="36" fill="#dbe8f7" stroke="#333"/>
-  <rect x="110" y="190" width="150" height="54" fill="#ffffff" stroke="#333" stroke-dasharray="5 4"/>
-  <rect x="110" y="118" width="150" height="72" fill="#dbe8f7" stroke="#333"/>
-  <rect x="110" y="32" width="150" height="86" fill="#f6d5d5" stroke="#333"/>
-  <text x="185" y="267" text-anchor="middle">LOW</text>
-  <text x="185" y="221" text-anchor="middle">garanti yok</text>
-  <text x="185" y="158" text-anchor="middle">HIGH</text>
-  <text x="185" y="72" text-anchor="middle">izin verilen</text>
-  <text x="185" y="90" text-anchor="middle">aralığın dışı</text>
-  <text x="185" y="305" text-anchor="middle" font-weight="bold">3,3 V giriş</text>
-  <text x="270" y="249" font-size="12">VIL (max)</text>
-  <text x="270" y="195" font-size="12">VIH (min)</text>
-  <text x="270" y="123" font-size="12">üst sınır</text>
+  <rect x="70" y="329" width="120" height="51" fill="#dbe8f7" stroke="#333"/>
+  <rect x="70" y="252" width="120" height="77" fill="#ffffff" stroke="#333" stroke-dasharray="5 4"/>
+  <rect x="70" y="150" width="120" height="102" fill="#dbe8f7" stroke="#333"/>
+  <rect x="70" y="28" width="120" height="122" fill="#f6d5d5" stroke="#333"/>
+  <text x="130" y="360" text-anchor="middle">LOW</text>
+  <text x="130" y="295" text-anchor="middle">garanti yok</text>
+  <text x="130" y="206" text-anchor="middle">HIGH</text>
+  <text x="130" y="122" text-anchor="middle">izin verilen</text>
+  <text x="130" y="140" text-anchor="middle">aralığın dışı</text>
+  <text x="130" y="406" text-anchor="middle" font-weight="bold">3,3 V giriş</text>
+  <text x="196" y="334" font-size="14">VIL (max)</text>
+  <text x="196" y="257" font-size="14">VIH (min)</text>
+  <text x="196" y="155" font-size="14">üst sınır</text>
   <!-- 5 V çıkış sütunu -->
-  <rect x="420" y="55" width="150" height="27" fill="#333333"/>
-  <text x="495" y="73" text-anchor="middle" fill="#ffffff">HIGH: 4,4–5,0 V</text>
-  <text x="495" y="305" text-anchor="middle" font-weight="bold">5 V çıkış</text>
-  <line x1="415" y1="68" x2="270" y2="68" stroke="#333" stroke-width="2"/>
-  <polygon points="262,68 274,62 274,74" fill="#333"/>
-  <text x="340" y="58" text-anchor="middle" font-size="12">sınırın üstünde</text>
+  <rect x="268" y="60" width="84" height="38" fill="#333333"/>
+  <text x="310" y="76" text-anchor="middle" fill="#ffffff" font-size="14">HIGH:</text>
+  <text x="310" y="93" text-anchor="middle" fill="#ffffff" font-size="14">4,4–5,0 V</text>
+  <text x="310" y="406" text-anchor="middle" font-weight="bold">5 V çıkış</text>
+  <line x1="264" y1="79" x2="204" y2="79" stroke="#333" stroke-width="2"/>
+  <polygon points="194,79 206,73 206,85" fill="#333"/>
+  <text x="230" y="50" text-anchor="middle" font-size="14">sınırın</text>
+  <text x="230" y="67" text-anchor="middle" font-size="14">üstünde</text>
 </svg>

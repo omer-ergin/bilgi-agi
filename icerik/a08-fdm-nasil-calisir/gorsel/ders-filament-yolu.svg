@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" font-family="sans-serif" font-size="15">
   <title>FDM yazıcıda filamentin makaradan tablaya yolu</title>
-  <desc>Filament soldaki makaradan çıkar, extruder dişlileri arasından geçip aşağı itilir. Hotend'in üstünde fanlı soğutucu blok filamenti katı tutar, altındaki ısıtıcı blok onu eritir. Erimiş plastik nozzle ağzından çıkar ve baskı tablası üzerinde katman katman yığılır. Kafa her katmanı X–Y düzleminde çizer; katman bitince Z ekseni bir katman yüksekliği kadar aralanır.</desc>
-  <rect width="720" height="420" fill="#ffffff"/>
+  <desc>Filament sağ üstteki makaradan çıkar, extruder dişlileri arasından geçip aşağı itilir. Hotend'in üstünde fanlı soğutucu blok filamenti katı tutar, altındaki ısıtıcı blok onu eritir. Erimiş plastik nozzle ağzından çıkar ve baskı tablası üzerinde katman katman yığılır. Kafa her katmanı X–Y düzleminde çizer; katman bitince Z ekseni bir katman yüksekliği kadar aralanır.</desc>
+  <rect width="360" height="540" fill="#ffffff"/>
   <defs>
     <marker id="ok" markerWidth="9" markerHeight="9" refX="5" refY="4.5" orient="auto">
       <path d="M0 0 L9 4.5 L0 9 Z" fill="#222"/>
@@ -9,50 +9,50 @@
   </defs>
 
   <!-- makara -->
-  <circle cx="90" cy="90" r="55" fill="none" stroke="#222" stroke-width="2"/>
-  <circle cx="90" cy="90" r="12" fill="#222"/>
-  <text x="90" y="170" text-anchor="middle" fill="#222">makara</text>
-  <path d="M140 70 C220 40 300 40 330 70" fill="none" stroke="#c8741e" stroke-width="3"/>
+  <circle cx="290" cy="55" r="40" fill="none" stroke="#222" stroke-width="2"/>
+  <circle cx="290" cy="55" r="9" fill="#222"/>
+  <text x="290" y="116" text-anchor="middle" fill="#222">makara</text>
+  <path d="M252 42 C180 10 80 30 70 120" fill="none" stroke="#c8741e" stroke-width="3"/>
 
   <!-- extruder -->
-  <circle cx="320" cy="85" r="14" fill="#888" stroke="#222"/>
-  <circle cx="352" cy="85" r="14" fill="#888" stroke="#222"/>
-  <text x="400" y="80" fill="#222" font-weight="bold">extruder</text>
-  <text x="400" y="98" fill="#222">dişliler filamenti iter</text>
+  <circle cx="54" cy="135" r="14" fill="#888" stroke="#222"/>
+  <circle cx="86" cy="135" r="14" fill="#888" stroke="#222"/>
+  <text x="114" y="132" fill="#222" font-weight="bold">extruder</text>
+  <text x="114" y="150" fill="#222">dişliler filamenti iter</text>
 
   <!-- filament aşağı -->
-  <path d="M336 70 V230" stroke="#c8741e" stroke-width="3"/>
+  <path d="M70 120 V280" stroke="#c8741e" stroke-width="3"/>
 
   <!-- soğutucu -->
-  <rect x="306" y="120" width="60" height="60" fill="#d9d9d9" stroke="#222"/>
-  <path d="M306 132 H366 M306 144 H366 M306 156 H366 M306 168 H366" stroke="#222" stroke-width="1"/>
-  <text x="400" y="145" fill="#222" font-weight="bold">hotend: soğutucu blok + fan</text>
-  <text x="400" y="163" fill="#222">filament burada katı kalmalı</text>
+  <rect x="40" y="170" width="60" height="60" fill="#d9d9d9" stroke="#222"/>
+  <path d="M40 182 H100 M40 194 H100 M40 206 H100 M40 218 H100" stroke="#222" stroke-width="1"/>
+  <text x="114" y="195" fill="#222" font-weight="bold">hotend: soğutucu blok + fan</text>
+  <text x="114" y="213" fill="#222">filament burada katı kalmalı</text>
 
   <!-- ısıtıcı -->
-  <rect x="300" y="190" width="72" height="40" fill="#222"/>
-  <text x="400" y="207" fill="#222" font-weight="bold">hotend: ısıtıcı blok</text>
-  <text x="400" y="225" fill="#222">filament burada erir</text>
+  <rect x="34" y="240" width="72" height="40" fill="#222"/>
+  <text x="114" y="257" fill="#222" font-weight="bold">hotend: ısıtıcı blok</text>
+  <text x="114" y="275" fill="#222">filament burada erir</text>
 
   <!-- nozzle -->
-  <path d="M320 230 L352 230 L340 256 L332 256 Z" fill="#888" stroke="#222"/>
-  <text x="400" y="252" fill="#222" font-weight="bold">nozzle (ağız)</text>
+  <path d="M54 280 L86 280 L74 306 L66 306 Z" fill="#888" stroke="#222"/>
+  <text x="114" y="302" fill="#222" font-weight="bold">nozzle (ağız)</text>
 
   <!-- katmanlar -->
-  <rect x="250" y="286" width="170" height="10" fill="#c8741e"/>
-  <rect x="250" y="296" width="170" height="10" fill="#c8741e" stroke="#ffffff"/>
-  <rect x="250" y="306" width="170" height="10" fill="#c8741e" stroke="#ffffff"/>
-  <path d="M336 258 V284" stroke="#c8741e" stroke-width="3"/>
+  <rect x="20" y="336" width="150" height="10" fill="#c8741e"/>
+  <rect x="20" y="346" width="150" height="10" fill="#c8741e" stroke="#ffffff"/>
+  <rect x="20" y="356" width="150" height="10" fill="#c8741e" stroke="#ffffff"/>
+  <path d="M70 308 V334" stroke="#c8741e" stroke-width="3"/>
 
   <!-- tabla -->
-  <rect x="150" y="316" width="400" height="16" fill="#888" stroke="#222"/>
-  <text x="150" y="352" fill="#222" font-weight="bold">baskı tablası</text>
+  <rect x="10" y="366" width="340" height="16" fill="#888" stroke="#222"/>
+  <text x="10" y="404" fill="#222" font-weight="bold">baskı tablası</text>
 
   <!-- eksen okları -->
-  <path d="M120 300 H200" stroke="#222" stroke-width="1.5" marker-end="url(#ok)"/>
-  <text x="120" y="290" fill="#222">X–Y: kafa katmanı çizer</text>
-  <path d="M660 310 V260" stroke="#222" stroke-width="1.5" marker-end="url(#ok)"/>
-  <text x="700" y="360" text-anchor="end" fill="#222">Z: katman bitince</text>
-  <text x="700" y="378" text-anchor="end" fill="#222">bir katman aralanır</text>
-  <text x="300" y="405" text-anchor="middle" fill="#222">Turuncu: filament ve yığılan plastik</text>
+  <path d="M12 432 H80" stroke="#222" stroke-width="1.5" marker-end="url(#ok)"/>
+  <text x="96" y="437" fill="#222">X–Y: kafa katmanı çizer</text>
+  <path d="M46 494 V458" stroke="#222" stroke-width="1.5" marker-end="url(#ok)"/>
+  <text x="96" y="472" fill="#222">Z: katman bitince</text>
+  <text x="96" y="490" fill="#222">bir katman aralanır</text>
+  <text x="10" y="526" fill="#222">Turuncu: filament ve yığılan plastik</text>
 </svg>

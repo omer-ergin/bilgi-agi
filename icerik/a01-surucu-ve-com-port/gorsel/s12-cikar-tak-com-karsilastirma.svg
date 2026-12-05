@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340" font-family="sans-serif" font-size="15">
+  <title>Çıkar-tak öncesi ve sonrası Aygıt Yöneticisi</title>
+  <desc>Üst üste iki Aygıt Yöneticisi karesi. Üstteki kare kart takılıyken: Bağlantı Noktaları (COM ve LPT) altında İletişim Bağlantı Noktası (COM1) ve CP210x USB to UART Bridge (COM5). Alttaki kare kart çıkarılmışken: aynı başlık altında yalnız İletişim Bağlantı Noktası (COM1).</desc>
+  <rect width="380" height="340" fill="#ffffff"/>
+
+  <text x="8" y="22" font-weight="bold" fill="#222222">Kart takılı</text>
+  <rect x="8" y="32" width="364" height="140" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+  <rect x="9" y="33" width="362" height="34" fill="#eeeeee"/>
+  <text x="20" y="56" font-weight="bold" fill="#222222">Aygıt Yöneticisi</text>
+  <text x="20" y="96" fill="#222222">▾ Bağlantı Noktaları (COM ve LPT)</text>
+  <rect x="40" y="112" width="16" height="12" fill="none" stroke="#555555" stroke-width="1.5"/>
+  <text x="64" y="124" fill="#222222">İletişim Bağlantı Noktası (COM1)</text>
+  <rect x="40" y="142" width="16" height="12" fill="none" stroke="#555555" stroke-width="1.5"/>
+  <text x="64" y="154" fill="#222222">CP210x USB to UART Bridge (COM5)</text>
+
+  <text x="8" y="212" font-weight="bold" fill="#222222">Kart çıkarılmış</text>
+  <rect x="8" y="222" width="364" height="110" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+  <rect x="9" y="223" width="362" height="34" fill="#eeeeee"/>
+  <text x="20" y="246" font-weight="bold" fill="#222222">Aygıt Yöneticisi</text>
+  <text x="20" y="286" fill="#222222">▾ Bağlantı Noktaları (COM ve LPT)</text>
+  <rect x="40" y="302" width="16" height="12" fill="none" stroke="#555555" stroke-width="1.5"/>
+  <text x="64" y="314" fill="#222222">İletişim Bağlantı Noktası (COM1)</text>
+</svg>

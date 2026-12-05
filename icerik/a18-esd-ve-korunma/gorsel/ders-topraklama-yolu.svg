@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 430" font-family="sans-serif" font-size="16">
   <title>ESD tezgâhında bileklik ve matın ortak topraklama noktasına bağlanışı</title>
-  <desc>Solda bilekteki bileklik, içinde 1 MΩ direnç bulunan kabloyla ortadaki ortak topraklama noktasına gidiyor. Sağda üstünde kart duran ESD matı kendi kablosuyla aynı noktaya bağlı. Ortak nokta aşağıda tesisat toprağına bağlanıyor. Kişi, mat ve kart aynı noktaya bağlı olduğu için aynı potansiyelde kalır.</desc>
-  <rect width="640" height="300" fill="#ffffff"/>
+  <desc>Üstte bilekteki bileklik, içinde 1 MΩ direnç bulunan kabloyla aşağıdaki ortak topraklama noktasına gidiyor. Ortada üstünde kart duran ESD matı kendi kablosuyla aynı noktaya bağlı. Ortak nokta aşağıda tesisat toprağına bağlanıyor. Kişi, mat ve kart aynı noktaya bağlı olduğu için aynı potansiyelde kalır.</desc>
+  <rect width="380" height="430" fill="#ffffff"/>
 
   <!-- bilek ve bileklik -->
-  <rect x="30" y="60" width="120" height="44" rx="22" fill="#f2f2f2" stroke="#333" stroke-width="2"/>
-  <rect x="96" y="56" width="22" height="52" rx="4" fill="#1f5fa8"/>
-  <text x="30" y="40">Bilek</text>
-  <text x="30" y="132">ESD bilekliği</text>
-  <text x="30" y="150" font-size="13">(iç yüzü cilde değer)</text>
+  <rect x="20" y="44" width="120" height="44" rx="22" fill="#f2f2f2" stroke="#333" stroke-width="2"/>
+  <rect x="86" y="40" width="22" height="52" rx="4" fill="#1f5fa8"/>
+  <text x="20" y="30">Bilek</text>
+  <text x="20" y="118">ESD bilekliği</text>
+  <text x="20" y="138" font-size="15">(iç yüzü cilde değer)</text>
 
   <!-- bileklik kablosu ve direnç -->
-  <polyline points="118,82 210,82 210,200 270,200" fill="none" stroke="#333" stroke-width="2"/>
-  <rect x="190" y="120" width="40" height="22" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
-  <text x="238" y="136" font-size="13">1 MΩ direnç</text>
-
-  <!-- ortak topraklama noktası -->
-  <circle cx="290" cy="200" r="16" fill="#1f5fa8"/>
-  <text x="95" y="232">Ortak topraklama noktası</text>
+  <polyline points="108,66 300,66 300,324" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="280" y="150" width="40" height="22" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="272" y="166" text-anchor="end" font-size="15">1 MΩ direnç</text>
 
   <!-- mat ve kart -->
-  <rect x="400" y="70" width="210" height="26" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
-  <rect x="460" y="50" width="80" height="20" fill="#ffffff" stroke="#333" stroke-width="2"/>
-  <text x="476" y="65" font-size="13">kart</text>
-  <text x="400" y="120">ESD matı</text>
-  <polyline points="400,90 360,90 360,200 306,200" fill="none" stroke="#333" stroke-width="2"/>
-  <text x="368" y="160" font-size="13">mat kablosu</text>
+  <rect x="20" y="210" width="210" height="26" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+  <rect x="80" y="186" width="80" height="24" fill="#ffffff" stroke="#333" stroke-width="2"/>
+  <text x="120" y="204" text-anchor="middle" font-size="15">kart</text>
+  <text x="20" y="262">ESD matı</text>
+  <polyline points="230,223 250,223 250,340 284,340" fill="none" stroke="#333" stroke-width="2"/>
+  <text x="242" y="300" text-anchor="end" font-size="15">mat kablosu</text>
+
+  <!-- ortak topraklama noktası -->
+  <circle cx="300" cy="340" r="16" fill="#1f5fa8"/>
+  <text x="284" y="378" text-anchor="end">Ortak topraklama noktası</text>
 
   <!-- tesisat toprağı -->
-  <line x1="290" y1="216" x2="290" y2="262" stroke="#333" stroke-width="2"/>
-  <line x1="272" y1="262" x2="308" y2="262" stroke="#333" stroke-width="2"/>
-  <line x1="278" y1="270" x2="302" y2="270" stroke="#333" stroke-width="2"/>
-  <line x1="284" y1="278" x2="296" y2="278" stroke="#333" stroke-width="2"/>
-  <text x="318" y="276">tesisat toprağı</text>
+  <line x1="300" y1="356" x2="300" y2="396" stroke="#333" stroke-width="2"/>
+  <line x1="282" y1="396" x2="318" y2="396" stroke="#333" stroke-width="2"/>
+  <line x1="288" y1="404" x2="312" y2="404" stroke="#333" stroke-width="2"/>
+  <line x1="294" y1="412" x2="306" y2="412" stroke="#333" stroke-width="2"/>
+  <text x="280" y="414" text-anchor="end">tesisat toprağı</text>
 </svg>

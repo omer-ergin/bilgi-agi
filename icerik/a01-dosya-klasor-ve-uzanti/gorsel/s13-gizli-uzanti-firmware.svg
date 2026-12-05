@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" font-family="sans-serif" font-size="15">
+  <title>Klasörde iki firmware dosyası</title>
+  <desc>Dosya Gezgini ayrıntılar görünümü: Ad sütununda iki satır, ikisi de yalnız firmware adını taşıyor, simgeleri farklı. Tür sütunu daraltılmış, yalnız üç nokta görünüyor.</desc>
+  <rect width="380" height="200" fill="#ffffff"/>
+  <rect x="8" y="8" width="364" height="184" rx="6" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <rect x="9" y="9" width="362" height="41" rx="5" fill="#f0f0f0"/>
+  <path d="M9 50 H371 M290 14 V46" stroke="#555555" stroke-width="1"/>
+  <text x="24" y="35" fill="#222222" font-weight="bold">Ad</text>
+  <text x="300" y="35" fill="#222222" font-weight="bold">T…</text>
+  <!-- satır 1: satırlı belge simgesi -->
+  <g fill="#ffffff" stroke="#555555" stroke-width="1.5">
+    <path d="M24 66 H40 L48 74 V98 H24 Z"/>
+    <path d="M24 126 H40 L48 134 V158 H24 Z"/>
+  </g>
+  <g stroke="#1f4e8c" stroke-width="1.5">
+    <path d="M29 80 H43 M29 86 H43 M29 92 H43"/>
+  </g>
+  <g fill="#1f4e8c">
+    <rect x="29" y="139" width="6" height="6"/>
+    <rect x="37" y="139" width="6" height="6"/>
+    <rect x="29" y="147" width="6" height="6"/>
+    <rect x="37" y="147" width="6" height="6"/>
+  </g>
+  <g fill="#222222">
+    <text x="62" y="88">firmware</text>
+    <text x="62" y="148">firmware</text>
+    <text x="300" y="88">…</text>
+    <text x="300" y="148">…</text>
+  </g>
+  <path d="M290 54 V188" stroke="#555555" stroke-width="1" stroke-dasharray="3 3"/>
+</svg>

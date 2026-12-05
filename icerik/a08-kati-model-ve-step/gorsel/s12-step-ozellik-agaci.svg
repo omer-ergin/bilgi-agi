@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif" font-size="16">
+  <title>Açılan parçada CAD yan paneli</title>
+  <desc>Solda bir CAD yazılımının yan paneli: "Model ağacı" başlığının altında eskiz, delik gibi adımlar yok, yalnız küp simgeli Gövde1 satırı var. Sağdaki görünümde delikli kutu dolu bir katı olarak duruyor.</desc>
+  <rect width="360" height="240" fill="#fff"/>
+  <defs>
+    <linearGradient id="silindir" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="0.5" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <!-- yan panel -->
+  <rect x="10" y="10" width="160" height="220" fill="#fff" stroke="#222222" stroke-width="2"/>
+  <text x="22" y="36" font-weight="bold" fill="#1f5fa8">Model ağacı</text>
+  <line x1="10" y1="48" x2="170" y2="48" stroke="#999999"/>
+  <g stroke="#334155" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M28 64L35 60 42 64 35 68Z" fill="#f1f5f9"/>
+    <path d="M28 64L35 68V76L28 72Z" fill="#e2e8f0"/>
+    <path d="M35 68L42 64V72L35 76Z" fill="#cbd5e1"/>
+  </g>
+  <text x="50" y="75" fill="#222222">Gövde1</text>
+  <!-- 3B görünüm -->
+  <rect x="180" y="10" width="170" height="220" fill="#fff" stroke="#222222" stroke-width="2"/>
+  <g stroke="#334155" stroke-width="2" stroke-linejoin="round">
+    <path d="M265 50L325.6 85 265 120 204.4 85Z" fill="#f1f5f9"/>
+    <path d="M204.4 85L265 120V190L204.4 155Z" fill="#e2e8f0"/>
+    <path d="M265 120L325.6 85V155L265 190Z" fill="#cbd5e1"/>
+    <ellipse cx="265" cy="85" rx="22" ry="12.7" fill="url(#silindir)"/>
+  </g>
+</svg>

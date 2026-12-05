@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif" font-size="15">
+  <title>Vida direkli kutu, üstten</title>
+  <desc>Üstten görünüşte kapaksız bir elektronik kutusu; köşelere yakın dört vida direği var. Direklerin arasında her yöne uzanan, örümcek ağına benzeyen çok sayıda ince tel görülüyor.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+  <rect x="30" y="30" width="320" height="240" rx="10" fill="#cfe0f3" stroke="#1f4e8c" stroke-width="2"/>
+  <rect x="44" y="44" width="292" height="212" rx="4" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+  <g fill="none" stroke="#555555" stroke-width="1">
+    <path d="M96,78 Q190,90 284,80"/>
+    <path d="M94,86 Q190,104 286,90"/>
+    <path d="M96,222 Q190,210 284,220"/>
+    <path d="M94,214 Q190,196 286,212"/>
+    <path d="M78,96 Q90,150 80,204"/>
+    <path d="M86,96 Q104,150 88,204"/>
+    <path d="M302,96 Q290,150 300,204"/>
+    <path d="M294,96 Q278,150 292,204"/>
+    <path d="M92,92 Q180,140 288,208"/>
+    <path d="M288,92 Q190,150 92,208"/>
+    <path d="M86,92 Q170,170 290,212"/>
+    <path d="M294,92 Q210,160 90,212"/>
+  </g>
+  <g fill="#cfe0f3" stroke="#1f4e8c" stroke-width="2">
+    <circle cx="80" cy="80" r="16"/>
+    <circle cx="300" cy="80" r="16"/>
+    <circle cx="80" cy="220" r="16"/>
+    <circle cx="300" cy="220" r="16"/>
+  </g>
+  <g fill="#ffffff" stroke="#1f4e8c" stroke-width="1.5">
+    <circle cx="80" cy="80" r="6"/>
+    <circle cx="300" cy="80" r="6"/>
+    <circle cx="80" cy="220" r="6"/>
+    <circle cx="300" cy="220" r="6"/>
+  </g>
+</svg>

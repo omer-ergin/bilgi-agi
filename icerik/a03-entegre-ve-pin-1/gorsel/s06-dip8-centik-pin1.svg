@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+  <title>8 bacaklı entegre, üstten görünüm</title>
+  <desc>Yatay duran 8 bacaklı bir entegre üstten görünüyor: dört bacak üst kenarda, dört bacak alt kenarda; kısa kenarlardan birinde yarım ay biçimli çentik var. Bacaklarda numara yok.</desc>
+  <rect width="360" height="280" fill="#fff"/>
+  <g fill="#cbd5e1" stroke="#334155">
+    <rect x="98" y="76" width="14" height="24"/><rect x="148" y="76" width="14" height="24"/>
+    <rect x="198" y="76" width="14" height="24"/><rect x="248" y="76" width="14" height="24"/>
+    <rect x="98" y="180" width="14" height="24"/><rect x="148" y="180" width="14" height="24"/>
+    <rect x="198" y="180" width="14" height="24"/><rect x="248" y="180" width="14" height="24"/>
+  </g>
+  <rect x="80" y="100" width="200" height="80" rx="4" fill="#334155"/>
+  <path d="M80 126A14 14 0 0 1 80 154Z" fill="#fff"/>
+</svg>

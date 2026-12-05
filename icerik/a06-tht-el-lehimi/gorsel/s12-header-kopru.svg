@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160">
+  <title>Sekiz pinli header'ın lehim yüzü</title>
+  <desc>Tam üstten çizim. Tek sıra sekiz pinli, 2,54 mm adımlı header; her kare pin, lehimle kaplı yuvarlak bir pad'in ortasında.</desc>
+  <rect width="380" height="160" fill="#fff"/>
+  <rect x="10" y="40" width="360" height="80" rx="6" fill="none" stroke="#334155" stroke-width="2"/>
+    <circle cx="43" cy="80" r="16" fill="#d97706"/>
+    <circle cx="43" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="85" cy="80" r="16" fill="#d97706"/>
+    <circle cx="85" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="127" cy="80" r="16" fill="#d97706"/>
+    <circle cx="127" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="169" cy="80" r="16" fill="#d97706"/>
+    <circle cx="169" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="211" cy="80" r="16" fill="#d97706"/>
+    <circle cx="211" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="253" cy="80" r="16" fill="#d97706"/>
+    <circle cx="253" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="295" cy="80" r="16" fill="#d97706"/>
+    <circle cx="295" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="337" cy="80" r="16" fill="#d97706"/>
+    <circle cx="337" cy="80" r="13" fill="#94a3b8"/>
+    <rect x="177" y="76" width="26" height="8" rx="3" fill="#94a3b8"/>
+    <rect x="38" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="80" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="122" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="164" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="206" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="248" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="290" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="332" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+</svg>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="270" viewBox="0 0 700 270">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 550">
   <title>Açık ve kapalı anahtarlı devrede akım yolu</title>
-  <desc>Solda anahtar açık, halka kopuk ve akım yok. Sağda anahtar kapalı; oklar akımın pilin artı ucundan dirence ve geri pile dolaştığını gösteriyor.</desc>
-  <rect width="700" height="270" fill="#fff"/>
+  <desc>Üstte anahtar açık, halka kopuk ve akım yok. Altta anahtar kapalı; oklar akımın pilin artı ucundan dirence ve geri pile dolaştığını gösteriyor.</desc>
+  <rect width="380" height="550" fill="#fff"/>
   <defs>
     <g id="devre" fill="none" stroke="#334155" stroke-width="2.5">
       <!-- pil: uzun çizgi artı, kısa çizgi eksi -->
@@ -16,19 +16,19 @@
       <circle cx="190" cy="60" r="3.5" fill="#334155"/>
     </g>
   </defs>
-  <g font-family="sans-serif" font-size="15" fill="#0f172a">
-    <!-- sol: anahtar açık -->
+  <g font-family="sans-serif" font-size="16" fill="#0f172a">
+    <!-- üst: anahtar açık -->
     <use href="#devre"/>
     <path d="M150 60L184 36" stroke="#334155" stroke-width="2.5" fill="none"/>
     <text x="62" y="116">+</text>
     <text x="62" y="145">−</text>
-    <text x="72" y="133">9 V</text>
+    <text x="82" y="133">9 V</text>
     <text x="318" y="135">1 kΩ</text>
     <text x="140" y="28">anahtar açık</text>
     <text x="20" y="235">Anahtar açık: pilin uçları arasında</text>
     <text x="20" y="255">9 V var, akım yok.</text>
-    <!-- sağ: anahtar kapalı -->
-    <g transform="translate(360 0)">
+    <!-- alt: anahtar kapalı -->
+    <g transform="translate(0 280)">
       <use href="#devre"/>
       <path d="M150 60H190" stroke="#334155" stroke-width="2.5" fill="none"/>
       <g fill="#075985">
@@ -40,7 +40,7 @@
       </g>
       <text x="62" y="116">+</text>
       <text x="62" y="145">−</text>
-      <text x="72" y="133">9 V</text>
+      <text x="82" y="133">9 V</text>
       <text x="318" y="135">1 kΩ</text>
       <text x="140" y="40">anahtar kapalı</text>
       <text x="20" y="235">Anahtar kapalı: akım halkayı</text>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <title>Masaüstü bilgisayarın arka bağlantı paneli</title>
+  <desc>Arka panelde farklı biçimlerde yuvalar: iki dar dikdörtgen yuva üst üste, alt köşeleri pahlı yassı bir yuva, bir köşesi pahlı başka bir yassı yuva, üst kenarında sekiz temas ve alt kenarında kilit dili oyuğu olan kareye yakın bir yuva, üç yuvarlak delik. Kırmızı ok kareye yakın yuvayı gösteriyor.</desc>
+  <rect width="360" height="300" fill="#fff"/>
+  <rect x="10" y="60" width="340" height="200" rx="6" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+
+  <!-- iki dar dikdörtgen yuva (üst üste) -->
+  <g fill="#334155">
+    <rect x="30" y="90" width="56" height="22" rx="2"/>
+    <rect x="30" y="126" width="56" height="22" rx="2"/>
+  </g>
+  <g fill="#cbd5e1">
+    <rect x="36" y="95" width="44" height="6"/>
+    <rect x="36" y="131" width="44" height="6"/>
+  </g>
+
+  <!-- alt köşeleri pahlı yassı yuva -->
+  <path d="M112 92H172V106L166 114H118L112 106Z" fill="#334155"/>
+  <!-- bir köşesi pahlı yassı yuva -->
+  <path d="M112 130H172V152H120L112 144Z" fill="#334155"/>
+
+  <!-- sekiz temaslı, kilit dilli kareye yakın yuva -->
+  <path d="M200 86H256V134H238V142H218V134H200Z" fill="#334155"/>
+  <g fill="#c8a13a">
+    <rect x="206" y="90" width="3" height="10"/><rect x="212" y="90" width="3" height="10"/>
+    <rect x="218" y="90" width="3" height="10"/><rect x="224" y="90" width="3" height="10"/>
+    <rect x="230" y="90" width="3" height="10"/><rect x="236" y="90" width="3" height="10"/>
+    <rect x="242" y="90" width="3" height="10"/><rect x="248" y="90" width="3" height="10"/>
+  </g>
+
+  <!-- yuvarlak delikler -->
+  <g fill="#334155">
+    <circle cx="60" cy="210" r="11"/>
+    <circle cx="100" cy="210" r="11"/>
+    <circle cx="140" cy="210" r="11"/>
+  </g>
+  <g fill="#cbd5e1">
+    <circle cx="60" cy="210" r="4"/>
+    <circle cx="100" cy="210" r="4"/>
+    <circle cx="140" cy="210" r="4"/>
+  </g>
+
+  <!-- kırmızı ok -->
+  <line x1="300" y1="200" x2="262" y2="146" stroke="#c0392b" stroke-width="4"/>
+  <polygon points="256,136 272,146 260,154" fill="#c0392b"/>
+</svg>

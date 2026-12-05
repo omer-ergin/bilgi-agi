@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 470" font-family="sans-serif" font-size="16">
+  <title>Aynı PCB'nin üst ve alt yüzü</title>
+  <desc>Üstte kartın üst yüzü: açık renkli yalıtkan taban üzerinde bir direnç ve sekiz bacaklı bir entegrenin koyu gövdeleri ile bacaklarının girdiği delikler ve iki boş delik var; bu yüzde turuncu bakır yol ya da bakır halka yok. Altta kart çevrilmiş, alt yüz görülüyor: aynı deliklerin her birinin çevresinde turuncu bakır halka var ve halkaları birbirine bağlayan turuncu bakır yollar uzanıyor.</desc>
+  <rect width="380" height="470" fill="#ffffff"/>
+
+  <text x="20" y="26" font-weight="bold" fill="#222">üst yüz</text>
+  <rect x="20" y="40" width="340" height="170" rx="4" fill="#e4dcc0" stroke="#222" stroke-width="1.5"/>
+  <path d="M80 90H200" stroke="#888" stroke-width="3"/>
+  <rect x="105" y="80" width="70" height="20" rx="8" fill="#333"/>
+  <rect x="232" y="120" width="96" height="50" rx="3" fill="#333"/>
+  <g fill="#ffffff" stroke="#222" stroke-width="1.5">
+    <circle cx="80" cy="90" r="5"/><circle cx="200" cy="90" r="5"/>
+    <circle cx="245" cy="110" r="5"/><circle cx="270" cy="110" r="5"/><circle cx="295" cy="110" r="5"/><circle cx="320" cy="110" r="5"/>
+    <circle cx="245" cy="180" r="5"/><circle cx="270" cy="180" r="5"/><circle cx="295" cy="180" r="5"/><circle cx="320" cy="180" r="5"/>
+    <circle cx="80" cy="170" r="5"/><circle cx="130" cy="170" r="5"/>
+  </g>
+
+  <g transform="translate(0 240)">
+    <text x="20" y="26" font-weight="bold" fill="#222">alt yüz (kart çevrilmiş)</text>
+    <rect x="20" y="40" width="340" height="170" rx="4" fill="#e4dcc0" stroke="#222" stroke-width="1.5"/>
+    <g fill="none" stroke="#c2611a" stroke-width="6" stroke-linejoin="round">
+      <path d="M180 90H135V110"/>
+      <path d="M300 90V170"/>
+      <path d="M250 170V196H60V180"/>
+      <path d="M85 110V60H110V110"/>
+    </g>
+    <g fill="#c2611a">
+      <circle cx="300" cy="90" r="10"/><circle cx="180" cy="90" r="10"/>
+      <circle cx="135" cy="110" r="10"/><circle cx="110" cy="110" r="10"/><circle cx="85" cy="110" r="10"/><circle cx="60" cy="110" r="10"/>
+      <circle cx="135" cy="180" r="10"/><circle cx="110" cy="180" r="10"/><circle cx="85" cy="180" r="10"/><circle cx="60" cy="180" r="10"/>
+      <circle cx="300" cy="170" r="10"/><circle cx="250" cy="170" r="10"/>
+    </g>
+    <g fill="#ffffff" stroke="#222" stroke-width="1.5">
+      <circle cx="300" cy="90" r="5"/><circle cx="180" cy="90" r="5"/>
+      <circle cx="135" cy="110" r="5"/><circle cx="110" cy="110" r="5"/><circle cx="85" cy="110" r="5"/><circle cx="60" cy="110" r="5"/>
+      <circle cx="135" cy="180" r="5"/><circle cx="110" cy="180" r="5"/><circle cx="85" cy="180" r="5"/><circle cx="60" cy="180" r="5"/>
+      <circle cx="300" cy="170" r="5"/><circle cx="250" cy="170" r="5"/>
+    </g>
+  </g>
+</svg>

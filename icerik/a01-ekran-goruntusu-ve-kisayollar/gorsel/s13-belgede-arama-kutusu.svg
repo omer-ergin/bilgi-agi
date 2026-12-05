@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" font-family="sans-serif" font-size="15">
+  <title>Veri sayfasında açılmış kutu</title>
+  <desc>Bir PDF veri sayfasının üst köşesinde küçük bir metin kutusu: içinde I2C yazıyor, yanında 1 / 14 ve yukarı, aşağı okları var. Sayfadaki satırlardan birinde I2C kelimesi renkli zeminle vurgulanmış.</desc>
+  <rect width="360" height="300" fill="#ffffff"/>
+
+  <!-- Görüntüleyici çerçevesi ve araç çubuğu -->
+  <rect x="10" y="10" width="340" height="280" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <rect x="10" y="10" width="340" height="30" fill="#dddddd" stroke="#222222" stroke-width="1"/>
+  <text x="20" y="30" fill="#555555">veri-sayfasi.pdf</text>
+
+  <!-- Açılmış kutu -->
+  <rect x="160" y="46" width="184" height="34" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+  <rect x="166" y="52" width="80" height="22" fill="#ffffff" stroke="#888888"/>
+  <text x="172" y="68" fill="#222222">I2C</text>
+  <text x="290" y="68" font-size="14" text-anchor="end" fill="#555555">1 / 14</text>
+  <polygon points="304,70 312,58 320,70" fill="#555555"/>
+  <polygon points="326,58 334,70 342,58" fill="#555555"/>
+
+  <!-- Sayfa metni -->
+  <g stroke="#888888" stroke-width="6" stroke-linecap="round">
+    <line x1="30" y1="104" x2="200" y2="104"/>
+    <line x1="30" y1="130" x2="320" y2="130"/>
+    <line x1="30" y1="152" x2="300" y2="152"/>
+    <line x1="30" y1="174" x2="90" y2="174"/>
+    <line x1="150" y1="174" x2="320" y2="174"/>
+    <line x1="30" y1="196" x2="310" y2="196"/>
+    <line x1="30" y1="218" x2="260" y2="218"/>
+    <line x1="30" y1="240" x2="320" y2="240"/>
+    <line x1="30" y1="262" x2="180" y2="262"/>
+  </g>
+  <rect x="98" y="163" width="44" height="22" fill="#f4dcd9" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="120" y="179" text-anchor="middle" fill="#222222">I2C</text>
+</svg>

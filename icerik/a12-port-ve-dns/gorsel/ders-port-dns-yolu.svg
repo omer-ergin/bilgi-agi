@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 565">
   <title>Ad, adres ve port: bağlantının üç adımı</title>
   <desc>Bilgisayar önce DNS sunucusuna adı sorup IP adresini alır (nslookup sınar), sonra o adrese ulaşır (ping sınar), en son sunucudaki 8080 portuna bağlanır (iki komut da sınamaz).</desc>
-  <rect width="760" height="310" fill="#fff"/>
+  <rect width="360" height="565" fill="#fff"/>
   <defs>
     <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
       <path d="M0 0L10 5 0 10Z" fill="#334155"/>
@@ -11,33 +11,34 @@
     </marker>
   </defs>
   <g font-family="sans-serif" font-size="15" fill="#0f172a">
-    <!-- bilgisayar -->
-    <text x="20" y="128" font-size="14">panel.example.com:8080</text>
-    <rect x="20" y="140" width="160" height="60" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
-    <text x="100" y="175" text-anchor="middle">Bilgisayarın</text>
     <!-- DNS -->
-    <rect x="300" y="20" width="180" height="56" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
-    <text x="390" y="53" text-anchor="middle">DNS sunucusu</text>
-    <path d="M120 140L296 62" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#ok)"/>
-    <path d="M300 76L178 140" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#ok)"/>
-    <text x="20" y="40">1. Ad hangi adreste?</text>
-    <text x="20" y="60" font-size="14">(nslookup sınar)</text>
-    <text x="250" y="118" font-size="14">cevap: 192.0.2.10</text>
-    <!-- sunucu -->
-    <rect x="530" y="110" width="210" height="170" rx="6" fill="#fff" stroke="#334155" stroke-width="2"/>
-    <text x="635" y="134" text-anchor="middle">Sunucu 192.0.2.10</text>
-    <rect x="560" y="148" width="150" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
-    <text x="635" y="168" text-anchor="middle" font-size="14">22 · SSH</text>
-    <rect x="560" y="190" width="150" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
-    <text x="635" y="210" text-anchor="middle" font-size="14">443 · HTTPS</text>
-    <rect x="560" y="232" width="150" height="30" fill="#fff" stroke="#075985" stroke-width="3"/>
-    <text x="635" y="252" text-anchor="middle" font-size="14" fill="#075985">8080 · panel</text>
+    <rect x="16" y="16" width="150" height="50" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <text x="91" y="46" text-anchor="middle">DNS sunucusu</text>
+    <path d="M50 170V70" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#ok)"/>
+    <path d="M130 66V166" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#ok)"/>
+    <text x="144" y="96">1. Ad hangi adreste?</text>
+    <text x="144" y="116">(nslookup sınar)</text>
+    <text x="144" y="150">cevap: 192.0.2.10</text>
+    <!-- bilgisayar -->
+    <rect x="16" y="170" width="200" height="64" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <text x="116" y="196" text-anchor="middle">Bilgisayarın</text>
+    <text x="116" y="220" text-anchor="middle">panel.example.com:8080</text>
     <!-- adım 2 ve 3 -->
-    <path d="M180 160H526" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#ok)"/>
-    <text x="220" y="152">2. Adrese ulaş (ping sınar)</text>
-    <path d="M180 190L556 247" stroke="#075985" stroke-width="2.5" fill="none" marker-end="url(#okmavi)"/>
-    <text x="200" y="250" fill="#075985">3. Kapıya bağlan: port 8080</text>
-    <text x="200" y="270" font-size="14">(iki komut da sınamaz)</text>
-    <text x="20" y="300" font-size="14">Ping sunucuya kadar gider; hangi kapının açık olduğunu söylemez.</text>
+    <path d="M70 234V326" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#ok)"/>
+    <text x="84" y="268">2. Adrese ulaş (ping sınar)</text>
+    <text x="84" y="296" fill="#075985">3. Kapıya bağlan: port 8080</text>
+    <text x="84" y="314">(iki komut da sınamaz)</text>
+    <!-- sunucu -->
+    <rect x="40" y="330" width="300" height="170" rx="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+    <text x="170" y="356" text-anchor="middle">Sunucu 192.0.2.10</text>
+    <rect x="95" y="370" width="150" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+    <text x="170" y="390" text-anchor="middle">22 · SSH</text>
+    <rect x="95" y="412" width="150" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+    <text x="170" y="432" text-anchor="middle">443 · HTTPS</text>
+    <rect x="95" y="454" width="150" height="30" fill="#fff" stroke="#075985" stroke-width="3"/>
+    <text x="170" y="474" text-anchor="middle" fill="#075985">8080 · panel</text>
+    <path d="M216 214H310V469H249" stroke="#075985" stroke-width="2.5" fill="none" marker-end="url(#okmavi)"/>
+    <text x="16" y="530">Ping sunucuya kadar gider; hangi</text>
+    <text x="16" y="550">kapının açık olduğunu söylemez.</text>
   </g>
 </svg>

@@ -1,64 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="sans-serif" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 312" font-family="sans-serif" font-size="15">
   <title>Aynı 20 ms vuruşu iki örnekleme aralığıyla örneklemek</title>
   <desc>Üstte ve altta aynı sinyal: 125 ile 145 ms arasında 20 ms süren tek bir darbe. Üst satırda örnekler 100 ms arayla alınıyor, 0, 100, 200, 300 ve 400 ms; hiçbiri darbenin içine düşmüyor, kayıtta vuruş yok. Alt satırda örnekler 10 ms arayla alınıyor; 130 ve 140 ms örnekleri darbenin üstünde, vuruş kayıtta görünüyor.</desc>
-  <rect width="640" height="320" fill="#ffffff"/>
-  <text x="20" y="62">100 ms aralık (10 Hz)</text>
-  <polyline fill="none" stroke="#333333" stroke-width="2" points="60.0,120 228.75,120 228.75,80 255.75,80 255.75,120 600.0,120"/>
-  <circle cx="60.00" cy="120" r="5" fill="#c0661a"/>
-  <circle cx="195.00" cy="120" r="5" fill="#c0661a"/>
-  <circle cx="330.00" cy="120" r="5" fill="#c0661a"/>
-  <circle cx="465.00" cy="120" r="5" fill="#c0661a"/>
-  <circle cx="600.00" cy="120" r="5" fill="#c0661a"/>
-  <text x="276" y="84">vuruş iki örnek arasında: kayıtta yok</text>
-  <text x="20" y="192">10 ms aralık (100 Hz)</text>
-  <polyline fill="none" stroke="#333333" stroke-width="2" points="60.0,250 228.75,250 228.75,210 255.75,210 255.75,250 600.0,250"/>
-  <circle cx="60.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="73.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="87.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="100.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="114.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="127.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="141.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="154.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="168.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="181.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="195.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="208.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="222.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="235.50" cy="210" r="5" fill="#c0661a"/>
-  <circle cx="249.00" cy="210" r="5" fill="#c0661a"/>
-  <circle cx="262.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="276.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="289.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="303.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="316.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="330.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="343.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="357.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="370.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="384.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="397.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="411.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="424.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="438.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="451.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="465.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="478.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="492.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="505.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="519.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="532.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="546.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="559.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="573.00" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="586.50" cy="250" r="5" fill="#c0661a"/>
-  <circle cx="600.00" cy="250" r="5" fill="#c0661a"/>
-  <text x="276" y="214">vuruşa 2 örnek düşer: kayıtta var</text>
-  <line x1="60.0" y1="285" x2="600.0" y2="285" stroke="#333333"/>
-  <line x1="60.0" y1="280" x2="60.0" y2="290" stroke="#333333"/><text x="60.0" y="306" text-anchor="middle">0</text>
-  <line x1="195.0" y1="280" x2="195.0" y2="290" stroke="#333333"/><text x="195.0" y="306" text-anchor="middle">100</text>
-  <line x1="330.0" y1="280" x2="330.0" y2="290" stroke="#333333"/><text x="330.0" y="306" text-anchor="middle">200</text>
-  <line x1="465.0" y1="280" x2="465.0" y2="290" stroke="#333333"/><text x="465.0" y="306" text-anchor="middle">300</text>
-  <line x1="600.0" y1="280" x2="600.0" y2="290" stroke="#333333"/><text x="600.0" y="306" text-anchor="middle">400</text>
-  <text x="600.0" y="276" text-anchor="end">zaman (ms)</text>
+  <rect width="380" height="312" fill="#ffffff"/>
+  <text x="20" y="26">100 ms aralık (10 Hz)</text>
+  <text x="20" y="48">vuruş iki örnek arasında: kayıtta yok</text>
+  <polyline fill="none" stroke="#333333" stroke-width="2" points="20.0,110 126.25,110 126.25,75 143.25,75 143.25,110 360.0,110"/>
+  <circle cx="20.00" cy="110" r="3.5" fill="#c0661a"/>
+  <circle cx="105.00" cy="110" r="3.5" fill="#c0661a"/>
+  <circle cx="190.00" cy="110" r="3.5" fill="#c0661a"/>
+  <circle cx="275.00" cy="110" r="3.5" fill="#c0661a"/>
+  <circle cx="360.00" cy="110" r="3.5" fill="#c0661a"/>
+  <text x="20" y="154">10 ms aralık (100 Hz)</text>
+  <text x="20" y="176">vuruşa 2 örnek düşer: kayıtta var</text>
+  <polyline fill="none" stroke="#333333" stroke-width="2" points="20.0,240 126.25,240 126.25,205 143.25,205 143.25,240 360.0,240"/>
+  <circle cx="20.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="28.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="37.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="45.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="54.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="62.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="71.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="79.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="88.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="96.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="105.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="113.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="122.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="130.50" cy="205" r="3.5" fill="#c0661a"/>
+  <circle cx="139.00" cy="205" r="3.5" fill="#c0661a"/>
+  <circle cx="147.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="156.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="164.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="173.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="181.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="190.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="198.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="207.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="215.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="224.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="232.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="241.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="249.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="258.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="266.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="275.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="283.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="292.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="300.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="309.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="317.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="326.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="334.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="343.00" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="351.50" cy="240" r="3.5" fill="#c0661a"/>
+  <circle cx="360.00" cy="240" r="3.5" fill="#c0661a"/>
+  <line x1="20.0" y1="281" x2="360.0" y2="281" stroke="#333333"/>
+  <line x1="20.0" y1="276" x2="20.0" y2="286" stroke="#333333"/><text x="20.0" y="304" text-anchor="middle">0</text>
+  <line x1="105.0" y1="276" x2="105.0" y2="286" stroke="#333333"/><text x="105.0" y="304" text-anchor="middle">100</text>
+  <line x1="190.0" y1="276" x2="190.0" y2="286" stroke="#333333"/><text x="190.0" y="304" text-anchor="middle">200</text>
+  <line x1="275.0" y1="276" x2="275.0" y2="286" stroke="#333333"/><text x="275.0" y="304" text-anchor="middle">300</text>
+  <line x1="360.0" y1="276" x2="360.0" y2="286" stroke="#333333"/><text x="360.0" y="304" text-anchor="middle">400</text>
+  <text x="360.0" y="270" text-anchor="end">zaman (ms)</text>
 </svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <title>32 pinli kare entegre, üstten görünüm</title>
+  <desc>Dört kenarının her birinde 8 bacak bulunan kare bir entegre üstten görünüyor; gövdenin bir köşesinde beyaz bir nokta var. Bacaklarda numara yok.</desc>
+  <rect width="360" height="360" fill="#fff"/>
+  <g fill="#cbd5e1" stroke="#334155">
+    <!-- sol kenar -->
+    <rect x="58" y="98" width="22" height="10"/><rect x="58" y="120" width="22" height="10"/>
+    <rect x="58" y="142" width="22" height="10"/><rect x="58" y="164" width="22" height="10"/>
+    <rect x="58" y="186" width="22" height="10"/><rect x="58" y="208" width="22" height="10"/>
+    <rect x="58" y="230" width="22" height="10"/><rect x="58" y="252" width="22" height="10"/>
+    <!-- sağ kenar -->
+    <rect x="280" y="98" width="22" height="10"/><rect x="280" y="120" width="22" height="10"/>
+    <rect x="280" y="142" width="22" height="10"/><rect x="280" y="164" width="22" height="10"/>
+    <rect x="280" y="186" width="22" height="10"/><rect x="280" y="208" width="22" height="10"/>
+    <rect x="280" y="230" width="22" height="10"/><rect x="280" y="252" width="22" height="10"/>
+    <!-- üst kenar -->
+    <rect x="98" y="58" width="10" height="22"/><rect x="120" y="58" width="10" height="22"/>
+    <rect x="142" y="58" width="10" height="22"/><rect x="164" y="58" width="10" height="22"/>
+    <rect x="186" y="58" width="10" height="22"/><rect x="208" y="58" width="10" height="22"/>
+    <rect x="230" y="58" width="10" height="22"/><rect x="252" y="58" width="10" height="22"/>
+    <!-- alt kenar -->
+    <rect x="98" y="280" width="10" height="22"/><rect x="120" y="280" width="10" height="22"/>
+    <rect x="142" y="280" width="10" height="22"/><rect x="164" y="280" width="10" height="22"/>
+    <rect x="186" y="280" width="10" height="22"/><rect x="208" y="280" width="10" height="22"/>
+    <rect x="230" y="280" width="10" height="22"/><rect x="252" y="280" width="10" height="22"/>
+  </g>
+  <rect x="80" y="80" width="200" height="200" rx="4" fill="#334155"/>
+  <circle cx="100" cy="100" r="7" fill="#fff"/>
+</svg>

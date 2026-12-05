@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" font-family="sans-serif" font-size="16">
+  <title>Duvara vidalı PLA L braket, yandan</title>
+  <desc>Duvara iki vidayla tutturulmuş L biçimli bir braket yandan görülür. Kesikli çizgi, yatay kolun ilk düz biçimini gösterir. Dolu çizilen yatay kol ise duvardan uzaklaştıkça aşağı doğru eğilmiş ve sarkmıştır; ucu ilk konumunun belirgin biçimde altındadır.</desc>
+  <rect width="380" height="280" fill="#ffffff"/>
+  <rect x="20" y="40" width="20" height="220" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
+  <rect x="40" y="80" width="16" height="160" fill="#c2611a"/>
+  <rect x="28" y="125" width="26" height="6" fill="#333"/>
+  <rect x="28" y="195" width="26" height="6" fill="#333"/>
+  <rect x="56" y="80" width="284" height="16" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <path d="M56 80 Q210 86 330 176 L320 188 Q200 104 56 96 Z" fill="#c2611a"/>
+  <path d="M260 62 V78" stroke="#222" stroke-width="1"/>
+  <text x="260" y="56" text-anchor="middle" fill="#222">ilk biçim</text>
+</svg>

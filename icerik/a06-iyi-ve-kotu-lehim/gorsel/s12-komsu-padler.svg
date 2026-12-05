@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+  <title>İki komşu bağlantının kesiti</title>
+  <desc>Kart kesitinde yan yana iki delikli bacak, her birinin çevresinde bakır pad ve lehim. Pad'ler, bacaklar ve lehimin uzandığı yerler görünür.</desc>
+  <rect width="360" height="230" fill="#fff"/>
+  <g stroke="#334155" stroke-width="2" stroke-linejoin="round">
+    <rect x="20" y="130" width="320" height="24" fill="#fff"/>
+    <rect x="50" y="122" width="90" height="8" fill="#d97706"/>
+    <rect x="220" y="122" width="90" height="8" fill="#d97706"/>
+    <rect x="82" y="24" width="26" height="146" fill="#fff"/>
+    <rect x="252" y="24" width="26" height="146" fill="#fff"/>
+    <path d="M52 122Q78 120 82 76V122ZM108 76Q114 104 180 106Q246 104 252 76V122H108ZM278 122V76Q282 120 308 122Z" fill="#bfdbfe"/>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <rect x="20" y="196" width="18" height="12" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+    <text x="44" y="207">lehim</text>
+    <rect x="110" y="198" width="18" height="8" fill="#d97706" stroke="#334155" stroke-width="1.5"/>
+    <text x="134" y="207">pad (bakır)</text>
+    <rect x="236" y="194" width="10" height="16" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+    <text x="252" y="207">bacak</text>
+  </g>
+</svg>

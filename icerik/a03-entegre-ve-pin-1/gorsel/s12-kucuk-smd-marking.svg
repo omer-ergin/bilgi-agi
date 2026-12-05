@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <title>Üstünde kısa kod yazan küçük SMD parça</title>
+  <desc>Büyütülmüş, 3 bacaklı küçük siyah bir SMD gövde üstten görünüyor: bir uzun kenarda iki, karşı kenarın ortasında bir bacak. Gövdenin üstünde yalnız L05 yazıyor.</desc>
+  <rect width="360" height="260" fill="#fff"/>
+  <g fill="#cbd5e1" stroke="#334155">
+    <rect x="168" y="62" width="24" height="34"/>
+    <rect x="118" y="164" width="24" height="34"/><rect x="218" y="164" width="24" height="34"/>
+  </g>
+  <rect x="100" y="96" width="160" height="68" rx="4" fill="#334155"/>
+  <text x="180" y="139" font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#fff">L05</text>
+</svg>

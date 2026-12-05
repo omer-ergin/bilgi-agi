@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" font-family="sans-serif" font-size="15">
+  <title>BLE tarayıcıda iki cihaz</title>
+  <desc>Telefondaki bir BLE tarayıcı ekranı. Üst satırda ISARETCI-02, altında −46 dBm; satırın sağında gri "bağlanılamaz" yazısı. Alt satırda KART-01, altında −54 dBm; satırın sağında "Bağlan" düğmesi.</desc>
+  <rect width="380" height="200" fill="#ffffff"/>
+  <rect x="20" y="10" width="340" height="180" rx="16" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <path d="M21 50 V26 A15 15 0 0 1 36 11 H344 A15 15 0 0 1 359 26 V50 Z" fill="#eef3fb"/>
+  <line x1="21" y1="50" x2="359" y2="50" stroke="#555555"/>
+  <text x="40" y="36" font-weight="bold" fill="#222222">Bulunan cihazlar</text>
+
+  <text x="40" y="82" fill="#222222">ISARETCI-02</text>
+  <text x="40" y="102" font-size="14" fill="#555555">−46 dBm</text>
+  <text x="340" y="92" text-anchor="end" fill="#555555">bağlanılamaz</text>
+  <line x1="36" y1="118" x2="344" y2="118" stroke="#bbbbbb"/>
+  <text x="40" y="146" fill="#222222">KART-01</text>
+  <text x="40" y="166" font-size="14" fill="#555555">−54 dBm</text>
+  <rect x="256" y="137" width="84" height="32" rx="6" fill="#1f5fa8"/>
+  <text x="298" y="158" text-anchor="middle" font-weight="bold" fill="#ffffff">Bağlan</text>
+</svg>

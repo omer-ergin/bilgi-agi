@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 450" font-family="sans-serif" font-size="15">
   <title>BLE'de yayın ile bağlantının farkı</title>
-  <desc>Solda yayın: kart (peripheral) üç yayın kanalında kısa paketler gönderir, iki telefon (central) da aynı paketi duyar; oklar tek yönlüdür. Sağda bağlantı: telefon bağlantı isteği gönderdikten sonra kart ile tek telefon arasında çift yönlü ok vardır, haberleşme veri kanallarında sürer.</desc>
+  <desc>Üstte yayın: kart (peripheral) üç yayın kanalında kısa paketler gönderir, iki telefon (central) da aynı paketi duyar; oklar tek yönlüdür. Altta bağlantı: telefon bağlantı isteği gönderdikten sonra kart ile tek telefon arasında çift yönlü ok vardır, haberleşme veri kanallarında sürer.</desc>
   <defs>
     <marker id="ok" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
-  <line x1="320" y1="20" x2="320" y2="280" stroke="#999" stroke-dasharray="6 4"/>
+  <rect x="0" y="0" width="380" height="450" fill="#ffffff"/>
+  <line x1="16" y1="252" x2="364" y2="252" stroke="#999" stroke-dasharray="6 4"/>
   <g fill="#222" text-anchor="middle" font-weight="bold">
-    <text x="160" y="30">Yayın (advertising)</text>
-    <text x="480" y="30">Bağlantı (connection)</text>
+    <text x="190" y="26">Yayın (advertising)</text>
+    <text x="190" y="286">Bağlantı (connection)</text>
   </g>
   <g stroke="#222" stroke-width="1.5" fill="#eef3fb">
-    <rect x="30" y="125" width="90" height="50" rx="6"/>
-    <rect x="220" y="60" width="80" height="50" rx="10"/>
-    <rect x="220" y="190" width="80" height="50" rx="10"/>
-    <rect x="350" y="125" width="90" height="50" rx="6"/>
-    <rect x="530" y="125" width="80" height="50" rx="10"/>
+    <rect x="20" y="86" width="100" height="56" rx="6"/>
+    <rect x="250" y="44" width="110" height="52" rx="10"/>
+    <rect x="250" y="130" width="110" height="52" rx="10"/>
+    <rect x="20" y="320" width="100" height="56" rx="6"/>
+    <rect x="250" y="320" width="110" height="56" rx="10"/>
   </g>
   <g fill="#222" text-anchor="middle">
-    <text x="75" y="147">Kart</text>
-    <text x="75" y="165" font-size="12">peripheral</text>
-    <text x="260" y="82">Telefon 1</text>
-    <text x="260" y="100" font-size="12">central</text>
-    <text x="260" y="212">Telefon 2</text>
-    <text x="260" y="230" font-size="12">central</text>
-    <text x="395" y="147">Kart</text>
-    <text x="395" y="165" font-size="12">peripheral</text>
-    <text x="570" y="147">Telefon</text>
-    <text x="570" y="165" font-size="12">central</text>
+    <text x="70" y="111">Kart</text>
+    <text x="70" y="129" font-size="14">peripheral</text>
+    <text x="305" y="67">Telefon 1</text>
+    <text x="305" y="85" font-size="14">central</text>
+    <text x="305" y="153">Telefon 2</text>
+    <text x="305" y="171" font-size="14">central</text>
+    <text x="70" y="345">Kart</text>
+    <text x="70" y="363" font-size="14">peripheral</text>
+    <text x="305" y="345">Telefon</text>
+    <text x="305" y="363" font-size="14">central</text>
   </g>
   <g stroke="#222" stroke-width="1.5" fill="none">
-    <line x1="120" y1="140" x2="218" y2="90" marker-end="url(#ok)"/>
-    <line x1="120" y1="160" x2="218" y2="212" marker-end="url(#ok)"/>
-    <line x1="440" y1="150" x2="528" y2="150" marker-start="url(#ok)" marker-end="url(#ok)"/>
+    <line x1="120" y1="104" x2="248" y2="72" marker-end="url(#ok)"/>
+    <line x1="120" y1="124" x2="248" y2="154" marker-end="url(#ok)"/>
+    <line x1="120" y1="348" x2="248" y2="348" marker-start="url(#ok)" marker-end="url(#ok)"/>
   </g>
-  <g fill="#222" text-anchor="middle" font-size="13">
-    <text x="160" y="270">Tek yönlü; yakındaki herkes duyar</text>
-    <text x="160" y="288">kanal 37, 38, 39</text>
-    <text x="485" y="135">çift yönlü</text>
-    <text x="480" y="270">Telefon başlatır; yalnız ikisi konuşur</text>
-    <text x="480" y="288">veri kanalları (0–36)</text>
+  <g fill="#222" text-anchor="middle" font-size="14">
+    <text x="190" y="214">Tek yönlü; yakındaki herkes duyar</text>
+    <text x="190" y="234">kanal 37, 38, 39</text>
+    <text x="185" y="338">çift yönlü</text>
+    <text x="190" y="412">Telefon başlatır; yalnız ikisi konuşur</text>
+    <text x="190" y="432">veri kanalları (0–36)</text>
   </g>
 </svg>

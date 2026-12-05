@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 420" font-family="sans-serif" font-size="16">
+  <title>Kare SMD entegre, alttan ve yandan</title>
+  <desc>Üstte ters çevrilmiş kare siyah gövde alttan görülür: gövde kenarının dışına hiçbir şey taşmaz; dört kenarın iç yanında sıralı küçük düz metal pedler, ortada büyük kare bir metal ped vardır. Altta aynı parça yandan görülür: ince düz gövdenin altında yalnız ince pedler vardır, yana çıkan bacak yoktur.</desc>
+  <rect width="380" height="420" fill="#ffffff"/>
+  <text x="190" y="30" text-anchor="middle" fill="#222">alttan görünüş</text>
+  <rect x="90" y="50" width="200" height="200" rx="3" fill="#333"/>
+  <g fill="#888">
+    <rect x="118" y="52" width="12" height="20"/><rect x="146" y="52" width="12" height="20"/><rect x="174" y="52" width="12" height="20"/>
+    <rect x="202" y="52" width="12" height="20"/><rect x="230" y="52" width="12" height="20"/><rect x="258" y="52" width="12" height="20"/>
+    <rect x="118" y="228" width="12" height="20"/><rect x="146" y="228" width="12" height="20"/><rect x="174" y="228" width="12" height="20"/>
+    <rect x="202" y="228" width="12" height="20"/><rect x="230" y="228" width="12" height="20"/><rect x="258" y="228" width="12" height="20"/>
+    <rect x="92" y="84" width="20" height="12"/><rect x="92" y="110" width="20" height="12"/><rect x="92" y="136" width="20" height="12"/>
+    <rect x="92" y="162" width="20" height="12"/><rect x="92" y="188" width="20" height="12"/><rect x="92" y="214" width="20" height="12"/>
+    <rect x="268" y="84" width="20" height="12"/><rect x="268" y="110" width="20" height="12"/><rect x="268" y="136" width="20" height="12"/>
+    <rect x="268" y="162" width="20" height="12"/><rect x="268" y="188" width="20" height="12"/><rect x="268" y="214" width="20" height="12"/>
+    <rect x="140" y="100" width="100" height="100"/>
+  </g>
+
+  <text x="190" y="300" text-anchor="middle" fill="#222">yandan görünüş</text>
+  <rect x="20" y="364" width="340" height="30" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
+  <rect x="90" y="330" width="200" height="29" fill="#333"/>
+  <g fill="#c8741e">
+    <rect x="92" y="359" width="16" height="5"/><rect x="272" y="359" width="16" height="5"/>
+    <rect x="140" y="359" width="100" height="5"/>
+  </g>
+</svg>

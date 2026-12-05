@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" font-family="sans-serif" font-size="15">
+  <title>Aygıt Yöneticisi bağlantı noktası listesi</title>
+  <desc>Aygıt Yöneticisi penceresi. Bağlantı Noktaları (COM ve LPT) başlığı altında iki satır var: İletişim Bağlantı Noktası (COM1) ve USB-SERIAL CH340 (COM6). Hiçbir satırda uyarı işareti yok.</desc>
+  <rect width="380" height="160" fill="#ffffff"/>
+  <rect x="8" y="8" width="364" height="144" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+  <rect x="9" y="9" width="362" height="34" fill="#eeeeee"/>
+  <text x="20" y="32" font-weight="bold" fill="#222222">Aygıt Yöneticisi</text>
+  <text x="20" y="72" fill="#222222">▾ Bağlantı Noktaları (COM ve LPT)</text>
+  <rect x="40" y="88" width="16" height="12" fill="none" stroke="#555555" stroke-width="1.5"/>
+  <text x="64" y="100" fill="#222222">İletişim Bağlantı Noktası (COM1)</text>
+  <rect x="40" y="118" width="16" height="12" fill="none" stroke="#555555" stroke-width="1.5"/>
+  <text x="64" y="130" fill="#222222">USB-SERIAL CH340 (COM6)</text>
+</svg>

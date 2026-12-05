@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" font-family="sans-serif" font-size="15">
+  <title>İlk katmanın üstten ve kesit görünüşü</title>
+  <desc>Üstte levha üzerindeki kare ilk katmanın üstten görünüşü: çizgiler ayrı ayrı, aralarından levha görünüyor. Altta tabla üzerindeki çizgilerin büyütülmüş kesiti: çizgiler yuvarlak, aralarında boşluk var.</desc>
+  <rect width="360" height="330" fill="#ffffff"/>
+  <text x="12" y="26" font-weight="bold" fill="#222">Üstten</text>
+  <rect x="20" y="40" width="320" height="140" fill="#d9d9d9" stroke="#222"/>
+  <rect x="40" y="53" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="68" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="83" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="98" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="113" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="128" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="143" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <rect x="40" y="158" width="280" height="9" rx="4.5" fill="#c8741e" stroke="#222" stroke-width="0.8"/>
+  <text x="12" y="222" font-weight="bold" fill="#222">Kesit (büyütülmüş)</text>
+  <circle cx="40" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="80" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="120" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="160" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="200" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="240" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="280" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <circle cx="320" cy="279" r="11" fill="#c8741e" stroke="#222"/>
+  <rect x="20" y="290" width="320" height="16" fill="#888" stroke="#222"/>
+  <text x="20" y="324" fill="#222">tabla</text>
+</svg>

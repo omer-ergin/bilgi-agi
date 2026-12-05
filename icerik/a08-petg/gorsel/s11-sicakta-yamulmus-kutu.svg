@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="15">
+  <title>Testten sonraki kutu</title>
+  <desc>Kapaklı bir elektronik kutusu, önden ve yandan. Taban düz; ön ve yan duvarlar içe doğru eğrilip sarkmış, kapak kenarı dalgalı.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+  <g stroke="#1f4e8c" stroke-width="2" stroke-linejoin="round">
+    <path d="M70,220 L270,220 Q240,165 255,105 Q220,92 190,104 Q150,116 110,100 Q88,92 76,96 Q96,160 70,220 Z" fill="#cfe0f3"/>
+    <path d="M270,220 L320,185 Q292,135 305,72 Q282,84 255,105 Q240,165 270,220 Z" fill="#b3cde8"/>
+    <path d="M76,96 L126,62 Q150,56 175,68 Q215,82 240,64 Q270,58 305,72 Q282,84 255,105 Q220,92 190,104 Q150,116 110,100 Q88,92 76,96 Z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -301,15 +301,20 @@ body.sayfa-acik .alt { visibility: hidden; }
 .yanlislar p { margin: 0 0 0.25em; color: var(--soluk); }
 .yanlislar p.kok { color: var(--metin); }
 .yanlislar b { color: var(--metin); font-weight: 600; }
+.yanlislar a { color: var(--isik); text-underline-offset: 3px; } /* tekrar sonucu: konu dersine bağlantı */
 
 /* Tamamlandı işareti (✓) */
 .tik { color: var(--gecti); }
 .dugum-etiket.ana .tik { display: inline; margin: 0; font: inherit; color: var(--gecti); }
 
-/* Sıradaki ders kartı: geniş ekranda sağ altta küçük (bulutun ortasını kapatmaz), dar ekranda alt şerit */
+/* Sıradaki ders kartı: geniş ekranda sağ altta küçük (bulutun ortasını kapatmaz), dar ekranda alt şerit.
+   "Bugünün tekrarı" kartı aynı sınıfla solunda durur; sığmazsa (sol grup listesine değecekse) üstüne geçer. */
+.kartlar {
+  position: fixed; right: 24px; bottom: 40px; z-index: 2; max-width: calc(100% - 288px);
+  display: flex; flex-flow: row-reverse wrap-reverse; align-items: flex-end; gap: 12px; pointer-events: none;
+}
 .siradaki {
-  position: fixed; right: 24px; bottom: 40px; z-index: 2;
-  width: min(300px, calc(100% - 48px)); padding: 12px 14px 12px;
+  width: min(300px, calc(100vw - 48px)); padding: 12px 14px 12px; pointer-events: auto;
 }
 .siradaki[hidden], body.panel-acik .siradaki, body.menu-acik .siradaki, body.ara-acik .siradaki,
 body.sayfa-acik .siradaki, body.giris-acik .siradaki, body:has(#sonuclar:not([hidden])) .siradaki { display: none; }
@@ -517,8 +522,9 @@ body.panel-acik #etiketler { clip-path: inset(68px 404px 0 268px); }
   #etiketler, body.panel-acik #etiketler { clip-path: inset(56px 0 0 0); }
   .alt { left: 16px; right: 16px; flex-direction: column; align-items: flex-start; gap: 4px; }
   /* Dar ekranda kart tek şerit: solda ad ve ilerleme, sağda tek düğme; bulut görünür kalsın. Yol, Keşfet menüsünde. */
+  .kartlar { left: 12px; right: 12px; bottom: 34px; max-width: none; flex-direction: column-reverse; align-items: stretch; gap: 8px; }
   .siradaki {
-    left: 12px; right: 12px; bottom: 34px; width: auto; transform: none; padding: 9px 10px 10px 14px;
+    width: auto; transform: none; padding: 9px 10px 10px 14px;
     display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: center;
   }
   .siradaki > p { grid-column: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }

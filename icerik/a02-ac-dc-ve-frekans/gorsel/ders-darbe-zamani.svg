@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="245" viewBox="0 0 700 245">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270">
   <title>Dikdörtgen darbenin yüksek süresi ve periyodu</title>
   <desc>İlk yükselen kenardan ilk düşen kenara kadar yüksek süre, ilk yükselen kenardan ikinci yükselen kenara kadar periyot işaretlenmiştir.</desc>
-  <rect width="700" height="245" fill="#fff"/>
-  <path d="M100 26v127h553m-8-6 8 6-8 6" fill="none" stroke="#334155" stroke-width="2"/>
-  <path d="M100 127h80V57h135v70h165V57h135v70h35" fill="none" stroke="#075985" stroke-width="4" stroke-linejoin="round"/>
+  <rect width="380" height="270" fill="#fff"/>
+  <path d="M72 30v136h300m-8-6 8 6-8 6" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M72 140h25V70h82v70h100V70h82v70h9" fill="none" stroke="#075985" stroke-width="4" stroke-linejoin="round"/>
   <g fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4">
-    <path d="M180 127v94M315 127v63M480 127v94"/>
+    <path d="M97 140v120M179 140v90M279 140v120"/>
   </g>
   <g fill="none" stroke="#64748b" stroke-width="2">
-    <path d="M180 182h135m-128-5-7 5 7 5m121-10 7 5-7 5"/>
-    <path d="M180 217h300m-293-5-7 5 7 5m286-10 7 5-7 5"/>
+    <path d="M97 222h82m-75-5-7 5 7 5m68-10 7 5-7 5"/>
+    <path d="M97 255h182m-175-5-7 5 7 5m168-10 7 5-7 5"/>
   </g>
-  <g fill="#0f172a" font-family="sans-serif" font-size="15">
-    <text x="15" y="33">Gerilim</text>
-    <text x="20" y="61">Yüksek</text>
-    <text x="20" y="132">Düşük</text>
-    <text x="610" y="175">Zaman</text>
-    <text x="247.5" y="176" text-anchor="middle">Yüksek süre</text>
-    <text x="330" y="211" text-anchor="middle">Periyot</text>
+  <g fill="#0f172a" font-family="sans-serif" font-size="16">
+    <text x="8" y="22">Gerilim</text>
+    <text x="8" y="76">Yüksek</text>
+    <text x="8" y="146">Düşük</text>
+    <text x="372" y="188" text-anchor="end">Zaman</text>
+    <text x="138" y="196" text-anchor="middle">Yüksek</text>
+    <text x="138" y="214" text-anchor="middle">süre</text>
+    <text x="229" y="247" text-anchor="middle">Periyot</text>
   </g>
 </svg>

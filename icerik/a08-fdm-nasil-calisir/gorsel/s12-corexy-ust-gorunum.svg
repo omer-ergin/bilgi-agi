@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" font-family="sans-serif" font-size="15">
+  <title>Bir FDM yazıcının üstten ve yandan görünüşü</title>
+  <desc>Üstten bakış: çerçevenin iki arka köşesinde birer motor; iki kayış yan raylardan öndeki makaralara inip yatay köprüye ve köprü üzerindeki kafaya bağlanır; kafanın yanında X ve Y yönünde çift oklar. Yandan bakış: üstte kafa; tabla iki dikey milin üzerinde, yanında yalnız yukarı-aşağı çift ok.</desc>
+  <rect width="360" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="u" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <!-- üstten -->
+  <text x="12" y="20" font-weight="bold" fill="#222">Üstten bakış</text>
+  <rect x="30" y="60" width="300" height="240" fill="none" stroke="#888" stroke-width="4"/>
+  <path d="M24 78 V300 M36 300 V174 H140" fill="none" stroke="#c8741e" stroke-width="3"/>
+  <path d="M336 78 V300 M324 300 V186 H190" fill="none" stroke="#c8741e" stroke-width="3" stroke-dasharray="8 5"/>
+  <circle cx="30" cy="300" r="9" fill="#888" stroke="#222"/>
+  <circle cx="330" cy="300" r="9" fill="#888" stroke="#222"/>
+  <path d="M30 180 H330" stroke="#888" stroke-width="6"/>
+  <rect x="140" y="160" width="50" height="40" fill="#d9d9d9" stroke="#222"/>
+  <text x="165" y="185" text-anchor="middle" fill="#222">kafa</text>
+  <rect x="12" y="42" width="36" height="36" fill="#222"/>
+  <rect x="312" y="42" width="36" height="36" fill="#222"/>
+  <text x="56" y="52" fill="#222">motor</text>
+  <text x="304" y="52" text-anchor="end" fill="#222">motor</text>
+  <text x="44" y="250" fill="#222">kayış</text>
+  <text x="316" y="250" text-anchor="end" fill="#222">kayış</text>
+  <path d="M206 130 H266" stroke="#222" stroke-width="1.5" marker-start="url(#u)" marker-end="url(#u)"/>
+  <text x="272" y="135" fill="#222">X</text>
+  <path d="M110 104 V150" stroke="#222" stroke-width="1.5" marker-start="url(#u)" marker-end="url(#u)"/>
+  <text x="96" y="132" fill="#222">Y</text>
+  <!-- yandan -->
+  <text x="12" y="350" font-weight="bold" fill="#222">Yandan bakış</text>
+  <rect x="30" y="370" width="300" height="250" fill="none" stroke="#888" stroke-width="4"/>
+  <path d="M30 400 H330" stroke="#888" stroke-width="6"/>
+  <rect x="150" y="388" width="50" height="34" fill="#d9d9d9" stroke="#222"/>
+  <path d="M166 422 L184 422 L178 438 L172 438 Z" fill="#888" stroke="#222"/>
+  <text x="210" y="420" fill="#222">kafa</text>
+  <path d="M80 370 V620 M280 370 V620" stroke="#222" stroke-width="3"/>
+  <rect x="60" y="500" width="240" height="12" fill="#888" stroke="#222"/>
+  <text x="180" y="540" text-anchor="middle" fill="#222">tabla</text>
+  <path d="M310 470 V545" stroke="#222" stroke-width="1.5" marker-start="url(#u)" marker-end="url(#u)"/>
+  <text x="88" y="605" fill="#222">dikey mil</text>
+</svg>

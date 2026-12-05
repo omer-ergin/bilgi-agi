@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 355">
+  <title>Cep derinliği ölçülürken kumpas</title>
+  <desc>Yandan kesit görünüşü. Bloğun üst yüzeyinde düz tabanlı bir cep var. Kumpasın derinlik çubuğu cebin tabanına değiyor; ancak kumpas gövdesinin düz alnı bloğun üst yüzeyine tam oturmuyor, bir köşesi yüzeye değerken öbür köşesi havada, gövde açılı duruyor.</desc>
+  <rect width="360" height="355" fill="#fff"/>
+  <!-- cepli blok, kesit -->
+  <path d="M30 260H158V320H240V260H330V340H30Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- kumpas: alın köşesi (150,260) noktasında, -15° eğik -->
+  <g transform="translate(150 260) rotate(-15) translate(13 0)" stroke="#0f172a" stroke-width="2" fill="#cbd5e1" stroke-linejoin="round">
+    <rect x="-3" y="0" width="6" height="65"/>
+    <rect x="-13" y="-230" width="26" height="230"/>
+    <polygon points="13,-230 100,-230 110,-218 100,-206 13,-206"/>
+    <polygon points="-13,-230 -13,-210 -50,-217 -58,-225"/>
+    <rect x="-27" y="-140.4" width="54" height="70.4" rx="6"/>
+    <polygon points="27,-140.4 100,-140.4 110,-128 100,-116 27,-116"/>
+    <polygon points="-27,-140.4 -27,-122 -55,-131 -63,-138"/>
+    <rect x="-17" y="-132" width="34" height="34" fill="#fff" stroke-width="1.5"/>
+    <circle cx="0" cy="-84" r="7" fill="#fff" stroke-width="1.5"/>
+  </g>
+</svg>

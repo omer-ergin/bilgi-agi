@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" font-family="sans-serif" font-size="15">
+  <title>Filament makarası etiketi</title>
+  <desc>Önden görünen bir filament makarası; ortada göbek deliği, alt yarıda beyaz etiket. Etikette "Malzeme: PETG" yazıyor.</desc>
+  <rect width="380" height="290" fill="#ffffff"/>
+  <circle cx="190" cy="145" r="125" fill="#cfe0f3" stroke="#1f4e8c" stroke-width="2"/>
+  <circle cx="190" cy="145" r="44" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+  <circle cx="190" cy="145" r="16" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+  <rect x="104" y="200" width="172" height="44" rx="6" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="190" y="228" font-size="17" text-anchor="middle" fill="#222222">Malzeme: <tspan font-weight="bold">PETG</tspan></text>
+</svg>

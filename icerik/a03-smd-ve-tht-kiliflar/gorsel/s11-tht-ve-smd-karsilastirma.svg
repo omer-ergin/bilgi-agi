@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="16">
+  <title>İki direnç, üstten görünüş</title>
+  <desc>Üstte silindir gövdeli bir direnç; gövdenin iki ucundan uzun, düz tel bacaklar çıkar. Altta çok daha küçük, dikdörtgen bir blok direnç; iki ucu metal kaplıdır, dışa çıkan bacağı yoktur.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+  <text x="20" y="34" fill="#222">üstteki</text>
+  <path d="M20 85 H360" stroke="#888" stroke-width="4"/>
+  <rect x="140" y="66" width="100" height="38" rx="14" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
+  <text x="20" y="164" fill="#222">alttaki</text>
+  <rect x="172" y="196" width="36" height="22" fill="#333"/>
+  <rect x="164" y="196" width="10" height="22" fill="#888" stroke="#222"/>
+  <rect x="206" y="196" width="10" height="22" fill="#888" stroke="#222"/>
+</svg>

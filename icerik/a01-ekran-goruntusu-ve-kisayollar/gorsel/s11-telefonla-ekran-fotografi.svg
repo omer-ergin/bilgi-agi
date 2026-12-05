@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" font-family="sans-serif" font-size="15">
+  <title>Mentora gönderilen görüntü</title>
+  <desc>Eğik açıdan görülen bir monitör; çerçevesi, ayağı ve durduğu masa da görünüyor. Ekranın sağ üst bölümünü beyaz bir parlama kaplıyor, satırlar eğri ve bulanık, üzerlerinde dalgalı çizgiler var.</desc>
+  <defs>
+    <radialGradient id="parlama">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bulanik"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <clipPath id="ekran"><polygon points="54,54 306,82 306,198 54,226"/></clipPath>
+  </defs>
+  <rect width="360" height="300" fill="#ffffff"/>
+
+  <!-- Masa -->
+  <line x1="0" y1="250" x2="360" y2="234" stroke="#888888" stroke-width="2"/>
+
+  <!-- Ayak -->
+  <polygon points="168,222 196,219 200,262 164,266" fill="#888888"/>
+  <polygon points="120,268 248,256 252,264 116,276" fill="#888888"/>
+
+  <!-- Monitör çerçevesi ve ekran -->
+  <polygon points="40,40 320,70 320,210 40,240" fill="#222222"/>
+  <polygon points="54,54 306,82 306,198 54,226" fill="#dddddd"/>
+
+  <g clip-path="url(#ekran)">
+    <!-- Satırlar: eğik ve bulanık -->
+    <g filter="url(#bulanik)" stroke-width="6" stroke-linecap="round">
+      <line x1="66" y1="80" x2="250" y2="94" stroke="#c0392b"/>
+      <line x1="66" y1="102" x2="290" y2="112" stroke="#888888"/>
+      <line x1="66" y1="122" x2="230" y2="128" stroke="#888888"/>
+      <line x1="66" y1="148" x2="270" y2="149" stroke="#c0392b"/>
+      <line x1="66" y1="170" x2="210" y2="168" stroke="#888888"/>
+      <line x1="66" y1="192" x2="285" y2="184" stroke="#888888"/>
+    </g>
+    <!-- Dalgalı çizgiler -->
+    <g fill="none" stroke="#888888" stroke-width="1.5" opacity="0.6">
+      <path d="M40,70 Q90,60 140,80 T240,90 T340,100"/>
+      <path d="M40,110 Q90,100 140,120 T240,128 T340,136"/>
+      <path d="M40,150 Q90,140 140,160 T240,164 T340,170"/>
+      <path d="M40,190 Q90,180 140,200 T240,200 T340,204"/>
+    </g>
+    <!-- Parlama -->
+    <ellipse cx="225" cy="118" rx="95" ry="52" fill="url(#parlama)"/>
+  </g>
+</svg>

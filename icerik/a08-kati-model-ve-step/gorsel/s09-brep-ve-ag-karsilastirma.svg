@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+  <title>Delikli küpün iki 3B gösterimi</title>
+  <desc>Aynı delikli küp yan yana iki kez çizilmiş. Solda delik pürüzsüz bir elips, iç duvar yumuşak gölgeli, yüzeyler tek parça. Sağda delik köşeli bir çokgen, iç duvar düz şeritlerden oluşuyor, yüzeyler çizgilerle çok sayıda düz üçgene bölünmüş.</desc>
+  <rect width="360" height="230" fill="#fff"/>
+  <defs>
+    <linearGradient id="silindir" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="0.5" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#334155" stroke-width="2" stroke-linejoin="round">
+    <!-- sol: pürüzsüz -->
+    <path d="M90 35L167.9 80 90 125 12.1 80Z" fill="#f1f5f9"/>
+    <path d="M12.1 80L90 125V215L12.1 170Z" fill="#e2e8f0"/>
+    <path d="M90 125L167.9 80V170L90 215Z" fill="#cbd5e1"/>
+    <ellipse cx="90" cy="80" rx="33.1" ry="19.1" fill="url(#silindir)"/>
+    <!-- sağ: üçgenli -->
+    <path d="M270 35L347.9 80 270 125 192.1 80Z" fill="#f1f5f9"/>
+    <path d="M192.1 80L270 125V215L192.1 170Z" fill="#e2e8f0"/>
+    <path d="M270 125L347.9 80V170L270 215Z" fill="#cbd5e1"/>
+    <polygon points="293.4,93.5 278.6,98.4 261.4,98.4 246.6,93.5 238.1,84.9 238.1,75.1 246.6,66.5 261.4,61.6 278.6,61.6 293.4,66.5 301.9,75.1 301.9,84.9" fill="#94a3b8"/>
+    <g stroke-width="1" fill="none">
+      <path d="M293.4 93.5L270.0 125.0M293.4 93.5L347.9 80.0M278.6 98.4L270.0 125.0M261.4 98.4L270.0 125.0M246.6 93.5L270.0 125.0M246.6 93.5L192.1 80.0M238.1 84.9L192.1 80.0M238.1 75.1L192.1 80.0M246.6 66.5L192.1 80.0M246.6 66.5L270.0 35.0M261.4 61.6L270.0 35.0M278.6 61.6L270.0 35.0M293.4 66.5L270.0 35.0M293.4 66.5L347.9 80.0M301.9 75.1L347.9 80.0M301.9 84.9L347.9 80.0"/>
+      <path d="M246.6 66.5V93.5M261.4 61.6V98.4M278.6 61.6V98.4M293.4 66.5V93.5"/>
+      <path d="M192.1 80L270 215M270 125L347.9 170"/>
+    </g>
+  </g>
+</svg>

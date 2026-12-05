@@ -1,35 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320">
   <title>Kumpasın üç ölçme ucu</title>
   <desc>Dijital kumpas yandan. Altta büyük dış ölçme çeneleri bir parçayı dıştan kavrıyor ve ekran 60,00 gösteriyor. Üstte küçük iç ölçme çeneleri delik ve kanal içini ölçer. Ana cetvelin sağ ucundan çıkan ince derinlik çubuğu cep derinliğini ölçer. Sürgünün üstünde ekran ve ZERO düğmesi var.</desc>
-  <rect width="760" height="300" fill="#fff"/>
+  <rect width="360" height="320" fill="#fff"/>
   <g stroke="#0f172a" stroke-width="2" fill="#cbd5e1">
     <!-- ana cetvel ve sabit çeneler -->
-    <rect x="120" y="110" width="560" height="28"/>
-    <polygon points="120,138 170,138 170,240 150,250 120,225"/>
-    <polygon points="145,110 170,110 170,55 160,50"/>
+    <rect x="20" y="140" width="290" height="26"/>
+    <polygon points="20,166 60,166 60,262 45,272 20,250"/>
+    <polygon points="38,140 60,140 60,85 52,80"/>
     <!-- sürgü ve hareketli çeneler -->
-    <rect x="230" y="96" width="160" height="56" rx="6"/>
-    <polygon points="230,152 280,152 280,225 250,250 230,240"/>
-    <polygon points="230,96 252,96 238,50 230,55"/>
+    <rect x="110" y="126" width="130" height="54" rx="6"/>
+    <polygon points="110,180 150,180 150,253 128,276 110,266"/>
+    <polygon points="110,126 132,126 118,80 110,85"/>
     <!-- derinlik çubuğu -->
-    <rect x="680" y="121" width="60" height="6"/>
+    <rect x="310" y="150" width="40" height="6"/>
   </g>
-  <rect x="170" y="170" width="60" height="50" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
-  <rect x="250" y="106" width="90" height="34" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
-  <circle cx="365" cy="124" r="9" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="60" y="195" width="50" height="50" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="120" y="136" width="76" height="34" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="218" cy="153" r="9" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
   <g stroke="#0f172a" stroke-width="1" fill="none">
-    <path d="M160 55L105 45"/>
-    <path d="M140 242L95 266"/>
-    <path d="M730 127L700 162"/>
-    <path d="M515 110L515 92"/>
+    <path d="M52 80L44 48"/>
+    <path d="M40 268L34 292"/>
+    <path d="M340 156L318 196"/>
+    <path d="M218 144L208 108"/>
   </g>
-  <g font-family="sans-serif" font-size="15" fill="#0f172a">
-    <text x="262" y="130" font-size="18">60,00</text>
-    <text x="340" y="88">ZERO düğmesi</text>
-    <text x="180" y="200" font-size="14">parça</text>
-    <text x="20" y="40">iç ölçme çenesi</text>
-    <text x="20" y="282">dış ölçme çenesi</text>
-    <text x="600" y="178">derinlik çubuğu</text>
-    <text x="480" y="85">ana cetvel</text>
+  <g font-family="sans-serif" font-size="16" fill="#0f172a">
+    <text x="132" y="160" font-size="18">60,00</text>
+    <text x="150" y="102">ZERO düğmesi</text>
+    <text x="66" y="225" font-size="15">parça</text>
+    <text x="10" y="40">iç ölçme çenesi</text>
+    <text x="10" y="310">dış ölçme çenesi</text>
+    <text x="226" y="214">derinlik çubuğu</text>
+    <text x="254" y="132">ana cetvel</text>
   </g>
 </svg>

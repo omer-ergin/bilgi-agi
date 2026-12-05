@@ -250,8 +250,8 @@ async function oturumuKur(oturum) {
     hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih').eq('kullanici_id', uid).order('tarih')),
     hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'))
       .then(data => ({ data }), error => ({ error })),
-    // Pratik görev kayıtları (olay: gorev_tamam). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.
-    hepsi(() => sb.from('olaylar').select('dugum_id, veri, zaman').eq('kullanici_id', uid).eq('tur', 'gorev_tamam').order('zaman'))
+    // Pratik görev ve tekrar kayıtları (olay: gorev_tamam, tekrar). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.
+    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).in('tur', ['gorev_tamam', 'tekrar']).order('zaman'))
       .catch(() => []),
   ]);
   if (p.error) throw p.error;
@@ -289,7 +289,8 @@ async function oturumuKur(oturum) {
     kayitlar: kayitlariTopla(d),
     denemeler: d,
     okumalar: o.error ? null : o.data,
-    gorevler: g,
+    gorevler: g.filter(x => x.tur === 'gorev_tamam'),
+    tekrarlar: g.filter(x => x.tur === 'tekrar'),
     kimlik: uid,
     yazicilar: {
       denemeler: yazici('denemeler', ['dugum_id', 'dogru', 'toplam', 'gecti', 'tarih'], uid),

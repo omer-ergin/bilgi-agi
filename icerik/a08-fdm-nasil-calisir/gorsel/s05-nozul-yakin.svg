@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350" font-family="sans-serif" font-size="15">
+  <title>FDM baskı kafasında okla işaretli parça</title>
+  <desc>Yandan sade çizim: üstte iki dişli, altında kanatlı açık gri blok, onun altında koyu blok ve en altta küçük konik uç. Filament dişlilerden aşağı iner, uçtan çıkan turuncu plastik tablada katman olur. Ok en alttaki konik ucu gösteriyor.</desc>
+  <rect width="360" height="350" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <path d="M150 10 V300" stroke="#c8741e" stroke-width="3"/>
+  <circle cx="133" cy="50" r="16" fill="#888" stroke="#222"/>
+  <circle cx="167" cy="50" r="16" fill="#888" stroke="#222"/>
+  <rect x="115" y="85" width="70" height="80" fill="#d9d9d9" stroke="#222"/>
+  <path d="M115 101 H185 M115 117 H185 M115 133 H185 M115 149 H185" stroke="#222" stroke-width="1"/>
+  <rect x="105" y="175" width="90" height="50" fill="#222"/>
+  <path d="M132 225 L168 225 L156 258 L144 258 Z" fill="#888" stroke="#222"/>
+  <rect x="60" y="292" width="200" height="10" fill="#c8741e"/>
+  <rect x="20" y="302" width="320" height="16" fill="#888" stroke="#222"/>
+  <path d="M300 200 L172 242" stroke="#222" stroke-width="3" marker-end="url(#ok)"/>
+</svg>

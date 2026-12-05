@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <title>Dış çenelerle tutulan dikdörtgen blok</title>
+  <desc>Üstten görünüş. Düz kenarlı dikdörtgen blok dış ölçme çeneleri arasında; kumpas gövdesi bloğun kenarına dik değil, belirgin açıyla çapraz duruyor ve çeneler bloğun karşılıklı köşelerine değiyor. Ekranda sayı yok.</desc>
+  <rect width="360" height="240" fill="#fff"/>
+  <!-- blok -->
+  <rect x="60" y="130" width="80" height="50" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- kumpas, 18° döndürülmüş -->
+  <g transform="translate(100 155) rotate(18)">
+    <g stroke="#0f172a" stroke-width="2" fill="#cbd5e1">
+      <rect x="-81.8" y="-80" width="277.6" height="26"/>
+      <polygon points="-81.8,-54 -45.8,-54 -45.8,46 -60,56 -81.8,36"/>
+      <polygon points="-67.8,-80 -45.8,-80 -45.8,-128 -55.8,-133"/>
+      <rect x="45.8" y="-94" width="120" height="54" rx="6"/>
+      <polygon points="45.8,-40 81.8,-40 81.8,36 60,56 45.8,46"/>
+      <polygon points="45.8,-94 67.8,-94 53.8,-140 45.8,-135"/>
+      <rect x="195.8" y="-70" width="40" height="6"/>
+    </g>
+    <rect x="57" y="-84" width="76" height="34" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="150" cy="-67" r="9" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  </g>
+</svg>

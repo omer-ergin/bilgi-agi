@@ -3,6 +3,16 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.1',
+    tarih: '2026-12-05',
+    baslik: 'Bugünün tekrarı',
+    maddeler: [
+      'Geçtiğin dersler 1 gün, 1 hafta ve 1 ay sonra kısa bir tekrara düşer: ana ekrandaki "Bugünün tekrarı" kartında en çok 5 soru.',
+      'Derslerdeki çizimler telefon ekranına göre yeniden çizildi; yazılar artık rahat okunuyor.',
+      'Fotoğrafı bekleyen sorular artık çizimle soruluyor.',
+    ],
+  },
+  {
     no: '1.02',
     tarih: '2026-12-05',
     baslik: 'Pratik görevini işaretle',

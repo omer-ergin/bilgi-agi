@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 90 360 160" font-family="sans-serif" font-size="15">
+  <title>Baskı tablası üzerindeki parçanın yandan görünüşü</title>
+  <desc>Yandan sade çizim: gri baskı tablası üzerinde turuncu dikdörtgen plastik parça. Parçanın sol ucu tablaya oturuyor; sağ alt köşesi tabladan yukarı ayrılmış, altında kama biçimli boşluk var.</desc>
+  <rect width="360" height="260" fill="#ffffff"/>
+  <path d="M40 190 L220 190 Q270 189 310 168 L310 108 Q270 128 220 130 L40 130 Z" fill="#c8741e" stroke="#222"/>
+  <rect x="20" y="190" width="320" height="16" fill="#888" stroke="#222"/>
+  <text x="20" y="230" fill="#222">tabla</text>
+  <text x="40" y="118" fill="#222">parça</text>
+</svg>

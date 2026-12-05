@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 525">
   <title>DC, AC ve tek kutuplu kare darbe</title>
-  <desc>Üç zaman grafiği yan yana. Solda DC: çizgi sıfırın üstünde düz durur. Ortada AC: sinüs sıfır çizgisinin bir üstüne bir altına geçer. Sağda 0 ile 5 V arasında kare darbe: iner ve çıkar ama sıfırın altına hiç geçmez, kutbu dönmez.</desc>
-  <rect width="740" height="230" fill="#fff"/>
+  <desc>Üç zaman grafiği alt alta. Üstte DC: çizgi sıfırın üstünde düz durur. Ortada AC: sinüs sıfır çizgisinin bir üstüne bir altına geçer. Altta 0 ile 5 V arasında kare darbe: iner ve çıkar ama sıfırın altına hiç geçmez, kutbu dönmez.</desc>
+  <rect width="380" height="525" fill="#fff"/>
   <g fill="none" stroke="#334155" stroke-width="2">
-    <path d="M40 40v140M270 40v140M500 40v140"/>
+    <path d="M40 36v108M40 211v108M40 386v108"/>
   </g>
   <g fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4">
-    <path d="M40 110h205M270 110h205M500 110h205"/>
+    <path d="M40 90h315M40 265h315M40 440h315"/>
   </g>
   <g fill="none" stroke="#075985" stroke-width="4" stroke-linejoin="round">
-    <path d="M40 70h200"/>
-    <path d="M270 110Q295 10 320 110T370 110T420 110T470 110"/>
-    <path d="M500 110h25V60h40v50h40V60h40v50h40V60h15"/>
+    <path d="M40 60h310"/>
+    <path d="M40 265Q78.75 175 117.5 265T195 265T272.5 265T350 265"/>
+    <path d="M40 440h30V400h55v40h55V400h55v40h55V400h55"/>
   </g>
-  <g fill="#0f172a" font-family="sans-serif" font-size="15">
-    <text x="140" y="28" text-anchor="middle" font-weight="bold">DC</text>
-    <text x="370" y="28" text-anchor="middle" font-weight="bold">AC</text>
-    <text x="600" y="28" text-anchor="middle" font-weight="bold">Kare darbe (0–5 V)</text>
-    <text x="30" y="115" text-anchor="end">0</text>
-    <text x="260" y="115" text-anchor="end">0</text>
-    <text x="490" y="115" text-anchor="end">0</text>
-    <text x="30" y="55" text-anchor="end">+</text>
-    <text x="260" y="55" text-anchor="end">+</text>
-    <text x="490" y="55" text-anchor="end">+</text>
-    <text x="30" y="175" text-anchor="end">−</text>
-    <text x="260" y="175" text-anchor="end">−</text>
-    <text x="490" y="175" text-anchor="end">−</text>
-    <text x="140" y="210" text-anchor="middle">Hep sıfırın üstünde</text>
-    <text x="370" y="210" text-anchor="middle">Sıfırın iki yanına geçer</text>
-    <text x="600" y="210" text-anchor="middle">İner, çıkar; altına geçmez</text>
+  <g fill="#0f172a" font-family="sans-serif" font-size="16">
+    <text x="195" y="24" text-anchor="middle" font-weight="bold">DC</text>
+    <text x="195" y="199" text-anchor="middle" font-weight="bold">AC</text>
+    <text x="195" y="374" text-anchor="middle" font-weight="bold">Kare darbe (0–5 V)</text>
+    <text x="30" y="96" text-anchor="end">0</text>
+    <text x="30" y="271" text-anchor="end">0</text>
+    <text x="30" y="446" text-anchor="end">0</text>
+    <text x="30" y="52" text-anchor="end">+</text>
+    <text x="30" y="227" text-anchor="end">+</text>
+    <text x="30" y="402" text-anchor="end">+</text>
+    <text x="30" y="142" text-anchor="end">−</text>
+    <text x="30" y="317" text-anchor="end">−</text>
+    <text x="30" y="492" text-anchor="end">−</text>
+    <text x="195" y="164" text-anchor="middle">Hep sıfırın üstünde</text>
+    <text x="195" y="339" text-anchor="middle">Sıfırın iki yanına geçer</text>
+    <text x="195" y="514" text-anchor="middle">İner, çıkar; altına geçmez</text>
   </g>
 </svg>

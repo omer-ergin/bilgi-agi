@@ -19,6 +19,13 @@ const METIN = {
   hepsiBitti: 'Hazır dersleri bitirdin; yenileri yazılıyor.',
   siradakiDugme: ad => `Sıradaki ders: ${ad}`,
   dersTamamlandi: '✓ Ders tamamlandı',
+  tekrarBaslik: 'Bugünün tekrarı',
+  tekrarBilgi: (n, m) => `${n} konu · ${m} soru`,
+  tekrarDers: ad => `Ders: ${ad}`,
+  tekrarPuan: (n, d) => `${n} sorudan ${d} doğru`,
+  tekrarYanlislar: 'Takıldığın konular',
+  tekrarYarin: 'yarın yeniden sorulacak',
+  tekrarHepsi: 'Hepsini hatırladın. Bu konular daha uzun bir aradan sonra yeniden gelecek.',
   profilBaslik: 'Profil',
   profilKim: (rol, tarih) => `${rol}${tarih ? ` · ${tarih} tarihinden beri` : ''}`,
   rol: { yonetici: 'Yönetici', ogrenci: 'Öğrenci' },
@@ -291,7 +298,7 @@ const KAMERA_UZAK = V.disR * 3.0;
 // (geniş ekranda kart sağ altta küçük durur, banda girmez).
 const acilis = (k = 1) => {
   // Giriş ekranı açıkken kart CSS ile gizli ve ölçülemez; yüksekliği yaklaşık alınır (şerit + sayaç).
-  const bant = innerHeight - (!dar() || $('siradaki').hidden ? 0 : 120) - (dar() ? 56 : 68);
+  const bant = innerHeight - (!dar() || $('siradaki').hidden ? 0 : 120) - (!dar() || $('tekrar').hidden ? 0 : 80) - (dar() ? 56 : 68);
   const m = k * Math.max(1, 0.75 / (innerWidth / innerHeight)) * Math.max(1, (0.82 * innerHeight) / bant);
   return { x: KAMERA_UZAK * 0.55 * m, y: KAMERA_UZAK * 0.55 * m, z: KAMERA_UZAK * -0.63 * m };
 };
@@ -304,9 +311,9 @@ function kaydir() {
   const acik = document.body.classList.contains('panel-acik');
   const hedefX = dar() ? 0 : SAHNE_KAYMA[acik ? 'acik' : 'kapali'];
   const ust = dar() ? 56 : 68;
-  const kart = $('siradaki');
-  const alt = dar() && acik ? panel.getBoundingClientRect().top
-    : dar() && kart.getClientRects().length ? kart.getBoundingClientRect().top - 8 : innerHeight;
+  // Kartlar dar ekranda alt alta: en üstteki görünür kartın üstü.
+  const kartUst = Math.min(innerHeight + 8, ...[$('siradaki'), $('tekrar')].filter(k => k.getClientRects().length).map(k => k.getBoundingClientRect().top));
+  const alt = dar() && acik ? panel.getBoundingClientRect().top : dar() ? kartUst - 8 : innerHeight;
   const k = graph.camera();
   // Kayma her karede hedefe yumuşakça yaklaşır: panel ya da kart açılıp kapanınca bulut zıplamaz.
   const yaklas = (simdi, hedef) => (simdi === undefined || Math.abs(hedef - simdi) < 0.5 ? hedef : simdi + (hedef - simdi) * 0.25);
@@ -749,9 +756,11 @@ function etiketleriYerlestir() {
 
   const darEkran = dar();
   // Alan etiketleri üst üste binmesin: öndeki (kameraya yakın) önce yerleşir, ona çarpan arkadaki gizlenir.
-  // "Sıradaki ders" kartı da dolu yer sayılır; yarı saydam kartın arkasından yazı görünmesin.
+  // "Sıradaki ders" ve "Bugünün tekrarı" kartları da dolu yer sayılır; yarı saydam kartın arkasından yazı görünmesin.
   const dolu = [];
-  if (siradakiKart.getClientRects().length) { const k = siradakiKart.getBoundingClientRect(); dolu.push({ x1: k.left, x2: k.right, y1: k.top, y2: k.bottom }); }
+  for (const kart of [siradakiKart, tekrarKart]) {
+    if (kart.getClientRects().length) { const k = kart.getBoundingClientRect(); dolu.push({ x1: k.left, x2: k.right, y1: k.top, y2: k.bottom }); }
+  }
   const adaylar = [];
   for (const { el: e2, p } of alanEtiketleri) {
     const z = derinlik(p[0], p[1], p[2]);
@@ -1255,6 +1264,23 @@ function siradakiCiz() {
     eylem);
 }
 
+// Bugünün tekrarı (web/tekrar.js): geçilen dersler 1, 7, 30 gün sonra kısa tekrara düşer. Vadeli ders yoksa kart görünmez.
+const tekrarKart = $('tekrar');
+// Ağda artık olmayan ya da sorulabilir sorusu kalmayan düğüm sessizce atlanır; oturuma ilk 5'i girer.
+const tekrarDugumleri = () => Tekrar.vadeliler(Tekrar.durumlar(kayitlar, Ilerleme.tekrarlar()), Date.now())
+  .map(id => dugumById.get(id)).filter(d => d && d.icerik && d.soru_sayisi > 0).slice(0, Tekrar.OTURUM);
+function tekrarCiz() {
+  const ds = tekrarDugumleri();
+  tekrarKart.hidden = !ds.length;
+  if (!ds.length) return;
+  const ad = el('p', 'siradaki-ad', METIN.tekrarBaslik);
+  ad.id = 'tekrarAd';
+  const eylem = el('div', 'siradaki-eylem');
+  eylem.append(dugme('birincil', METIN.basla, () => sayfaAc('tekrar')));
+  const soru = Math.min(Tekrar.OTURUM, ds.reduce((t, d) => t + d.soru_sayisi, 0)); // soru_sayisi yalnız sorulabilirleri sayar
+  tekrarKart.replaceChildren(ad, el('p', 'siradaki-bilgi', METIN.tekrarBilgi(ds.length, soru)), eylem);
+}
+
 function yolCiz() {
   const sira = siradaki();
   const parcalar = YOL.map(({ seviye, idler }) => {
@@ -1691,7 +1717,7 @@ let aktifTest = null;
 function testBirak() {
   const t = aktifTest;
   aktifTest = null;
-  if (t && t.sonuclar.length < t.sorular.length) {
+  if (t && !t.tekrar && t.sonuclar.length < t.sorular.length) { // yarıda kalan tekrar oturumu hiçbir şey yazmaz
     Ilerleme.olayYaz('test_birakildi', t.d.id, { cevaplanan: t.sonuclar.length, toplam: t.sorular.length, sure_sn: Math.round((performance.now() - t.basla) / 1000) });
   }
 }
@@ -1749,7 +1775,7 @@ function gorevKaydi(d) {
   return kap;
 }
 
-const SAYFA_MOD = new Set(['yol', 'profil']); // düğüme bağlı olmayan sayfalar
+const SAYFA_MOD = new Set(['yol', 'profil', 'tekrar']); // düğüme bağlı olmayan sayfalar
 
 async function sayfaAc(mod, d = null) {
   if (!SAYFA_MOD.has(mod) && (!d.icerik || (mod === 't' && !d.soru_sayisi))) return;
@@ -1770,8 +1796,9 @@ async function sayfaAc(mod, d = null) {
   const alan = $('sayfaAlan');
   if (SAYFA_MOD.has(mod)) {
     alan.replaceChildren();
-    $('sayfaBaslik').textContent = mod === 'yol' ? METIN.yolBaslik : globalThis.Hesap?.profil?.kullanici_adi || METIN.profilBaslik;
-    if (mod === 'yol') yolCiz(); else profilCiz();
+    $('sayfaBaslik').textContent = mod === 'yol' ? METIN.yolBaslik : mod === 'tekrar' ? METIN.tekrarBaslik
+      : globalThis.Hesap?.profil?.kullanici_adi || METIN.profilBaslik;
+    if (mod === 'yol') yolCiz(); else if (mod === 'tekrar') tekrarBaslat(no); else profilCiz();
     sayfa.scrollTop = 0;
     $('sayfaBaslik').focus();
     return;
@@ -1799,7 +1826,7 @@ function sayfaKapat() {
   const t = aktifTest;
   if (t && t.sonuclar.length && t.sonuclar.length < t.sorular.length && !confirm(METIN.testCikis)) {
     // Vazgeçildi: geri tuşu ya da adres değişimi gelmiş olabilir; adres ve geri koruması geri kurulur.
-    hashYaz(`#${sayfaDurum.mod}/${sayfaDurum.d.id}`);
+    hashYaz(sayfaDurum.d ? `#${sayfaDurum.mod}/${sayfaDurum.d.id}` : `#${sayfaDurum.mod}`);
     katmanEsle();
     return;
   }
@@ -1869,6 +1896,7 @@ function soruCiz(t) {
   const i = t.sonuclar.length;
   const o = t.sorular[i];
   const s = o.soru;
+  const d = o.d || t.d; // tekrar oturumunda her soru kendi dersinden gelir
   const soruBasla = performance.now();
   const kutu = el('div', 'test');
   const ust = el('div', 'test-ust');
@@ -1879,6 +1907,7 @@ function soruCiz(t) {
 
   const form = el('form', 'soru');
   form.noValidate = true;
+  if (t.tekrar) form.append(el('p', 'sayfa-bilgi', METIN.tekrarDers(d.ad)));
   const kok = satirIciEl('p', 'kok', o.kok);
   kok.id = 'soruKok';
   form.append(kok);
@@ -1891,7 +1920,7 @@ function soruCiz(t) {
   }
   if (s.gorsel && s.gorsel.hazir === true) {
     const img = el('img', 'soru-gorsel');
-    img.src = `icerik/${t.d.id}/${s.gorsel.dosya}`;
+    img.src = `icerik/${d.id}/${s.gorsel.dosya}`;
     img.alt = s.gorsel.alt;
     form.append(img);
   }
@@ -1988,11 +2017,11 @@ function soruCiz(t) {
     }
     const aciklama = el('p', 'aciklama');
     aciklama.append(el('b', null, `${METIN.aciklama}: `), satirIci(s.aciklama));
-    parca.push(aciklama, bildirimDugmesi(t.d, s.id));
+    parca.push(aciklama, bildirimDugmesi(d, s.id));
     geri.replaceChildren(...parca);
     const son = t.sonuclar.length === t.sorular.length;
-    if (son) testKaydet(t); // sonuç ekranı açılmadan sayfa kapanırsa da kayıt gitsin
-    const ileri = dugme('birincil', son ? METIN.sonucuGor : METIN.sonraki, () => (son ? sonucCiz(t) : soruCiz(t)));
+    if (son) (t.tekrar ? tekrarKaydet : testKaydet)(t); // sonuç ekranı açılmadan sayfa kapanırsa da kayıt gitsin
+    const ileri = dugme('birincil', son ? METIN.sonucuGor : METIN.sonraki, () => (son ? (t.tekrar ? tekrarSonucCiz : sonucCiz)(t) : soruCiz(t)));
     eylem.replaceChildren(ileri);
     ileri.focus();
   }
@@ -2057,6 +2086,64 @@ function sonucCiz(t) {
   baslik.focus();
 }
 
+// Tekrar oturumu test arayüzünü (soruCiz) kullanır; dersin geçti durumuna ve deneme geçmişine dokunmaz.
+async function tekrarBaslat(no) {
+  sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.yukleniyor));
+  let havuzlar;
+  try {
+    havuzlar = await Promise.all(tekrarDugumleri().map(async d => ({ dugum_id: d.id, sorular: (await icerikGetir(d.id)).sorular })));
+  } catch (hata) {
+    console.warn('tekrar içeriği yüklenemedi', hata);
+    if (no === sayfaNo) sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi), dugme('birincil', METIN.yenidenYukle, () => sayfaAc('tekrar')));
+    return;
+  }
+  if (no !== sayfaNo) return;
+  // Bazı parametre değerlerinde hesaplanamayan soru atlanır (testBaslat ile aynı).
+  const sorular = Tekrar.oturum(havuzlar).flatMap(({ dugum_id, soru }) => {
+    try { return [{ ...M.hazirla(soru), d: dugumById.get(dugum_id) }]; } catch (e) { console.warn(soru.id, e); return []; }
+  });
+  if (!sorular.length) { sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi)); return; }
+  aktifTest = { tekrar: true, d: null, sorular, sonuclar: [], basla: performance.now() };
+  soruCiz(aktifTest);
+}
+
+const tekrarSonuclari = t => Tekrar.dugumSonuclari(t.sonuclar.map(x => ({ dugum_id: x.o.d.id, soru: `${x.o.d.id}/${x.o.soru.id}`, dogru: x.dogru })));
+// Düğüm başına bir olay, oturum sonunda.
+function tekrarKaydet(t) {
+  aktifTest = null;
+  for (const x of tekrarSonuclari(t)) Ilerleme.tekrarYaz(x.dugum_id, x.dogru, x.sorular);
+  tekrarCiz();
+}
+
+function tekrarSonucCiz(t) {
+  const kutu = el('div', 'sonuc');
+  const baslik = el('h2', null, METIN.sonuc);
+  baslik.tabIndex = -1;
+  const puan = el('p', 'puan');
+  puan.append(el('span', null, METIN.tekrarPuan(t.sonuclar.length, t.sonuclar.filter(x => x.dogru).length)));
+  kutu.append(baslik, puan);
+  const yanlis = tekrarSonuclari(t).filter(x => !x.dogru);
+  if (yanlis.length) {
+    kutu.append(el('h3', null, METIN.tekrarYanlislar));
+    const ul = el('ul', 'yanlislar');
+    for (const x of yanlis) {
+      const d = dugumById.get(x.dugum_id);
+      const a = el('a', null, d.ad);
+      a.href = `#d/${d.id}`; // sayfaGovde tıklama işleyicisi dersi açar
+      const li = el('li');
+      li.append(a, el('p', null, METIN.tekrarYarin));
+      ul.append(li);
+    }
+    kutu.append(ul);
+  } else kutu.append(el('p', null, METIN.tekrarHepsi));
+  const eylem = el('div', 'sayfa-eylem');
+  eylem.append(dugme('birincil', METIN.bulutaDon, sayfaKapat));
+  kutu.append(eylem);
+  sayfaGovde.replaceChildren(kutu);
+  sayfa.scrollTop = 0;
+  baslik.focus();
+}
+
 // İlerleme: halka, sayaç ve açık panel tek kaynaktan.
 function ilerlemeEsle(kayit) {
   for (const [id, e] of gecilenHalkalar) if (!kayit[id] || !kayit[id].gecti) { e.remove(); gecilenHalkalar.delete(id); }
@@ -2071,6 +2158,7 @@ function ilerlemeEsle(kayit) {
   $('gecilen').replaceChildren(' · ', el('span', 'tik', METIN.gecilen(gecilenHalkalar.size)));
   if (durum.secili) paneliCiz(durum.secili);
   siradakiCiz();
+  tekrarCiz();
   if (sayfaDurum?.mod === 'profil') profilCiz(); // giriş sonrası sunucu kayıtları geldi
   if (graph) yenile(); // tamamlanan düğüm rengi ve etiketteki ✓
 }

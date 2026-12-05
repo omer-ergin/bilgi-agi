@@ -1,47 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 660" font-family="sans-serif" font-size="16">
   <title>THT, martı kanadı SMD ve QFN kılıfın karttaki kesiti</title>
-  <desc>Üç parça yandan kesitle gösterilir. Solda THT parçanın bacağı karttaki delikten geçer ve alt yüzde lehimlenir. Ortada SOIC gibi martı kanadı bacaklı SMD parça, dışa kıvrık bacaklarıyla üst yüzdeki pedlere oturur. Sağda QFN parçanın dışa çıkan bacağı yoktur; kenar pedleri ve ortadaki termal ped gövdenin altında kalır.</desc>
-  <rect width="720" height="300" fill="#ffffff"/>
-
-  <!-- kart -->
-  <rect x="20" y="160" width="680" height="30" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
-  <text x="690" y="215" text-anchor="end" fill="#222">kart</text>
-
-  <!-- THT -->
-  <rect x="60" y="100" width="120" height="40" fill="#333"/>
-  <rect x="68" y="160" width="14" height="30" fill="#ffffff" stroke="#222"/>
-  <rect x="158" y="160" width="14" height="30" fill="#ffffff" stroke="#222"/>
-  <path d="M75 140 V205 M165 140 V205" stroke="#888" stroke-width="5"/>
-  <ellipse cx="75" cy="196" rx="14" ry="8" fill="#c8741e"/>
-  <ellipse cx="165" cy="196" rx="14" ry="8" fill="#c8741e"/>
-  <text x="120" y="40" text-anchor="middle" font-weight="bold" fill="#222">THT (ör. DIP)</text>
-  <text x="120" y="60" text-anchor="middle" fill="#222">bacak delikten geçer</text>
-  <text x="120" y="240" text-anchor="middle" fill="#222">lehim alt yüzde</text>
-
-  <!-- SOIC -->
-  <rect x="300" y="115" width="100" height="30" fill="#333"/>
-  <path d="M300 128 H288 V158 H274" fill="none" stroke="#888" stroke-width="4"/>
-  <path d="M400 128 H412 V158 H426" fill="none" stroke="#888" stroke-width="4"/>
-  <rect x="266" y="156" width="28" height="5" fill="#c8741e"/>
-  <rect x="406" y="156" width="28" height="5" fill="#c8741e"/>
-  <text x="350" y="40" text-anchor="middle" font-weight="bold" fill="#222">SMD martı kanadı (ör. SOIC)</text>
-  <text x="350" y="60" text-anchor="middle" fill="#222">bacak dışa kıvrılır, pede oturur</text>
-  <text x="350" y="240" text-anchor="middle" fill="#222">alt yüzde iz yok</text>
-
-  <!-- QFN -->
-  <rect x="540" y="125" width="110" height="30" fill="#333"/>
-  <rect x="542" y="155" width="16" height="5" fill="#c8741e"/>
-  <rect x="632" y="155" width="16" height="5" fill="#c8741e"/>
-  <rect x="572" y="155" width="46" height="5" fill="#c8741e"/>
-  <text x="595" y="40" text-anchor="middle" font-weight="bold" fill="#222">SMD bacaksız (QFN)</text>
-  <text x="595" y="60" text-anchor="middle" fill="#222">pedler gövdenin altında</text>
-  <text x="595" y="240" text-anchor="middle" fill="#222">ortada termal ped</text>
-  <path d="M595 225 V164" stroke="#222" stroke-width="1" marker-end="url(#ok)"/>
-
+  <desc>Üç parça yandan kesitle, alt alta gösterilir. Üstte THT parçanın bacağı karttaki delikten geçer ve alt yüzde lehimlenir. Ortada SOIC gibi martı kanadı bacaklı SMD parça, dışa kıvrık bacaklarıyla üst yüzdeki pedlere oturur. Altta QFN parçanın dışa çıkan bacağı yoktur; kenar pedleri ve ortadaki termal ped gövdenin altında kalır.</desc>
+  <rect width="380" height="660" fill="#ffffff"/>
   <defs>
     <marker id="ok" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
       <path d="M0 0 L8 4 L0 8 Z" fill="#222"/>
     </marker>
   </defs>
-  <text x="360" y="285" text-anchor="middle" fill="#222">Turuncu: lehim ve bakır ped</text>
+
+  <!-- THT (üst) -->
+  <g>
+    <text x="190" y="32" text-anchor="middle" font-weight="bold" fill="#222">THT (ör. DIP)</text>
+    <text x="190" y="52" text-anchor="middle" fill="#222">bacak delikten geçer</text>
+    <rect x="20" y="124" width="340" height="30" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
+    <text x="355" y="179" text-anchor="end" fill="#222">kart</text>
+    <rect x="130" y="64" width="120" height="40" fill="#333"/>
+    <rect x="138" y="124" width="14" height="30" fill="#ffffff" stroke="#222"/>
+    <rect x="228" y="124" width="14" height="30" fill="#ffffff" stroke="#222"/>
+    <path d="M145 104 V169 M235 104 V169" stroke="#888" stroke-width="5"/>
+    <ellipse cx="145" cy="160" rx="14" ry="8" fill="#c8741e"/>
+    <ellipse cx="235" cy="160" rx="14" ry="8" fill="#c8741e"/>
+    <text x="190" y="196" text-anchor="middle" fill="#222">lehim alt yüzde</text>
+  </g>
+
+  <!-- SOIC (orta) -->
+  <g transform="translate(0 210)">
+    <text x="190" y="32" text-anchor="middle" font-weight="bold" fill="#222">SMD martı kanadı (ör. SOIC)</text>
+    <text x="190" y="52" text-anchor="middle" fill="#222">bacak dışa kıvrılır, pede oturur</text>
+    <rect x="20" y="124" width="340" height="30" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
+    <rect x="140" y="79" width="100" height="30" fill="#333"/>
+    <path d="M140 92 H128 V122 H114" fill="none" stroke="#888" stroke-width="4"/>
+    <path d="M240 92 H252 V122 H266" fill="none" stroke="#888" stroke-width="4"/>
+    <rect x="106" y="120" width="28" height="5" fill="#c8741e"/>
+    <rect x="246" y="120" width="28" height="5" fill="#c8741e"/>
+    <text x="190" y="180" text-anchor="middle" fill="#222">alt yüzde iz yok</text>
+  </g>
+
+  <!-- QFN (alt) -->
+  <g transform="translate(0 420)">
+    <text x="190" y="32" text-anchor="middle" font-weight="bold" fill="#222">SMD bacaksız (QFN)</text>
+    <text x="190" y="52" text-anchor="middle" fill="#222">pedler gövdenin altında</text>
+    <rect x="20" y="124" width="340" height="30" fill="#d9d9d9" stroke="#222" stroke-width="1.5"/>
+    <rect x="135" y="89" width="110" height="30" fill="#333"/>
+    <rect x="137" y="119" width="16" height="5" fill="#c8741e"/>
+    <rect x="227" y="119" width="16" height="5" fill="#c8741e"/>
+    <rect x="167" y="119" width="46" height="5" fill="#c8741e"/>
+    <path d="M190 181 V128" stroke="#222" stroke-width="1" marker-end="url(#ok)"/>
+    <text x="190" y="200" text-anchor="middle" fill="#222">ortada termal ped</text>
+  </g>
+
+  <text x="190" y="648" text-anchor="middle" fill="#222">Turuncu: lehim ve bakır ped</text>
 </svg>

@@ -1,43 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440">
   <title>Üst bakırda iz, SMD pad, THT pad, annular ring ve via</title>
-  <desc>Üstten görünüm. Solda kesik çizgili R3 gövdesinin iki ucunda deliksiz dikdörtgen SMD pad'ler var. Sağdaki pad'den çıkan bakır şerit, yani iz, kesik çizgili J1 konnektörünün üstteki delikli pad'ine gider. J1'in iki pad'i de ortası delikli THT pad'dir; deliğin çevresindeki bakır bant annular ring olarak işaretli. J1'in alttaki pad'inden çıkan iz, gövdelerin dışında duran küçük delikli bir halkaya, yani via'ya varır; via'dan sonra yol alt katmanda kesikli çizgiyle sürer. Via ile THT pad'in ikisi de delik ve halka gösterir; farkı, THT pad'e bacak girmesidir.</desc>
-  <rect width="700" height="290" fill="#fff"/>
+  <desc>Üstten görünüm. Sol üstte kesik çizgili R3 gövdesinin iki ucunda deliksiz dikdörtgen SMD pad'ler var. Sağdaki pad'den çıkan bakır şerit, yani iz, kesik çizgili J1 konnektörünün üstteki delikli pad'ine gider. J1'in iki pad'i de ortası delikli THT pad'dir; deliğin çevresindeki bakır bant annular ring olarak işaretli. J1'in alttaki pad'inden çıkan iz, gövdelerin dışında duran küçük delikli bir halkaya, yani via'ya varır; via'dan sonra yol alt katmanda kesikli çizgiyle sürer. Via ile THT pad'in ikisi de delik ve halka gösterir; farkı, THT pad'e bacak girmesidir.</desc>
+  <rect width="380" height="440" fill="#fff"/>
   <g fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5">
-    <rect x="60" y="110" width="130" height="60" rx="4"/>
-    <rect x="395" y="70" width="60" height="130" rx="4"/>
+    <rect x="40" y="80" width="130" height="60" rx="4"/>
+    <rect x="230" y="200" width="60" height="130" rx="4"/>
   </g>
   <g fill="none" stroke="#d97706" stroke-width="10" stroke-linejoin="round">
-    <path d="M195 140H300L340 100H405"/>
-    <path d="M445 170H590"/>
+    <path d="M185 110H230L260 140V208"/>
+    <path d="M260 322V390"/>
   </g>
-  <path d="M612 170H690" fill="none" stroke="#075985" stroke-width="6" stroke-dasharray="8 6"/>
+  <path d="M272 400H370" fill="none" stroke="#075985" stroke-width="6" stroke-dasharray="8 6"/>
   <g fill="#d97706">
-    <rect x="45" y="122" width="38" height="36" rx="3"/>
-    <rect x="167" y="122" width="38" height="36" rx="3"/>
-    <circle cx="425" cy="100" r="22"/>
-    <circle cx="425" cy="170" r="22"/>
-    <circle cx="600" cy="170" r="12"/>
+    <rect x="25" y="92" width="38" height="36" rx="3"/>
+    <rect x="147" y="92" width="38" height="36" rx="3"/>
+    <circle cx="260" cy="230" r="22"/>
+    <circle cx="260" cy="300" r="22"/>
+    <circle cx="260" cy="400" r="12"/>
   </g>
   <g fill="#fff" stroke="#18232f" stroke-width="1.5">
-    <circle cx="425" cy="100" r="9"/>
-    <circle cx="425" cy="170" r="9"/>
-    <circle cx="600" cy="170" r="5"/>
+    <circle cx="260" cy="230" r="9"/>
+    <circle cx="260" cy="300" r="9"/>
+    <circle cx="260" cy="400" r="5"/>
   </g>
   <g fill="none" stroke="#18232f" stroke-width="1.5">
-    <path d="M150 210L182 160"/>
-    <path d="M262 112L270 136"/>
-    <path d="M480 52L443 86"/>
-    <path d="M380 255L420 189"/>
-    <path d="M610 120L602 156"/>
+    <path d="M130 160L160 130"/>
+    <path d="M282 164H268"/>
+    <path d="M122 230H236"/>
+    <path d="M120 334L242 306"/>
   </g>
-  <g fill="#18232f" font-family="sans-serif" font-size="15">
-    <text x="125" y="104" text-anchor="middle">R3</text>
-    <text x="425" y="62" text-anchor="middle">J1</text>
-    <text x="150" y="228" text-anchor="middle">SMD pad (deliksiz)</text>
-    <text x="250" y="105" text-anchor="middle">iz</text>
-    <text x="490" y="48">THT pad (bacak girer)</text>
-    <text x="380" y="273" text-anchor="middle">annular ring (delik çevresindeki bakır)</text>
-    <text x="610" y="112" text-anchor="middle">via (bacak yok)</text>
-    <text x="650" y="200" text-anchor="middle">alt katman</text>
+  <g fill="#18232f" font-family="sans-serif" font-size="16">
+    <text x="105" y="70" text-anchor="middle">R3</text>
+    <text x="298" y="216">J1</text>
+    <text x="105" y="178" text-anchor="middle">SMD pad (deliksiz)</text>
+    <text x="286" y="170">iz</text>
+    <text x="20" y="226">THT pad</text>
+    <text x="20" y="245">(bacak girer)</text>
+    <text x="20" y="340">annular ring</text>
+    <text x="20" y="359">(delik çevresindeki bakır)</text>
+    <text x="240" y="406" text-anchor="end">via (bacak yok)</text>
+    <text x="322" y="428" text-anchor="middle">alt katman</text>
   </g>
 </svg>

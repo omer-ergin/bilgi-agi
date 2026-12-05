@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" font-family="sans-serif" font-size="15">
+  <title>Paylaşılacak çalışma masası fotoğrafının sahnesi</title>
+  <desc>Sade sahne çizimi: masada açık bir dizüstü bilgisayar, önünde markasız bir klavye ve yanında kapalı bir not defteri. Ekranın üst şeridinde bir klasör yolu yazıyor. Sol yarıda koyu temalı kod düzenleyici, sağ yarıda başlığı Fiyat teklifi olan, Parça ve Fiyat sütunlu bir tablo penceresi açık; tablo satırları gri çubuklarla gösterilmiş.</desc>
+  <rect width="360" height="320" fill="#ffffff"/>
+  <!-- ekran -->
+  <rect x="16" y="14" width="328" height="212" rx="8" fill="#222"/>
+  <rect x="26" y="24" width="308" height="192" fill="#ffffff"/>
+  <rect x="26" y="24" width="308" height="26" fill="#d9d9d9"/>
+  <text x="32" y="42" fill="#222">~/is/proje-k7/kart-rev3/</text>
+  <!-- kod düzenleyici -->
+  <rect x="26" y="50" width="164" height="166" fill="#2b2b2b"/>
+  <path d="M36 66 h70 M46 82 h96 M46 98 h60 M56 114 h84 M56 130 h50 M46 146 h90 M36 162 h40 M36 178 h110 M46 194 h66" stroke="#888" stroke-width="6"/>
+  <!-- teklif penceresi -->
+  <rect x="180" y="60" width="148" height="150" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+  <rect x="180" y="60" width="148" height="24" fill="#dbe5f0" stroke="#222" stroke-width="1.5"/>
+  <text x="188" y="77" fill="#222">Fiyat teklifi</text>
+  <text x="188" y="104" fill="#222">Parça</text>
+  <text x="264" y="104" fill="#222">Fiyat</text>
+  <path d="M180 112 H328 M256 90 V210" stroke="#888" stroke-width="1"/>
+  <path d="M188 128 h56 M264 128 h44 M188 150 h48 M264 150 h50 M188 172 h58 M264 172 h40 M188 194 h44 M264 194 h48" stroke="#888" stroke-width="6"/>
+  <!-- gövde -->
+  <path d="M6 226 H354 L340 244 H20 Z" fill="#888" stroke="#222"/>
+  <!-- klavye -->
+  <rect x="30" y="260" width="190" height="44" rx="4" fill="#d9d9d9" stroke="#222"/>
+  <path d="M40 274 H210 M40 288 H210 M60 262 V302 M90 262 V302 M120 262 V302 M150 262 V302 M180 262 V302" stroke="#888" stroke-width="1"/>
+  <!-- kapalı not defteri -->
+  <rect x="240" y="254" width="96" height="56" rx="3" fill="#555" stroke="#222"/>
+  <path d="M318 254 V310" stroke="#d9d9d9" stroke-width="3"/>
+</svg>

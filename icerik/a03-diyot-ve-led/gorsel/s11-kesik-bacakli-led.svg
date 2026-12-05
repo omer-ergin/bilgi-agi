@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" font-family="sans-serif" font-size="15">
+  <title>Bacakları eşit kesilmiş LED</title>
+  <desc>Solda 5 mm LED'in yandan görünüşü: iki bacak eşit uzunlukta; taban halkası sol tarafta gövdeden taşıp yuvarlanıyor, sağ tarafta gövdeyle aynı hizada düz bitiyor. Sağda aynı LED'in üstten görünüşü: taban halkası daire, sağ kenarı düz kesik.</desc>
+  <rect width="380" height="290" fill="#ffffff"/>
+  <text x="60" y="26" fill="#555555">yandan</text>
+  <text x="252" y="26" fill="#555555">üstten</text>
+  <!-- yandan -->
+  <line x1="100" y1="154" x2="100" y2="270" stroke="#888888" stroke-width="3"/>
+  <line x1="140" y1="154" x2="140" y2="270" stroke="#888888" stroke-width="3"/>
+  <path d="M80,140 L80,95 A40,40 0 0 1 160,95 L160,140 Z" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <path d="M160,140 L160,154 L74,154 Q68,154 68,148 L68,146 Q68,140 74,140 Z" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <!-- üstten -->
+  <path d="M328,84.1 A46,46 0 1 0 328,135.9 Z" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="290" cy="110" r="34" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+</svg>
