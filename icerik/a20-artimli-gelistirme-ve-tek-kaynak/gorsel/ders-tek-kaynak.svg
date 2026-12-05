@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="sans-serif" font-size="15">
+  <title>Tek doğruluk kaynağı ve elle kopyalanmış dosyalar</title>
+  <desc>Solda pinler.csv dosyasındaki DUGME D7 satırından iki ok çıkıyor; üretilen pinler.h ve kurulum.md dosyalarında da D7 yazıyor. Sağda elle kopyalanmış üç dosya var: kod ve kılavuz D7 diyor, parça notu D4 diyerek eski kalmış.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+  </defs>
+  <rect width="720" height="320" fill="#ffffff"/>
+
+  <text x="180" y="30" text-anchor="middle" font-weight="bold">Tek kaynak, üretilen kopyalar</text>
+  <rect x="105" y="50" width="150" height="56" rx="6" fill="#ffffff" stroke="#1f4e79" stroke-width="2.5"/>
+  <text x="180" y="74" text-anchor="middle" font-weight="bold">pinler.csv</text>
+  <text x="180" y="96" text-anchor="middle">DUGME,D7</text>
+  <text x="180" y="124" text-anchor="middle" font-size="14">(esas kayıt; yalnız burası düzenlenir)</text>
+  <line x1="150" y1="134" x2="95" y2="200" stroke="#1f4e79" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="210" y1="134" x2="265" y2="200" stroke="#1f4e79" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="180" y="180" text-anchor="middle" font-size="14">betikle üretilir</text>
+  <rect x="20" y="205" width="150" height="56" rx="6" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="95" y="229" text-anchor="middle">pinler.h</text>
+  <text x="95" y="251" text-anchor="middle">DUGME_PIN 7</text>
+  <rect x="190" y="205" width="150" height="56" rx="6" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="265" y="229" text-anchor="middle">kurulum.md</text>
+  <text x="265" y="251" text-anchor="middle">Düğme → D7</text>
+  <text x="180" y="295" text-anchor="middle" font-size="14">İkisi de D7: kaynak değişince ikisi birden değişir</text>
+
+  <line x1="360" y1="20" x2="360" y2="300" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="540" y="30" text-anchor="middle" font-weight="bold">Elle yazılmış üç kopya</text>
+  <rect x="385" y="80" width="100" height="56" rx="6" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="435" y="104" text-anchor="middle">kod</text>
+  <text x="435" y="126" text-anchor="middle">D7</text>
+  <rect x="495" y="80" width="100" height="56" rx="6" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="545" y="104" text-anchor="middle">kılavuz</text>
+  <text x="545" y="126" text-anchor="middle">D7</text>
+  <rect x="605" y="80" width="100" height="56" rx="6" fill="#ffffff" stroke="#b03a2e" stroke-width="3" stroke-dasharray="6 3"/>
+  <text x="655" y="104" text-anchor="middle">parça notu</text>
+  <text x="655" y="126" text-anchor="middle" font-weight="bold">D4</text>
+  <text x="655" y="160" text-anchor="middle" font-size="14" fill="#b03a2e">ESKİ KALDI</text>
+  <text x="540" y="210" text-anchor="middle" font-size="14">Bağlantı yok: her kopya ayrı güncellenir.</text>
+  <text x="540" y="232" text-anchor="middle" font-size="14">Biri unutulunca bilgi çatallanır.</text>
+</svg>
