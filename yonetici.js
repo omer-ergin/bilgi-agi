@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=b2623575da';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=becaba6f6b';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -240,6 +240,29 @@ async function bildirimleriGoster(profiller) {
   d.append(t);
   $('bildirimler').replaceChildren(d);
 }
+
+// Yedek: Free planda Supabase yedeği yok (DURUM karar 17). RLS yöneticiye bütün satırları gösterir; auth.users buradan okunamaz.
+// Sayfalama sırası birincil anahtarla sabit; yoksa range() sayfaları arasında satır kayabilir.
+const YEDEK_TABLOLARI = [['profiller', 'id'], ['denemeler', 'id'], ['okumalar', 'id'], ['olaylar', 'id'], ['davet_kodlari', 'kod']];
+$('yedekDugme').onclick = async () => {
+  $('yedekDugme').disabled = true;
+  $('yedekDurum').textContent = 'Hazırlanıyor…';
+  const yedek = { olusturma: new Date().toISOString(), tablolar: {}, hatalar: {} };
+  await Promise.all(YEDEK_TABLOLARI.map(([ad, anahtar]) =>
+    hepsi(() => sb.from(ad).select('*').order(anahtar))
+      .then(s => { yedek.tablolar[ad] = s; })
+      .catch(e => { yedek.hatalar[ad] = semaMetni(e); })));
+  $('yedekDugme').disabled = false;
+  const url = URL.createObjectURL(new Blob([JSON.stringify(yedek)], { type: 'application/json' }));
+  const l = Object.assign(document.createElement('a'), { href: url, download: `bilgi-agi-yedek-${yedek.olusturma.slice(0, 10)}.json` });
+  document.body.append(l);
+  l.click();
+  l.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  const sayilar = Object.entries(yedek.tablolar).map(([ad, s]) => `${ad} ${s.length}`).join(', ');
+  const hatali = Object.keys(yedek.hatalar);
+  $('yedekDurum').textContent = `İndirildi: ${sayilar}.` + (hatali.length ? ` Okunamayan: ${hatali.join(', ')} (ayrıntı dosyada).` : '');
+};
 
 const { data: { session } } = await sb.auth.getSession();
 if (!session) {
