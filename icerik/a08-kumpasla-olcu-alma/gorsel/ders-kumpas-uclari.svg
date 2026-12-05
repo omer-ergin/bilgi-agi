@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
+  <title>Kumpasın üç ölçme ucu</title>
+  <desc>Dijital kumpas yandan. Altta büyük dış ölçme çeneleri bir parçayı dıştan kavrıyor ve ekran 60,00 gösteriyor. Üstte küçük iç ölçme çeneleri delik ve kanal içini ölçer. Ana cetvelin sağ ucundan çıkan ince derinlik çubuğu cep derinliğini ölçer. Sürgünün üstünde ekran ve ZERO düğmesi var.</desc>
+  <rect width="760" height="300" fill="#fff"/>
+  <g stroke="#0f172a" stroke-width="2" fill="#cbd5e1">
+    <!-- ana cetvel ve sabit çeneler -->
+    <rect x="120" y="110" width="560" height="28"/>
+    <polygon points="120,138 170,138 170,240 150,250 120,225"/>
+    <polygon points="145,110 170,110 170,55 160,50"/>
+    <!-- sürgü ve hareketli çeneler -->
+    <rect x="230" y="96" width="160" height="56" rx="6"/>
+    <polygon points="230,152 280,152 280,225 250,250 230,240"/>
+    <polygon points="230,96 252,96 238,50 230,55"/>
+    <!-- derinlik çubuğu -->
+    <rect x="680" y="121" width="60" height="6"/>
+  </g>
+  <rect x="170" y="170" width="60" height="50" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="250" y="106" width="90" height="34" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="365" cy="124" r="9" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <g stroke="#0f172a" stroke-width="1" fill="none">
+    <path d="M160 55L105 45"/>
+    <path d="M140 242L95 266"/>
+    <path d="M730 127L700 162"/>
+    <path d="M515 110L515 92"/>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <text x="262" y="130" font-size="18">60,00</text>
+    <text x="340" y="88">ZERO düğmesi</text>
+    <text x="180" y="200" font-size="14">parça</text>
+    <text x="20" y="40">iç ölçme çenesi</text>
+    <text x="20" y="282">dış ölçme çenesi</text>
+    <text x="600" y="178">derinlik çubuğu</text>
+    <text x="480" y="85">ana cetvel</text>
+  </g>
+</svg>

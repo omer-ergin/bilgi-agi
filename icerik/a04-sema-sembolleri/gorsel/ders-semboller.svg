@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="sans-serif" font-size="14">
+  <title>Sık görülen şema sembolleri</title>
+  <desc>Üç sırada on iki sembol; her birinin altında parçanın adı ve referans harfi yazılı. Birinci sıra: dikdörtgen direnç (IEC), zikzak direnç (ABD), kutupsuz kondansatör, kutuplu kondansatör. İkinci sıra: diyot, LED, bobin, transistör. Üçüncü sıra: entegre kutusu, GND, +3V3 besleme, anahtar.</desc>
+  <rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+  <g stroke="#cccccc" stroke-width="1">
+    <line x1="190" y1="5" x2="190" y2="455"/>
+    <line x1="380" y1="5" x2="380" y2="455"/>
+    <line x1="570" y1="5" x2="570" y2="455"/>
+    <line x1="5" y1="153" x2="755" y2="153"/>
+    <line x1="5" y1="306" x2="755" y2="306"/>
+  </g>
+
+  <g stroke="#222222" stroke-width="2" fill="none" stroke-linejoin="round">
+    <!-- Sıra 1, y0 = 60 -->
+    <!-- Direnç IEC, cx = 95 -->
+    <line x1="35" y1="60" x2="65" y2="60"/>
+    <rect x="65" y="50" width="60" height="20"/>
+    <line x1="125" y1="60" x2="155" y2="60"/>
+    <!-- Direnç zikzak, cx = 285 -->
+    <polyline points="225,60 255,60 260,50 270,70 280,50 290,70 300,50 310,70 315,60 345,60"/>
+    <!-- Kondansatör kutupsuz, cx = 475 -->
+    <line x1="415" y1="60" x2="469" y2="60"/>
+    <line x1="469" y1="42" x2="469" y2="78"/>
+    <line x1="481" y1="42" x2="481" y2="78"/>
+    <line x1="481" y1="60" x2="535" y2="60"/>
+    <!-- Kondansatör kutuplu, cx = 665 -->
+    <line x1="605" y1="60" x2="659" y2="60"/>
+    <line x1="659" y1="42" x2="659" y2="78"/>
+    <path d="M 677 42 Q 665 60 677 78"/>
+    <line x1="671" y1="60" x2="725" y2="60"/>
+
+    <!-- Sıra 2, y0 = 213 -->
+    <!-- Diyot, cx = 95 -->
+    <line x1="35" y1="213" x2="83" y2="213"/>
+    <polygon points="83,199 83,227 107,213"/>
+    <line x1="107" y1="199" x2="107" y2="227"/>
+    <line x1="107" y1="213" x2="155" y2="213"/>
+    <!-- LED, cx = 285 -->
+    <line x1="225" y1="213" x2="273" y2="213"/>
+    <polygon points="273,199 273,227 297,213"/>
+    <line x1="297" y1="199" x2="297" y2="227"/>
+    <line x1="297" y1="213" x2="345" y2="213"/>
+    <line x1="283" y1="197" x2="295" y2="183"/>
+    <line x1="293" y1="199" x2="305" y2="185"/>
+    <!-- Bobin, cx = 475 -->
+    <line x1="415" y1="213" x2="445" y2="213"/>
+    <path d="M 445 213 a 7.5 7.5 0 0 1 15 0 a 7.5 7.5 0 0 1 15 0 a 7.5 7.5 0 0 1 15 0 a 7.5 7.5 0 0 1 15 0"/>
+    <line x1="505" y1="213" x2="535" y2="213"/>
+    <!-- Transistör (BJT), cx = 665 -->
+    <line x1="605" y1="213" x2="655" y2="213"/>
+    <line x1="655" y1="195" x2="655" y2="231"/>
+    <polyline points="655,205 685,185 685,170"/>
+    <polyline points="655,221 685,241 685,256"/>
+
+    <!-- Sıra 3, y0 = 366 -->
+    <!-- Entegre, cx = 95 -->
+    <rect x="60" y="331" width="70" height="70"/>
+    <line x1="95" y1="331" x2="95" y2="316"/>
+    <line x1="95" y1="401" x2="95" y2="416"/>
+    <line x1="35" y1="351" x2="60" y2="351"/>
+    <line x1="35" y1="381" x2="60" y2="381"/>
+    <line x1="130" y1="366" x2="155" y2="366"/>
+    <!-- GND, cx = 285 -->
+    <line x1="285" y1="331" x2="285" y2="366"/>
+    <line x1="265" y1="366" x2="305" y2="366"/>
+    <line x1="272" y1="374" x2="298" y2="374"/>
+    <line x1="279" y1="382" x2="291" y2="382"/>
+    <!-- Besleme, cx = 475 -->
+    <line x1="475" y1="401" x2="475" y2="356"/>
+    <!-- Anahtar, cx = 665 -->
+    <line x1="605" y1="366" x2="641" y2="366"/>
+    <circle cx="645" cy="366" r="4"/>
+    <line x1="648" y1="364" x2="684" y2="346"/>
+    <circle cx="685" cy="366" r="4"/>
+    <line x1="689" y1="366" x2="725" y2="366"/>
+  </g>
+
+  <!-- Dolu oklar -->
+  <g fill="#222222" stroke="none">
+    <polygon points="295,183 286,187 291,191"/>
+    <polygon points="305,185 296,189 301,193"/>
+    <polygon points="679,237 668,235 673,228"/>
+    <polygon points="475,340 466,358 484,358"/>
+  </g>
+
+  <!-- Sembol içi ve yanındaki yazılar -->
+  <g fill="#222222">
+    <text x="648" y="38" text-anchor="end">+</text>
+    <text x="60" y="206">A</text>
+    <text x="122" y="206">K</text>
+    <text x="95" y="372" text-anchor="middle" font-weight="bold">U1</text>
+    <text x="95" y="349" text-anchor="middle">VCC</text>
+    <text x="95" y="396" text-anchor="middle">GND</text>
+    <text x="102" y="326">8</text>
+    <text x="102" y="416">4</text>
+    <text x="475" y="332" text-anchor="middle">+3V3</text>
+  </g>
+
+  <!-- Etiketler: ad ve referans harfi -->
+  <g text-anchor="middle">
+    <g fill="#1f5fa8" font-weight="bold">
+      <text x="95" y="118">Direnç · R</text>
+      <text x="285" y="118">Direnç · R</text>
+      <text x="475" y="118">Kondansatör · C</text>
+      <text x="665" y="118">Kondansatör · C</text>
+      <text x="95" y="275">Diyot · D</text>
+      <text x="285" y="275">LED · D</text>
+      <text x="475" y="275">Bobin · L</text>
+      <text x="665" y="275">Transistör · Q</text>
+      <text x="95" y="433">Entegre · U</text>
+      <text x="285" y="433">Toprak · GND</text>
+      <text x="475" y="433">Besleme</text>
+      <text x="665" y="433">Anahtar · SW</text>
+    </g>
+    <g fill="#222222">
+      <text x="95" y="138">IEC: dikdörtgen</text>
+      <text x="285" y="138">ABD: zikzak</text>
+      <text x="475" y="138">kutupsuz</text>
+      <text x="665" y="138">kutuplu: kıvrık plaka eksi</text>
+      <text x="95" y="293">K: katot (çizgi)</text>
+      <text x="285" y="293">dışa iki ok</text>
+      <text x="475" y="293">yarım halkalar</text>
+      <text x="665" y="293">BJT: eğik bacakta ok</text>
+      <text x="95" y="451">pin no. kılıftakiyle aynı</text>
+      <text x="285" y="451">tüm GND'ler bağlı</text>
+      <text x="475" y="451">yukarı ok + hat adı</text>
+      <text x="665" y="451">açık kol</text>
+    </g>
+  </g>
+</svg>

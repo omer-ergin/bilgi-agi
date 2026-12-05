@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290">
+  <title>Çift ve dört katmanlı PCB kesiti</title>
+  <desc>Solda çift katmanlı kartın kesiti: FR-4 gövdenin iki yüzünde birer bakır katman, üstlerinde lehim maskesi, üst yüzde serigrafi yazısı. Sağda dört katmanlı kart: iki dış bakırın arasında FR-4 ile ayrılmış iki iç bakır daha var; iç bakırlar gövdenin içinde kaldığı için dışarıdan görünmez. Ölçekli değildir.</desc>
+  <rect width="860" height="290" fill="#fff"/>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- sol: çift katmanlı -->
+    <text x="30" y="45" font-weight="bold">Çift katmanlı: 2 bakır</text>
+    <rect x="90" y="80" width="70" height="10" fill="#fff" stroke="#0f172a"/>
+    <rect x="30" y="90" width="240" height="12" fill="#2e7d32"/>
+    <rect x="30" y="102" width="240" height="12" fill="#c2611a"/>
+    <rect x="30" y="114" width="240" height="70" fill="#e4dcc0"/>
+    <rect x="30" y="184" width="240" height="12" fill="#c2611a"/>
+    <rect x="30" y="196" width="240" height="12" fill="#2e7d32"/>
+    <g stroke="#0f172a" stroke-width="1" fill="none">
+      <path d="M160 85H285L295 64"/>
+      <path d="M270 96H295"/>
+      <path d="M270 108H285L295 122"/>
+      <path d="M270 150H295"/>
+      <path d="M270 190H295"/>
+      <path d="M270 202H285L295 222"/>
+    </g>
+    <text x="300" y="68">serigrafi (yazı)</text>
+    <text x="300" y="100">lehim maskesi</text>
+    <text x="300" y="127">bakır katman</text>
+    <text x="300" y="155">FR-4 gövde</text>
+    <text x="300" y="195">bakır katman</text>
+    <text x="300" y="227">lehim maskesi</text>
+
+    <!-- sağ: dört katmanlı -->
+    <text x="470" y="45" font-weight="bold">Dört katmanlı: 4 bakır</text>
+    <rect x="470" y="90" width="240" height="12" fill="#2e7d32"/>
+    <rect x="470" y="102" width="240" height="12" fill="#c2611a"/>
+    <rect x="470" y="114" width="240" height="18" fill="#e4dcc0"/>
+    <rect x="470" y="132" width="240" height="10" fill="#c2611a"/>
+    <rect x="470" y="142" width="240" height="18" fill="#e4dcc0"/>
+    <rect x="470" y="160" width="240" height="10" fill="#c2611a"/>
+    <rect x="470" y="170" width="240" height="14" fill="#e4dcc0"/>
+    <rect x="470" y="184" width="240" height="12" fill="#c2611a"/>
+    <rect x="470" y="196" width="240" height="12" fill="#2e7d32"/>
+    <g stroke="#0f172a" stroke-width="1" fill="none">
+      <path d="M710 108H725"/>
+      <path d="M710 137H725"/>
+      <path d="M710 165H725"/>
+      <path d="M710 190H725"/>
+    </g>
+    <text x="730" y="113">1: dış bakır</text>
+    <text x="730" y="142">2: iç bakır</text>
+    <text x="730" y="170">3: iç bakır</text>
+    <text x="730" y="195">4: dış bakır</text>
+    <text x="470" y="235">İç bakırlar gövdenin içinde kalır;</text>
+    <text x="470" y="255">kartı çevirince yalnız 1 ve 4'ü görürsün.</text>
+    <text x="30" y="270" font-size="14">Ölçekli değil: 1,6 mm kartın üstündeki 1 oz bakır yalnız yaklaşık 35 µm'dir.</text>
+  </g>
+</svg>
