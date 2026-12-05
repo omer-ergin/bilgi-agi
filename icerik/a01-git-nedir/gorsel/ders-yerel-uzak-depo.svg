@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+  <title>Yerel depo, uzak depo ve commit'in yolu</title>
+  <desc>Solda senin bilgisayarın: çalışma klasöründeki dosya kaydedilir, commit ile .git klasörüne yazılır. Commit oradan yalnız sen gönderdiğinde ortadaki uzak depoya gider. Sağda mentorun bilgisayarı commit'i uzak depodan alır.</desc>
+  <rect width="720" height="300" fill="#fff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#075985"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- senin bilgisayarın -->
+    <rect x="15" y="40" width="230" height="200" rx="8" fill="none" stroke="#334155" stroke-width="2"/>
+    <text x="30" y="30">Senin bilgisayarın (yerel depo)</text>
+    <rect x="35" y="60" width="190" height="55" rx="6" fill="#f1f5f9" stroke="#334155"/>
+    <text x="48" y="83">çalışma klasörü</text>
+    <text x="48" y="103" font-size="14">sensor.c (Ctrl+S)</text>
+    <rect x="35" y="165" width="190" height="55" rx="6" fill="#f1f5f9" stroke="#334155"/>
+    <text x="48" y="188">.git klasörü</text>
+    <text x="48" y="208" font-size="14">commit'ler, tüm geçmiş</text>
+    <path d="M130 117V161" stroke="#075985" stroke-width="2.5" marker-end="url(#ok)"/>
+    <text x="140" y="145" fill="#075985">commit</text>
+    <!-- uzak depo -->
+    <rect x="300" y="120" width="170" height="70" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="318" y="148">uzak depo</text>
+    <text x="318" y="170" font-size="14">GitHub ya da</text>
+    <text x="318" y="186" font-size="14">şirket sunucusu</text>
+    <path d="M227 180H296" stroke="#075985" stroke-width="2.5" marker-end="url(#ok)"/>
+    <text x="232" y="262" fill="#075985">gönder (push):</text>
+    <text x="232" y="280" fill="#075985">yalnız sen yaparsın</text>
+    <path d="M255 245L262 186" stroke="#075985" stroke-width="1" fill="none"/>
+    <!-- mentorun bilgisayarı -->
+    <rect x="525" y="120" width="180" height="70" rx="8" fill="none" stroke="#334155" stroke-width="2"/>
+    <text x="540" y="148">mentorun</text>
+    <text x="540" y="170">bilgisayarı</text>
+    <path d="M472 155H521" stroke="#075985" stroke-width="2.5" marker-end="url(#ok)"/>
+    <text x="478" y="140" fill="#075985">al</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="sans-serif" font-size="14">
+  <title>Tam ekran görüntüsü ile kırpılmış görüntünün karşılaştırması</title>
+  <desc>Solda tam ekran görüntüsü: üstte ilgisiz sekmeler ve kullanıcı adı, ortada küçük ve okunmayan bir hata penceresi. Sağda yalnız hata penceresi kırpılmış: aynı pencere büyük, hata satırı okunuyor, kişisel bilgi yok.</desc>
+  <rect width="680" height="320" fill="#ffffff"/>
+
+  <!-- Sol: tam ekran -->
+  <text x="20" y="28" font-size="16" font-weight="bold" fill="#222222">Tam ekran: okunmuyor, fazla şey gösteriyor</text>
+  <rect x="20" y="44" width="300" height="200" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <rect x="20" y="44" width="300" height="26" fill="#dddddd" stroke="#222222" stroke-width="1"/>
+  <rect x="26" y="50" width="70" height="14" fill="#ffffff" stroke="#888888"/>
+  <rect x="102" y="50" width="70" height="14" fill="#ffffff" stroke="#888888"/>
+  <rect x="178" y="50" width="70" height="14" fill="#ffffff" stroke="#888888"/>
+  <text x="30" y="61" font-size="10" fill="#555555">kişisel sekme</text>
+  <text x="106" y="61" font-size="10" fill="#555555">e-posta</text>
+  <text x="182" y="61" font-size="10" fill="#555555">ilgisiz sayfa</text>
+  <rect x="20" y="222" width="300" height="22" fill="#dddddd" stroke="#222222" stroke-width="1"/>
+  <text x="230" y="237" font-size="10" fill="#555555">kullanıcı adı</text>
+  <rect x="140" y="130" width="70" height="42" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+  <line x1="146" y1="146" x2="204" y2="146" stroke="#c0392b" stroke-width="2"/>
+  <line x1="146" y1="156" x2="196" y2="156" stroke="#888888" stroke-width="2"/>
+  <line x1="146" y1="164" x2="200" y2="164" stroke="#888888" stroke-width="2"/>
+  <text x="20" y="270" fill="#222222">Hata penceresi ekranın küçük bir köşesi;</text>
+  <text x="20" y="290" fill="#222222">sohbette küçülünce satırlar seçilmez.</text>
+
+  <!-- Ok -->
+  <line x1="332" y1="150" x2="356" y2="150" stroke="#222222" stroke-width="2"/>
+  <polygon points="356,144 366,150 356,156" fill="#222222"/>
+
+  <!-- Sağ: kırpılmış -->
+  <text x="376" y="28" font-size="16" font-weight="bold" fill="#222222">Kırpılmış: yalnız hata penceresi</text>
+  <rect x="376" y="64" width="284" height="150" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+  <rect x="376" y="64" width="284" height="26" fill="#f4dcd9" stroke="#c0392b" stroke-width="1"/>
+  <text x="386" y="82" fill="#222222">Derleme çıktısı</text>
+  <text x="386" y="118" font-family="monospace" font-size="13" fill="#c0392b">main.c:57: error:</text>
+  <text x="386" y="138" font-family="monospace" font-size="13" fill="#c0392b">'LED_PIN' undeclared</text>
+  <text x="386" y="166" font-family="monospace" font-size="13" fill="#555555">(first use in this function)</text>
+  <text x="376" y="270" fill="#222222">Satır okunuyor; sekme ve kullanıcı adı</text>
+  <text x="376" y="290" fill="#222222">karenin dışında kaldı.</text>
+</svg>

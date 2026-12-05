@@ -79,6 +79,9 @@ function girisEkrani() {
   const [sGiris, sKayit] = kap.querySelectorAll('[role=tab]');
   sGiris.textContent = METIN.girisSekme;
   sKayit.textContent = METIN.kayitSekme;
+  // Sürüm notları giriş yapmayana da görünür (düğme ve kutu bulut.js'te).
+  const surum = globalThis.bulut?.surumDugmesi?.('giris-surum');
+  if (surum) kap.append(surum);
   const gonder = f.querySelector('[type=submit]');
   const hataYeri = f.querySelector('.giris-hata');
   let kip = 'giris';
@@ -162,7 +165,8 @@ async function oturumuKur(oturum) {
     },
   });
   // Geniş ekranda üst şeritte, dar ekranda Keşfet menüsünün sonunda görünür (bulut.css).
-  document.querySelectorAll('.ust .paket, #menuHesap').forEach(y => y.prepend(hesapCipi(p.data)));
+  // Üst şeritte sağ grubun sonuna: [Yol] [Hazır dersler] [Rise] [hesap].
+  document.querySelectorAll('.ust .paket, #menuHesap').forEach(y => y.append(hesapCipi(p.data)));
 }
 
 // Yalnız ana sayfada çalışır (yonetici.js bu modülü yalnız sb için içe aktarır).
@@ -172,7 +176,8 @@ if (document.getElementById('kok')) {
   const durumaGore = async oturum => {
     if (!oturum) {
       if (!ekran) { ekran = girisEkrani(); document.body.append(ekran); document.body.classList.add('giris-acik'); }
-      ekran.querySelector('input[name=ad]').focus();
+      // Dokunmatik ya da dar ekranda kendiliğinden odak yok: klavye açılıp sayfa yakınlaşmasın.
+      if (!matchMedia('(max-width: 760px), (pointer: coarse)').matches) ekran.querySelector('input[name=ad]').focus();
       return;
     }
     if (kuruldu) return;

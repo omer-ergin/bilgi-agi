@@ -1,0 +1,44 @@
+// Sürüm notları: sitede herkese görünür (giriş ekranı dahil). En yeni sürüm en üstte; ilk kayıt geçerli sürümdür.
+// Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
+window.SURUMLER = [
+  {
+    no: '0.4',
+    tarih: '2026-12-05',
+    baslik: 'Öğrenme yolu',
+    maddeler: [
+      'Nereden başlayacağın belli: sıradaki dersin ana ekranda seni bekliyor.',
+      'Yol sayfası bütün dersleri sırasıyla gösterir; nerede olduğunu bir bakışta görürsün.',
+      'Tamamladığın dersler bulutta kendi renginde parlar, listelerde tik alır.',
+      'Testi geçince tek dokunuşla sıradaki derse geçersin.',
+    ],
+  },
+  {
+    no: '0.3',
+    tarih: '2026-12-05',
+    baslik: 'Telefonda rahat kullanım',
+    maddeler: [
+      'Telefon için yeni düzen: Keşfet menüsü, tam ekran arama, alttan açılan ders kartı.',
+      'Bulutta bir konuya dokununca önce ne olduğunu görürsün; ikinci dokunuş açar.',
+      'Dersler yeni bir anlatımla yazılıyor: gerçek bir durumla başlar, örnekle ilerler, sıradaki derse bağlanır.',
+    ],
+  },
+  {
+    no: '0.2',
+    tarih: '2026-12-04',
+    baslik: 'Hesap ve ilerleme',
+    maddeler: [
+      'Davet koduyla hesap açılır; ilerlemen hesabına kaydedilir ve her cihazda seninle gelir.',
+      'Hazır dersler tek listede: yazılmış bütün dersleri bir tıkla görürsün.',
+    ],
+  },
+  {
+    no: '0.1',
+    tarih: '2026-12-04',
+    baslik: 'İlk sürüm',
+    maddeler: [
+      'Bilgi bulutu: bütün konular ve aralarındaki bağlar tek bir haritada.',
+      'Her konuda bir ders ve bir test; testi yüzde 80 ile geçince konu tamamlanır.',
+      'Rise seviyeleri: stajyerlikten deneyimli mühendisliğe uzanan dört basamak.',
+    ],
+  },
+];

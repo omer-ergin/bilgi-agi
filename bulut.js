@@ -2,7 +2,23 @@
 
 const METIN = {
   baslik: 'Stajyer Bilgi Ağı',
-  altBaslik: 'Bulut görünümü · prototip',
+  surumDugme: no => `sürüm ${no} · yenilikler`,
+  yenilikler: 'Yenilikler',
+  yenilikKapat: 'Yenilikleri kapat',
+  surumBaslik: (no, tarih, baslik) => `${no} · ${tarih} · ${baslik}`,
+  yolDugme: 'Yol',
+  yolMenu: 'Öğrenme yolu',
+  yolBaslik: 'Öğrenme yolu',
+  yolOzet: (seviye, g, n) => `${seviye} — ${g}/${n} ders tamamlandı`,
+  yolSiradaki: '▶ sıradaki',
+  yolHazirlaniyor: 'hazırlanıyor',
+  yolGor: 'Yolu gör',
+  buradanBasla: 'Buradan başla',
+  siradakiDers: 'Sıradaki ders',
+  siradakiBilgi: (paket, seviye, g, n) => `${paket} · ${seviye} · ${g}/${n} ders`,
+  hepsiBitti: 'Hazır dersleri bitirdin; yenileri yazılıyor.',
+  siradakiDugme: ad => `Sıradaki ders: ${ad}`,
+  dersTamamlandi: '✓ Ders tamamlandı',
   araEtiket: 'Düğüm ara',
   araYer: 'Ara: ad, terim ya da kimlik',
   sonucYok: 'Eşleşen düğüm yok',
@@ -24,9 +40,9 @@ const METIN = {
   testHazirlaniyor: 'Test hazırlanıyor',
   icerikDurumu: { taslak: 'taslak', incelemede: 'incelemede' },
   taslakNot: 'Taslak içerik: henüz mühendis onayından geçmedi; hata görürsen bildir.',
-  gecildi: (d, t) => `✓ Geçildi ${d}/${t}`,
+  gecildi: (d, t) => `✓ Tamamlandı · ${d}/${t}`,
   sonDeneme: (d, t) => `Son deneme ${d}/${t} · geçmek için %80`,
-  gecilen: n => `${n} düğüm geçildi`,
+  gecilen: n => `${n} ders tamamlandı`,
   sayfaKapat: 'Kapat ve buluta dön (Esc)',
   yukleniyor: 'Yükleniyor…',
   icerikYuklenemedi: 'İçerik yüklenemedi. Site bir sunucudan açılmalı (ör. python -m http.server -d site).',
@@ -95,6 +111,8 @@ const GRUP_RENK = {
   'calisma-kulturu': '#dce8ff',
 };
 const PAKET_RENK = '#ffc94a';
+// Yalnız "tamamlandı" anlamına gelir; başka hiçbir şey bu rengi kullanmaz (bulut.css --gecti ile aynı).
+const GECTI_RENK = '#b48cff';
 const ZEMIN = '#03060f';
 const KENAR_RENK = { on_kosul: '#cfe6ff', devami: '#52f5b0', iliskili: '#7f9cc4', karistirilir: '#ff7a6b', kapsar: '#9fb8ff' };
 const SOLUK_KENAR = '#8fb4ff';
@@ -126,9 +144,14 @@ const baglar = V.kenarlar.map(([tur, a, b]) => {
   return { tur, source: a, target: b };
 });
 const paket = V.paketler[0];
+// Öğrenme yolu: Rise seviyeleri sırasıyla, seviye içinde ön koşul sırasıyla (web/yol.js).
+const YOL = paket ? Yol.sirala(paket.seviyeler, V.kenarlar.filter(k => k[0] === 'on_kosul').map(k => [k[1], k[2]])) : [];
 
 // ---------- durum ----------
 const durum = { hover: null, secili: null, suzgec: null };
+let kayitlar = Ilerleme.oku(); // ilerlemeEsle günceller
+const gecti = d => !!(kayitlar[d.id] && kayitlar[d.id].gecti);
+const siradaki = () => Yol.siradaki(YOL, kayitlar, dugumById);
 const odak = () => durum.hover || durum.secili;
 // Dokunmatikte üzerine gelme yok: ilk dokunuş önizler (durum.hover + yakınlaşma), ikinci dokunuş açar.
 let sonTur = 'mouse';
@@ -158,9 +181,10 @@ function hedef(d) {
   if (f) p = f.komsular.has(d) || d === durum.secili ? 1 : 0.06;
   else if (durum.suzgec) p = durum.suzgec.kume.has(d.id) ? 1 : 0.07;
   let s = pakette(d) ? 1.2 : 1;
+  if (gecti(d)) s *= 1.3; // tamamlanan düğüm uzaktan da seçilsin
   if (d === durum.hover) s *= 1.6;
   else if (d === durum.secili) s *= 1.4;
-  return { renk: pakette(d) ? PAKET_RENK : GRUP_RENK[d.grup], p, s };
+  return { renk: gecti(d) ? GECTI_RENK : pakette(d) ? PAKET_RENK : GRUP_RENK[d.grup], p, s };
 }
 
 const ucAd = l => [l.source.id ?? l.source, l.target.id ?? l.target];
@@ -190,6 +214,7 @@ function parcacik(l) {
 
 // ---------- arayüz metinleri ----------
 document.querySelectorAll('[data-metin]').forEach(e => { e.textContent = METIN[e.dataset.metin]; });
+$('yolDugme').textContent = METIN.yolDugme;
 $('ara').placeholder = METIN.araYer;
 if (matchMedia('(pointer: coarse)').matches) document.querySelector('.ipucu').textContent = METIN.ipucuDokun;
 $('sayac').textContent = METIN.sayac(V.dugumler.length, V.alanlar.length, baglar.length);
@@ -358,7 +383,7 @@ function dugumNesnesi(d) {
 
 const beyaz = { r: 1, g: 1, b: 1 };
 function uygula(d, g) {
-  g.cekirdek.material.color.copy(g.renk).lerp(beyaz, g.hedef.renk === PAKET_RENK ? 0.4 : 0.62);
+  g.cekirdek.material.color.copy(g.renk).lerp(beyaz, g.hedef.renk === PAKET_RENK || g.hedef.renk === GECTI_RENK ? 0.4 : 0.62);
   g.cekirdek.material.opacity = Math.min(1, g.p);
   g.hale.material.color.copy(g.renk);
   g.hale.material.opacity = Math.min(1, g.p) * 0.5;
@@ -490,6 +515,7 @@ async function sahneKur() {
   // Ders ya da test açıkken bulut çizilmez (arkada kalıyor; pil ve işlemci boşa gitmesin).
   document.addEventListener('visibilitychange', () => (document.hidden || sayfaDurum ? graph.pauseAnimation() : graph.resumeAnimation()));
 
+  if (sayfaDurum) graph.pauseAnimation(); // adresle açılan Yol sayfası
   const ilkDugum = dugumById.get(param.get('dugum')) || hashOku()?.d;
   if (ilkDugum) {
     sec(ilkDugum);
@@ -561,14 +587,14 @@ function etiketleriKur() {
     const e = document.createElement('div');
     e.className = `dugum-etiket ${ana ? 'ana' : 'komsu'}`;
     if (ana) {
-      e.append(el('b', null, d.ad), el('span', null, [alanByKod.get(d.alan).ad, METIN.katman[d.katman], METIN.sure(d.sure_dk)].join(' · ')));
+      e.append(adYaz(el('b'), d), el('span', null, [alanByKod.get(d.alan).ad, METIN.katman[d.katman], METIN.sure(d.sure_dk)].join(' · ')));
       if (dokunmatik() && d === durum.hover) {
         // Küçük düğüme yeniden isabet etmek zor; etiketin kendisi de açar.
         e.append(el('i', 'dokun-ipucu', METIN.dokunIpucu));
         e.classList.add('dokunulur');
         e.addEventListener('click', () => sec(d));
       }
-    } else e.textContent = d.ad;
+    } else adYaz(e, d);
     etiketKatmani.append(e);
     dugumEtiketleri.push({ el: e, d });
   };
@@ -741,6 +767,12 @@ function el(etiket, sinif, metin) {
   if (metin != null) e.textContent = metin;
   return e;
 }
+// Düğüm adı; tamamlandıysa başta tamamlandı renginde "✓".
+function adYaz(e, d) {
+  if (gecti(d)) e.append(el('span', 'tik', '✓ '));
+  e.append(d.ad);
+  return e;
+}
 function dugme(sinif, metin, tikla) {
   const b = el('button', sinif ? `dugme ${sinif}` : 'dugme', metin);
   b.type = 'button';
@@ -823,7 +855,7 @@ function paneliCiz(d) {
     for (const k of [...liste].sort((a, b) => a.ad.localeCompare(b.ad, 'tr'))) {
       const b = el('button');
       b.type = 'button';
-      b.append(renkNokta(k), el('span', 'ad', k.ad), el('span', 'katman', METIN.katman[k.katman]));
+      b.append(renkNokta(k), adYaz(el('span', 'ad'), k), el('span', 'katman', METIN.katman[k.katman]));
       b.addEventListener('click', () => sec(k));
       const li = el('li');
       li.append(b);
@@ -877,7 +909,7 @@ function sonuclariCiz(q) {
     li.id = `sonuc-${i}`;
     li.setAttribute('role', 'option');
     li.setAttribute('aria-selected', String(i === etkin));
-    li.append(el('span', 's-ad', d.ad));
+    li.append(adYaz(el('span', 's-ad'), d));
     if (d.icerik) li.append(el('span', 's-ders', METIN.dersVar));
     li.append(el('span', 's-alan', alanByKod.get(d.alan).ad));
     li.addEventListener('mousedown', e => { e.preventDefault(); aramaSec(i); });
@@ -921,6 +953,7 @@ ara.addEventListener('keydown', e => {
 });
 
 document.addEventListener('keydown', e => {
+  if (yenilikKutusu && yenilikKutusu.open) return; // Esc'yi kutu kendisi işler
   if (sayfaDurum) {
     if (e.key === 'Escape') { e.preventDefault(); sayfaKapat(); }
     return;
@@ -957,6 +990,13 @@ menuKapatDugme.innerHTML = KAPAT_SVG;
 menuKapatDugme.addEventListener('click', () => menuKapat());
 menuBaslik.append(el('span', null, METIN.menu), menuKapatDugme);
 menuUst.append(menuBaslik);
+if (paket) {
+  const b = el('button', 'menu-yol hud', METIN.yolMenu);
+  b.type = 'button';
+  // Önce sayfa açılır: menü kapanırken geri tuşu koruması (katmanEsle) sayfa için kalsın.
+  b.addEventListener('click', () => { sayfaAc('yol'); menuKapat(false); });
+  menuUst.append(b);
+}
 if (hazirSayi) {
   const b = el('button', 'menu-hazir hud', METIN.hazirMenu(hazirSayi));
   b.type = 'button';
@@ -995,7 +1035,7 @@ for (const g of V.gruplar) {
 }
 const menuHesap = el('div');
 menuHesap.id = 'menuHesap'; // hesap.js çipi buraya da koyar
-grupNav.append(grupListe, menuHesap);
+grupNav.append(grupListe, menuHesap); // sürüm düğmesi aşağıda (sürüm ve yenilikler) eklenir
 grupNav.addEventListener('click', e => {
   const b = e.target.closest('button[data-tur]');
   if (!b) return;
@@ -1037,6 +1077,122 @@ hazirDugme.addEventListener('click', () => {
   yenile();
   if (hazirListe()) { ara.focus(); aramaYap(); } else sonuclariCiz('');
 });
+
+// ---------- sürüm ve yenilikler ----------
+// Marka altında, Keşfet menüsünün sonunda ve giriş ekranında (hesap.js) aynı düğme; herkes görür.
+const SURUMLER = window.SURUMLER || [];
+let yenilikKutusu = null;
+function surumDugmesi(sinif) {
+  const b = el('button', sinif, SURUMLER.length ? METIN.surumDugme(SURUMLER[0].no) : '');
+  b.type = 'button';
+  b.hidden = !SURUMLER.length;
+  b.setAttribute('aria-haspopup', 'dialog');
+  b.addEventListener('click', yenilikleriAc);
+  return b;
+}
+function yenilikleriAc() {
+  if (!yenilikKutusu) {
+    yenilikKutusu = el('dialog', 'yenilikler');
+    yenilikKutusu.setAttribute('aria-labelledby', 'yenilikBaslik');
+    const ic = el('div', 'yenilik-ic');
+    const ust = el('div', 'yenilik-ust');
+    const h = el('h2', null, METIN.yenilikler);
+    h.id = 'yenilikBaslik';
+    const k = el('button', 'kapat');
+    k.type = 'button';
+    k.innerHTML = KAPAT_SVG;
+    k.setAttribute('aria-label', METIN.yenilikKapat);
+    k.addEventListener('click', () => yenilikKutusu.close());
+    ust.append(h, k);
+    ic.append(ust);
+    for (const s of SURUMLER) {
+      const tarih = new Date(`${s.tarih}T00:00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+      const ul = el('ul');
+      s.maddeler.forEach(m => ul.append(el('li', null, m)));
+      ic.append(el('h3', null, METIN.surumBaslik(s.no, tarih, s.baslik)), ul);
+    }
+    yenilikKutusu.append(ic);
+    // Arka plana (kutunun dışına) tıklayınca kapanır; iç sarmalayıcı bütün kutuyu doldurur.
+    yenilikKutusu.addEventListener('click', e => { if (e.target === yenilikKutusu) yenilikKutusu.close(); });
+    document.body.append(yenilikKutusu); // #kok dışında: giriş ekranında da görünür
+  }
+  yenilikKutusu.showModal();
+  yenilikKutusu.scrollTop = 0;
+}
+$('surumDugme').replaceWith(Object.assign(surumDugmesi('marka-alt surum-dugme'), { id: 'surumDugme' }));
+grupNav.append(surumDugmesi('menu-surum'));
+
+// ---------- öğrenme yolu: sıradaki kartı ve Yol sayfası ----------
+const yolDugme = $('yolDugme');
+yolDugme.hidden = !paket;
+yolDugme.addEventListener('click', () => sayfaAc('yol'));
+const seviyeKisa = s => s.ad.split(' · ')[0]; // "Seviye 1 · Ortak dil" → "Seviye 1"
+// Seviyede dersi olan düğüm sayısı ve bunlardan tamamlananlar.
+function seviyeSay(idler) {
+  const dersli = idler.map(id => dugumById.get(id)).filter(d => d && d.icerik);
+  return { n: dersli.length, g: dersli.filter(gecti).length };
+}
+function dersAc(d) {
+  if (durum.secili !== d) sec(d);
+  sayfaAc('d', d);
+}
+
+const siradakiKart = $('siradaki');
+function siradakiCiz() {
+  siradakiKart.hidden = !paket || !hazirSayi;
+  if (siradakiKart.hidden) return;
+  const d = siradaki();
+  const yolGor = dugme(null, METIN.yolGor, () => sayfaAc('yol'));
+  const eylem = el('div', 'siradaki-eylem');
+  if (!d) {
+    const p = el('p', 'siradaki-ad', METIN.hepsiBitti);
+    p.id = 'siradakiAd';
+    eylem.append(yolGor);
+    siradakiKart.replaceChildren(p, eylem);
+    return;
+  }
+  const s = YOL.find(x => x.idler.includes(d.id));
+  const { g, n } = seviyeSay(s.idler);
+  const ad = el('p', 'siradaki-ad', d.ad);
+  ad.id = 'siradakiAd';
+  eylem.append(dugme('birincil', METIN.dersiAc, () => dersAc(d)), yolGor);
+  siradakiKart.replaceChildren(
+    el('p', 'siradaki-ust', gecilenHalkalar.size ? METIN.siradakiDers : METIN.buradanBasla), ad,
+    el('p', 'siradaki-bilgi', `${METIN.siradakiBilgi(paket.ad, seviyeKisa(s.seviye), g, n)} · ${METIN.sure(d.sure_dk)}`),
+    eylem);
+}
+
+function yolCiz() {
+  const sira = siradaki();
+  const parcalar = YOL.map(({ seviye, idler }) => {
+    const { g, n } = seviyeSay(idler);
+    const det = el('details', 'yol-seviye');
+    det.open = !!sira && idler.includes(sira.id);
+    const ozet = el('summary');
+    const cubuk = el('span', 'yol-cubuk');
+    cubuk.append(el('span'));
+    cubuk.firstChild.style.width = `${n ? (g / n) * 100 : 0}%`;
+    ozet.append(el('span', null, METIN.yolOzet(seviye.ad, g, n)), cubuk);
+    const ol = el('ol', 'yol-liste');
+    idler.forEach((id, i) => {
+      const d = dugumById.get(id);
+      if (!d) return;
+      const satir = el(d.icerik ? 'button' : 'div', 'yol-satir');
+      satir.append(el('span', 'yol-no', String(i + 1)), el('span', 'yol-ad', d.ad), el('span', 'yol-alan', alanByKod.get(d.alan).ad));
+      if (gecti(d)) satir.append(el('span', 'yol-durum tik', '✓'));
+      else if (d === sira) satir.append(el('span', 'yol-durum', METIN.yolSiradaki));
+      else if (!d.icerik) satir.append(el('span', 'yol-durum', METIN.yolHazirlaniyor));
+      if (d === sira) satir.classList.add('sira');
+      if (d.icerik) { satir.type = 'button'; satir.addEventListener('click', () => dersAc(d)); } else satir.classList.add('yok');
+      const li = el('li');
+      li.append(satir);
+      ol.append(li);
+    });
+    det.append(ozet, ol);
+    return det;
+  });
+  sayfaGovde.replaceChildren(...parcalar);
+}
 
 // ---------- dar ekran: arama katmanı, Keşfet menüsü, süzgeç çipi, geri tuşu ----------
 // Bir anda tek katman: menü açılınca panel kapanır; arama katmanı hepsinin üstündedir.
@@ -1155,6 +1311,7 @@ let donusOdak = null;
 const M = window.TestMotoru;
 
 function hashOku() {
+  if (location.hash === '#yol' && paket) return { mod: 'yol', d: null };
   const m = location.hash.match(/^#([dt])\/([a-z0-9-]+)$/);
   const d = m && dugumById.get(m[2]);
   return d && d.icerik ? { mod: m[1], d } : null;
@@ -1164,7 +1321,8 @@ function hashYaz(h) {
 }
 function icerikGetir(id) {
   if (!icerikOnbellek.has(id)) {
-    const p = fetch(`icerik/${id}.json`).then(y => { if (!y.ok) throw new Error(`${y.status}`); return y.json(); });
+    // no-cache: her açılışta sunucuya sorar (değişmediyse 304); yayından sonra eski ders metni kalmaz.
+    const p = fetch(`icerik/${id}.json`, { cache: 'no-cache' }).then(y => { if (!y.ok) throw new Error(`${y.status}`); return y.json(); });
     p.catch(() => icerikOnbellek.delete(id));
     icerikOnbellek.set(id, p);
   }
@@ -1183,8 +1341,8 @@ function satirIci(metin) {
 const satirIciEl = (etiket, sinif, metin) => { const e = el(etiket, sinif); e.append(satirIci(metin)); return e; };
 const gerekenDogru = n => Math.ceil((n * 4) / 5);
 
-async function sayfaAc(mod, d) {
-  if (!d.icerik || (mod === 't' && !d.soru_sayisi)) return;
+async function sayfaAc(mod, d = null) {
+  if (mod !== 'yol' && (!d.icerik || (mod === 't' && !d.soru_sayisi))) return;
   if (!sayfaDurum) {
     donusOdak = document.activeElement;
     sayfa.hidden = false;
@@ -1194,9 +1352,17 @@ async function sayfaAc(mod, d) {
   }
   sayfaDurum = { mod, d };
   const no = ++sayfaNo;
-  hashYaz(`#${mod}/${d.id}`);
+  hashYaz(mod === 'yol' ? '#yol' : `#${mod}/${d.id}`);
   katmanEsle();
   const alan = $('sayfaAlan');
+  if (mod === 'yol') {
+    alan.replaceChildren();
+    $('sayfaBaslik').textContent = METIN.yolBaslik;
+    yolCiz();
+    sayfa.scrollTop = 0;
+    $('sayfaBaslik').focus();
+    return;
+  }
   alan.replaceChildren(renkNokta(d), `${d.alan} · ${alanByKod.get(d.alan).ad}`);
   if (METIN.icerikDurumu[d.icerik_durumu]) alan.append(el('span', 'rozet taslak', METIN.icerikDurumu[d.icerik_durumu]));
   $('sayfaBaslik').textContent = d.ad;
@@ -1413,7 +1579,9 @@ function sonucCiz(t) {
   baslik.tabIndex = -1;
   const puan = el('p', 'puan');
   puan.append(el('b', null, `${p.dogru} / ${p.toplam}`), el('span', null, p.gecti ? METIN.gectin : METIN.gecemedin));
-  kutu.append(baslik, puan, el('p', 'sayfa-bilgi', METIN.gecmeKurali(gerekenDogru(p.toplam), p.toplam)));
+  kutu.append(baslik);
+  if (p.gecti) kutu.append(el('p', 'tamam-not', METIN.dersTamamlandi));
+  kutu.append(puan, el('p', 'sayfa-bilgi', METIN.gecmeKurali(gerekenDogru(p.toplam), p.toplam)));
   const yanlis = t.sonuclar.filter(x => !x.dogru);
   if (yanlis.length) {
     kutu.append(el('h3', null, METIN.yanlislar));
@@ -1430,8 +1598,13 @@ function sonucCiz(t) {
     kutu.append(ul);
   } else kutu.append(el('p', null, METIN.hepsiDogru));
   const eylem = el('div', 'sayfa-eylem');
+  if (p.gecti) {
+    const n = siradaki();
+    eylem.append(n ? dugme('birincil', METIN.siradakiDugme(n.ad), () => dersAc(n))
+      : dugme('birincil', METIN.yolGor, () => sayfaAc('yol')));
+  }
   eylem.append(dugme(p.gecti ? null : 'birincil', METIN.dersiYenidenAc, () => sayfaAc('d', t.d)),
-    dugme(null, METIN.yenidenDene, () => sayfaAc('t', t.d)), dugme(p.gecti ? 'birincil' : null, METIN.bulutaDon, sayfaKapat));
+    dugme(null, METIN.yenidenDene, () => sayfaAc('t', t.d)), dugme(null, METIN.bulutaDon, sayfaKapat));
   kutu.append(eylem);
   sayfaGovde.replaceChildren(kutu);
   sayfa.scrollTop = 0;
@@ -1448,11 +1621,23 @@ function ilerlemeEsle(kayit) {
     etiketKatmani.append(e);
     gecilenHalkalar.set(id, e);
   }
-  $('gecilen').textContent = ` · ${METIN.gecilen(gecilenHalkalar.size)}`;
+  kayitlar = kayit;
+  $('gecilen').replaceChildren(' · ', el('span', 'tik', METIN.gecilen(gecilenHalkalar.size)));
   if (durum.secili) paneliCiz(durum.secili);
+  siradakiCiz();
+  if (graph) yenile(); // tamamlanan düğüm rengi ve etiketteki ✓
 }
 Ilerleme.dinle(ilerlemeEsle);
 ilerlemeEsle(Ilerleme.oku());
+// Ders içindeki [[id]] bağlantısı adres gezinmesi yapmadan açılır: dar ekranda gezinme, geri tuşu
+// korumasına (popstate) takılıp dersi kapatıyordu.
+sayfaGovde.addEventListener('click', o => {
+  const a = o.target.closest('a[href^="#d/"]');
+  const d = a && dugumById.get(a.getAttribute('href').slice(3));
+  if (!d) return;
+  o.preventDefault();
+  if (d.icerik) dersAc(d); else { sayfaKapat(); sec(d); }
+});
 window.addEventListener('hashchange', () => {
   const h = hashOku();
   if (!h) {
@@ -1462,7 +1647,7 @@ window.addEventListener('hashchange', () => {
     if (d) { hashYaz(''); sec(d); }
     return;
   }
-  if (durum.secili !== h.d) sec(h.d);
+  if (h.d && durum.secili !== h.d) sec(h.d);
   sayfaAc(h.mod, h.d);
 });
 
@@ -1473,7 +1658,8 @@ for (const tur of ['grup', 'alan', 'paket', 'hazir']) {
 if (durum.suzgec && durum.suzgec.tur === 'paket') { seviyeKutusu.hidden = false; paketDugme.setAttribute('aria-expanded', 'true'); }
 arayuzuEsle();
 // Konsoldan inceleme ve otomatik deneme için.
-window.bulut = { durum, dugumById, get graph() { return graph; } };
+// surumDugmesi: hesap.js giriş ekranına aynı "yenilikler" düğmesini koyar.
+window.bulut = { durum, dugumById, surumDugmesi, get graph() { return graph; } };
 const ilkSayfa = hashOku();
 if (ilkSayfa) sayfaAc(ilkSayfa.mod, ilkSayfa.d);
 sahneKur().then(() => {

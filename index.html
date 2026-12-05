@@ -6,7 +6,7 @@
 <title>Bilgi Bulutu</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="bulut.css">
+<link rel="stylesheet" href="bulut.css?v=425be60402">
 </head>
 <body>
 <div id="kok" lang="tr">
@@ -16,7 +16,7 @@
 <header class="ust">
   <div class="marka">
     <span class="marka-ad" data-metin="baslik"></span>
-    <span class="marka-alt" data-metin="altBaslik"></span>
+    <button id="surumDugme" class="marka-alt surum-dugme" type="button"></button>
   </div>
   <div class="arama hud">
     <label for="ara" class="gizli" data-metin="araEtiket"></label>
@@ -27,6 +27,7 @@
     <ul id="sonuclar" class="hud" role="listbox" hidden></ul>
   </div>
   <div class="paket">
+    <button id="yolDugme" class="hud" type="button"></button>
     <button id="hazirDugme" class="hud" type="button" aria-pressed="false" hidden></button>
     <button id="paketDugme" class="hud" type="button" aria-expanded="false" aria-controls="seviyeler"></button>
     <!-- Dar ekran: arama katmanı ve Keşfet menüsü (gruplar, paket, hazır dersler) -->
@@ -42,12 +43,15 @@
 
 <aside id="panel" class="panel hud" hidden tabindex="-1"></aside>
 
+<!-- Sıradaki ders: ana ekranda kalıcı kart (panel, menü, arama ya da sayfa açıkken gizli) -->
+<section id="siradaki" class="siradaki hud" aria-labelledby="siradakiAd" hidden></section>
+
 <footer class="alt">
   <span><span id="sayac"></span><span id="gecilen"></span></span>
   <span class="ipucu" data-metin="ipucu"></span>
 </footer>
 
-<!-- Ders ve test görünümü: bulutun üstünde açılır; adres #d/<id> ya da #t/<id> -->
+<!-- Ders, test ve yol görünümü: bulutun üstünde açılır; adres #d/<id>, #t/<id> ya da #yol -->
 <section id="sayfa" class="sayfa" role="dialog" aria-modal="true" aria-labelledby="sayfaBaslik" hidden>
   <div class="sayfa-kagit">
     <header class="sayfa-ust">
@@ -76,11 +80,13 @@
   }
 }
 </script>
-<script src="veri.js"></script>
-<script src="ilerleme.js"></script>
-<script src="test_motoru.js"></script>
-<script src="bulut.js"></script>
-<script type="module" src="hesap.js"></script>
+<script src="veri.js?v=425be60402"></script>
+<script src="surumler.js?v=425be60402"></script>
+<script src="ilerleme.js?v=425be60402"></script>
+<script src="test_motoru.js?v=425be60402"></script>
+<script src="yol.js?v=425be60402"></script>
+<script src="bulut.js?v=425be60402"></script>
+<script type="module" src="hesap.js?v=425be60402"></script>
 </div>
 </body>
 </html>

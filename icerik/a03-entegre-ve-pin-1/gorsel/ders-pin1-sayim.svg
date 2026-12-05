@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310">
+  <title>Pin 1 işareti ve saat yönünün tersine pin sayımı</title>
+  <desc>Solda 8 bacaklı bir entegre üstten görünüyor, çentik yukarıda: pin 1 sol üstte, sol kenar yukarıdan aşağı 1-4, sağ kenar aşağıdan yukarı 5-8; ok U çiziyor. Sağda aynı tür entegre yatay duruyor, nokta sol alt köşede: alt sıra soldan sağa 1-4, üst sıra sağdan sola 5-8.</desc>
+  <rect width="720" height="310" fill="#fff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#fff"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- sol: çentik yukarı -->
+    <g fill="#cbd5e1" stroke="#334155">
+      <rect x="80" y="75" width="30" height="12"/><rect x="80" y="115" width="30" height="12"/>
+      <rect x="80" y="155" width="30" height="12"/><rect x="80" y="195" width="30" height="12"/>
+      <rect x="210" y="75" width="30" height="12"/><rect x="210" y="115" width="30" height="12"/>
+      <rect x="210" y="155" width="30" height="12"/><rect x="210" y="195" width="30" height="12"/>
+    </g>
+    <rect x="110" y="50" width="100" height="180" rx="4" fill="#334155"/>
+    <path d="M146 50A14 14 0 0 0 174 50Z" fill="#fff"/>
+    <text x="64" y="86">1</text><text x="64" y="126">2</text><text x="64" y="166">3</text><text x="64" y="206">4</text>
+    <text x="248" y="206">5</text><text x="248" y="166">6</text><text x="248" y="126">7</text><text x="248" y="86">8</text>
+    <text x="180" y="40">çentik</text>
+    <path d="M132 78V200Q132 212 144 212H176Q188 212 188 200V80" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+    <text x="40" y="270">Çentik yukarı: pin 1 sol üstte,</text>
+    <text x="40" y="290">sayım U çizer; pin 8 sağ üstte.</text>
+    <!-- sağ: nokta sol altta -->
+    <g transform="translate(380 0)">
+      <g fill="#cbd5e1" stroke="#334155">
+        <rect x="58" y="180" width="14" height="24"/><rect x="108" y="180" width="14" height="24"/>
+        <rect x="158" y="180" width="14" height="24"/><rect x="208" y="180" width="14" height="24"/>
+        <rect x="58" y="76" width="14" height="24"/><rect x="108" y="76" width="14" height="24"/>
+        <rect x="158" y="76" width="14" height="24"/><rect x="208" y="76" width="14" height="24"/>
+      </g>
+      <rect x="40" y="100" width="200" height="80" rx="4" fill="#334155"/>
+      <circle cx="58" cy="164" r="6" fill="#fff"/>
+      <text x="60" y="224">1</text><text x="110" y="224">2</text><text x="160" y="224">3</text><text x="210" y="224">4</text>
+      <text x="210" y="68">5</text><text x="160" y="68">6</text><text x="110" y="68">7</text><text x="60" y="68">8</text>
+      <path d="M75 162H222V120H78" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+      <text x="0" y="270">Nokta sol altta: alt sıra soldan sağa 1–4,</text>
+      <text x="0" y="290">üst sıra sağdan sola 5–8.</text>
+    </g>
+  </g>
+</svg>

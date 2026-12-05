@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 230" font-family="sans-serif" font-size="16">
+  <title>SI ön ek merdiveni</title>
+  <desc>Soldan sağa yedi kutu: M (10 üzeri 6), k (10 üzeri 3), ön eksiz birim, m (10 üzeri eksi 3), µ (10 üzeri eksi 6), n (10 üzeri eksi 9), p (10 üzeri eksi 12). Komşu kutular arasında 1000 kat fark var. Sağa giderken birim küçülür ve sayı 1000 ile çarpılır; sola giderken birim büyür ve sayı 1000'e bölünür. Altta örnek: 0,33 µF = 330 nF = 330 000 pF.</desc>
+  <rect width="700" height="230" fill="#ffffff"/>
+  <g fill="none" stroke="#1f4e8c" stroke-width="2">
+    <rect x="15" y="70" width="80" height="60" rx="6"/>
+    <rect x="110" y="70" width="80" height="60" rx="6"/>
+    <rect x="205" y="70" width="90" height="60" rx="6" stroke-dasharray="5 4"/>
+    <rect x="310" y="70" width="80" height="60" rx="6"/>
+    <rect x="405" y="70" width="80" height="60" rx="6"/>
+    <rect x="500" y="70" width="80" height="60" rx="6"/>
+    <rect x="595" y="70" width="80" height="60" rx="6"/>
+  </g>
+  <g text-anchor="middle" fill="#1f4e8c" font-weight="bold" font-size="20">
+    <text x="55" y="98">M</text><text x="150" y="98">k</text><text x="250" y="98">birim</text>
+    <text x="350" y="98">m</text><text x="445" y="98">µ (u)</text><text x="540" y="98">n</text><text x="635" y="98">p</text>
+  </g>
+  <g text-anchor="middle" fill="#222222" font-size="14">
+    <text x="55" y="120">10⁶</text><text x="150" y="120">10³</text><text x="250" y="120">V, A, Ω, F…</text>
+    <text x="350" y="120">10⁻³</text><text x="445" y="120">10⁻⁶</text><text x="540" y="120">10⁻⁹</text><text x="635" y="120">10⁻¹²</text>
+  </g>
+  <g stroke="#b35900" stroke-width="2" fill="#b35900">
+    <line x1="60" y1="40" x2="640" y2="40"/>
+    <polygon points="640,34 652,40 640,46"/>
+    <line x1="60" y1="160" x2="640" y2="160"/>
+    <polygon points="60,154 48,160 60,166"/>
+  </g>
+  <text x="350" y="30" text-anchor="middle" fill="#b35900">sağa her adım: birim küçülür, sayı × 1000</text>
+  <text x="350" y="182" text-anchor="middle" fill="#b35900">sola her adım: birim büyür, sayı ÷ 1000</text>
+  <text x="350" y="214" text-anchor="middle" fill="#222222">Örnek: 0,33 µF = 330 nF = 330 000 pF</text>
+</svg>
