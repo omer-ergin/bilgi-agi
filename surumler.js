@@ -2,6 +2,17 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '0.8',
+    tarih: '2026-12-05',
+    baslik: 'Üç yeni alan',
+    maddeler: [
+      'Elektronik malzemeleri ve kimya: yarı iletkenler, GaN ve SiC, LED, kondansatör ve direnç yapısı, kontak kaplamaları, korozyon, ark, sıvı metaller.',
+      'Enerji dönüşümü ve ısı: verim, yenilenebilir ve yenilenemez kaynaklar, depolama, soğutucu, ısı borusu, termal macun ve sıvı soğutma.',
+      'Ses ve akustik: mikrofon türleri, yükselteçler, uğultu ve toprak döngüsü, ses için desibel, oda akustiği.',
+      'Yeni konular: işlemcinin iç yapısı ve SoC, sinyal üreteci, laboratuvar aletleri haritası, yüksek gerilimde yalıtım mesafesi.',
+    ],
+  },
+  {
     no: '0.7',
     tarih: '2026-12-05',
     baslik: 'Kayıt güvencesi ve hata bildirimi',
