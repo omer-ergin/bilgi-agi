@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260">
+  <title>6000 token'lık bağlam penceresinde kuralın dışarı düşmesi</title>
+  <desc>Üstte 6000 token'lık pencere çerçevesi. İçine sırayla kural 400, geçmiş 4300, yeni soru 700 ve yanıt 800 token diziliyor; toplam 6200 token olduğu için dizi pencereyi 200 token aşıyor. Pencere en yeniyi tutacak biçimde kaydığında en soldaki kuralın ilk 200 token'ı çerçevenin dışında kalıyor. Altta yeni oturum: kural 400, soru 700, yanıt 800, toplam 1900 token, pencerede bol yer var.</desc>
+  <rect width="760" height="260" fill="#fff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- ölçek: 1 token = 0.11 px; 6000 token = 660 px -->
+    <text x="20" y="24" font-size="15" font-weight="bold">Eski oturum: 400 + 4300 + 700 + 800 = 6200 token</text>
+    <!-- dizi, pencereyi sağdan hizalı; sola 22 px taşar -->
+    <g stroke="#334155" stroke-width="1.5">
+      <rect x="58" y="50" width="44" height="44" fill="#fde68a"/>
+      <rect x="102" y="50" width="473" height="44" fill="#fff"/>
+      <rect x="575" y="50" width="77" height="44" fill="#fff"/>
+      <rect x="652" y="50" width="88" height="44" fill="#fff"/>
+    </g>
+    <text x="62" y="77">kural</text>
+    <text x="270" y="77">geçmiş: iki hata kaydı ve 40 mesaj</text>
+    <text x="586" y="77">soru</text>
+    <text x="664" y="77">yanıt</text>
+    <!-- pencere çerçevesi -->
+    <rect x="80" y="42" width="660" height="60" fill="none" stroke="#9a3412" stroke-width="3"/>
+    <text x="560" y="120" fill="#9a3412">pencere: 6000 token</text>
+    <text x="20" y="120" fill="#9a3412">dışarıda kalan:</text>
+    <text x="20" y="138" fill="#9a3412">kuralın 200 token'ı</text>
+    <path d="M69 102V108" stroke="#9a3412" stroke-width="2"/>
+    <!-- yeni oturum -->
+    <text x="20" y="180" font-size="15" font-weight="bold">Yeni oturum: 400 + 700 + 800 = 1900 token</text>
+    <g stroke="#334155" stroke-width="1.5">
+      <rect x="80" y="196" width="44" height="44" fill="#fde68a"/>
+      <rect x="124" y="196" width="77" height="44" fill="#fff"/>
+      <rect x="201" y="196" width="88" height="44" fill="#fff"/>
+    </g>
+    <text x="84" y="223">kural</text>
+    <text x="134" y="223">soru</text>
+    <text x="212" y="223">yanıt</text>
+    <rect x="80" y="188" width="660" height="60" fill="none" stroke="#9a3412" stroke-width="3"/>
+    <text x="420" y="223">boş yer: 4100 token</text>
+  </g>
+</svg>

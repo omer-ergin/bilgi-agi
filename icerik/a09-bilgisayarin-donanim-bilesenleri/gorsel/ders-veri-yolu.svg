@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310">
+  <title>Program açılırken ve kaydedilirken verinin yolu</title>
+  <desc>Anakartın üzerinde soldan sağa SSD, RAM, CPU ve GPU kutuları. Oklar: 1 SSD'den RAM'e yükleme, 2 RAM'den CPU'ya komut ve veri, 3 CPU'dan GPU'ya çizim işi, 4 GPU'dan HDMI ya da DisplayPort ile monitöre görüntü. Alttaki geri ok 5 kaydetmede verinin RAM'den SSD'ye yazıldığını gösterir. En altta PSU, prizdeki AC'yi DC'ye çevirip anakarta besleme verir.</desc>
+  <rect width="760" height="310" fill="#fff"/>
+  <defs>
+    <marker id="uc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#075985"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- anakart -->
+    <rect x="15" y="30" width="590" height="185" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+    <text x="25" y="22">anakart: parçaları taşır, veri ve gücü dağıtır</text>
+    <!-- kutular -->
+    <g fill="none" stroke="#334155" stroke-width="2.5">
+      <rect x="35" y="70" width="110" height="60" rx="6"/>
+      <rect x="185" y="70" width="110" height="60" rx="6"/>
+      <rect x="335" y="70" width="110" height="60" rx="6"/>
+      <rect x="485" y="70" width="100" height="60" rx="6"/>
+      <rect x="640" y="70" width="105" height="60" rx="6"/>
+      <rect x="230" y="245" width="250" height="50" rx="6"/>
+    </g>
+    <text x="72" y="98" font-weight="bold">SSD</text>
+    <text x="55" y="118" font-size="14">kalıcı depo</text>
+    <text x="220" y="98" font-weight="bold">RAM</text>
+    <text x="198" y="118" font-size="14">uçucu, çalışma</text>
+    <text x="372" y="98" font-weight="bold">CPU</text>
+    <text x="347" y="118" font-size="14">komut yürütür</text>
+    <text x="517" y="98" font-weight="bold">GPU</text>
+    <text x="497" y="118" font-size="14">görüntü çizer</text>
+    <text x="656" y="105">monitör</text>
+    <text x="245" y="275">PSU: prizdeki AC → DC besleme</text>
+    <!-- akış okları -->
+    <g stroke="#075985" stroke-width="2.5" fill="none" marker-end="url(#uc)">
+      <path d="M145 92H183"/>
+      <path d="M295 92H333"/>
+      <path d="M445 92H483"/>
+      <path d="M585 92H638"/>
+      <path d="M240 130V175H90V132"/>
+      <path d="M355 245V217"/>
+    </g>
+    <g font-size="14" fill="#075985">
+      <text x="152" y="62">1 yükle</text>
+      <text x="300" y="62">2 komut</text>
+      <text x="449" y="62">3 çizim</text>
+      <text x="590" y="62">4 HDMI/DP</text>
+      <text x="100" y="198">5 kaydet: RAM → SSD</text>
+      <text x="362" y="236">DC</text>
+    </g>
+  </g>
+</svg>
