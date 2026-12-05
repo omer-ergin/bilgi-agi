@@ -120,7 +120,10 @@ function girisEkrani() {
   sGiris.onclick = () => { kipSec('giris'); hataYeri.textContent = ''; };
   sKayit.onclick = () => { kipSec('kayit'); hataYeri.textContent = ''; };
   kipSec(location.hash.startsWith('#davet/') ? 'kayit' : 'giris');
-  if (kip === 'kayit') f.davet.value = decodeURIComponent(location.hash.slice(7));
+  if (kip === 'kayit') {
+    const ham = location.hash.slice(7);
+    try { f.davet.value = decodeURIComponent(ham); } catch { f.davet.value = ham; } // bozuk % kaçışı sayfayı kırmasın
+  }
 
   f.onsubmit = async ev => {
     ev.preventDefault();
@@ -174,7 +177,8 @@ function hesapCipi(profil) {
   const c = document.createElement('button');
   c.type = 'button';
   c.textContent = METIN.cikis;
-  c.onclick = async () => { await sb.auth.signOut(); location.reload(); };
+  // local: sunucuya ulaşılamasa da bu cihazdaki oturum silinir (ortak bilgisayar).
+  c.onclick = async () => { await sb.auth.signOut({ scope: 'local' }); location.reload(); };
   kap.append(c);
   return kap;
 }
@@ -194,7 +198,8 @@ function yazici(tablo, temel, uid) {
       const { error } = await sb.from(tablo).upsert(satirlar, { onConflict: 'istemci_kimlik', ignoreDuplicates: true });
       if (!error) return;
       // Kod ya da metin eksik şemayı gösteriyorsa (sürüm farkıyla kod değişebilir) geri düş.
-      const sema = SUTUN_YOK.has(error.code) || TABLO_YOK.has(error.code) || /column|on conflict|schema cache|relation/i.test(error.message || '');
+      // 22xxx/23xxx: satırın kendisi hatalı (kısıt ihlali); mesajında "relation" geçse de şema eksikliği değildir.
+      const sema = !/^2[23]/.test(error.code || '') && (SUTUN_YOK.has(error.code) || TABLO_YOK.has(error.code) || /column|on conflict|schema cache|relation/i.test(error.message || ''));
       if (!temel && sema) return; // olay tablosu yok: olay atılır
       if (!temel || !sema) throw error;
       zengin = false;
@@ -312,7 +317,9 @@ if (document.getElementById('kok')) {
     } catch (e) {
       kuruldu = false;
       console.error(e);
-      if (ekran) ekran.querySelector('.giris-hata').textContent = METIN.hata.yukle;
+      // Kayıtlı oturumla açılışta ekran yoktur; hesapsız sürdürmek sonuçları yalnız tarayıcıya yazar, sonra silinir.
+      if (!ekran) { ekran = girisEkrani(); document.body.append(ekran); document.body.classList.add('giris-acik'); }
+      ekran.querySelector('.giris-hata').textContent = METIN.hata.yukle;
     }
   };
   const { data } = await sb.auth.getSession();

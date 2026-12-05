@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=04e888495b';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=bf327fc588';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -49,6 +49,7 @@ const dugme = (metin, tikla, sinif = '') => {
   return b;
 };
 const paragraf = (metin, sinif = 'durum') => Object.assign(document.createElement('p'), { className: sinif, textContent: metin });
+const sar = t => { const d = document.createElement('div'); d.className = 'tablo-kap'; d.append(t); return d; };
 // 05-veri.sql çalıştırılmadıysa RPC ve görünümler yoktur; yönetici ne yapacağını görsün.
 const semaYok = e => /PGRST202|PGRST205|42P01|42883|could not find/i.test(`${e?.code} ${e?.message}`);
 const semaMetni = e => (semaYok(e) ? 'Sunucuda yok: supabase/05-veri.sql çalıştırılmalı.' : e.message);
@@ -98,7 +99,6 @@ function detayGoster(p, k) {
     hucreler: [dugumAdi.get(id) || id, `${r.dogru}/${r.toplam}`, r.gecti ? 'geçti' : 'kaldı', tarih(r.tarih)],
     sinif: [null, null, r.gecti ? 'gecti' : 'kalmadi'],
   })));
-  const sar = t => { const d = document.createElement('div'); d.className = 'tablo-kap'; d.append(t); return d; };
   kap.append(h, sar(sev), h2, kayitlar.length ? sar(dt) : paragraf('Henüz deneme yok.'));
 
   // Hesap işlemleri: e-posta yapay olduğu için şifre kurtarma yalnız buradan (05-veri.sql sifre_sifirla).
@@ -216,7 +216,6 @@ async function icgoruGoster() {
   tablo(t2, [['Düğüm'], ['Deneme', 1], ['Kişi', 1], ['Geçen', 1], ['Ort. doğru', 1]], dugumler.data.map(r => ({
     hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, r.deneme, r.kisi, r.gecen, `%${Math.round(r.ort_oran * 100)}`],
   })));
-  const sar = t => { const d = document.createElement('div'); d.className = 'tablo-kap'; d.append(t); return d; };
   kap.append(h1, sorular.data.length ? sar(t1) : paragraf('Henüz yeterli soru düzeyinde kayıt yok; testler çözüldükçe dolar.'),
     h2, dugumler.data.length ? sar(t2) : paragraf('Henüz yeterli deneme yok.'));
 }

@@ -1780,7 +1780,10 @@ function cevapMetni(o, cevap) {
 }
 
 function testBaslat(d, c) {
-  const t = { d, sorular: M.soruSec(c.sorular).map(s => M.hazirla(s)), sonuclar: [], basla: performance.now() };
+  // Bazı parametre değerlerinde hesaplanamayan soru atlanır; test yine açılır.
+  const sorular = M.soruSec(c.sorular).flatMap(s => { try { return [M.hazirla(s)]; } catch (e) { console.warn(s.id, e); return []; } });
+  if (!sorular.length) { sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi)); return; }
+  const t = { d, sorular, sonuclar: [], basla: performance.now() };
   aktifTest = t;
   Ilerleme.olayYaz('test_basladi', d.id, { soru: t.sorular.length });
   soruCiz(t);
@@ -1912,6 +1915,7 @@ function soruCiz(t) {
     parca.push(aciklama, bildirimDugmesi(t.d, s.id));
     geri.replaceChildren(...parca);
     const son = t.sonuclar.length === t.sorular.length;
+    if (son) testKaydet(t); // sonuç ekranı açılmadan sayfa kapanırsa da kayıt gitsin
     const ileri = dugme('birincil', son ? METIN.sonucuGor : METIN.sonraki, () => (son ? sonucCiz(t) : soruCiz(t)));
     eylem.replaceChildren(ileri);
     ileri.focus();
@@ -1923,7 +1927,7 @@ function soruCiz(t) {
   (form.querySelector('input:not(:disabled), .ok:not(:disabled)') || cevapla).focus({ preventScroll: true });
 }
 
-function sonucCiz(t) {
+function testKaydet(t) {
   const p = M.puanla(t.sonuclar);
   aktifTest = null;
   // Her deneme geçmişe yazılır; geçilmiş düğümün geri kapanmaması kuralı Ilerleme'de.
@@ -1936,6 +1940,10 @@ function sonucCiz(t) {
     ...p, tarih: new Date().toISOString(), ayrinti, icerik_surumu: V.surum || null,
     sure_sn: Math.min(86400, Math.round((performance.now() - t.basla) / 1000)), istemci: istemciSinifi(),
   });
+}
+
+function sonucCiz(t) {
+  const p = M.puanla(t.sonuclar);
   const kutu = el('div', `sonuc ${p.gecti ? 'gecti' : 'gecmedi'}`);
   const baslik = el('h2', null, METIN.sonuc);
   baslik.tabIndex = -1;
