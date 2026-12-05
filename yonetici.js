@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=becaba6f6b';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=9dd93be0b1';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -241,6 +241,23 @@ async function bildirimleriGoster(profiller) {
   $('bildirimler').replaceChildren(d);
 }
 
+// Pratik görev kayıtları: öğrencinin "Görevi yaptım" beyanı ve notu (olay: gorev_tamam).
+async function gorevleriGoster(profiller) {
+  const ad = new Map(profiller.map(p => [p.id, p.kullanici_adi]));
+  const { data, error } = await sb.from('olaylar').select('kullanici_id, dugum_id, veri, zaman').eq('tur', 'gorev_tamam')
+    .order('zaman', { ascending: false }).limit(200);
+  if (error) { $('gorevler').replaceChildren(paragraf(semaMetni(error))); return; }
+  if (!data.length) { $('gorevler').replaceChildren(paragraf('Henüz tamamlanan görev yok.')); return; }
+  const t = document.createElement('table');
+  tablo(t, [['Zaman'], ['Kullanıcı'], ['Ders'], ['Not']], data.map(g => {
+    const m = document.createElement('span');
+    m.className = 'serbest';
+    m.textContent = g.veri?.not || '';
+    return { hucreler: [tarih(g.zaman), ad.get(g.kullanici_id) || '–', dugumAdi.get(g.dugum_id) || g.dugum_id || '–', m] };
+  }));
+  $('gorevler').replaceChildren(sar(t));
+}
+
 // Yedek: Free planda Supabase yedeği yok (DURUM karar 17). RLS yöneticiye bütün satırları gösterir; auth.users buradan okunamaz.
 // Sayfalama sırası birincil anahtarla sabit; yoksa range() sayfaları arasında satır kayabilir.
 const YEDEK_TABLOLARI = [['profiller', 'id'], ['denemeler', 'id'], ['okumalar', 'id'], ['olaylar', 'id'], ['davet_kodlari', 'kod']];
@@ -278,6 +295,7 @@ if (!session) {
       durum('');
       icgoruGoster().catch(e => $('icgoru').replaceChildren(paragraf(e.message)));
       bildirimleriGoster(profiller).catch(e => $('bildirimler').replaceChildren(paragraf(e.message)));
+      gorevleriGoster(profiller).catch(e => $('gorevler').replaceChildren(paragraf(e.message)));
       sb.rpc('eski_olaylari_temizle').then(({ error }) => { if (error && !semaYok(error)) console.warn('olay temizliği:', error.message); });
       await kodlariGoster().catch(e => { $('davetDurum').textContent = `Kodlar okunamadı (supabase/02-yonetici.sql çalıştırıldı mı?): ${e.message}`; });
     } catch (e) {

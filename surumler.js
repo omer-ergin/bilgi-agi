@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.02',
+    tarih: '2026-12-05',
+    baslik: 'Pratik görevini işaretle',
+    maddeler: [
+      'Pratik görevin sonunda "Görevi yaptım" düğmesi: yaptığını işaretle, istersen bir satır not bırak.',
+      'Testlerde doğru cevap artık şıkların uzunluğundan belli olmuyor; aynı fikri ölçen sorular art arda gelmiyor.',
+    ],
+  },
+  {
     no: '1.01',
     tarih: '2026-12-05',
     baslik: 'Daha anlaşılır Türkçe',

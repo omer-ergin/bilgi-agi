@@ -244,12 +244,15 @@ function onayPenceresi() {
 
 async function oturumuKur(oturum) {
   const uid = oturum.user.id;
-  const [p, d, o] = await Promise.all([
+  const [p, d, o, g] = await Promise.all([
     // '*': 05-veri.sql'in eklediği sütunlar (kurum, aydinlatma_surumu) varsa gelir, yoksa sorgu bozulmaz.
     sb.from('profiller').select('*').eq('id', uid).single(),
     hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih').eq('kullanici_id', uid).order('tarih')),
     hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'))
       .then(data => ({ data }), error => ({ error })),
+    // Pratik görev kayıtları (olay: gorev_tamam). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.
+    hepsi(() => sb.from('olaylar').select('dugum_id, veri, zaman').eq('kullanici_id', uid).eq('tur', 'gorev_tamam').order('zaman'))
+      .catch(() => []),
   ]);
   if (p.error) throw p.error;
   // Okuma tablosu yoksa (supabase/04-profil.sql çalıştırılmadı) okumalar tarayıcıda bekler; giriş bozulmaz.
@@ -286,6 +289,7 @@ async function oturumuKur(oturum) {
     kayitlar: kayitlariTopla(d),
     denemeler: d,
     okumalar: o.error ? null : o.data,
+    gorevler: g,
     kimlik: uid,
     yazicilar: {
       denemeler: yazici('denemeler', ['dugum_id', 'dogru', 'toplam', 'gecti', 'tarih'], uid),

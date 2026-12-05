@@ -625,7 +625,8 @@ body.giris-acik #kok > :not(#sahne) { visibility: hidden; }
 .bildir-ac:hover { color: var(--isik); }
 .bildir-form { display: grid; gap: 10px; max-width: 560px; }
 .bildir-form textarea { padding: 10px 12px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); color: var(--metin); font: 400 16px/1.45 var(--govde-yuz); resize: vertical; }
-.bildir-form textarea:focus { outline: none; border-color: var(--isik); }
+.bildir-form textarea:focus, .bildir-form input:focus { outline: none; border-color: var(--isik); }
+.bildir-form input { height: 44px; padding: 0 12px; background: rgba(14, 24, 46, 0.6); border: 1px solid var(--cizgi-guclu); color: var(--metin); font: 400 16px var(--govde-yuz); }
 .bildir-eylem { display: flex; flex-wrap: wrap; gap: 10px; }
 /* Sunucuya gönderilemeyen kayıt bandı (web/ilerleme.js kuyruğu) */
 .bekleyen-bant { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 12px;

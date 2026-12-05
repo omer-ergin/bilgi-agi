@@ -90,6 +90,9 @@ const METIN = {
   bildirKisa: 'Birkaç kelimeyle ne gördüğünü yaz.',
   bildirTamam: 'Teşekkürler, bildirimin iletildi.',
   bildirHesapsiz: 'Bildirim için giriş yapmalısın.',
+  gorevYaptim: 'Görevi yaptım',
+  gorevNotYer: 'İstersen bir satır not: ne yaptın, ne gördün?',
+  gorevTamam: (tarih, not) => `Görevi ${tarih} tarihinde yaptın.${not ? ` Notun: ${not}` : ''}`,
   bekleyen: n => `${n} kayıt gönderilemedi; bağlantı gelince kendiliğinden gider.`,
   simdiDene: 'Şimdi dene',
   seriAna: n => `${n} günlük seri`,
@@ -1724,6 +1727,28 @@ function bildirimDugmesi(d, soru = null) {
   return kap;
 }
 
+// Pratik görev kaydı: öğrencinin kendi beyanı (olay: gorev_tamam). Dersin tamamlanması yine teste bağlıdır.
+function gorevKaydi(d) {
+  const kap = el('div', 'bildir');
+  const ciz = () => {
+    const k = Ilerleme.gorevler()[d.id];
+    if (k) { kap.replaceChildren(el('p', 'sayfa-bilgi', METIN.gorevTamam(tarihMetni(k.tarih), k.not))); return; }
+    const f = el('form', 'bildir-form');
+    const not = el('input');
+    Object.assign(not, { type: 'text', maxLength: 300, placeholder: METIN.gorevNotYer });
+    not.setAttribute('aria-label', METIN.gorevNotYer);
+    const gonder = el('button', 'dugme birincil', METIN.gorevYaptim);
+    gonder.type = 'submit';
+    const eylem = el('div', 'bildir-eylem');
+    eylem.append(gonder);
+    f.append(not, eylem);
+    f.addEventListener('submit', ev => { ev.preventDefault(); Ilerleme.gorevYaz(d.id, not.value.trim()); ciz(); });
+    kap.replaceChildren(f);
+  };
+  ciz();
+  return kap;
+}
+
 const SAYFA_MOD = new Set(['yol', 'profil']); // düğüme bağlı olmayan sayfalar
 
 async function sayfaAc(mod, d = null) {
@@ -1809,7 +1834,7 @@ function dersCiz(d, c) {
     const gorev = el('article', 'ders gorev');
     gorev.innerHTML = c.gorev_html;
     gorev.querySelector('h1')?.remove();
-    parcalar.push(el('h2', 'gorev-baslik', METIN.gorev), gorev);
+    parcalar.push(el('h2', 'gorev-baslik', METIN.gorev), gorev, gorevKaydi(d));
   }
   // Dar ekranda geniş tablo sayfayı değil kendi kutusunu kaydırsın.
   for (const p of parcalar) p.querySelectorAll?.('table').forEach(t => { const k = el('div', 'tablo'); t.replaceWith(k); k.append(t); });

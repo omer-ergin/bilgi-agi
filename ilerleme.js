@@ -4,6 +4,8 @@
 //                                    sonuc: { dogru, toplam, gecti, tarih, ayrinti?, icerik_surumu?, sure_sn?, istemci? }
 //   okumaYaz(id, acilis, sure_sn)  → ders okuma kaydı (profil: kaldığın yer, okuma süresi)
 //   olayYaz(tur, dugum_id, veri)   → olay günlüğü (yalnız hesapla; supabase/05-veri.sql)
+//   gorevYaz(dugum_id, not)        → pratik görev "yaptım" kaydı (olay: gorev_tamam; hesapsızken bu tarayıcıda)
+//   gorevler()                     → { <dugum_id>: { tarih, not } }
 //   gecmis()                       → { denemeler: [...], okumalar: [...], okumaSunucuda }
 //   dinle(fn)                      → fn(oku()) her değişimde; dönen işlev aboneliği bitirir
 //   bekleyenDinle(fn)              → fn(n): sunucuya gönderilemeyip bekleyen kayıt sayısı (gönderim denemesinden sonra)
@@ -19,6 +21,7 @@ globalThis.Ilerleme = (() => {
   const ANAHTAR = 'stajyer-bilgi-agi.ilerleme.v1';
   const OKUMA_ANAHTAR = 'muhendis-bilgi-agi.okumalar.v1';
   const KUYRUK_ANAHTAR = 'muhendis-bilgi-agi.kuyruk.v1';
+  const GOREV_ANAHTAR = 'muhendis-bilgi-agi.gorevler.v1';
   const KUYRUK_SINIR = 2000;
   const PARTI = 200;
   const TABLOLAR = ['denemeler', 'okumalar', 'olaylar'];
@@ -35,6 +38,8 @@ globalThis.Ilerleme = (() => {
   let denemeler = Object.entries(kayit).map(([dugum_id, k]) => ({ dugum_id, ...k }));
   let okumaAnahtari = OKUMA_ANAHTAR;
   let okumalar = yerelOku(okumaAnahtari, []);
+  let gorevler = yerelOku(GOREV_ANAHTAR, {});
+  const gorevIsle = (dugum_id, tarih, not) => { if (dugum_id) gorevler[dugum_id] = { tarih, not: not || '' }; };
   let yazicilar = null;
   let kuyrukAnahtari = null;
   let kuyruk = []; // [{ tablo, satir }]
@@ -139,6 +144,13 @@ globalThis.Ilerleme = (() => {
     olayYaz(tur, dugum_id = null, veri = null) {
       if (yazicilar) kuyrugaEkle('olaylar', { tur, dugum_id, veri, istemci_zamani: new Date().toISOString() });
     },
+    gorevYaz(dugum_id, not = '') {
+      const tarih = new Date().toISOString();
+      gorevIsle(dugum_id, tarih, not);
+      if (yazicilar) kuyrugaEkle('olaylar', { tur: 'gorev_tamam', dugum_id, veri: { not }, istemci_zamani: tarih });
+      else yerelYaz(GOREV_ANAHTAR, gorevler);
+    },
+    gorevler: () => kopya(gorevler),
     dinle(fn) {
       dinleyiciler.add(fn);
       return () => dinleyiciler.delete(fn);
@@ -148,7 +160,7 @@ globalThis.Ilerleme = (() => {
       return () => bekleyenDinleyiciler.delete(fn);
     },
     bosalt,
-    baglan({ kayitlar, denemeler: dn = [], okumalar: ok = null, kimlik = 'yerel', yazicilar: y = {} }) {
+    baglan({ kayitlar, denemeler: dn = [], okumalar: ok = null, gorevler: gv = [], kimlik = 'yerel', yazicilar: y = {} }) {
       yazicilar = { denemeler: y.denemeler || null, okumalar: ok ? y.okumalar || null : null, olaylar: y.olaylar || null };
       kuyrukAnahtari = `${KUYRUK_ANAHTAR}.${kimlik}`;
       kuyruk = yerelOku(kuyrukAnahtari, []);
@@ -163,8 +175,11 @@ globalThis.Ilerleme = (() => {
       kayit = kayitlar;
       denemeler = dn;
       okumalar = ok || [];
+      gorevler = {};
+      for (const g of gv) gorevIsle(g.dugum_id, g.zaman, g.veri?.not); // sunucudaki gorev_tamam olayları (zaman sırasıyla)
       // Gönderilmemiş kayıtlar da sayılır: ağ hatasında geçilen test, sayfa yenilenince geri kapanmaz.
       for (const { tablo, satir } of kuyruk) {
+        if (tablo === 'olaylar' && satir.tur === 'gorev_tamam') gorevIsle(satir.dugum_id, satir.istemci_zamani, satir.veri?.not);
         if (tablo === 'denemeler') { denemeler.push(gecmisSatiri(satir)); kayitIsle(satir); }
         if (tablo === 'okumalar') okumalar.push({ dugum_id: satir.dugum_id, acilis: satir.acilis, sure_sn: satir.sure_sn });
       }
