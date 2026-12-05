@@ -1,7 +1,7 @@
 'use strict';
 
 const METIN = {
-  baslik: 'Stajyer Bilgi Ağı',
+  baslik: 'Mühendis Bilgi Ağı',
   surumDugme: no => `sürüm ${no} · yenilikler`,
   yenilikler: 'Yenilikler',
   yenilikKapat: 'Yenilikleri kapat',

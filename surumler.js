@@ -2,6 +2,15 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '0.5',
+    tarih: '2026-12-05',
+    baslik: 'Yeni ad: Mühendis Bilgi Ağı',
+    maddeler: [
+      'Site yeni adıyla: Mühendis Bilgi Ağı. Buradaki her ders mühendisin işinden çıkar.',
+      'Rise seviyeleri yeni adlarıyla: Ortak dil, Genç mühendis, Mühendis, Kıdemli mühendis.',
+    ],
+  },
+  {
     no: '0.4',
     tarih: '2026-12-05',
     baslik: 'Öğrenme yolu',
@@ -38,7 +47,7 @@ window.SURUMLER = [
     maddeler: [
       'Bilgi bulutu: bütün konular ve aralarındaki bağlar tek bir haritada.',
       'Her konuda bir ders ve bir test; testi yüzde 80 ile geçince konu tamamlanır.',
-      'Rise seviyeleri: stajyerlikten deneyimli mühendisliğe uzanan dört basamak.',
+      'Rise seviyeleri: ortak dilden kıdemli mühendisliğe uzanan dört basamak.',
     ],
   },
 ];

@@ -11,7 +11,7 @@ const AD_RE = /^[a-z0-9_.-]{3,32}$/;
 export const eposta = ad => `${ad}@bilgi-agi.invalid`;
 
 const METIN = {
-  baslik: 'Stajyer Bilgi Ağı',
+  baslik: 'Mühendis Bilgi Ağı',
   girisSekme: 'Giriş', kayitSekme: 'Davet koduyla kayıt',
   ad: 'Kullanıcı adı', sifre: 'Şifre', sifre2: 'Şifre (tekrar)', davet: 'Davet kodu',
   adIpucu: '3–32 karakter: küçük harf, rakam, nokta, tire, alt çizgi',
