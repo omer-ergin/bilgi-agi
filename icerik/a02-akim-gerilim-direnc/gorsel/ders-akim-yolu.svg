@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="270" viewBox="0 0 700 270">
+  <title>Açık ve kapalı anahtarlı devrede akım yolu</title>
+  <desc>Solda anahtar açık, halka kopuk ve akım yok. Sağda anahtar kapalı; oklar akımın pilin artı ucundan dirence ve geri pile dolaştığını gösteriyor.</desc>
+  <rect width="700" height="270" fill="#fff"/>
+  <defs>
+    <g id="devre" fill="none" stroke="#334155" stroke-width="2.5">
+      <!-- pil: uzun çizgi artı, kısa çizgi eksi -->
+      <path d="M40 60V120M40 135V200"/>
+      <path d="M22 120H58" stroke-width="3"/>
+      <path d="M31 135H49" stroke-width="5"/>
+      <!-- üst tel ve anahtar uçları -->
+      <path d="M40 60H150M190 60H300"/>
+      <!-- direnç -->
+      <path d="M300 60V100l10 5-20 10 20 10-20 10 20 10-20 10 10 5V200H40" stroke-linejoin="round"/>
+      <circle cx="150" cy="60" r="3.5" fill="#334155"/>
+      <circle cx="190" cy="60" r="3.5" fill="#334155"/>
+    </g>
+  </defs>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- sol: anahtar açık -->
+    <use href="#devre"/>
+    <path d="M150 60L184 36" stroke="#334155" stroke-width="2.5" fill="none"/>
+    <text x="62" y="116">+</text>
+    <text x="62" y="145">−</text>
+    <text x="72" y="133">9 V</text>
+    <text x="318" y="135">1 kΩ</text>
+    <text x="140" y="28">anahtar açık</text>
+    <text x="20" y="235">Anahtar açık: pilin uçları arasında</text>
+    <text x="20" y="255">9 V var, akım yok.</text>
+    <!-- sağ: anahtar kapalı -->
+    <g transform="translate(360 0)">
+      <use href="#devre"/>
+      <path d="M150 60H190" stroke="#334155" stroke-width="2.5" fill="none"/>
+      <g fill="#075985">
+        <path d="M34 92L40 78 46 92Z"/>
+        <path d="M92 54L106 60 92 66Z"/>
+        <path d="M232 54L246 60 232 66Z"/>
+        <path d="M294 172L300 186 306 172Z"/>
+        <path d="M176 194L162 200 176 206Z"/>
+      </g>
+      <text x="62" y="116">+</text>
+      <text x="62" y="145">−</text>
+      <text x="72" y="133">9 V</text>
+      <text x="318" y="135">1 kΩ</text>
+      <text x="140" y="40">anahtar kapalı</text>
+      <text x="20" y="235">Anahtar kapalı: akım halkayı</text>
+      <text x="20" y="255">dolaşır (mavi oklar).</text>
+    </g>
+  </g>
+</svg>

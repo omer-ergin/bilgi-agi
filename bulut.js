@@ -62,6 +62,14 @@ const METIN = {
   sayac: (d, a, b) => `${d} düğüm · ${a} alan · ${b} bağlantı`,
   dokunIpucu: 'Açmak için tekrar dokun',
   ipucu: 'Sürükle: döndür · Tekerlek: yakınlaş · Tıkla: incele · /: ara',
+  ipucuDokun: 'Dokun: önizle · Tekrar dokun: aç · İki parmak: yakınlaş',
+  ara: 'Ara',
+  araKapat: 'Aramayı kapat',
+  menu: 'Keşfet',
+  menuKapat: 'Menüyü kapat',
+  hazirMenu: n => `Hazır dersler (${n})`,
+  tutamac: 'Paneli büyüt ya da küçült',
+  suzgecKaldir: ad => `${ad}: süzgeci kaldır`,
   webglYok: 'Tarayıcın 3B çizimi desteklemiyor.',
   yuklenemedi: '3B kitaplıkları yüklenemedi; internet bağlantısını denetle.',
   tur: { kavram: 'Kavram', beceri: 'Beceri', arac: 'Araç', gorev: 'Görev' },
@@ -96,6 +104,8 @@ const param = new URLSearchParams(location.search);
 const SABIT = param.has('sabit') || matchMedia('(prefers-reduced-motion: reduce)').matches;
 const UCUS_MS = SABIT ? 0 : 1100;
 const $ = id => document.getElementById(id);
+// bulut.css'teki (max-width: 760px) ile aynı eşik: telefon yerleşimi.
+const dar = () => innerWidth <= 760;
 
 // ---------- veri hazırlığı ----------
 const alanByKod = new Map(V.alanlar.map(a => [a.kod, a]));
@@ -181,6 +191,7 @@ function parcacik(l) {
 // ---------- arayüz metinleri ----------
 document.querySelectorAll('[data-metin]').forEach(e => { e.textContent = METIN[e.dataset.metin]; });
 $('ara').placeholder = METIN.araYer;
+if (matchMedia('(pointer: coarse)').matches) document.querySelector('.ipucu').textContent = METIN.ipucuDokun;
 $('sayac').textContent = METIN.sayac(V.dugumler.length, V.alanlar.length, baglar.length);
 
 // ---------- sahne ----------
@@ -194,14 +205,16 @@ const acilis = (k = 1) => {
 };
 // Sahne merkezi sol liste ile (panel açıksa) sağ panel arasındaki boşluğa kaydırılır.
 const SAHNE_KAYMA = { kapali: -110, acik: 60 };
+// Dar ekranda panel alttan açılır: merkez, üst şerit (56 px) ile panelin üst kenarı arasına kayar.
 function kaydir() {
   if (!graph) return;
-  const dar = innerWidth <= 760;
-  const x = dar ? 0 : SAHNE_KAYMA[document.body.classList.contains('panel-acik') ? 'acik' : 'kapali'];
+  const acik = document.body.classList.contains('panel-acik');
+  const x = dar() ? 0 : SAHNE_KAYMA[acik ? 'acik' : 'kapali'];
+  const y = dar() && acik ? Math.round(innerHeight / 2 - (56 + panel.getBoundingClientRect().top) / 2) : 0;
   const k = graph.camera();
   // Kitaplık ilk güncellemede ve boyut değişiminde kaymayı silebiliyor; her karede denetlenir.
-  if (k.view && k.view.enabled && k.view.offsetX === x && k.view.fullWidth === innerWidth && k.view.fullHeight === innerHeight) return;
-  k.setViewOffset(innerWidth, innerHeight, x, 0, innerWidth, innerHeight);
+  if (k.view && k.view.enabled && k.view.offsetX === x && k.view.offsetY === y && k.view.fullWidth === innerWidth && k.view.fullHeight === innerHeight) return;
+  k.setViewOffset(innerWidth, innerHeight, x, y, innerWidth, innerHeight);
 }
 function webglVar() {
   try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; }
@@ -560,9 +573,11 @@ function etiketleriKur() {
     dugumEtiketleri.push({ el: e, d });
   };
   // En çok açan komşular önce; kalabalıkta etiket yığını olmasın.
-  [...f.komsular].filter(d => d !== f && d !== durum.secili).sort((a, b) => b.acar - a.acar).slice(0, 14).forEach(d => ekle(d, false));
-  if (durum.secili && durum.secili !== f) ekle(durum.secili, true);
-  ekle(f, true);
+  [...f.komsular].filter(d => d !== f && d !== durum.secili).sort((a, b) => b.acar - a.acar).slice(0, dar() ? 8 : 14).forEach(d => ekle(d, false));
+  // Dar ekranda panel seçili düğümün adını zaten gösterir; ad kartı komşu etiketlerini örtmesin.
+  const panelSoyler = d => dar() && d === durum.secili && !panel.hidden;
+  if (durum.secili && durum.secili !== f && !panelSoyler(durum.secili)) ekle(durum.secili, true);
+  if (!panelSoyler(f)) ekle(f, true);
 }
 
 let kamera, derinlik, odakPx;
@@ -631,10 +646,13 @@ function etiketleriYerlestir() {
     if (enSag) y.el.style.transform = `translate(${(enSag.x + 8).toFixed(1)}px, ${(enSag.y - 5).toFixed(1)}px)`;
   }
 
+  const darEkran = dar();
   for (const { el: e2, p } of alanEtiketleri) {
     const z = derinlik(p[0], p[1], p[2]);
     if (z > -1) { e2.style.opacity = 0; continue; }
     const c = ekranda(p[0], p[1], p[2]);
+    // Telefonda etiket ekran kenarından taşmasın.
+    if (darEkran) { const yw = (e2._w ||= e2.offsetWidth) / 2 + 6; c.x = Math.min(Math.max(c.x, yw), innerWidth - yw); }
     // Bulutun arkasında kalan etiketler soluklaşır: derinlik ipucu.
     const t = Math.max(-1, Math.min(1, (z - merkezDerinlik) / V.disR));
     const op = durum.secili ? 0 : (0.5 + 0.4 * t) * (f || durum.suzgec ? 0.35 : 1) * bagCarpan;
@@ -663,7 +681,11 @@ function etiketleriYerlestir() {
     e2.style.width = e2.style.height = `${(2 * r).toFixed(1)}px`;
     e2.style.transform = `translate(${(c.x - r).toFixed(1)}px, ${(c.y - r).toFixed(1)}px)`;
   }
-  for (const { el: e2, d } of dugumEtiketleri) {
+  // Çakışma: ana etiketler önce yerleşir, komşular önem sırasıyla (en çok açan önce) gelir;
+  // önceden yerleşmiş bir etiketle çakışan komşu etiketi bu karede gizlenir.
+  const yerlesen = [];
+  const sira = [...dugumEtiketleri.filter(e => e.el.classList.contains('ana')), ...dugumEtiketleri.filter(e => !e.el.classList.contains('ana'))];
+  for (const { el: e2, d } of sira) {
     const z = derinlik(d.x, d.y, d.z);
     if (z > -1) { e2.style.display = 'none'; continue; }
     e2.style.display = '';
@@ -672,8 +694,16 @@ function etiketleriYerlestir() {
     const rPx = ekranR(d.r * 0.7 * (d.__g ? d.__g.s : 1), z);
     // Sağdan taşacaksa sola geçer (telefonda düğüm ekran ortasında durur). Genişlik bir kez ölçülür.
     const w = e2._w || (e2._w = e2.offsetWidth);
-    const x = c.x + rPx + 8 + w > innerWidth - 8 ? c.x - rPx - 8 - w : c.x + rPx + 8;
-    e2.style.transform = `translate(${x.toFixed(1)}px, ${c.y.toFixed(1)}px) translateY(-50%)`;
+    let x = c.x + rPx + 8 + w > innerWidth - 8 ? c.x - rPx - 8 - w : c.x + rPx + 8;
+    let y = c.y, ty = '-50%';
+    // İki yana da sığmıyorsa (dar ekranda yakın düğüm) düğümün altına ortalanır.
+    if (x < 8) { x = Math.min(Math.max(8, c.x - w / 2), innerWidth - 8 - w); y = c.y + rPx + 6; ty = '0'; }
+    e2.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translateY(${ty})`;
+    const h = e2._h || (e2._h = e2.offsetHeight);
+    const k = { x1: x - 2, x2: x + w + 2, y1: (ty === '0' ? y : y - h / 2) - 1, y2: (ty === '0' ? y + h : y + h / 2) + 1 };
+    const carpar = yerlesen.some(o => k.x1 < o.x2 && k.x2 > o.x1 && k.y1 < o.y2 && k.y2 > o.y1);
+    e2.style.visibility = carpar && !e2.classList.contains('ana') ? 'hidden' : '';
+    if (!carpar || e2.classList.contains('ana')) yerlesen.push(k);
   }
 }
 
@@ -691,6 +721,7 @@ function kapat() {
   if (!durum.secili) return;
   durum.secili = null;
   panel.hidden = true;
+  panel.classList.remove('tam');
   document.body.classList.remove('panel-acik');
   kaydir();
   sifirla();
@@ -717,6 +748,30 @@ function dugme(sinif, metin, tikla) {
   return b;
 }
 const KAPAT_SVG = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.4"/></svg>';
+const ARA_SVG = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11.6 11.6L16.5 16.5" stroke="currentColor" stroke-width="1.6"/></svg>';
+const MENU_SVG = '<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.5"/></svg>';
+
+// Dar ekranda panel alttan açılan sayfadır (masaüstünde tutamaç gizli). Tutamaca dokunmak tam/yarım boy arasında geçer;
+// yukarı çekmek tam boy, aşağı çekmek yarım boy yapar ya da (yarım boydayken) paneli kapatır.
+function tutamacYap() {
+  const t = el('button', 'tutamac');
+  t.type = 'button';
+  t.setAttribute('aria-label', METIN.tutamac);
+  const boy = tam => { panel.classList.toggle('tam', tam); t.setAttribute('aria-expanded', String(tam)); };
+  boy(panel.classList.contains('tam'));
+  let y0 = null, cekildi = false;
+  t.addEventListener('pointerdown', o => { y0 = o.clientY; cekildi = false; t.setPointerCapture(o.pointerId); });
+  t.addEventListener('pointerup', o => {
+    if (y0 === null) return;
+    const dy = o.clientY - y0;
+    y0 = null;
+    if (Math.abs(dy) < 40) return;
+    cekildi = true;
+    if (dy > 0 && !panel.classList.contains('tam')) kapat(); else boy(dy < 0);
+  });
+  t.addEventListener('click', () => { if (cekildi) cekildi = false; else boy(!panel.classList.contains('tam')); });
+  return t;
+}
 
 function paneliCiz(d) {
   panel.replaceChildren();
@@ -739,7 +794,7 @@ function paneliCiz(d) {
   if (METIN.guvenlik[d.guvenlik]) rozetler.append(el('span', 'rozet uyari', METIN.guvenlik[d.guvenlik]));
   if (METIN.icerikDurumu[d.icerik_durumu]) rozetler.append(el('span', 'rozet taslak', METIN.icerikDurumu[d.icerik_durumu]));
 
-  panel.append(ust, baslik, rozetler, el('p', 'ozet', d.ozet));
+  panel.append(tutamacYap(), ust, baslik, rozetler, el('p', 'ozet', d.ozet));
   if (d.terimler.length) {
     const t = el('ul', 'terimler');
     d.terimler.forEach(x => t.append(el('li', null, x)));
@@ -839,10 +894,12 @@ function aramaSec(i) {
   sonuclariCiz('');
   ara.blur();
   sec(d);
+  araKapat();
   panel.focus();
 }
 ara.addEventListener('input', aramaYap);
-ara.addEventListener('blur', () => sonuclariCiz(''));
+// Dar ekrandaki arama katmanında liste klavye kapanınca da açık kalır.
+ara.addEventListener('blur', () => { if (!araAcik()) sonuclariCiz(''); });
 ara.addEventListener('focus', aramaYap);
 ara.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
@@ -859,6 +916,7 @@ ara.addEventListener('keydown', e => {
     ara.value = '';
     sonuclariCiz('');
     ara.blur();
+    araKapat();
   }
 });
 
@@ -873,14 +931,43 @@ document.addEventListener('keydown', e => {
     ara.focus();
     ara.select();
   } else if (e.key === 'Escape' && !yaziyor) {
-    kapat();
+    if (menuAcik()) menuKapat(); else kapat();
   }
 });
 
 // ---------- gruplar ----------
 const grupNav = $('gruplar');
 grupNav.setAttribute('aria-label', METIN.gruplar);
-grupNav.append(el('h2', null, METIN.gruplar));
+const hazirSayi = V.dugumler.filter(d => d.icerik).length;
+function seviyeDugmesi(s, i) {
+  const b = el('button', 'seviye hud');
+  b.type = 'button';
+  b.dataset.id = s.id;
+  b.append(el('b', null, s.ad), el('span', null, (i ? METIN.seviyeEk : METIN.seviyeIlk)(s.dugumler.length, Math.round(s.sure_dk / 60))));
+  return b;
+}
+// Dar ekranda bu liste alttan açılan "Keşfet" menüsüdür: başta hazır dersler ve paket seviyeleri, sonda hesap.
+// Masaüstünde .menu-ust gizli; süzgeç düğmeleri aşağıdaki ortak tıklama işleyicisini (data-tur) kullanır.
+const menuUst = el('div', 'menu-ust');
+const menuBaslik = el('div', 'menu-baslik');
+const menuKapatDugme = el('button', 'kapat');
+menuKapatDugme.type = 'button';
+menuKapatDugme.setAttribute('aria-label', METIN.menuKapat);
+menuKapatDugme.innerHTML = KAPAT_SVG;
+menuKapatDugme.addEventListener('click', () => menuKapat());
+menuBaslik.append(el('span', null, METIN.menu), menuKapatDugme);
+menuUst.append(menuBaslik);
+if (hazirSayi) {
+  const b = el('button', 'menu-hazir hud', METIN.hazirMenu(hazirSayi));
+  b.type = 'button';
+  Object.assign(b.dataset, { tur: 'hazir', id: '1' });
+  menuUst.append(b);
+}
+if (paket) {
+  menuUst.append(el('h2', null, paket.ad));
+  paket.seviyeler.forEach((s, i) => { const b = seviyeDugmesi(s, i); b.dataset.tur = 'paket'; menuUst.append(b); });
+}
+grupNav.append(menuUst, el('h2', null, METIN.gruplar));
 const grupListe = el('ul');
 for (const g of V.gruplar) {
   const li = el('li');
@@ -906,12 +993,16 @@ for (const g of V.gruplar) {
   li.append(b, alt);
   grupListe.append(li);
 }
-grupNav.append(grupListe);
+const menuHesap = el('div');
+menuHesap.id = 'menuHesap'; // hesap.js çipi buraya da koyar
+grupNav.append(grupListe, menuHesap);
 grupNav.addEventListener('click', e => {
   const b = e.target.closest('button[data-tur]');
   if (!b) return;
   suzgecKur(b.dataset.tur, b.dataset.id);
-  yenile();
+  yenile({ dalga: b.dataset.tur === 'paket' && !!durum.suzgec });
+  // Menüden seçince bulut görünsün; hazır derslerin listesi klavyesiz arama katmanında açılır.
+  if (menuAcik()) { if (hazirListe()) araAc(false); else menuKapat(); }
 });
 
 // ---------- paket ----------
@@ -922,11 +1013,7 @@ else {
   paketDugme.textContent = paket.ad;
   seviyeKutusu.setAttribute('aria-label', paket.ad);
   paket.seviyeler.forEach((s, i) => {
-    const b = el('button', 'seviye hud');
-    b.type = 'button';
-    b.dataset.id = s.id;
-    const sa = Math.round(s.sure_dk / 60);
-    b.append(el('b', null, s.ad), el('span', null, (i ? METIN.seviyeEk : METIN.seviyeIlk)(s.dugumler.length, sa)));
+    const b = seviyeDugmesi(s, i);
     b.addEventListener('click', () => {
       suzgecKur('paket', s.id);
       yenile({ dalga: !!durum.suzgec });
@@ -943,13 +1030,91 @@ else {
 
 // ---------- hazır dersler ----------
 const hazirDugme = $('hazirDugme');
-const hazirSayi = V.dugumler.filter(d => d.icerik).length;
 hazirDugme.hidden = !hazirSayi;
 hazirDugme.textContent = METIN.hazirDugme(hazirSayi);
 hazirDugme.addEventListener('click', () => {
   suzgecKur('hazir', '1');
   yenile();
   if (hazirListe()) { ara.focus(); aramaYap(); } else sonuclariCiz('');
+});
+
+// ---------- dar ekran: arama katmanı, Keşfet menüsü, süzgeç çipi, geri tuşu ----------
+// Bir anda tek katman: menü açılınca panel kapanır; arama katmanı hepsinin üstündedir.
+const araDugme = $('araDugme');
+const menuDugme = $('menuDugme');
+const perde = $('perde');
+const suzgecCip = $('suzgecCip');
+araDugme.innerHTML = ARA_SVG;
+araDugme.setAttribute('aria-label', METIN.ara);
+menuDugme.innerHTML = MENU_SVG;
+menuDugme.append(el('span', null, METIN.menu));
+$('araKapat').innerHTML = KAPAT_SVG;
+$('araKapat').setAttribute('aria-label', METIN.araKapat);
+
+function araAcik() { return document.body.classList.contains('ara-acik'); }
+function menuAcik() { return document.body.classList.contains('menu-acik'); }
+// klavye: arama simgesine dokununca evet; hazır ders listesi için hayır (liste klavyesiz gelir).
+function araAc(klavye = true) {
+  document.body.classList.add('ara-acik');
+  menuKapat(false);
+  if (klavye) ara.focus(); else { aramaYap(); $('araKapat').focus(); }
+  katmanEsle();
+}
+function araKapat() {
+  if (!araAcik()) return;
+  document.body.classList.remove('ara-acik');
+  ara.value = '';
+  sonuclariCiz('');
+  araDugme.focus();
+  katmanEsle();
+}
+function menuAc() {
+  document.body.classList.add('menu-acik');
+  perde.hidden = false;
+  menuDugme.setAttribute('aria-expanded', 'true');
+  kapat();
+  grupNav.scrollTop = 0;
+  menuKapatDugme.focus();
+  katmanEsle();
+}
+function menuKapat(odakla = true) {
+  if (!menuAcik()) return;
+  document.body.classList.remove('menu-acik');
+  perde.hidden = true;
+  menuDugme.setAttribute('aria-expanded', 'false');
+  if (odakla) menuDugme.focus();
+  katmanEsle();
+}
+araDugme.addEventListener('click', () => araAc());
+$('araKapat').addEventListener('click', araKapat);
+menuDugme.addEventListener('click', () => (menuAcik() ? menuKapat() : menuAc()));
+perde.addEventListener('click', () => menuKapat());
+suzgecCip.addEventListener('click', () => { durum.suzgec = null; yenile(); });
+const suzgecAdi = s => (s.tur === 'grup' ? V.gruplar.find(g => g.id === s.id).ad
+  : s.tur === 'alan' ? alanByKod.get(s.id).ad
+  : s.tur === 'hazir' ? METIN.hazirMenu(hazirSayi)
+  : `${paket.ad} · ${paket.seviyeler.find(x => x.id === s.id).ad}`);
+
+// Telefonda geri tuşu açık katmanı kapatsın (siteden çıkmasın): katman açıkken geçmişte tek bir koruma kaydı durur.
+// Katman arayüzden kapanınca koruma kaydı history.back() ile geri alınır; o popstate yok sayılır.
+let geriBekle = false;
+function katmanEsle() {
+  if (!dar()) return;
+  const acik = sayfaDurum || araAcik() || menuAcik() || durum.secili;
+  const korunuyor = !!(history.state && history.state.katman);
+  if (acik && !korunuyor) history.pushState({ katman: 1 }, '');
+  else if (!acik && korunuyor && !geriBekle) { geriBekle = true; history.back(); }
+}
+window.addEventListener('popstate', () => {
+  if (geriBekle) geriBekle = false;
+  else if (!dar()) return;
+  else if (sayfaDurum) sayfaKapat();
+  else if (araAcik()) araKapat();
+  else if (menuAcik()) menuKapat();
+  else kapat();
+  // Geri dönülen kaydın adresi eski durumu taşır (#d/…): adres şimdiki duruma çekilir, gerekirse koruma yeniden kurulur.
+  if (hashOku() && !sayfaDurum) hashYaz('');
+  arayuzuEsle();
 });
 
 // Arayüz ve adres çubuğu aynı durumu göstersin (paylaşılabilir bağlantı).
@@ -963,13 +1128,19 @@ function arayuzuEsle() {
   seviyeKutusu.querySelectorAll('.seviye').forEach(b => {
     b.setAttribute('aria-pressed', String(!!s && s.tur === 'paket' && s.id === b.dataset.id));
   });
+  suzgecCip.hidden = !s;
+  if (s) {
+    suzgecCip.textContent = `${suzgecAdi(s)}  ✕`;
+    suzgecCip.setAttribute('aria-label', METIN.suzgecKaldir(suzgecAdi(s)));
+  }
   const p = new URLSearchParams();
   if (param.has('sabit')) p.set('sabit', param.get('sabit'));
   if (durum.secili) p.set('dugum', durum.secili.id);
   if (s) p.set(s.tur, s.id);
   const yeni = `${location.pathname}${p.toString() ? `?${p}` : ''}${location.hash}`;
   // Gömülü çerçevede adres değiştirilemeyebilir; durum yine de çalışır.
-  try { if (yeni !== location.pathname + location.search + location.hash) history.replaceState(null, '', yeni); } catch { /* yok say */ }
+  try { if (yeni !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', yeni); } catch { /* yok say */ }
+  katmanEsle();
 }
 
 // ---------- ders ve test sayfası ----------
@@ -989,7 +1160,7 @@ function hashOku() {
   return d && d.icerik ? { mod: m[1], d } : null;
 }
 function hashYaz(h) {
-  try { history.replaceState(null, '', location.pathname + location.search + h); } catch { /* gömülü çerçeve */ }
+  try { history.replaceState(history.state, '', location.pathname + location.search + h); } catch { /* gömülü çerçeve */ }
 }
 function icerikGetir(id) {
   if (!icerikOnbellek.has(id)) {
@@ -1024,6 +1195,7 @@ async function sayfaAc(mod, d) {
   sayfaDurum = { mod, d };
   const no = ++sayfaNo;
   hashYaz(`#${mod}/${d.id}`);
+  katmanEsle();
   const alan = $('sayfaAlan');
   alan.replaceChildren(renkNokta(d), `${d.alan} · ${alanByKod.get(d.alan).ad}`);
   if (METIN.icerikDurumu[d.icerik_durumu]) alan.append(el('span', 'rozet taslak', METIN.icerikDurumu[d.icerik_durumu]));
@@ -1049,6 +1221,7 @@ function sayfaKapat() {
   document.body.classList.remove('sayfa-acik');
   for (const e of $('kok').children) e.inert = false;
   hashYaz('');
+  katmanEsle();
   if (graph && !document.hidden) graph.resumeAnimation();
   if (donusOdak && donusOdak.isConnected && donusOdak !== document.body) donusOdak.focus();
   else if (!panel.hidden) panel.focus();
@@ -1282,7 +1455,13 @@ Ilerleme.dinle(ilerlemeEsle);
 ilerlemeEsle(Ilerleme.oku());
 window.addEventListener('hashchange', () => {
   const h = hashOku();
-  if (!h) { sayfaKapat(); return; }
+  if (!h) {
+    // Ders içindeki bağlantı içeriği olmayan düğüme gidiyorsa (#d/<id>) sayfa kapanır, düğümün paneli açılır.
+    const d = dugumById.get((location.hash.match(/^#d\/([a-z0-9-]+)$/) || [])[1]);
+    sayfaKapat();
+    if (d) { hashYaz(''); sec(d); }
+    return;
+  }
   if (durum.secili !== h.d) sec(h.d);
   sayfaAc(h.mod, h.d);
 });

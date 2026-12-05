@@ -23,15 +23,21 @@
     <input id="ara" type="text" autocomplete="off" spellcheck="false"
            role="combobox" aria-expanded="false" aria-controls="sonuclar" aria-autocomplete="list">
     <kbd>/</kbd>
+    <button id="araKapat" class="kapat" type="button"></button>
     <ul id="sonuclar" class="hud" role="listbox" hidden></ul>
   </div>
   <div class="paket">
     <button id="hazirDugme" class="hud" type="button" aria-pressed="false" hidden></button>
     <button id="paketDugme" class="hud" type="button" aria-expanded="false" aria-controls="seviyeler"></button>
+    <!-- Dar ekran: arama katmanı ve Keşfet menüsü (gruplar, paket, hazır dersler) -->
+    <button id="araDugme" class="mobil-dugme hud" type="button" aria-controls="sonuclar"></button>
+    <button id="menuDugme" class="mobil-dugme hud" type="button" aria-expanded="false" aria-controls="gruplar"></button>
   </div>
 </header>
 <div id="seviyeler" class="seviyeler" role="group" hidden></div>
+<button id="suzgecCip" class="suzgec-cip hud" type="button" hidden></button>
 
+<div id="perde" class="perde" hidden></div>
 <nav id="gruplar" class="gruplar"></nav>
 
 <aside id="panel" class="panel hud" hidden tabindex="-1"></aside>

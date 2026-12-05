@@ -161,7 +161,8 @@ async function oturumuKur(oturum) {
       if (error) throw error;
     },
   });
-  document.querySelector('.ust .paket')?.prepend(hesapCipi(p.data));
+  // Geniş ekranda üst şeritte, dar ekranda Keşfet menüsünün sonunda görünür (bulut.css).
+  document.querySelectorAll('.ust .paket, #menuHesap').forEach(y => y.prepend(hesapCipi(p.data)));
 }
 
 // Yalnız ana sayfada çalışır (yonetici.js bu modülü yalnız sb için içe aktarır).
