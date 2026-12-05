@@ -2,6 +2,17 @@
 // Yazım: kullanıcının gözünden, kısa ve genel. İç ayrıntı (dosya, kod, model adı) yazılmaz. Her sürüm en çok dört madde.
 window.SURUMLER = [
   {
+    no: '1.01',
+    tarih: '2026-12-05',
+    baslik: 'Daha anlaşılır Türkçe',
+    maddeler: [
+      'Temel derslerin ve soruların dili baştan sona elden geçti; bazı teknik hatalar düzeltildi.',
+      'Konu panelinde daha açık başlıklar: Önce bunları öğren, Bundan sonra, Konunun devamı, İlgili konular.',
+      'Yeni ders: lehim alaşımı ve flux. Öğrenme yolu artık ortak dil dersleriyle başlıyor.',
+      'Testte aynı noktayı ölçen sorular art arda gelmiyor; görseli hazır olmayan soru sorulmuyor.',
+    ],
+  },
+  {
     no: '1.0',
     tarih: '2026-12-05',
     baslik: 'Rise 1. seviye tamam',

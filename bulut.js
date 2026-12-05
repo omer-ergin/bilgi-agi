@@ -51,21 +51,21 @@ const METIN = {
   sifreKisa: 'Şifre en az 8 karakter olmalı.',
   sifreEslesmez: 'İki şifre aynı değil.',
   sifreTamam: 'Şifren değişti.',
-  araEtiket: 'Düğüm ara',
-  araYer: 'Ara: ad, terim ya da kimlik',
-  sonucYok: 'Eşleşen düğüm yok',
+  araEtiket: 'Konu ara',
+  araYer: 'Ara: konu adı ya da terim',
+  sonucYok: 'Eşleşen konu yok',
   gruplar: 'Gruplar',
   paketDugme: 'Rise',
   hazirDugme: n => (matchMedia('(max-width: 760px)').matches ? `Dersler (${n})` : `Hazır dersler (${n})`),
   dersVar: 'ders',
-  seviyeIlk: (n, sa) => `${n} düğüm · ${sa} sa`,
-  seviyeEk: (n, sa) => `+${n} düğüm · +${sa} sa`,
+  seviyeIlk: (n, sa) => `${n} konu · ${sa} sa`,
+  seviyeEk: (n, sa) => `+${n} konu · +${sa} sa`,
   kapat: 'Paneli kapat',
-  onceBunlar: 'Önce bunlar',
-  bunuAcar: 'Bunu açar',
-  derinles: 'Derinleş',
-  iliskili: 'İlişkili',
-  karistirilan: 'Sık karıştırılan',
+  onceBunlar: 'Önce bunları öğren',
+  bunuAcar: 'Bundan sonra',
+  derinles: 'Konunun devamı',
+  iliskili: 'İlgili konular',
+  karistirilan: 'Sık karıştırılanlar',
   testeBasla: 'Teste başla',
   dersiAc: 'Dersi aç',
   icerikHazirlaniyor: 'İçerik hazırlanıyor',
@@ -76,7 +76,7 @@ const METIN = {
   sonDeneme: (d, t) => `Son deneme ${d}/${t} · geçmek için %80`,
   gecilen: n => `${n} ders tamamlandı`,
   sayfaKapat: 'Kapat ve buluta dön (Esc)',
-  testCikis: 'Test yarıda kalacak, cevapların kaydedilmeyecek. Çıkılsın mı?',
+  testCikis: 'Test yarıda kalacak, cevapların kaydedilmeyecek. Çıkmak istiyor musun?',
   gorselBuyut: 'Görseli büyüt',
   gorselKapat: 'Görseli kapat',
   yukleniyor: 'Yükleniyor…',
@@ -94,7 +94,7 @@ const METIN = {
   simdiDene: 'Şimdi dene',
   seriAna: n => `${n} günlük seri`,
   verilerBolum: 'Verilerin',
-  verilerAciklama: 'Test denemelerin, ders okuma kayıtların ve hesap bilgin.',
+  verilerAciklama: 'Test denemelerin, ders okuma kayıtların ve hesap bilgilerin.',
   aydinlatma: 'Aydınlatma metni',
   verileriIndir: 'Verilerimi indir (JSON)',
   hesapSil: 'Hesabımı ve verilerimi sil',
@@ -120,7 +120,7 @@ const METIN = {
   yukari: m => `Yukarı taşı: ${m}`,
   asagi: m => `Aşağı taşı: ${m}`,
   tasindi: (m, n) => `${m}: ${n}. sıra`,
-  siraIpucu: 'Maddeleri ↑ ve ↓ düğmeleriyle doğru sıraya koy, sonra Cevapla.',
+  siraIpucu: 'Maddeleri ↑ ve ↓ düğmeleriyle doğru sıraya koy, sonra Cevapla\'ya bas.',
   sonuc: 'Sonuç',
   gectin: 'Geçtin',
   gecemedin: 'Geçemedin',
@@ -130,7 +130,7 @@ const METIN = {
   dersiYenidenAc: 'Dersi yeniden aç',
   yenidenDene: 'Yeniden dene',
   bulutaDon: 'Buluta dön',
-  sayac: (d, a, b) => `${d} düğüm · ${a} alan · ${b} bağlantı`,
+  sayac: (d, a, b) => `${d} konu · ${a} alan · ${b} bağlantı`,
   dokunIpucu: 'Açmak için tekrar dokun',
   ipucu: 'Sürükle: döndür · Tekerlek: yakınlaş · Tıkla: incele · /: ara',
   ipucuDokun: 'Dokun: önizle · Tekrar dokun: aç · İki parmak: yakınlaş',
@@ -142,7 +142,7 @@ const METIN = {
   tutamac: 'Paneli büyüt ya da küçült',
   suzgecKaldir: ad => `${ad}: süzgeci kaldır`,
   webglYok: 'Tarayıcın 3B çizimi desteklemiyor.',
-  yuklenemedi: '3B kitaplıkları yüklenemedi; internet bağlantısını denetle.',
+  yuklenemedi: '3B görünüm yüklenemedi; internet bağlantını kontrol et.',
   tur: { kavram: 'Kavram', beceri: 'Beceri', arac: 'Araç', gorev: 'Görev' },
   katman: { temel: 'temel', uygulayici: 'uygulayıcı', uzman: 'uzman' },
   guvenlik: { dikkat: 'Güvenlik: dikkat', gozetim: 'Güvenlik: gözetim altında' },
@@ -198,6 +198,11 @@ const baglar = V.kenarlar.map(([tur, a, b]) => {
   if (geri) db.liste[geri].push(da);
   return { tur, source: a, target: b };
 });
+// Ön koşul ya da devam olarak zaten listelenen düğüm "İlgili konular"da tekrar etmez.
+for (const d of V.dugumler) {
+  const yakin = new Set([...d.liste.onceBunlar, ...d.liste.bunuAcar, ...d.liste.derinles]);
+  d.liste.iliskili = d.liste.iliskili.filter(x => !yakin.has(x));
+}
 const paket = V.paketler[0];
 // Öğrenme yolu: Rise seviyeleri sırasıyla, seviye içinde ön koşul sırasıyla (web/yol.js).
 const YOL = paket ? Yol.sirala(paket.seviyeler, V.kenarlar.filter(k => k[0] === 'on_kosul').map(k => [k[1], k[2]])) : [];

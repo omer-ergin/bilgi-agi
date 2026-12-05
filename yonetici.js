@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=4ec1ff9d61';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=b2623575da';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -71,7 +71,7 @@ async function kullanicilariGoster() {
     };
   });
   tablo($('kullanicilar'),
-    [['Kullanıcı'], ['Rol'], ['Geçilen düğüm', 1], ['Deneme', 1], ['Son etkinlik'], ['Kayıt']],
+    [['Kullanıcı'], ['Rol'], ['Tamamlanan ders', 1], ['Deneme', 1], ['Son etkinlik'], ['Kayıt']],
     satirlar,
     (s, tr) => {
       $('kullanicilar').querySelectorAll('tr').forEach(r => r.removeAttribute('aria-selected'));
@@ -92,10 +92,10 @@ function detayGoster(p, k) {
     return { hucreler: [s.ad, g, s.dugumler.size, Math.round((100 * g) / s.dugumler.size)] };
   }));
   const h2 = document.createElement('h2');
-  h2.textContent = `${p.kullanici_adi}: düğümler`;
+  h2.textContent = `${p.kullanici_adi}: dersler`;
   const dt = document.createElement('table');
   const kayitlar = Object.entries(k).sort((a, b) => (a[1].tarih < b[1].tarih ? 1 : -1));
-  tablo(dt, [['Düğüm'], ['Sonuç', 1], ['Durum'], ['Tarih']], kayitlar.map(([id, r]) => ({
+  tablo(dt, [['Ders'], ['Sonuç', 1], ['Durum'], ['Tarih']], kayitlar.map(([id, r]) => ({
     hucreler: [dugumAdi.get(id) || id, `${r.dogru}/${r.toplam}`, r.gecti ? 'geçti' : 'kaldı', tarih(r.tarih)],
     sinif: [null, null, r.gecti ? 'gecti' : 'kalmadi'],
   })));
@@ -207,13 +207,15 @@ async function icgoruGoster() {
     const k = r.sik_yanlis == null ? null : String(r.sik_yanlis);
     // Şık anahtarı istemciden gelir: yalnız sorunun gerçekten sahip olduğu anahtar metne çevrilir.
     const yanlis = k === null ? '–' : s?.secenekler && Object.hasOwn(s.secenekler, k) ? `${k}: ${kisalt(s.secenekler[k], 50)}` : k;
-    return { hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, kisalt(s?.kok) || r.soru_id, r.cevap, `%${Math.round(r.dogru_orani * 100)}`, yanlis, r.bilmiyorum, r.ort_sure_sn ?? '–'] };
+    // 06-soru-surumu.sql: satır bir soru sürümüdür; metni sonradan değişen sorunun eski cevapları ayrı görünür.
+    const eski = r.soru_hash && s?.soru_hash && r.soru_hash !== s.soru_hash ? ' (eski sürüm)' : '';
+    return { hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, (kisalt(s?.kok) || r.soru_id) + eski, r.cevap, `%${Math.round(r.dogru_orani * 100)}`, yanlis, r.bilmiyorum, r.ort_sure_sn ?? '–'] };
   }));
-  tablo(t1, [['Düğüm'], ['Soru'], ['Cevap', 1], ['Doğru', 1], ['En sık yanlış'], ['Bilmiyorum', 1], ['Ort. sn', 1]], satirlar);
+  tablo(t1, [['Ders'], ['Soru'], ['Cevap', 1], ['Doğru', 1], ['En sık yanlış'], ['Bilmiyorum', 1], ['Ort. sn', 1]], satirlar);
   const h2 = document.createElement('h3');
-  h2.textContent = 'En zor düğümler (en az 3 deneme)';
+  h2.textContent = 'En zor dersler (en az 3 deneme)';
   const t2 = document.createElement('table');
-  tablo(t2, [['Düğüm'], ['Deneme', 1], ['Kişi', 1], ['Geçen', 1], ['Ort. doğru', 1]], dugumler.data.map(r => ({
+  tablo(t2, [['Ders'], ['Deneme', 1], ['Kişi', 1], ['Geçen', 1], ['Ort. doğru', 1]], dugumler.data.map(r => ({
     hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, r.deneme, r.kisi, r.gecen, `%${Math.round(r.ort_oran * 100)}`],
   })));
   kap.append(h1, sorular.data.length ? sar(t1) : paragraf('Henüz yeterli soru düzeyinde kayıt yok; testler çözüldükçe dolar.'),
@@ -227,7 +229,7 @@ async function bildirimleriGoster(profiller) {
   if (error) { $('bildirimler').replaceChildren(paragraf(semaMetni(error))); return; }
   if (!data.length) { $('bildirimler').replaceChildren(paragraf('Bildirim yok.')); return; }
   const t = document.createElement('table');
-  tablo(t, [['Zaman'], ['Kullanıcı'], ['Düğüm'], ['Yer'], ['Bildirim']], data.map(b => {
+  tablo(t, [['Zaman'], ['Kullanıcı'], ['Ders'], ['Yer'], ['Bildirim']], data.map(b => {
     const m = document.createElement('span');
     m.className = 'serbest';
     m.textContent = b.veri?.metin || '';

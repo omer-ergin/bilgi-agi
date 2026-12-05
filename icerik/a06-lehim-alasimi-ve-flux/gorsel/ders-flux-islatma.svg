@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" font-family="sans-serif">
+  <title>Flux'sız ve flux'lı pedde lehim</title>
+  <desc>Solda oksit tabakalı bakır ped: erimiş lehim top olup pedin üstünde duruyor, yayılmıyor. Sağda flux ile temizlenmiş bakır ped: lehim pede incelerek yayılmış, kenarları pedle alçak açı yapıyor.</desc>
+  <rect width="360" height="230" fill="#ffffff"/>
+  <text x="90" y="26" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">Flux yok</text>
+  <text x="270" y="26" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">Flux var</text>
+  <line x1="180" y1="40" x2="180" y2="215" stroke="#333333" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- sol: oksitli ped, top olmuş lehim -->
+  <rect x="20" y="150" width="140" height="16" fill="#c77b30"/>
+  <rect x="20" y="144" width="140" height="6" fill="#333333"/>
+  <circle cx="90" cy="114" r="30" fill="#9aa0a6" stroke="#333333" stroke-width="1.5"/>
+  <line x1="145" y1="147" x2="145" y2="176" stroke="#333333" stroke-width="1.5"/>
+  <text x="145" y="190" font-size="14" text-anchor="end" fill="#333333">Oksit tabakası:</text>
+  <text x="145" y="210" font-size="14" text-anchor="end" fill="#333333">lehim top olur</text>
+  <!-- sağ: temiz ped, yayılmış lehim -->
+  <rect x="200" y="150" width="140" height="16" fill="#c77b30"/>
+  <path d="M204,150 Q270,100 336,150 Z" fill="#9aa0a6" stroke="#333333" stroke-width="1.5"/>
+  <text x="270" y="190" font-size="14" text-anchor="middle" fill="#333333">Temiz bakır:</text>
+  <text x="270" y="210" font-size="14" text-anchor="middle" fill="#333333">lehim yayılır</text>
+</svg>

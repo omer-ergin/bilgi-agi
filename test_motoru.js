@@ -1,11 +1,11 @@
 // Düğüm testinin saf mantığı (DOM yok): soru seçimi, karıştırma, parametre üretimi, formül, denetim, puan.
-// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=4ec1ff9d61'` ile yüklenir; ikisinde de globalThis.TestMotoru.
+// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=b2623575da'` ile yüklenir; ikisinde de globalThis.TestMotoru.
 globalThis.TestMotoru = (() => {
   'use strict';
   const SORU_SAYISI = 10; // docs/01 §2.4: varsayılan 10 soru, 8 doğru geçer (≥ %80)
 
-  // fotograf türü ve görseli hazır olmayan soru sorulmaz (görsel yalnız hazir: true ise gösterilir).
-  const sorulabilir = s => !s.devre_disi && s.tur !== 'fotograf' && (!s.gorsel || s.gorsel.hazir === true);
+  // Görseli hazır olmayan soru sorulmaz (görsel yalnız hazir: true ise gösterilir); fotograf türü görselsiz sorulamaz.
+  const sorulabilir = s => !s.devre_disi && (s.gorsel ? s.gorsel.hazir === true : s.tur !== 'fotograf');
 
   function karistir(dizi, rnd = Math.random) {
     const a = [...dizi];
@@ -16,7 +16,12 @@ globalThis.TestMotoru = (() => {
     return a;
   }
 
-  const soruSec = (havuz, n = SORU_SAYISI, rnd = Math.random) => karistir(havuz.filter(sorulabilir), rnd).slice(0, n);
+  // Aynı `hedef`i (ölçtüğü fikir) taşıyan sorular bir denemede art arda gelmesin: önce her hedeften bir soru, sonra kalanlar.
+  const soruSec = (havuz, n = SORU_SAYISI, rnd = Math.random) => {
+    const karisik = karistir(havuz.filter(sorulabilir), rnd), gorulen = new Set();
+    const ilk = karisik.filter(s => !s.hedef || (!gorulen.has(s.hedef) && gorulen.add(s.hedef)));
+    return [...ilk, ...karisik.filter(s => !ilk.includes(s))].slice(0, n);
+  };
 
   // Formül dili (sema/soru-bicimi.md §4): sayı, parametre adı, + - * / ** ve parantez; işlev çağrısı yok.
   // eval kullanılmaz: küçük özyinelemeli ayrıştırıcı. ** Python'daki gibi sağdan birleşir ve tekli eksiden önce gelir.
