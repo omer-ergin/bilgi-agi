@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="sans-serif" font-size="14">
+  <title>Atölye planında dört acil durum noktası</title>
+  <desc>Üstten görülen bir atölye. Ortada lehim tezgâhı, sağ altta tezgâh matkabı ve üzerindeki acil durdurma düğmesi. Sağ duvarda acil çıkış kapısı ve yanında yangın söndürücü, sol duvarda ilk yardım dolabı, üst duvarda elektrik kesme noktası (pano). Tezgâhtan dört noktaya giden kesikli yollar açık; yürüme yolunda kablo ya da kutu yok.</desc>
+  <rect x="0" y="0" width="640" height="400" fill="#ffffff"/>
+  <!-- duvarlar -->
+  <rect x="40" y="40" width="540" height="320" fill="none" stroke="#222222" stroke-width="4"/>
+  <!-- acil çıkış kapısı: duvarda boşluk -->
+  <line x1="580" y1="170" x2="580" y2="240" stroke="#ffffff" stroke-width="6"/>
+  <path d="M580 170 A70 70 0 0 1 510 240" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="590" y="210" fill="#b00020" font-weight="bold">ÇIKIŞ</text>
+  <!-- lehim tezgâhı -->
+  <rect x="230" y="170" width="160" height="60" fill="#e6e6e6" stroke="#222222" stroke-width="2"/>
+  <text x="310" y="196" text-anchor="middle">Lehim tezgâhı</text>
+  <text x="310" y="216" text-anchor="middle" font-size="13">(havya sehpası)</text>
+  <!-- tezgâh matkabı -->
+  <rect x="430" y="290" width="80" height="50" fill="#e6e6e6" stroke="#222222" stroke-width="2"/>
+  <text x="470" y="320" text-anchor="middle" font-size="13">Matkap</text>
+  <circle cx="500" cy="298" r="7" fill="#b00020"/>
+  <text x="430" y="282" font-size="13" fill="#b00020">acil durdurma</text>
+  <!-- ilk yardım dolabı -->
+  <rect x="42" y="150" width="34" height="60" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+  <line x1="59" y1="168" x2="59" y2="192" stroke="#b00020" stroke-width="4"/>
+  <line x1="47" y1="180" x2="71" y2="180" stroke="#b00020" stroke-width="4"/>
+  <text x="84" y="175">İlk yardım</text>
+  <text x="84" y="193">dolabı</text>
+  <!-- elektrik kesme noktası -->
+  <rect x="280" y="42" width="60" height="26" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+  <text x="310" y="60" text-anchor="middle" font-size="13" fill="#b00020">PANO</text>
+  <text x="310" y="90" text-anchor="middle">Elektrik kesme noktası</text>
+  <!-- yangın söndürücü -->
+  <rect x="552" y="110" width="22" height="40" rx="6" fill="#b00020"/>
+  <text x="545" y="103" text-anchor="end">Yangın söndürücü</text>
+  <!-- tezgâhtan yollar -->
+  <g fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 5">
+    <path d="M230 200 L125 185"/>
+    <path d="M310 170 L310 100"/>
+    <path d="M390 190 L548 135"/>
+    <path d="M390 210 L520 205"/>
+  </g>
+  <text x="60" y="345" font-size="13">Kesikli çizgi: tezgâhtan her noktaya engelsiz yol</text>
+</svg>

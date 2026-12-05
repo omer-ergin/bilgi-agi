@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270">
+  <title>Sensör çıkışının üç biçimi</title>
+  <desc>Solda analog çıkış: gerilim ölçülen büyüklükle birlikte sürekli değişir. Ortada dijital anahtar çıkışı: çıkış yalnız iki seviye arasında atlar, eşik geçilince düşük seviyeye iner. Sağda dijital arayüz: saat hattının her vuruşunda veri hattından bir bit gelir; bitler birlikte bir sayı oluşturur.</desc>
+  <rect width="760" height="270" fill="#fff"/>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <!-- eksenler -->
+    <g stroke="#94a3b8" stroke-width="1.5" fill="none">
+      <path d="M30 50V190H230"/>
+      <path d="M280 50V190H480"/>
+      <path d="M530 50V190H740"/>
+    </g>
+    <!-- analog -->
+    <text x="30" y="30" font-weight="bold">Analog çıkış</text>
+    <path d="M30 170C70 160 90 120 120 110S170 70 200 90 225 120 230 118" stroke="#075985" stroke-width="3" fill="none"/>
+    <text x="36" y="214">Gerilim büyüklükle</text>
+    <text x="36" y="234">birlikte kayar.</text>
+    <text x="36" y="254">Kart: analog giriş</text>
+    <!-- dijital anahtar -->
+    <text x="280" y="30" font-weight="bold">Dijital anahtar</text>
+    <path d="M280 80H340V170H420V80H480" stroke="#075985" stroke-width="3" fill="none"/>
+    <text x="290" y="72" font-size="13">yüksek</text>
+    <text x="346" y="162" font-size="13">düşük: eşik geçildi</text>
+    <text x="286" y="214">İki seviye: var / yok.</text>
+    <text x="286" y="234">Etkin seviyeyi belge söyler.</text>
+    <text x="286" y="254">Kart: dijital giriş</text>
+    <!-- dijital arayüz -->
+    <text x="530" y="30" font-weight="bold">Dijital arayüz (I2C/SPI)</text>
+    <text x="536" y="62" font-size="13">saat</text>
+    <path d="M570 80H580V60H595V80H610V60H625V80H640V60H655V80H670V60H685V80H700V60H715V80H730" stroke="#334155" stroke-width="2" fill="none"/>
+    <text x="536" y="122" font-size="13">veri</text>
+    <path d="M570 150H580V120H610V150H640V120H670V150H700V120H730" stroke="#075985" stroke-width="3" fill="none"/>
+    <text x="582" y="176" font-size="13">1 0 1 0 1 …  → bir sayı</text>
+    <text x="536" y="214">Bitler sırayla gelir;</text>
+    <text x="536" y="234">tek seviye anlam taşımaz.</text>
+    <text x="536" y="254">Kart: haberleşme birimi</text>
+  </g>
+</svg>
