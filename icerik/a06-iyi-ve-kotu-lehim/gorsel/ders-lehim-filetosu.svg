@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 610">
   <title>Altı lehim görünümü, kesit</title>
-  <desc>Delikli parça bacağının kesitinde altı görünüm. 1 iyi: lehim iki yanda pad'e incelerek yayılıyor, içbükey fileto. 2 yetersiz: bir yanda fileto var, öbür yanda pad açık. 3 fazla: dışbükey yığın bacağı ve filetoyu örtüyor. 4 ıslanmamış: lehim bacak çevresinde top olmuş, kenarı pad'e yayılmadan yuvarlanıyor. 5 köprü: iki bacağın lehimi aradaki boşluğu kapatmış. 6 soğuk: gözenekli, yumrulu yüzey ve pad kenarında zayıf yayılma.</desc>
+  <desc>Delikli parça bacağının kesitinde altı görünüm. 1 iyi: lehim iki yanda pad'e incelerek yayılıyor, içbükey fileto. 2 yetersiz: bir yanda fileto var, öbür yanda pad açık. 3 fazla: dışbükey yığın bacağı ve filetoyu örtüyor. 4 ıslanmamış: lehim bacak çevresinde top olmuş, kenarı pad'e yayılmadan yuvarlak kalıyor. 5 köprü: iki bacağın lehimi aradaki boşluğu kapatmış. 6 soğuk: gözenekli, yumrulu yüzey ve pad kenarında zayıf yayılma.</desc>
   <rect width="400" height="610" fill="#fff"/>
   <defs>
     <g id="taban" stroke="#334155" stroke-width="2">

@@ -14,7 +14,7 @@
   <rect x="33" y="100" width="47" height="44" fill="#222"/>
   <circle cx="92" cy="122" r="11" fill="#888" stroke="#222"/>
   <circle cx="116" cy="122" r="11" fill="#888" stroke="#222"/>
-  <text x="36" y="92" fill="#222">ekstrüder</text>
+  <text x="36" y="92" fill="#222">extruder</text>
   <!-- tüp -->
   <path d="M104 138 C104 300 210 110 225 205" fill="none" stroke="#222" stroke-width="9"/>
   <path d="M104 138 C104 300 210 110 225 205" fill="none" stroke="#ffffff" stroke-width="5"/>

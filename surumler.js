@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.22',
+    tarih: '2026-12-06',
+    baslik: 'Temel dersler elden geçti',
+    maddeler: [
+      'Temel seviyedeki 89 dersin dili sadeleştirildi: cümleler ilk okumada anlaşılacak biçimde yeniden yazıldı.',
+      'Kaynağı kontrol edilen bilgiler düzeltildi; inandırıcı olmayan ya da iki doğrusu olan test şıkları değiştirildi.',
+    ],
+  },
+  {
     no: '1.21',
     tarih: '2026-12-06',
     baslik: 'Yeni başlık: Ürün ve girişimcilik',

@@ -3,11 +3,11 @@
   <desc>12 V beslemeden LED şeride, şeritten kolektöre, emitörden GND'ye giden kalın düz çizgi yük akımının yoludur. Pinden baz direncine, oradan baza giden kesikli çizgi kontrol akımının yoludur; o da emitörden GND'ye döner. Yük akımı pinden geçmez.</desc>
   <rect width="380" height="380" fill="#fff"/>
   <g fill="none" stroke="#075985" stroke-width="4" stroke-linejoin="round">
-    <path d="M300 32V60M300 100V160L270 175M270 195L300 210V235"/>
+    <path d="M300 32V60M300 100V160L270 175M270 195L300 210V238"/>
   </g>
   <rect x="250" y="60" width="100" height="40" fill="#fff" stroke="#075985" stroke-width="3"/>
   <g fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 5">
-    <path d="M100 185H180M230 185H262"/>
+    <path d="M100 185H180M230 185H268"/>
   </g>
   <rect x="180" y="177" width="50" height="16" fill="#fff" stroke="#c2410c" stroke-width="3"/>
   <g fill="none" stroke="#18232f" stroke-width="3" stroke-linecap="round">

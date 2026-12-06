@@ -4,21 +4,21 @@
   <rect width="380" height="160" fill="#fff"/>
   <rect x="10" y="40" width="360" height="80" rx="6" fill="none" stroke="#334155" stroke-width="2"/>
     <circle cx="43" cy="80" r="16" fill="#d97706"/>
-    <circle cx="43" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="43" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="85" cy="80" r="16" fill="#d97706"/>
-    <circle cx="85" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="85" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="127" cy="80" r="16" fill="#d97706"/>
-    <circle cx="127" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="127" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="169" cy="80" r="16" fill="#d97706"/>
-    <circle cx="169" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="169" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="211" cy="80" r="16" fill="#d97706"/>
-    <circle cx="211" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="211" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="253" cy="80" r="16" fill="#d97706"/>
-    <circle cx="253" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="253" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="295" cy="80" r="16" fill="#d97706"/>
-    <circle cx="295" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="295" cy="80" r="16" fill="#94a3b8"/>
     <circle cx="337" cy="80" r="16" fill="#d97706"/>
-    <circle cx="337" cy="80" r="13" fill="#94a3b8"/>
+    <circle cx="337" cy="80" r="16" fill="#94a3b8"/>
     <rect x="177" y="76" width="26" height="8" rx="3" fill="#94a3b8"/>
     <rect x="38" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
     <rect x="80" y="75" width="10" height="10" fill="#fff" stroke="#334155" stroke-width="1.5"/>
