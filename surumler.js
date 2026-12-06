@@ -3,6 +3,14 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.21',
+    tarih: '2026-12-06',
+    baslik: 'Yeni başlık: Ürün ve girişimcilik',
+    maddeler: [
+      'Bilgi haritasına 23 konuluk yeni bir başlık geldi: MVP ve kavram kanıtı, müşteriden doğru geri bildirim, maliyet ve fiyat, SWOT, Scrum ve Kanban, fikre âşık olmadan karar verme. Dersleri yazılıyor.',
+    ],
+  },
+  {
     no: '1.2',
     tarih: '2026-12-06',
     baslik: 'İkinci seviyeden 57 ders',
