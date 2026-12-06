@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif" font-size="15">
+  <title>Lehim maskesi, mask açıklığı ve maske köprüsü</title>
+  <desc>Üstten bakış. Dört pad yan yana duruyor. Kartı yeşil lehim maskesi örtüyor. Her pad'in çevresinde maskenin açıldığı, pad'den biraz büyük bir pencere var. İki pencere arasında kalan dar maske şeridi maske köprüsüdür.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <!-- lehim maskesi -->
+  <rect x="20" y="40" width="360" height="140" fill="#7fb27f"/>
+  <text x="24" y="30">lehim maskesi</text>
+  <!-- mask açıklıkları (alttaki kart gövdesi görünür) -->
+  <rect x="52" y="52" width="56" height="116" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+  <rect x="132" y="52" width="56" height="116" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+  <rect x="212" y="52" width="56" height="116" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+  <rect x="292" y="52" width="56" height="116" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+  <!-- pad'ler -->
+  <rect x="60" y="60" width="40" height="100" fill="#c9a227"/>
+  <rect x="140" y="60" width="40" height="100" fill="#c9a227"/>
+  <rect x="220" y="60" width="40" height="100" fill="#c9a227"/>
+  <rect x="300" y="60" width="40" height="100" fill="#c9a227"/>
+  <!-- etiketler -->
+  <line x1="80" y1="160" x2="80" y2="200" stroke="#222222" stroke-width="2"/>
+  <text x="62" y="218">pad</text>
+  <line x1="136" y1="168" x2="136" y2="230" stroke="#222222" stroke-width="2"/>
+  <text x="110" y="248">mask açıklığı</text>
+  <line x1="280" y1="150" x2="280" y2="200" stroke="#222222" stroke-width="2"/>
+  <text x="240" y="218">maske köprüsü</text>
+</svg>

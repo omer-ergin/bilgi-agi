@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=c576a52c4b';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=01c3b5abdc';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" font-family="sans-serif" font-size="14">
+  <title>Yakıttan pile enerji zinciri</title>
+  <desc>Yakıtın 100 Wh enerjisi santral, adaptör ve pil adımlarından geçer. Santral sonrası 33 Wh, adaptör sonrası 29,7 Wh, pilden alınan 25,2 Wh kalır. Her adımın kaybı yana ısı olarak çıkar: 67 Wh, 3,3 Wh ve 4,5 Wh. Hepsi toplanınca yine 100 Wh eder.</desc>
+  <rect width="400" height="390" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#333333" stroke-width="2">
+    <rect x="20" y="10" width="210" height="44" rx="6"/>
+    <rect x="20" y="100" width="210" height="44" rx="6"/>
+    <rect x="20" y="190" width="210" height="44" rx="6"/>
+    <rect x="20" y="280" width="210" height="44" rx="6"/>
+    <line x1="60" y1="54" x2="60" y2="98" marker-end="url(#ok)"/>
+    <line x1="60" y1="144" x2="60" y2="188" marker-end="url(#ok)"/>
+    <line x1="60" y1="234" x2="60" y2="278" marker-end="url(#ok)"/>
+  </g>
+  <g fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3">
+    <line x1="60" y1="77" x2="268" y2="77" marker-end="url(#ok)"/>
+    <line x1="60" y1="167" x2="268" y2="167" marker-end="url(#ok)"/>
+    <line x1="60" y1="257" x2="268" y2="257" marker-end="url(#ok)"/>
+  </g>
+  <g fill="#222222">
+    <text x="32" y="37">Yakıt: 100 Wh</text>
+    <text x="32" y="127">Santral çıkışı: 33 Wh</text>
+    <text x="32" y="217">Adaptör çıkışı: 29,7 Wh</text>
+    <text x="32" y="307">Pilden alınan: 25,2 Wh</text>
+    <text x="72" y="96">santral %33</text>
+    <text x="72" y="186">adaptör %90</text>
+    <text x="72" y="276">pil %85</text>
+    <text x="274" y="82">ısı 67 Wh</text>
+    <text x="274" y="172">ısı 3,3 Wh</text>
+    <text x="274" y="262">ısı 4,5 Wh</text>
+    <text x="20" y="360">25,2 + 67 + 3,3 + 4,5 = 100 Wh</text>
+  </g>
+</svg>

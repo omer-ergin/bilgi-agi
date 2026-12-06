@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif" font-size="14">
+  <title>Regülatörde güç akışı</title>
+  <desc>Soldan 6 W'lık geniş bir şerit giriyor. Şerit ikiye ayrılıyor: 2,5 W'lık dar kol sağa, karta gidiyor; 3,5 W'lık geniş kol aşağı iniyor ve ısı olarak çıkıyor. Şeritlerin genişliği güçle orantılı.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <rect x="20" y="60" width="150" height="120" fill="#5b7fa6"/>
+  <text x="95" y="115" text-anchor="middle" font-size="16" fill="#ffffff">Giriş</text>
+  <text x="95" y="137" text-anchor="middle" font-size="16" fill="#ffffff">6 W</text>
+  <rect x="170" y="60" width="150" height="50" fill="#5b7fa6"/>
+  <polygon points="320,50 360,85 320,120" fill="#5b7fa6"/>
+  <text x="245" y="44" text-anchor="middle" fill="#1a1a1a">Karta: 2,5 W</text>
+  <rect x="170" y="110" width="70" height="100" fill="#d9822b"/>
+  <polygon points="160,210 250,210 205,245" fill="#d9822b"/>
+  <text x="258" y="170" fill="#1a1a1a">Isı: 3,5 W</text>
+  <text x="20" y="40" fill="#1a1a1a">Regülatör</text>
+</svg>

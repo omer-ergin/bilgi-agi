@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" font-family="sans-serif">
+  <title>Pilin yeri ve en uzun hat</title>
+  <desc>İki kayış üstten görülüyor. Üstte pil kayışın ucunda ve en uzak LED'e giden hat 40 cm. Altta pil kayışın ortasında ve en uzak hat yaklaşık 20 cm.</desc>
+  <rect width="400" height="230" fill="#ffffff"/>
+  <!-- üst kayış: pil uçta -->
+  <text x="10" y="22" font-size="15" fill="#222222">Pil uçta</text>
+  <rect x="10" y="32" width="380" height="44" rx="10" fill="#e6e6e6" stroke="#222222"/>
+  <rect x="18" y="40" width="34" height="28" fill="#222222"/>
+  <text x="24" y="60" font-size="14" fill="#ffffff">P</text>
+  <line x1="52" y1="54" x2="360" y2="54" stroke="#c0392b" stroke-width="3"/>
+  <circle cx="110" cy="54" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="160" cy="54" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="210" cy="54" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="260" cy="54" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="310" cy="54" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="360" cy="54" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <text x="150" y="100" font-size="15" fill="#c0392b">en uzun hat 40 cm</text>
+  <!-- alt kayış: pil ortada -->
+  <text x="10" y="137" font-size="15" fill="#222222">Pil ortada</text>
+  <rect x="10" y="147" width="380" height="44" rx="10" fill="#e6e6e6" stroke="#222222"/>
+  <line x1="40" y1="169" x2="360" y2="169" stroke="#c0392b" stroke-width="3"/>
+  <circle cx="40" cy="169" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="90" cy="169" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="140" cy="169" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <rect x="183" y="155" width="34" height="28" fill="#222222"/>
+  <text x="189" y="175" font-size="14" fill="#ffffff">P</text>
+  <circle cx="260" cy="169" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="310" cy="169" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <circle cx="360" cy="169" r="7" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <text x="120" y="215" font-size="15" fill="#c0392b">en uzun hat 20 cm</text>
+  <text x="300" y="215" font-size="14" fill="#222222">P = pil</text>
+</svg>

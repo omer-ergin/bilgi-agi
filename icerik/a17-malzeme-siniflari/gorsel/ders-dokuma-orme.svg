@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif">
+  <title>Dokuma ve örme kumaşın yapısı</title>
+  <desc>Solda dokuma kumaş: dikey ve yatay iplikler dik açıyla altlı üstlü geçer. Sağda örme kumaş: tek iplik ilmek ilmek iç içe geçer. Dokuma iplik yönünde az esner, örme her yöne esner.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+  <text x="100" y="24" font-size="15" text-anchor="middle" fill="#222222">Dokuma</text>
+  <text x="300" y="24" font-size="15" text-anchor="middle" fill="#222222">Örme</text>
+  <g stroke="#1f4e79" stroke-width="10" stroke-linecap="butt">
+    <line x1="40" y1="40" x2="40" y2="180"/>
+    <line x1="80" y1="40" x2="80" y2="180"/>
+    <line x1="120" y1="40" x2="120" y2="180"/>
+    <line x1="160" y1="40" x2="160" y2="180"/>
+  </g>
+  <g stroke="#c55a11" stroke-width="10">
+    <line x1="20" y1="70" x2="180" y2="70"/>
+    <line x1="20" y1="110" x2="180" y2="110"/>
+    <line x1="20" y1="150" x2="180" y2="150"/>
+  </g>
+  <g stroke="#1f4e79" stroke-width="10">
+    <line x1="40" y1="61" x2="40" y2="79"/>
+    <line x1="120" y1="61" x2="120" y2="79"/>
+    <line x1="80" y1="101" x2="80" y2="119"/>
+    <line x1="160" y1="101" x2="160" y2="119"/>
+    <line x1="40" y1="141" x2="40" y2="159"/>
+    <line x1="120" y1="141" x2="120" y2="159"/>
+  </g>
+  <g fill="none" stroke="#1f4e79" stroke-width="6">
+    <path d="M222 95 Q222 55 240 55 Q258 55 258 95"/>
+    <path d="M262 95 Q262 55 280 55 Q298 55 298 95"/>
+    <path d="M302 95 Q302 55 320 55 Q338 55 338 95"/>
+    <path d="M342 95 Q342 55 360 55 Q378 55 378 95"/>
+    <path d="M222 135 Q222 95 240 95 Q258 95 258 135"/>
+    <path d="M262 135 Q262 95 280 95 Q298 95 298 135"/>
+    <path d="M302 135 Q302 95 320 95 Q338 95 338 135"/>
+    <path d="M342 135 Q342 95 360 95 Q378 95 378 135"/>
+    <path d="M222 175 Q222 135 240 135 Q258 135 258 175"/>
+    <path d="M262 175 Q262 135 280 135 Q298 135 298 175"/>
+    <path d="M302 175 Q302 135 320 135 Q338 135 338 175"/>
+    <path d="M342 175 Q342 135 360 135 Q378 135 378 175"/>
+  </g>
+  <text x="100" y="210" font-size="14" text-anchor="middle" fill="#222222">iplikler altlı üstlü</text>
+  <text x="100" y="230" font-size="14" text-anchor="middle" fill="#222222">iplik yönünde az esner</text>
+  <text x="300" y="210" font-size="14" text-anchor="middle" fill="#222222">ilmekler iç içe</text>
+  <text x="300" y="230" font-size="14" text-anchor="middle" fill="#222222">her yöne esner</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 410" width="400" height="410" font-family="sans-serif">
+  <title>Fosfor ve bor katkılı silisyum kafesi</title>
+  <desc>Üstte ortasında fosfor atomu olan silisyum kafesi: fosforun dört elektronu bağlarda, beşincisi serbest elektron olarak dışarıda. Altta ortasında bor atomu olan kafes: bordan çıkan bağlardan biri kesik çizgili, elektronu eksik ve orada bir boşluk var.</desc>
+  <rect width="400" height="410" fill="#ffffff"/>
+
+  <!-- Üst panel: n tipi -->
+  <text x="10" y="25" font-size="15" fill="#000000">n tipi: fosfor, 5 dış elektron</text>
+  <g stroke="#000000" stroke-width="2">
+    <line x1="50" y1="60" x2="200" y2="60"/>
+    <line x1="50" y1="115" x2="200" y2="115"/>
+    <line x1="50" y1="170" x2="200" y2="170"/>
+    <line x1="50" y1="60" x2="50" y2="170"/>
+    <line x1="125" y1="60" x2="125" y2="170"/>
+    <line x1="200" y1="60" x2="200" y2="170"/>
+  </g>
+  <g stroke="#000000" stroke-width="2" fill="#ffffff">
+    <circle cx="50" cy="60" r="18"/><circle cx="125" cy="60" r="18"/><circle cx="200" cy="60" r="18"/>
+    <circle cx="50" cy="115" r="18"/><circle cx="200" cy="115" r="18"/>
+    <circle cx="50" cy="170" r="18"/><circle cx="125" cy="170" r="18"/><circle cx="200" cy="170" r="18"/>
+    <circle cx="125" cy="115" r="18" fill="#d0d0d0"/>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#000000">
+    <text x="50" y="65">Si</text><text x="125" y="65">Si</text><text x="200" y="65">Si</text>
+    <text x="50" y="120">Si</text><text x="125" y="120" font-weight="bold">P</text><text x="200" y="120">Si</text>
+    <text x="50" y="175">Si</text><text x="125" y="175">Si</text><text x="200" y="175">Si</text>
+  </g>
+  <circle cx="152" cy="88" r="6" fill="#1f4e9c"/>
+  <line x1="245" y1="88" x2="162" y2="88" stroke="#1f4e9c" stroke-width="2"/>
+  <text x="250" y="84" font-size="14" fill="#000000">serbest</text>
+  <text x="250" y="102" font-size="14" fill="#000000">elektron</text>
+
+  <!-- Alt panel: p tipi -->
+  <text x="10" y="235" font-size="15" fill="#000000">p tipi: bor, 3 dış elektron</text>
+  <g stroke="#000000" stroke-width="2">
+    <line x1="50" y1="270" x2="200" y2="270"/>
+    <line x1="50" y1="325" x2="200" y2="325"/>
+    <line x1="50" y1="380" x2="200" y2="380"/>
+    <line x1="50" y1="270" x2="50" y2="380"/>
+    <line x1="125" y1="325" x2="125" y2="380"/>
+    <line x1="200" y1="270" x2="200" y2="380"/>
+    <line x1="125" y1="270" x2="125" y2="325" stroke-dasharray="5 5"/>
+  </g>
+  <g stroke="#000000" stroke-width="2" fill="#ffffff">
+    <circle cx="50" cy="270" r="18"/><circle cx="125" cy="270" r="18"/><circle cx="200" cy="270" r="18"/>
+    <circle cx="50" cy="325" r="18"/><circle cx="200" cy="325" r="18"/>
+    <circle cx="50" cy="380" r="18"/><circle cx="125" cy="380" r="18"/><circle cx="200" cy="380" r="18"/>
+    <circle cx="125" cy="325" r="18" fill="#d0d0d0"/>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#000000">
+    <text x="50" y="275">Si</text><text x="125" y="275">Si</text><text x="200" y="275">Si</text>
+    <text x="50" y="330">Si</text><text x="125" y="330" font-weight="bold">B</text><text x="200" y="330">Si</text>
+    <text x="50" y="385">Si</text><text x="125" y="385">Si</text><text x="200" y="385">Si</text>
+  </g>
+  <circle cx="125" cy="297" r="7" fill="#ffffff" stroke="#1f4e9c" stroke-width="2"/>
+  <line x1="245" y1="297" x2="135" y2="297" stroke="#1f4e9c" stroke-width="2"/>
+  <text x="250" y="294" font-size="14" fill="#000000">boşluk:</text>
+  <text x="250" y="312" font-size="14" fill="#000000">elektronu</text>
+  <text x="250" y="330" font-size="14" fill="#000000">eksik bağ</text>
+</svg>

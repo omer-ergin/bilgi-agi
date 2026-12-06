@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" font-family="sans-serif">
+  <title>Önden görülen bir modüler fiş</title>
+  <desc>Bir modüler fişin ön yüzü. Fişin genişliği ölçü çizgisiyle gösterilmiş. Kanallar ve içlerindeki metal kontaklar görülüyor.</desc>
+  <rect width="380" height="160" fill="#ffffff"/>
+  <rect x="72" y="30" width="236" height="58" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <g fill="#b8860b">
+    <rect x="84.7" y="38" width="14" height="36"/>
+    <rect x="124" y="38" width="14" height="36"/>
+    <rect x="163.3" y="38" width="14" height="36"/>
+    <rect x="202.7" y="38" width="14" height="36"/>
+    <rect x="242" y="38" width="14" height="36"/>
+    <rect x="281.3" y="38" width="14" height="36"/>
+  </g>
+  <line x1="72" y1="104" x2="308" y2="104" stroke="#333333" stroke-width="1.5"/>
+  <line x1="72" y1="98" x2="72" y2="110" stroke="#333333" stroke-width="1.5"/>
+  <line x1="308" y1="98" x2="308" y2="110" stroke="#333333" stroke-width="1.5"/>
+  <text x="190" y="128" font-size="14" text-anchor="middle" fill="#333333">yaklaşık 10 mm</text>
+</svg>

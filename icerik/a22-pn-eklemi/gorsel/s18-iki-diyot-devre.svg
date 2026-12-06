@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" font-family="sans-serif" font-size="14">
+  <title>Pil, iki diyot ve lamba devresi</title>
+  <desc>9 V pilin artı ucu üst tele bağlı. Üst telde art arda iki diyot sembolü var, D1 ve D2. Alt telden pilin eksi ucuna dönülüyor. Sağda bir lamba.</desc>
+  <rect width="400" height="220" fill="#ffffff"/>
+  <polyline points="60,100 60,50 340,50 340,92" fill="none" stroke="#222222" stroke-width="2"/>
+  <polyline points="60,114 60,170 340,170 340,128" fill="none" stroke="#222222" stroke-width="2"/>
+  <line x1="38" y1="100" x2="82" y2="100" stroke="#222222" stroke-width="3"/>
+  <line x1="50" y1="114" x2="70" y2="114" stroke="#222222" stroke-width="5"/>
+  <text x="90" y="98" fill="#222222">+</text>
+  <text x="90" y="124" fill="#222222">−</text>
+  <text x="102" y="112" fill="#222222">9 V</text>
+  <circle cx="340" cy="110" r="18" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <line x1="327" y1="97" x2="353" y2="123" stroke="#222222" stroke-width="2"/>
+  <line x1="353" y1="97" x2="327" y2="123" stroke="#222222" stroke-width="2"/>
+  <text x="310" y="150" text-anchor="end" fill="#222222">Lamba</text>
+  <rect x="132" y="40" width="36" height="20" fill="#ffffff"/>
+  <polygon points="135,35 135,65 165,50" fill="#222222"/>
+  <line x1="165" y1="35" x2="165" y2="65" stroke="#222222" stroke-width="3"/>
+  <text x="150" y="88" text-anchor="middle" fill="#222222">D1</text>
+  <rect x="232" y="40" width="36" height="20" fill="#ffffff"/>
+  <polygon points="265,35 265,65 235,50" fill="#222222"/>
+  <line x1="235" y1="35" x2="235" y2="65" stroke="#222222" stroke-width="3"/>
+  <text x="250" y="88" text-anchor="middle" fill="#222222">D2</text>
+</svg>

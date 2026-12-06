@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" font-family="sans-serif">
+<title>İki buzdolabı etiketi</title>
+<desc>İki buzdolabı etiketi yan yana. Dolap 1'de ok C harfinde, altında 210 kWh/yıl yazıyor. Dolap 2'de ok D harfinde, altında 170 kWh/yıl yazıyor.</desc>
+<rect width="400" height="290" fill="#ffffff"/>
+<rect x="8" y="10" width="180" height="270" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="20" y="34" font-size="16" font-weight="bold">Dolap 1</text>
+<rect x="20" y="46" width="40" height="20" fill="#cccccc"/>
+<text x="26" y="62" font-size="14" font-weight="bold">A</text>
+<rect x="20" y="72" width="52" height="20" fill="#cccccc"/>
+<text x="26" y="88" font-size="14" font-weight="bold">B</text>
+<rect x="20" y="98" width="64" height="20" fill="#cccccc"/>
+<text x="26" y="114" font-size="14" font-weight="bold">C</text>
+<polygon points="128,108 142,96 174,96 174,120 142,120" fill="#000000"/>
+<text x="150" y="114" font-size="16" font-weight="bold" fill="#ffffff">C</text>
+<rect x="20" y="124" width="76" height="20" fill="#cccccc"/>
+<text x="26" y="140" font-size="14" font-weight="bold">D</text>
+<rect x="20" y="150" width="88" height="20" fill="#cccccc"/>
+<text x="26" y="166" font-size="14" font-weight="bold">E</text>
+<rect x="20" y="176" width="100" height="20" fill="#cccccc"/>
+<text x="26" y="192" font-size="14" font-weight="bold">F</text>
+<rect x="20" y="202" width="112" height="20" fill="#cccccc"/>
+<text x="26" y="218" font-size="14" font-weight="bold">G</text>
+<text x="20" y="260" font-size="18" font-weight="bold">210 kWh/yıl</text>
+<rect x="208" y="10" width="180" height="270" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="220" y="34" font-size="16" font-weight="bold">Dolap 2</text>
+<rect x="220" y="46" width="40" height="20" fill="#cccccc"/>
+<text x="226" y="62" font-size="14" font-weight="bold">A</text>
+<rect x="220" y="72" width="52" height="20" fill="#cccccc"/>
+<text x="226" y="88" font-size="14" font-weight="bold">B</text>
+<rect x="220" y="98" width="64" height="20" fill="#cccccc"/>
+<text x="226" y="114" font-size="14" font-weight="bold">C</text>
+<rect x="220" y="124" width="76" height="20" fill="#cccccc"/>
+<text x="226" y="140" font-size="14" font-weight="bold">D</text>
+<polygon points="328,134 342,122 374,122 374,146 342,146" fill="#000000"/>
+<text x="350" y="140" font-size="16" font-weight="bold" fill="#ffffff">D</text>
+<rect x="220" y="150" width="88" height="20" fill="#cccccc"/>
+<text x="226" y="166" font-size="14" font-weight="bold">E</text>
+<rect x="220" y="176" width="100" height="20" fill="#cccccc"/>
+<text x="226" y="192" font-size="14" font-weight="bold">F</text>
+<rect x="220" y="202" width="112" height="20" fill="#cccccc"/>
+<text x="226" y="218" font-size="14" font-weight="bold">G</text>
+<text x="220" y="260" font-size="18" font-weight="bold">170 kWh/yıl</text>
+</svg>

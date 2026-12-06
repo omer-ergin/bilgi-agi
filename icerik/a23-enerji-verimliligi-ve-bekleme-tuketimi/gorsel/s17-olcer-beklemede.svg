@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif">
+<title>Beklemedeki cihazda enerji ölçeri</title>
+<desc>Priz tipi enerji ölçerin ekranında alt alta üç değer var: 230 V, 2,5 W ve 6,0 VA.</desc>
+<rect width="400" height="240" fill="#ffffff"/>
+<rect x="90" y="10" width="220" height="220" rx="16" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="200" y="38" font-size="14" text-anchor="middle">Priz tipi enerji ölçer</text>
+<rect x="115" y="50" width="170" height="150" fill="#e6e6e6" stroke="#000000"/>
+<text x="230" y="90" font-size="26" font-weight="bold" text-anchor="end">230</text>
+<text x="240" y="90" font-size="18">V</text>
+<text x="230" y="130" font-size="26" font-weight="bold" text-anchor="end">2,5</text>
+<text x="240" y="130" font-size="18">W</text>
+<text x="230" y="170" font-size="26" font-weight="bold" text-anchor="end">6,0</text>
+<text x="240" y="170" font-size="18">VA</text>
+</svg>

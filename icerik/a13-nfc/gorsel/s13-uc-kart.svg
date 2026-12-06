@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" font-family="sans-serif" font-size="14">
+<title>Üç pasif RFID kartı</title>
+<desc>Yan yana üç kart, üstlerinde A, B ve C harfleri. Her kartın altında çalıştığı frekans yazıyor: A 125 kHz, B 13,56 MHz, C 868 MHz.</desc>
+<rect width="400" height="150" fill="#ffffff"/>
+<g fill="#eef2f6" stroke="#222222" stroke-width="2">
+<rect x="15" y="20" width="110" height="70" rx="8"/>
+<rect x="145" y="20" width="110" height="70" rx="8"/>
+<rect x="275" y="20" width="110" height="70" rx="8"/>
+</g>
+<g fill="#222222" text-anchor="middle" font-weight="bold">
+<text x="70" y="62">A</text><text x="200" y="62">B</text><text x="330" y="62">C</text>
+</g>
+<g fill="#222222" text-anchor="middle">
+<text x="70" y="118">125 kHz</text><text x="200" y="118">13,56 MHz</text><text x="330" y="118">868 MHz</text>
+</g>
+</svg>

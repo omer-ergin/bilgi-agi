@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240" font-family="sans-serif">
+  <title>Regülatörün girişi ve çıkışı zamanla</title>
+  <desc>Yatay eksen zaman, dikey eksen gerilim. Kesik çizgiyle çizilen giriş gerilimi 9 V ile 12 V arasında inip çıkıyor. Düz çizgiyle çizilen çıkış gerilimi aynı sürede 5 V'ta düz kalıyor. Giriş değişse de çıkış sabit.</desc>
+  <rect width="380" height="240" fill="#ffffff"/>
+  <line x1="50" y1="200" x2="365" y2="200" stroke="#333333" stroke-width="1.5"/>
+  <line x1="50" y1="200" x2="50" y2="30" stroke="#333333" stroke-width="1.5"/>
+  <text x="44" y="205" font-size="14" text-anchor="end" fill="#333333">0</text>
+  <text x="44" y="145" font-size="14" text-anchor="end" fill="#333333">5</text>
+  <text x="44" y="85" font-size="14" text-anchor="end" fill="#333333">10</text>
+  <line x1="46" y1="140" x2="50" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <line x1="46" y1="80" x2="50" y2="80" stroke="#333333" stroke-width="1.5"/>
+  <text x="20" y="24" font-size="14" fill="#333333">Gerilim (V)</text>
+  <text x="362" y="224" font-size="14" text-anchor="end" fill="#333333">Zaman</text>
+  <polyline points="50,68 90,56 130,80 170,92 210,62 250,74 290,90 330,58 360,70" fill="none" stroke="#1f5fa8" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="200" y="46" font-size="14" text-anchor="middle" fill="#1f5fa8">Giriş: 9–12 V arası değişiyor</text>
+  <line x1="50" y1="140" x2="360" y2="140" stroke="#333333" stroke-width="3"/>
+  <text x="200" y="165" font-size="14" text-anchor="middle" fill="#333333">Çıkış: 5 V, düz</text>
+</svg>

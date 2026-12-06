@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" font-family="sans-serif" font-size="14">
+  <title>Bir bobinin endüktans-akım eğrisi</title>
+  <desc>Tek bir bobinin endüktansı akıma göre, ızgaralı bir grafikte çizili. Yatay eksen 0 ile 5 A arası, her yarım amperde bir ızgara çizgisi var. Dikey eksen 0 ile 24 µH arası, her 2 µH'de bir ızgara çizgisi var. Eğri 20 µH'den başlıyor, bir süre düz gidiyor, sonra düşüyor.</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+  <line x1="60" y1="230" x2="360" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="215" x2="360" y2="215" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="200" x2="360" y2="200" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="185" x2="360" y2="185" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="170" x2="360" y2="170" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="155" x2="360" y2="155" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="140" x2="360" y2="140" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="125" x2="360" y2="125" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="110" x2="360" y2="110" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="95" x2="360" y2="95" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="80" x2="360" y2="80" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="65" x2="360" y2="65" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="50" x2="360" y2="50" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="50" x2="60" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="90" y1="50" x2="90" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="120" y1="50" x2="120" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="150" y1="50" x2="150" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="180" y1="50" x2="180" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="210" y1="50" x2="210" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="240" y1="50" x2="240" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="270" y1="50" x2="270" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="300" y1="50" x2="300" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="330" y1="50" x2="330" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="360" y1="50" x2="360" y2="230" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="60" y1="230" x2="370" y2="230" stroke="#222222" stroke-width="2"/>
+  <line x1="60" y1="230" x2="60" y2="40" stroke="#222222" stroke-width="2"/>
+  <line x1="120" y1="230" x2="120" y2="236" stroke="#222222" stroke-width="2"/><text x="120" y="252" text-anchor="middle" fill="#222222">1</text>
+  <line x1="180" y1="230" x2="180" y2="236" stroke="#222222" stroke-width="2"/><text x="180" y="252" text-anchor="middle" fill="#222222">2</text>
+  <line x1="240" y1="230" x2="240" y2="236" stroke="#222222" stroke-width="2"/><text x="240" y="252" text-anchor="middle" fill="#222222">3</text>
+  <line x1="300" y1="230" x2="300" y2="236" stroke="#222222" stroke-width="2"/><text x="300" y="252" text-anchor="middle" fill="#222222">4</text>
+  <line x1="360" y1="230" x2="360" y2="236" stroke="#222222" stroke-width="2"/><text x="360" y="252" text-anchor="middle" fill="#222222">5</text>
+  <text x="380" y="272" text-anchor="end" fill="#222222">Akım (A)</text>
+  <line x1="54" y1="155" x2="60" y2="155" stroke="#222222" stroke-width="2"/><text x="50" y="160" text-anchor="end" fill="#222222">10</text>
+  <line x1="54" y1="80" x2="60" y2="80" stroke="#222222" stroke-width="2"/><text x="50" y="85" text-anchor="end" fill="#222222">20</text>
+  <text x="16" y="24" fill="#222222">µH</text>
+  <path d="M60,80 H190 C215,80 228,105 240,125 C255,150 300,185 360,195" fill="none" stroke="#222222" stroke-width="3"/>
+</svg>

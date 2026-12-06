@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif" font-size="14">
+  <title>Enerji, güç ile sürenin çarpımıdır</title>
+  <desc>Yatay eksen zaman, dikey eksen güç. Kart 24 saat boyunca 6 W çekiyor ve uzun, ince bir dikdörtgen çiziyor. Havya 3 saat boyunca 60 W çekiyor ve kısa, uzun boylu bir dikdörtgen çiziyor. Dikdörtgenlerin alanı harcanan enerjidir: kart 144 Wh, havya 180 Wh.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <rect x="44" y="205" width="336" height="15" fill="#5b7fa6"/>
+  <rect x="170" y="55" width="42" height="150" fill="#d9822b"/>
+  <line x1="44" y1="40" x2="44" y2="220" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="44" y1="220" x2="385" y2="220" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="50" y="34" fill="#1a1a1a">güç (W)</text>
+  <text x="44" y="240" text-anchor="middle" fill="#1a1a1a">0</text>
+  <text x="212" y="240" text-anchor="middle" fill="#1a1a1a">12</text>
+  <text x="380" y="240" text-anchor="middle" fill="#1a1a1a">24</text>
+  <text x="300" y="256" text-anchor="middle" fill="#1a1a1a">zaman (saat)</text>
+  <text x="222" y="110" fill="#1a1a1a">havya: 60 W × 3 saat</text>
+  <text x="222" y="130" fill="#1a1a1a">= 180 Wh</text>
+  <text x="236" y="176" fill="#1a1a1a">kart: 6 W × 24 saat</text>
+  <text x="236" y="196" fill="#1a1a1a">= 144 Wh</text>
+</svg>

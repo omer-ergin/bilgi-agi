@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif">
+<title>Buzdolabı enerji etiketi</title>
+<desc>Bir buzdolabının enerji etiketi: A'dan G'ye harf ölçeği var, ok D harfini gösteriyor. Altta 180 kWh/yıl ve hacim 300 L yazıyor.</desc>
+<rect width="400" height="320" fill="#ffffff"/>
+<rect x="110" y="10" width="180" height="300" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="122" y="34" font-size="16" font-weight="bold">Enerji etiketi</text>
+<rect x="122" y="46" width="40" height="20" fill="#cccccc"/>
+<text x="128" y="62" font-size="14" font-weight="bold">A</text>
+<rect x="122" y="72" width="52" height="20" fill="#cccccc"/>
+<text x="128" y="88" font-size="14" font-weight="bold">B</text>
+<rect x="122" y="98" width="64" height="20" fill="#cccccc"/>
+<text x="128" y="114" font-size="14" font-weight="bold">C</text>
+<rect x="122" y="124" width="76" height="20" fill="#cccccc"/>
+<text x="128" y="140" font-size="14" font-weight="bold">D</text>
+<polygon points="230,134 244,122 276,122 276,146 244,146" fill="#000000"/>
+<text x="252" y="140" font-size="16" font-weight="bold" fill="#ffffff">D</text>
+<rect x="122" y="150" width="88" height="20" fill="#cccccc"/>
+<text x="128" y="166" font-size="14" font-weight="bold">E</text>
+<rect x="122" y="176" width="100" height="20" fill="#cccccc"/>
+<text x="128" y="192" font-size="14" font-weight="bold">F</text>
+<rect x="122" y="202" width="112" height="20" fill="#cccccc"/>
+<text x="128" y="218" font-size="14" font-weight="bold">G</text>
+<text x="122" y="260" font-size="18" font-weight="bold">180 kWh/yıl</text>
+<text x="122" y="290" font-size="16">Hacim 300 L</text>
+</svg>

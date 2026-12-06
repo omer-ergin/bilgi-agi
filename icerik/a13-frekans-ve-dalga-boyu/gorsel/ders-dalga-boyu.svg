@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" font-family="sans-serif" font-size="14">
+  <title>Dalga boyu ve çeyrek dalga</title>
+  <desc>İki tam turu gösteren bir dalga. İki tepe arasındaki uzaklık bir dalga boyu (λ) olarak işaretli. Sıfırdan ilk tepeye kadar olan parça, dalga boyunun dörtte biri (λ/4) olarak işaretli.</desc>
+  <rect width="400" height="210" fill="#ffffff"/>
+  <line x1="20" y1="110" x2="380" y2="110" stroke="#888888" stroke-width="1"/>
+  <path d="M20,110 Q65,10 110,110 T200,110 T290,110 T380,110" fill="none" stroke="#1f3b73" stroke-width="3"/>
+  <line x1="65" y1="34" x2="65" y2="60" stroke="#888888" stroke-dasharray="4 3"/>
+  <line x1="245" y1="34" x2="245" y2="60" stroke="#888888" stroke-dasharray="4 3"/>
+  <line x1="65" y1="40" x2="245" y2="40" stroke="#000000" stroke-width="1.5"/>
+  <path d="M65,40 l8,-5 v10 z M245,40 l-8,-5 v10 z" fill="#000000"/>
+  <text x="155" y="28" text-anchor="middle">λ: bir dalga boyu</text>
+  <line x1="65" y1="60" x2="65" y2="182" stroke="#888888" stroke-dasharray="4 3"/>
+  <line x1="20" y1="110" x2="20" y2="182" stroke="#888888" stroke-dasharray="4 3"/>
+  <line x1="20" y1="176" x2="65" y2="176" stroke="#000000" stroke-width="1.5"/>
+  <path d="M20,176 l8,-5 v10 z M65,176 l-8,-5 v10 z" fill="#000000"/>
+  <text x="42" y="200" text-anchor="middle">λ/4</text>
+  <text x="290" y="200" text-anchor="middle">Yayılma yönü →</text>
+</svg>

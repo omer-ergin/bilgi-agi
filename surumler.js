@@ -3,6 +3,14 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.3',
+    tarih: '2026-12-06',
+    baslik: 'Birinci seviyeye 54 yeni ders',
+    maddeler: [
+      'Girişimcilik (MVP, müşteriyle konuşma, kur-ölç-öğren), akıl yürütme (olasılık, Bayes, düşünme tuzakları), malzeme ve kimya, enerji, ses ve kablosuz temelleri dersleri ve testleri açıldı.',
+    ],
+  },
+  {
     no: '1.23',
     tarih: '2026-12-06',
     baslik: 'Bütün konular öğrenme yolunda',

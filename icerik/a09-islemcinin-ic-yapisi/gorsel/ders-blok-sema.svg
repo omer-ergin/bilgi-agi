@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif" font-size="14">
+  <title>İşlemcinin blok şeması</title>
+  <desc>İşlemcinin içinde kontrol birimi, program sayacı, register'lar, ALU ve saat var. Kontrol birimi RAM'e adres gönderir, RAM'den komut alır. Program sayacı adresi kontrol birimine verir. Register'lar RAM ile veri alışverişi yapar, ALU ile sayı ve sonuç alışverişi yapar.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222222"/>
+    </marker>
+  </defs>
+  <g stroke="#222222" stroke-width="1.5">
+    <rect x="5" y="8" width="230" height="242" fill="#ffffff" rx="6"/>
+    <rect x="15" y="40" width="210" height="50" fill="#dde8f5" rx="4"/>
+    <rect x="15" y="105" width="100" height="45" fill="#dde8f5" rx="4"/>
+    <rect x="125" y="105" width="100" height="45" fill="#dde8f5" rx="4"/>
+    <rect x="125" y="190" width="100" height="45" fill="#dde8f5" rx="4"/>
+    <rect x="15" y="190" width="100" height="45" fill="#dde8f5" rx="4"/>
+    <rect x="305" y="40" width="90" height="195" fill="#ffffff" rx="4"/>
+  </g>
+  <g fill="#222222" text-anchor="middle">
+    <text x="120" y="29" font-weight="bold">İşlemci (CPU)</text>
+    <text x="120" y="70">Kontrol birimi</text>
+    <text x="65" y="124">Program</text>
+    <text x="65" y="142">sayacı</text>
+    <text x="175" y="133">Register'lar</text>
+    <text x="175" y="218">ALU</text>
+    <text x="65" y="209">Saat</text>
+    <text x="65" y="227">vuruş verir</text>
+    <text x="350" y="125" font-weight="bold">RAM</text>
+    <text x="350" y="145">komut</text>
+    <text x="350" y="163">ve veri</text>
+    <text x="270" y="46">adres</text>
+    <text x="270" y="100">komut</text>
+    <text x="270" y="128">veri</text>
+  </g>
+  <g stroke="#222222" stroke-width="1.5" fill="none">
+    <line x1="225" y1="54" x2="303" y2="54" marker-end="url(#ok)"/>
+    <line x1="305" y1="80" x2="227" y2="80" marker-end="url(#ok)"/>
+    <line x1="227" y1="135" x2="303" y2="135" marker-start="url(#ok)" marker-end="url(#ok)"/>
+    <line x1="65" y1="105" x2="65" y2="92" marker-end="url(#ok)"/>
+    <line x1="175" y1="152" x2="175" y2="188" marker-start="url(#ok)" marker-end="url(#ok)"/>
+  </g>
+</svg>
