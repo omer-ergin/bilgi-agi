@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" font-family="monospace" font-size="14">
+  <title>Terminalde push çıktısı</title>
+  <desc>Terminalde git push komutu ve ardından Git'in verdiği üç satırlık yanıt.</desc>
+  <rect width="400" height="190" fill="#ffffff"/>
+  <rect x="8" y="8" width="384" height="174" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="20" y="38" fill="#333333">$ git push</text>
+  <text x="20" y="66" fill="#333333">To https://git.ornek.local/</text>
+  <text x="20" y="86" fill="#333333">   egitim/kart.git</text>
+  <text x="20" y="114" fill="#c0392b">! [rejected] main -> main</text>
+  <text x="20" y="134" fill="#c0392b">  (fetch first)</text>
+  <text x="20" y="162" fill="#c0392b">error: failed to push some refs</text>
+</svg>

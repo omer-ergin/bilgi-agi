@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380" font-family="sans-serif" font-size="16">
+  <title>İyi yazılmış bir montaj adımı</title>
+  <desc>Bir montaj adımı kartı. Başlık: "Adım 4: Sensör kablosunu J3'e tak". Ortada fotoğraf yerine çizim: kartın kenarında J3 yazan konnektör yuvası ve yuvanın üst kenarında bir çentik; kablonun fişinde kilit dili var ve bir ok dilin çentiğe baktığını gösteriyor. Altta "Kontrol: kablo hafif çekince çıkmıyor" satırı.</desc>
+  <rect x="0" y="0" width="360" height="380" fill="#ffffff"/>
+  <rect x="8" y="8" width="344" height="364" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="22" y="38" font-weight="bold" fill="#1f5fa8">Adım 4</text>
+  <text x="22" y="62" fill="#222222">Sensör kablosunu J3'e tak.</text>
+  <line x1="8" y1="76" x2="352" y2="76" stroke="#999999"/>
+
+  <!-- kart ve yuva -->
+  <rect x="30" y="96" width="300" height="190" fill="#e8eef5" stroke="#222222"/>
+  <text x="44" y="122" fill="#222222" font-size="14">kart</text>
+  <rect x="200" y="150" width="90" height="56" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <rect x="235" y="144" width="20" height="8" fill="#222222"/>
+  <text x="228" y="226" fill="#222222">J3</text>
+  <text x="196" y="138" fill="#222222" font-size="14">çentik</text>
+
+  <!-- fiş -->
+  <rect x="60" y="160" width="80" height="36" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <rect x="88" y="152" width="24" height="8" fill="#1f5fa8"/>
+  <line x1="60" y1="178" x2="36" y2="178" stroke="#222222" stroke-width="4"/>
+  <text x="56" y="222" fill="#222222" font-size="14">kilit dili üstte</text>
+  <line x1="146" y1="178" x2="186" y2="178" stroke="#1f5fa8" stroke-width="3"/>
+  <polygon points="196,178 182,170 182,186" fill="#1f5fa8"/>
+  <text x="44" y="264" fill="#222222" font-size="14">dil, çentikle aynı tarafta</text>
+
+  <line x1="8" y1="300" x2="352" y2="300" stroke="#999999"/>
+  <text x="22" y="328" font-weight="bold" fill="#222222">Kontrol:</text>
+  <text x="22" y="352" fill="#222222">kablo hafif çekince çıkmıyor.</text>
+</svg>

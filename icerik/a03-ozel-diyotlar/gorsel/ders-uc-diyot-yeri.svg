@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="sans-serif" font-size="15">
+  <title>Üç diyodun şemadaki yeri</title>
+  <desc>Üstte Schottky diyot girişten karta giden yolun üstünde ileri yönde seri. Ortada Zener diyot seri direncin arkasında, hat ile GND arasında, katodu yukarıda, ters yönde; çıkış Zener'in üstünden alınıyor. Altta TVS diyot konnektörün yanında hat ile GND arasında, önünde direnç yok.</desc>
+  <rect width="400" height="470" fill="#ffffff"/>
+  <g stroke="#222222" stroke-width="2" fill="none">
+    <!-- 1: Schottky seri -->
+    <line x1="70" y1="70" x2="170" y2="70"/>
+    <polygon points="170,58 170,82 192,70" fill="#222222"/>
+    <polyline points="198,62 198,58 192,58 192,82 186,82 186,78"/>
+    <line x1="192" y1="70" x2="300" y2="70"/>
+    <!-- 2: Zener: direnç + ters diyot -->
+    <line x1="60" y1="200" x2="90" y2="200"/>
+    <rect x="90" y="190" width="60" height="20"/>
+    <line x1="150" y1="200" x2="300" y2="200"/>
+    <circle cx="220" cy="200" r="3" fill="#222222"/>
+    <line x1="220" y1="200" x2="220" y2="228"/>
+    <polyline points="205,224 208,228 232,228 235,232"/>
+    <polygon points="208,252 232,252 220,228" fill="#222222"/>
+    <line x1="220" y1="252" x2="220" y2="275"/>
+    <line x1="206" y1="275" x2="234" y2="275"/>
+    <line x1="211" y1="281" x2="229" y2="281"/>
+    <line x1="216" y1="287" x2="224" y2="287"/>
+    <!-- 3: TVS: konnektor + paralel -->
+    <rect x="16" y="350" width="40" height="40"/>
+    <line x1="56" y1="370" x2="300" y2="370"/>
+    <circle cx="110" cy="370" r="3" fill="#222222"/>
+    <line x1="110" y1="370" x2="110" y2="398"/>
+    <polyline points="95,394 98,398 122,398 125,402"/>
+    <polygon points="98,422 122,422 110,398" fill="#222222"/>
+    <line x1="110" y1="422" x2="110" y2="445"/>
+    <line x1="96" y1="445" x2="124" y2="445"/>
+    <line x1="101" y1="451" x2="119" y2="451"/>
+    <line x1="106" y1="457" x2="114" y2="457"/>
+  </g>
+  <g fill="#222222">
+    <text x="10" y="24" font-weight="bold">Schottky: yolun üstünde, ileri yönde</text>
+    <text x="10" y="75">GİRİŞ</text>
+    <text x="305" y="75">KART</text>
+    <text x="172" y="50">D1</text>
+    <text x="10" y="150" font-weight="bold">Zener: dirençten sonra, ters yönde</text>
+    <text x="10" y="205">HAT</text>
+    <text x="113" y="183">R</text>
+    <text x="305" y="205">ÇIKIŞ</text>
+    <text x="240" y="245">D2</text>
+    <text x="240" y="285">GND</text>
+    <text x="10" y="320" font-weight="bold">TVS: konnektörde, hat ile GND arası</text>
+    <text x="22" y="342">J1</text>
+    <text x="305" y="375">KART</text>
+    <text x="130" y="415">D3</text>
+    <text x="130" y="455">GND</text>
+  </g>
+</svg>

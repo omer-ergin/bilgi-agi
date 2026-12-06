@@ -23,9 +23,10 @@
         <circle cx="520" cy="70" r="4"/><circle cx="485" cy="79.4" r="4"/><circle cx="459.4" cy="105" r="4"/>
         <circle cx="450" cy="140" r="4"/><circle cx="459.4" cy="175" r="4"/><circle cx="485" cy="200.6" r="4"/>
         <circle cx="520" cy="210" r="4"/><circle cx="555" cy="200.6" r="4"/><circle cx="580.6" cy="175" r="4"/>
+        <circle cx="520" cy="140" r="4"/>
       </g>
     </g>
-    <text x="20" y="480">12 üçgen, 12 köşe noktası (turuncu).</text>
+    <text x="20" y="480">12 üçgen, 13 köşe noktası (turuncu).</text>
     <text x="20" y="502">Dosyada "çap" diye bir sayı yok.</text>
   </g>
 </svg>

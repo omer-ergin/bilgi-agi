@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif" font-size="15">
+  <title>Rds(on) direncinin Vgs ile değişimi</title>
+  <desc>Yatay eksen gate–source gerilimi Vgs, dikey eksen iletim direnci Rds(on). Eğri eşik geriliminin hemen üstünde çok yüksekten başlar, 3,3 V civarında hâlâ dik iner, 4,5 V'tan sonra düzleşir ve 10 V'a doğru en düşük değerine yaklaşır. Eşikte yalnız 250 mikroamper akım akar; tablodaki Rds(on) satırları 4,5 V ve 10 V için yazılıdır. Eğrinin biçimi gösterim içindir, sayı taşımaz.</desc>
+  <rect x="0" y="0" width="380" height="300" fill="#ffffff"/>
+  <g stroke="#222" stroke-width="1.5" fill="none">
+    <line x1="50" y1="20" x2="50" y2="230"/>
+    <line x1="50" y1="230" x2="365" y2="230"/>
+  </g>
+  <g stroke="#666" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="106" y1="40" x2="106" y2="230"/>
+    <line x1="152" y1="60" x2="152" y2="230"/>
+    <line x1="190" y1="60" x2="190" y2="230"/>
+    <line x1="360" y1="60" x2="360" y2="230"/>
+  </g>
+  <path d="M110,30 C135,90 160,190 200,206 S300,216 360,218" stroke="#1f5fa8" stroke-width="2.5" fill="none"/>
+  <g fill="#222">
+    <text x="56" y="16" font-size="14">Rds(on)</text>
+    <text x="130" y="42" font-size="14">eşikte yalnız 250 µA akar</text>
+    <text x="200" y="120" font-size="14">tablodaki Rds(on)</text>
+    <text x="200" y="138" font-size="14">satırları: 4,5 V ve 10 V</text>
+  </g>
+  <g fill="#222" text-anchor="middle" font-size="14">
+    <text x="106" y="248">eşik</text>
+    <text x="152" y="248">3,3 V</text>
+    <text x="196" y="248">4,5 V</text>
+    <text x="352" y="248">10 V</text>
+    <text x="205" y="276" font-size="15">Vgs (gate–source gerilimi)</text>
+  </g>
+</svg>

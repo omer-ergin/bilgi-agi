@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230">
   <title>Etiketsiz PCB kesiti</title>
-  <desc>Bir kartın yandan kesiti, etiketsiz ve ölçeksiz. En üstte ve en altta yeşil lehim maskesi var. Aralarında dört turuncu bakır şerit sıralanır: biri üst dış yüzde, biri alt dış yüzde, ikisi gövdenin içinde; bakır şeritleri açık renkli yalıtkan katlar ayırır.</desc>
+  <desc>Bir kartın yandan kesiti, etiketsiz ve ölçeksiz. Yukarıdan aşağı renkli katlar: yeşil, turuncu, açık bej, turuncu, açık bej, turuncu, açık bej, turuncu, yeşil.</desc>
   <rect width="380" height="230" fill="#fff"/>
   <rect x="20" y="30" width="340" height="16" fill="#2e7d32"/>
   <rect x="20" y="46" width="340" height="16" fill="#c2611a"/>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" font-family="sans-serif">
+  <title>Dal açma ve birleştirme</title>
+  <desc>Üstte main hattında dört commit, altta sensor-surucu hattında iki commit. Dal main'in ikinci commit'inden ayrılıyor. Main'e bu sırada mentorun bir commit'i geliyor. İki hat sağdaki birleştirme commit'inde buluşuyor.</desc>
+  <rect width="400" height="220" fill="#ffffff"/>
+  <g fill="none" stroke-width="3">
+    <path d="M40 80 H340" stroke="#222222"/>
+    <path d="M110 80 L160 150 H250 L340 80" stroke="#2a6fb0"/>
+  </g>
+  <g stroke="#222222" stroke-width="2" fill="#ffffff">
+    <circle cx="50" cy="80" r="10"/>
+    <circle cx="110" cy="80" r="10"/>
+    <circle cx="225" cy="80" r="10"/>
+    <circle cx="340" cy="80" r="13" fill="#222222"/>
+  </g>
+  <g stroke="#2a6fb0" stroke-width="2" fill="#ffffff">
+    <circle cx="170" cy="150" r="10"/>
+    <circle cx="240" cy="150" r="10"/>
+  </g>
+  <g font-size="14" fill="#222222">
+    <text x="10" y="58" font-weight="bold">main</text>
+    <text x="225" y="58" text-anchor="middle">mentorun commit'i</text>
+    <text x="395" y="118" text-anchor="end">birleştirme</text>
+    <text x="395" y="136" text-anchor="end">commit'i</text>
+  </g>
+  <g font-size="14" fill="#2a6fb0">
+    <text x="205" y="182" text-anchor="middle" font-weight="bold">sensor-surucu</text>
+    <text x="20" y="130">git switch -c</text>
+    <text x="300" y="182">git merge</text>
+  </g>
+</svg>

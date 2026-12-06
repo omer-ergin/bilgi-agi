@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="sans-serif">
+  <title>Hangi dosya depoya girer, hangisi bilgisayarda kalır</title>
+  <desc>Üstte "Depo: herkes görür" kutusunda betik.py, .env.example ve .gitignore var. Altta "Yalnız bu bilgisayar" kutusunda .env var; .gitignore'dan .env'e giden kesik çizgi .env'in depoya alınmadığını gösteriyor. .env'den çıkan load_dotenv() oku os.environ'a, oradan programa gidiyor.</desc>
+  <rect x="0" y="0" width="400" height="330" fill="#ffffff"/>
+
+  <!-- depo -->
+  <rect x="10" y="10" width="380" height="130" rx="8" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <text x="24" y="36" font-size="16" font-weight="bold" fill="#222222">Depo: herkes görür</text>
+  <text x="24" y="66" font-size="15" fill="#222222">betik.py (adları okur)</text>
+  <text x="24" y="92" font-size="15" fill="#222222">.env.example (adlar, boş değer)</text>
+  <text x="24" y="118" font-size="15" fill="#222222">.gitignore (içinde: .env)</text>
+
+  <!-- yerel -->
+  <rect x="10" y="170" width="380" height="150" rx="8" fill="#eeeeee" stroke="#222222" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="376" y="196" font-size="16" font-weight="bold" text-anchor="end" fill="#222222">Yalnız bu bilgisayar</text>
+  <rect x="24" y="212" width="110" height="40" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+  <text x="79" y="238" font-size="15" text-anchor="middle" fill="#222222">.env</text>
+  <text x="24" y="276" font-size="15" fill="#222222">gerçek değerler</text>
+  <text x="24" y="300" font-size="15" fill="#222222">depoya girmez</text>
+
+  <!-- ok: .env -> os.environ -> program -->
+  <line x1="134" y1="232" x2="236" y2="232" stroke="#222222" stroke-width="2"/>
+  <polygon points="236,226 248,232 236,238" fill="#222222"/>
+  <text x="140" y="222" font-size="14" fill="#222222">load_dotenv()</text>
+  <text x="252" y="238" font-size="15" fill="#222222">os.environ</text>
+  <line x1="290" y1="246" x2="290" y2="278" stroke="#222222" stroke-width="2"/>
+  <polygon points="284,278 290,290 296,278" fill="#222222"/>
+  <text x="290" y="308" font-size="15" text-anchor="middle" fill="#222222">program</text>
+
+  <!-- gitignore -> .env kesik çizgi -->
+  <line x1="60" y1="124" x2="60" y2="210" stroke="#222222" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="70" y="160" font-size="14" fill="#222222">dışarıda bırakır</text>
+</svg>

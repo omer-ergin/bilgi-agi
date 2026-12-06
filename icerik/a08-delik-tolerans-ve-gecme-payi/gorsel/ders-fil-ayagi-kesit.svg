@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif">
+  <title>Fil ayağı ve pah: delikli plakanın yandan kesiti</title>
+  <desc>Solda pahsız plaka: ilk katman dış kenara ve deliğin içine taşmış, deliğin alt ağzı daralmış. Sağda deliğin alt kenarında pah var: taşma pahın içinde kalmış, delik alttan üste aynı genişlikte.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+  <text x="95" y="24" font-size="15" text-anchor="middle" fill="#222222">Pahsız</text>
+  <text x="300" y="24" font-size="15" text-anchor="middle" fill="#222222">Alt kenarda pah</text>
+  <!-- sol: iki plaka yarısı, ortada delik -->
+  <rect x="20" y="50" width="55" height="110" fill="#bbbbbb" stroke="#222222"/>
+  <rect x="115" y="50" width="55" height="110" fill="#bbbbbb" stroke="#222222"/>
+  <!-- ilk katman taşması -->
+  <rect x="14" y="160" width="67" height="12" fill="#c0392b" stroke="#222222"/>
+  <rect x="109" y="160" width="67" height="12" fill="#c0392b" stroke="#222222"/>
+  <line x1="5" y1="172" x2="190" y2="172" stroke="#222222" stroke-width="3"/>
+  <!-- sağ: pahlı -->
+  <polygon points="225,50 280,50 280,148 268,160 225,160" fill="#bbbbbb" stroke="#222222"/>
+  <polygon points="320,50 375,50 375,160 332,160 320,148" fill="#bbbbbb" stroke="#222222"/>
+  <polygon points="219,160 268,160 274,172 219,172" fill="#c0392b" stroke="#222222"/>
+  <polygon points="332,160 381,160 381,172 326,172" fill="#c0392b" stroke="#222222"/>
+  <line x1="210" y1="172" x2="395" y2="172" stroke="#222222" stroke-width="3"/>
+  <!-- etiketler -->
+  <line x1="95" y1="166" x2="95" y2="200" stroke="#222222"/>
+  <text x="95" y="212" font-size="14" text-anchor="middle" fill="#222222">alt ağız dar</text>
+  <line x1="300" y1="166" x2="300" y2="200" stroke="#222222"/>
+  <text x="300" y="212" font-size="14" text-anchor="middle" fill="#222222">taşma pahta</text>
+  <text x="200" y="232" font-size="14" text-anchor="middle" fill="#222222">kırmızı: ilk katman · alt çizgi: tabla</text>
+</svg>

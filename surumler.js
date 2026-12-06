@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.2',
+    tarih: '2026-12-06',
+    baslik: 'İkinci seviyeden 57 ders',
+    maddeler: [
+      'Öğrenme yolunun ikinci seviyesinden 57 yeni ders ve testleri: osiloskop, gerilim bölücü, MOSFET, KiCad ve EasyEDA, pointer, Git dalları ve daha fazlası.',
+      'Daha önce açılan 48 dersin dili sadeleştirildi; bazı bilgi hataları ve test soruları düzeltildi.',
+    ],
+  },
+  {
     no: '1.11',
     tarih: '2026-12-05',
     baslik: 'Daha adil sorular',

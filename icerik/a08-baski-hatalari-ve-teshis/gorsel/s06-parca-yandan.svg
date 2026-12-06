@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" font-family="sans-serif">
+<title>Yandan görünen parça</title>
+<desc>Tabla üstünde bir blok; gövdenin ortasında, iki katman arasında yatay bir yarık açılmış; yarık uçlarda daha geniş, üst bölümün alt kenarı hafifçe yukarı kıvrılmış.</desc>
+<rect width="300" height="180" fill="#ffffff"/>
+<g stroke="#333333" stroke-width="2">
+<rect x="20" y="150" width="260" height="10" fill="#333333"/>
+<rect x="60" y="108" width="180" height="42" fill="#7fa7c9"/>
+<path d="M60,96 Q150,110 240,96 L240,40 L60,40 Z" fill="#7fa7c9"/>
+<path d="M60,58 H240 M60,77 H240 M60,122 H240 M60,136 H240" stroke-width="1"/>
+</g>
+</svg>

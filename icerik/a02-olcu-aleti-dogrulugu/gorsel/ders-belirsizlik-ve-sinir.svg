@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" font-family="sans-serif">
+  <title>Okumanın belirsizlik aralığı kabul sınırını aşıyor</title>
+  <desc>Yatay bir gerilim ekseni. Üstte kabul aralığı 3,234 V ile 3,366 V arasında bir çubuk. Altta okuma 3,352 V bir nokta, çevresinde 3,332 V ile 3,372 V arası belirsizlik çubuğu. Belirsizlik çubuğunun sağ ucu kabul aralığının üst sınırını geçiyor.</desc>
+  <rect width="400" height="190" fill="#ffffff"/>
+  <!-- eksen: 3,22 V -> x=20, 3,38 V -> x=380 ; 1 mV = 2,25 px -->
+  <line x1="20" y1="150" x2="380" y2="150" stroke="#222222" stroke-width="2"/>
+  <line x1="51.5" y1="144" x2="51.5" y2="156" stroke="#222222" stroke-width="2"/>
+  <line x1="348.5" y1="144" x2="348.5" y2="156" stroke="#222222" stroke-width="2"/>
+  <text x="51.5" y="176" font-size="14" text-anchor="middle" fill="#222222">3,234</text>
+  <text x="348.5" y="176" font-size="14" text-anchor="middle" fill="#222222">3,366</text>
+  <text x="200" y="176" font-size="14" text-anchor="middle" fill="#222222">V</text>
+  <!-- kabul araligi -->
+  <text x="200" y="26" font-size="14" text-anchor="middle" fill="#222222">Kabul aralığı</text>
+  <rect x="51.5" y="34" width="297" height="18" fill="#cfe0f3" stroke="#1f5fa8" stroke-width="2"/>
+  <line x1="348.5" y1="34" x2="348.5" y2="150" stroke="#1f5fa8" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- okuma ve belirsizlik: 3,332 -> 272 ; 3,352 -> 317 ; 3,372 -> 362 -->
+  <text x="262" y="115" font-size="14" text-anchor="end" fill="#222222">Okuma ± belirsizlik</text>
+  <line x1="272" y1="110" x2="362" y2="110" stroke="#222222" stroke-width="4"/>
+  <line x1="272" y1="100" x2="272" y2="120" stroke="#222222" stroke-width="2"/>
+  <line x1="362" y1="100" x2="362" y2="120" stroke="#222222" stroke-width="2"/>
+  <circle cx="317" cy="110" r="6" fill="#222222"/>
+  <text x="317" y="138" font-size="14" text-anchor="middle" fill="#222222">3,352</text>
+</svg>

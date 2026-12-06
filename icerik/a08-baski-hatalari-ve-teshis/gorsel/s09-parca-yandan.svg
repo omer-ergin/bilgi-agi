@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" font-family="sans-serif">
+<title>Yandan görünen parça</title>
+<desc>Tabla üstünde uzun, alçak bir blok; alt yüzü kavisli, yalnız ortası tablaya değiyor, iki uçta tabla ile parça arasında kama biçiminde boşluk var.</desc>
+<rect width="300" height="180" fill="#ffffff"/>
+<g stroke="#333333" stroke-width="2">
+<rect x="20" y="150" width="260" height="10" fill="#333333"/>
+<path d="M40,124 Q150,176 260,124 L260,70 L40,70 Z" fill="#7fa7c9"/>
+</g>
+</svg>

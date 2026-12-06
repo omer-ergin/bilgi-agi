@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" role="img" aria-labelledby="title desc">
+  <title id="title">Yarıklı GND düzlemi üzerinde üç iz</title>
+  <desc id="desc">Alt yüzde gri GND düzlemi; düzlemin üst kenarından aşağı, ortaya kadar inen beyaz bir yarık. Üst yüzde A, B ve C adlı üç yatay iz.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="15" fill="#222222">
+    <rect x="20" y="20" width="360" height="250" fill="#e4e4e4" stroke="#999999"/>
+    <rect x="188" y="20" width="24" height="140" fill="#ffffff" stroke="#999999"/>
+    <line x1="200" y1="20" x2="200" y2="152" stroke="#777777" stroke-width="3"/>
+    <line x1="60" y1="60" x2="160" y2="60" stroke="#222222" stroke-width="4"/>
+    <text x="34" y="66" font-weight="700">C</text>
+    <line x1="60" y1="115" x2="360" y2="115" stroke="#222222" stroke-width="4"/>
+    <text x="34" y="121" font-weight="700">A</text>
+    <line x1="60" y1="215" x2="360" y2="215" stroke="#222222" stroke-width="4"/>
+    <text x="34" y="221" font-weight="700">B</text>
+    <text x="20" y="296" font-size="14" fill="#555555">gri: GND düzlemi (alt yüz) · beyaz: yarık</text>
+    <text x="20" y="314" font-size="14" fill="#555555">siyah çizgiler: üst yüzdeki hızlı izler</text>
+  </g>
+</svg>

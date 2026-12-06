@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif" font-size="15">
+  <title>Ön duvar kesiti</title>
+  <desc>Yandan kesit: sağda kutunun ön duvarı, ortada kart, kartın sağ kenarında konnektör.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <!-- taban -->
+  <rect x="30" y="220" width="300" height="14" fill="#bbbbbb" stroke="#333333" stroke-width="2"/>
+  <!-- ön duvar -->
+  <rect x="300" y="40" width="30" height="194" fill="#bbbbbb" stroke="#333333" stroke-width="2"/>
+  <text x="315" y="30" fill="#333333" text-anchor="middle">ön duvar</text>
+  <!-- tutucu -->
+  <rect x="80" y="170" width="18" height="50" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <!-- kart -->
+  <rect x="60" y="160" width="230" height="10" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+  <text x="120" y="195" fill="#1f6fb2">kart</text>
+  <!-- konnektör -->
+  <rect x="250" y="126" width="62" height="34" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+  <text x="240" y="110" fill="#1f6fb2" text-anchor="middle">konnektör</text>
+  <text x="70" y="252" fill="#333333">taban</text>
+</svg>

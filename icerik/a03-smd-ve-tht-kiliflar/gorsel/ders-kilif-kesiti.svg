@@ -33,7 +33,7 @@
     <path d="M240 92 H252 V122 H266" fill="none" stroke="#888" stroke-width="4"/>
     <rect x="106" y="120" width="28" height="5" fill="#c8741e"/>
     <rect x="246" y="120" width="28" height="5" fill="#c8741e"/>
-    <text x="190" y="180" text-anchor="middle" fill="#222">alt yüzde iz yok</text>
+    <text x="190" y="180" text-anchor="middle" fill="#222">alt yüzde bacak ucu yok</text>
   </g>
 
   <!-- QFN (alt) -->

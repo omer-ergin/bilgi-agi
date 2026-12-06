@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <title>Konnektörden beslenen regülatör şeması</title>
+  <desc>J1 konnektörünün 1. pini 5V netiyle U1 regülatörünün girişine gidiyor ve bu nette bir PWR_FLAG var. J1'in 2. pini ve U1'in toprak pini ayrı ayrı GND sembollerine bağlı. U1'in çıkışı 3V3 etiketinde bitiyor.</desc>
+  <rect width="400" height="230" fill="#fff"/>
+  <g fill="none" stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="20" y="70" width="50" height="80" rx="3"/>
+    <rect x="150" y="70" width="80" height="60" rx="3"/>
+    <path d="M70 90H150M110 90V68"/>
+    <path d="M70 130H110V170M190 130V170"/>
+    <path d="M95 170H125M101 177H119M107 184H113"/>
+    <path d="M175 170H205M181 177H199M187 184H193"/>
+    <path d="M230 90H275M275 90L285 78H340V102H285Z"/>
+  </g>
+  <path d="M110 68L102 60L110 52L118 60Z" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <circle cx="110" cy="90" r="5" fill="#334155"/>
+  <g font-family="sans-serif" font-size="16" fill="#0f172a">
+    <text x="31" y="115">J1</text>
+    <text x="74" y="84">1</text>
+    <text x="74" y="124">2</text>
+    <text x="176" y="106">U1</text>
+    <text x="122" y="84">5V</text>
+    <text x="291" y="96">3V3</text>
+  </g>
+  <text x="52" y="40" font-family="sans-serif" font-size="14" fill="#b45309">PWR_FLAG</text>
+</svg>

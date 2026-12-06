@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif" font-size="14">
+<title>Osiloskop ekranı: durağan kare dalga ve tetik anı</title>
+<desc>Izgarada durağan bir kare dalga; üstte ortadaki üçgen tetik anını, sağ kenardaki üçgen tetik seviyesini gösteriyor; altta ayarlar yazılı.</desc>
+<rect width="400" height="340" fill="#ffffff"/>
+<line x1="20" y1="20" x2="20" y2="308" stroke="#bbbbbb"/>
+<line x1="56" y1="20" x2="56" y2="308" stroke="#bbbbbb"/>
+<line x1="92" y1="20" x2="92" y2="308" stroke="#bbbbbb"/>
+<line x1="128" y1="20" x2="128" y2="308" stroke="#bbbbbb"/>
+<line x1="164" y1="20" x2="164" y2="308" stroke="#bbbbbb"/>
+<line x1="200" y1="20" x2="200" y2="308" stroke="#bbbbbb"/>
+<line x1="236" y1="20" x2="236" y2="308" stroke="#bbbbbb"/>
+<line x1="272" y1="20" x2="272" y2="308" stroke="#bbbbbb"/>
+<line x1="308" y1="20" x2="308" y2="308" stroke="#bbbbbb"/>
+<line x1="344" y1="20" x2="344" y2="308" stroke="#bbbbbb"/>
+<line x1="380" y1="20" x2="380" y2="308" stroke="#bbbbbb"/>
+<line x1="20" y1="20" x2="380" y2="20" stroke="#bbbbbb"/>
+<line x1="20" y1="56" x2="380" y2="56" stroke="#bbbbbb"/>
+<line x1="20" y1="92" x2="380" y2="92" stroke="#bbbbbb"/>
+<line x1="20" y1="128" x2="380" y2="128" stroke="#bbbbbb"/>
+<line x1="20" y1="164" x2="380" y2="164" stroke="#bbbbbb"/>
+<line x1="20" y1="200" x2="380" y2="200" stroke="#bbbbbb"/>
+<line x1="20" y1="236" x2="380" y2="236" stroke="#bbbbbb"/>
+<line x1="20" y1="272" x2="380" y2="272" stroke="#bbbbbb"/>
+<line x1="20" y1="308" x2="380" y2="308" stroke="#bbbbbb"/>
+<polyline points="20,117.2 56.0,117.2 56.0,236.0 128.0,236.0 128.0,117.2 200.0,117.2 200.0,236.0 272.0,236.0 272.0,117.2 344.0,117.2 344.0,236.0 380,236.0" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="194,8 206,8 200,18" fill="#222222"/>
+<polygon points="382,178.4 392,172.4 392,184.4" fill="#222222"/>
+<text x="20" y="334" fill="#222222">CH1 1 V/div   500 µs/div   NORMAL</text>
+</svg>

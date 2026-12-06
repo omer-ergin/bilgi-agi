@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170">
+  <title>Gelen kartın pedlerinin yandan kesiti</title>
+  <desc>Kart tabanı üstünde üç bakır ped yandan görülüyor. Her pedin üstünde gri bir kaplama katmanı var.</desc>
+  <rect width="380" height="170" fill="#fff"/>
+  <rect x="20" y="100" width="340" height="22" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+  <g fill="#b45309">
+    <rect x="40" y="88" width="70" height="12"/>
+    <rect x="155" y="88" width="70" height="12"/>
+    <rect x="270" y="88" width="70" height="12"/>
+  </g>
+  <g fill="#94a3b8" stroke="#334155" stroke-width="1.5">
+    <path d="M40 88Q75 40 110 88Z"/>
+    <path d="M155 88Q190 66 225 88Z"/>
+    <path d="M270 88Q305 52 340 88Z"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="20" y="148">bakır ped</text>
+    <text x="250" y="148">kart tabanı</text>
+  </g>
+</svg>

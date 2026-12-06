@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" font-family="sans-serif" font-size="14" fill="#333333">
+  <title>Stack ve heap yan yana</title>
+  <desc>Solda stack: main, ortalama_al ve adc_oku alanları alttan üste diziliyor; en üstteki ilk geri verilir, üstü boş. Sağda heap: 512 baytlık dolu blok, boşluk, free edilmemiş 64 baytlık blok, boşluk ve 32 baytlık dolu blok; boşluklar dağınık.</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+  <text x="100" y="24" text-anchor="middle" font-weight="bold">stack</text>
+  <text x="300" y="24" text-anchor="middle" font-weight="bold">heap</text>
+
+  <rect x="30" y="40" width="140" height="70" fill="#ffffff" stroke="#333333" stroke-dasharray="4 3"/>
+  <text x="100" y="80" text-anchor="middle">boş</text>
+  <rect x="30" y="110" width="140" height="40" fill="#9ecae1" stroke="#333333"/>
+  <text x="100" y="135" text-anchor="middle">adc_oku</text>
+  <rect x="30" y="150" width="140" height="40" fill="#9ecae1" stroke="#333333"/>
+  <text x="100" y="175" text-anchor="middle">ortalama_al</text>
+  <rect x="30" y="190" width="140" height="40" fill="#9ecae1" stroke="#333333"/>
+  <text x="100" y="215" text-anchor="middle">main</text>
+  <text x="100" y="252" text-anchor="middle">en üstteki ilk</text>
+  <text x="100" y="270" text-anchor="middle">geri verilir</text>
+
+  <rect x="230" y="40" width="140" height="190" fill="#ffffff" stroke="#333333"/>
+  <rect x="230" y="40" width="140" height="50" fill="#9ecae1" stroke="#333333"/>
+  <text x="300" y="70" text-anchor="middle">512 B tampon</text>
+  <text x="300" y="110" text-anchor="middle">boş</text>
+  <rect x="230" y="120" width="140" height="40" fill="#9ecae1" stroke="#333333" stroke-width="3" stroke-dasharray="6 3"/>
+  <text x="300" y="145" text-anchor="middle">64 B, free yok</text>
+  <text x="300" y="180" text-anchor="middle">boş</text>
+  <rect x="230" y="190" width="140" height="40" fill="#9ecae1" stroke="#333333"/>
+  <text x="300" y="215" text-anchor="middle">32 B</text>
+  <text x="300" y="252" text-anchor="middle">boşluklar dağınık</text>
+</svg>

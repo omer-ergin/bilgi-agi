@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif" font-size="14">
+  <title>50 × 40 mm sensör kartının yerleşim planı</title>
+  <desc>Kart üstten görülüyor. Dört köşede montaj deliği ve çevresinde kesik çizgili boş halka var. Sol kenarda USB konnektörü J1, sağ kenarda sensör konnektörü J2, alt kenarda programlama konnektörü J3 duruyor. Soldan sağa üç işlev bloğu dizili: besleme bloğu (U2 regülatör ve L1 bobin), ortada MCU bloğu (U1, üstünde kristal Y1, dört yanında dekuplaj kapasitörleri), sağda analog blok (U3). Besleme ile analog blok arasında MCU bloğu tampon olarak duruyor.</desc>
+  <rect width="400" height="340" fill="#ffffff"/>
+  <!-- kart: 50 x 40 mm, 7 px/mm -->
+  <rect x="25" y="25" width="350" height="280" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+  <!-- montaj delikleri ve boş halkalar -->
+  <g fill="none" stroke="#000000">
+    <circle cx="53" cy="53" r="11" stroke-width="2"/>
+    <circle cx="347" cy="53" r="11" stroke-width="2"/>
+    <circle cx="53" cy="277" r="11" stroke-width="2"/>
+    <circle cx="347" cy="277" r="11" stroke-width="2"/>
+    <circle cx="53" cy="53" r="21" stroke-dasharray="4 3"/>
+    <circle cx="347" cy="53" r="21" stroke-dasharray="4 3"/>
+    <circle cx="53" cy="277" r="21" stroke-dasharray="4 3"/>
+    <circle cx="347" cy="277" r="21" stroke-dasharray="4 3"/>
+  </g>
+  <!-- işlev blokları -->
+  <g fill="none" stroke="#1f5fa8" stroke-width="2" stroke-dasharray="6 4">
+    <rect x="64" y="90" width="88" height="150" rx="6"/>
+    <rect x="162" y="80" width="106" height="175" rx="6"/>
+    <rect x="278" y="90" width="62" height="150" rx="6"/>
+  </g>
+  <g fill="#1f5fa8">
+    <text x="108" y="110" text-anchor="middle">Besleme</text>
+    <text x="215" y="250" text-anchor="middle">MCU</text>
+    <text x="309" y="110" text-anchor="middle">Analog</text>
+  </g>
+  <!-- parçalar -->
+  <g fill="#e6e6e6" stroke="#000000" stroke-width="1.5">
+    <rect x="25" y="140" width="32" height="50"/>
+    <rect x="343" y="140" width="32" height="50"/>
+    <rect x="190" y="281" width="50" height="24"/>
+    <rect x="76" y="125" width="34" height="30"/>
+    <rect x="80" y="175" width="50" height="45"/>
+    <rect x="183" y="135" width="64" height="64"/>
+    <rect x="198" y="94" width="34" height="22"/>
+    <rect x="290" y="150" width="38" height="34"/>
+    <rect x="170" y="160" width="10" height="14"/>
+    <rect x="250" y="160" width="10" height="14"/>
+    <rect x="208" y="202" width="14" height="10"/>
+    <rect x="208" y="120" width="14" height="10" />
+  </g>
+  <g fill="#000000">
+    <text x="41" y="170" text-anchor="middle">J1</text>
+    <text x="359" y="170" text-anchor="middle">J2</text>
+    <text x="215" y="299" text-anchor="middle">J3</text>
+    <text x="93" y="145" text-anchor="middle">U2</text>
+    <text x="105" y="203" text-anchor="middle">L1</text>
+    <text x="215" y="172" text-anchor="middle">U1</text>
+    <text x="215" y="110" text-anchor="middle">Y1</text>
+    <text x="309" y="172" text-anchor="middle">U3</text>
+    <text x="215" y="232" text-anchor="middle">C3–C6</text>
+    <text x="200" y="330" text-anchor="middle">Kesik daire: vida başı için boş halka</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <title>ERC'den hatasız geçen LED besleme şeması</title>
+  <desc>Üstte J1 konnektörünün 1. pini 5V netiyle U1 regülatörünün girişine, 2. pini GND sembolüne gidiyor; iki nette de bir PWR_FLAG bayrağı var. U1'in kullanılmayan 4. pinine X biçiminde bağlantısız bayrağı konmuş, çıkışı 3V3 net etiketinde bitiyor. Altta ayrı çizilmiş ikinci 3V3 etiketi R1 üzerinden D1 LED'ine, D1 de GND sembolüne bağlanıyor.</desc>
+  <rect width="400" height="320" fill="#fff"/>
+  <g fill="none" stroke="#334155" stroke-width="2.5" stroke-linejoin="round">
+    <!-- parçalar -->
+    <rect x="20" y="60" width="50" height="80" rx="3"/>
+    <rect x="150" y="60" width="80" height="60" rx="3"/>
+    <rect x="120" y="250" width="50" height="20"/>
+    <path d="M230 245V275L255 260ZM255 245V275"/>
+    <!-- LED ışık okları -->
+    <path d="M247 241L259 229M253 229H259V235M255 247L267 235M261 235H267V241" stroke-width="2"/>
+    <!-- 5V neti -->
+    <path d="M70 80H150M110 80V58"/>
+    <!-- GND neti, üst -->
+    <path d="M70 120H120V160M90 120V142M190 120V160"/>
+    <!-- GND sembolleri -->
+    <path d="M105 160H135M111 167H129M117 174H123"/>
+    <path d="M175 160H205M181 167H199M187 174H193"/>
+    <path d="M285 285H315M291 292H309M297 299H303"/>
+    <!-- 3V3 çıkışı ve etiketi: sivri uç tele değen bağlantı ucudur -->
+    <path d="M230 80H275"/>
+    <path d="M275 80L285 68H340V92H285Z"/>
+    <!-- alt satır -->
+    <path d="M20 248H70L80 260L70 272H20Z"/>
+    <path d="M80 260H120M170 260H230M255 260H300V285"/>
+    <!-- U1 pin 4 kısa uç -->
+    <path d="M190 60V42"/>
+  </g>
+  <!-- PWR_FLAG ve bağlantısız bayrağı -->
+  <g fill="none" stroke="#b45309" stroke-width="2.5">
+    <path d="M110 58L102 50L110 42L118 50Z"/>
+    <path d="M90 142L82 150L90 158L98 150Z"/>
+    <path d="M182 34L198 50M198 34L182 50"/>
+  </g>
+  <circle cx="110" cy="80" r="5" fill="#334155"/>
+  <circle cx="90" cy="120" r="5" fill="#334155"/>
+  <g font-family="sans-serif" font-size="16" fill="#0f172a">
+    <text x="31" y="105">J1</text>
+    <text x="74" y="74">1</text>
+    <text x="74" y="114">2</text>
+    <text x="176" y="96">U1</text>
+    <text x="200" y="56">4</text>
+    <text x="122" y="74">5V</text>
+    <text x="291" y="86">3V3</text>
+    <text x="27" y="266">3V3</text>
+    <text x="131" y="242">R1</text>
+    <text x="226" y="300">D1</text>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#b45309">
+    <text x="52" y="30">PWR_FLAG</text>
+    <text x="20" y="198">PWR_FLAG</text>
+  </g>
+</svg>

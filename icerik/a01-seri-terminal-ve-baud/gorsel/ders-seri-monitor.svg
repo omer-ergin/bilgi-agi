@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 400" font-family="sans-serif" font-size="15">
+  <title>Seri monitörün üç ayarı</title>
+  <desc>Arduino IDE 2 seri monitörünün sadeleştirilmiş çizimi. 1: üstteki kart ve port seçicisi, COM9 seçili. 2: mesaj kutusu, Enter ile gönderilir. 3: satır sonu menüsü, New Line seçili. 4: hız menüsü, 115200 baud seçili. En altta çıktı alanı: HAZIR, sonra gönderilen LED 1 komutuna gelen LED acik cevabı.</desc>
+  <rect width="380" height="400" fill="#ffffff"/>
+
+  <rect x="8" y="10" width="364" height="40" fill="#eeeeee" stroke="#555555" stroke-width="2"/>
+  <text x="20" y="36" fill="#222222">ESP32 Dev Module · COM9 ▾</text>
+  <circle cx="348" cy="30" r="13" fill="#1f5fa8"/>
+  <text x="348" y="35" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text>
+
+  <rect x="8" y="66" width="364" height="324" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+  <rect x="9" y="67" width="362" height="32" fill="#eeeeee"/>
+  <text x="20" y="89" font-weight="bold" fill="#222222">Serial Monitor</text>
+
+  <rect x="20" y="112" width="300" height="36" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="30" y="135" fill="#555555">Mesaj (Enter ile gönder)</text>
+  <circle cx="348" cy="130" r="13" fill="#1f5fa8"/>
+  <text x="348" y="135" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text>
+
+  <rect x="20" y="162" width="140" height="36" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="30" y="185" fill="#222222">New Line ▾</text>
+  <circle cx="176" cy="180" r="13" fill="#1f5fa8"/>
+  <text x="176" y="185" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text>
+
+  <rect x="200" y="162" width="130" height="36" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="210" y="185" fill="#222222">115200 baud ▾</text>
+  <circle cx="348" cy="180" r="13" fill="#1f5fa8"/>
+  <text x="348" y="185" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text>
+
+  <line x1="20" y1="214" x2="360" y2="214" stroke="#555555" stroke-width="1"/>
+  <text x="20" y="240" font-family="monospace" fill="#222222">HAZIR</text>
+  <text x="20" y="264" font-family="monospace" fill="#222222">LED acik</text>
+
+  <text x="20" y="300" font-size="14" fill="#555555">1 port · 2 gönderilecek metin</text>
+  <text x="20" y="322" font-size="14" fill="#555555">3 Enter'da eklenecek satır sonu</text>
+  <text x="20" y="344" font-size="14" fill="#555555">4 baud hızı: koddaki Serial.begin</text>
+  <text x="20" y="366" font-size="14" fill="#555555">ile aynı olmalı</text>
+</svg>

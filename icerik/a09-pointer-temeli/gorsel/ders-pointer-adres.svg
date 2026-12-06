@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" font-family="sans-serif">
+  <title>Pointer bir adres tutar</title>
+  <desc>Solda esik değişkeni 0x1000 adresinde ve 25 değerini tutuyor. Sağda p değişkeni 0x1008 adresinde ve değer olarak 0x1000 tutuyor. p'den esik'e giden ok, *p ifadesinin esik'in kutusuna ulaştığını gösteriyor.</desc>
+  <rect width="400" height="200" fill="#ffffff"/>
+  <defs>
+    <marker id="uc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/>
+    </marker>
+  </defs>
+  <!-- esik kutusu -->
+  <text x="90" y="48" font-size="16" text-anchor="middle" fill="#222222">esik</text>
+  <rect x="40" y="58" width="100" height="50" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <text x="90" y="90" font-size="18" text-anchor="middle" fill="#222222">25</text>
+  <text x="90" y="130" font-size="14" text-anchor="middle" fill="#666666">adres 0x1000</text>
+  <!-- p kutusu -->
+  <text x="300" y="48" font-size="16" text-anchor="middle" fill="#222222">p</text>
+  <rect x="250" y="58" width="100" height="50" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <text x="300" y="90" font-size="18" text-anchor="middle" fill="#1f5fbf">0x1000</text>
+  <text x="300" y="130" font-size="14" text-anchor="middle" fill="#666666">adres 0x1008</text>
+  <!-- ok -->
+  <path d="M250,83 L142,83" stroke="#1f5fbf" stroke-width="2.5" fill="none" marker-end="url(#uc)"/>
+  <text x="196" y="74" font-size="14" text-anchor="middle" fill="#1f5fbf">*p</text>
+  <text x="200" y="172" font-size="14" text-anchor="middle" fill="#222222">p'nin değeri, esik'in adresidir</text>
+</svg>

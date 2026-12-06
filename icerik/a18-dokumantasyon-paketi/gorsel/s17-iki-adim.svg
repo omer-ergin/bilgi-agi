@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" font-family="sans-serif" font-size="16">
+  <title>Aynı montaj işinin iki yazılışı</title>
+  <desc>İki montaj talimatı kutusu üst üste. A kutusu: "Adım 2: Kartı alt kapağa yerleştir, vidaları tak, sensörü bağla, üst kapağı kapat." ve altında kapağı kapalı kutunun küçük çizimi. B kutusu: "Adım 2: Kartı alt kapaktaki dört direğe oturt." ve altında kartın direklere oturduğu çizim, en altta "Kontrol: kart dört direğe değiyor" satırı.</desc>
+  <rect x="0" y="0" width="360" height="400" fill="#ffffff"/>
+
+  <rect x="8" y="8" width="344" height="180" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="20" y="34" font-weight="bold" fill="#1f5fa8">A · Adım 2</text>
+  <text x="20" y="58" fill="#222222" font-size="15">Kartı alt kapağa yerleştir, vidaları</text>
+  <text x="20" y="78" fill="#222222" font-size="15">tak, sensörü bağla, üst kapağı kapat.</text>
+  <rect x="120" y="96" width="120" height="70" fill="#e8eef5" stroke="#222222" stroke-width="2"/>
+  <line x1="120" y1="112" x2="240" y2="112" stroke="#222222"/>
+
+  <rect x="8" y="200" width="344" height="192" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="20" y="226" font-weight="bold" fill="#1f5fa8">B · Adım 2</text>
+  <text x="20" y="250" fill="#222222" font-size="15">Kartı alt kapaktaki dört direğe</text>
+  <text x="20" y="268" fill="#222222" font-size="15">oturt.</text>
+  <rect x="100" y="280" width="160" height="70" fill="none" stroke="#222222" stroke-width="2"/>
+  <rect x="112" y="288" width="136" height="54" fill="#e8eef5" stroke="#222222"/>
+  <g fill="#222222"><circle cx="120" cy="296" r="5"/><circle cx="240" cy="296" r="5"/><circle cx="120" cy="334" r="5"/><circle cx="240" cy="334" r="5"/></g>
+  <text x="20" y="374" fill="#222222" font-size="15">Kontrol: kart dört direğe değiyor.</text>
+</svg>

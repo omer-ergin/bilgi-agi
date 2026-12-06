@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 330">
+  <title>Gerber görüntüleyicinin katman listesi</title>
+  <desc>Görüntüleyicinin yan panelinde yüklenen dosyalardan tanınan katmanlar alt alta sıralanmış: üst bakır, alt bakır, üst lehim maskesi, alt lehim maskesi, üst baskı yazısı, alt baskı yazısı, kaplamalı delikler, kaplamasız delikler. Her satırın solunda işaretli bir onay kutusu var.</desc>
+  <rect width="340" height="330" fill="#fff"/>
+  <rect x="10" y="10" width="320" height="310" rx="6" fill="none" stroke="#334155" stroke-width="2"/>
+  <text x="26" y="40" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Katmanlar</text>
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <rect x="26" y="58" width="16" height="16"/><rect x="26" y="90" width="16" height="16"/>
+    <rect x="26" y="122" width="16" height="16"/><rect x="26" y="154" width="16" height="16"/>
+    <rect x="26" y="186" width="16" height="16"/><rect x="26" y="218" width="16" height="16"/>
+    <rect x="26" y="250" width="16" height="16"/><rect x="26" y="282" width="16" height="16"/>
+    <path d="M29 66l4 4l7-9M29 98l4 4l7-9M29 130l4 4l7-9M29 162l4 4l7-9M29 194l4 4l7-9M29 226l4 4l7-9M29 258l4 4l7-9M29 290l4 4l7-9"/>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#0f172a">
+    <text x="52" y="72">Üst bakır</text>
+    <text x="52" y="104">Alt bakır</text>
+    <text x="52" y="136">Üst lehim maskesi</text>
+    <text x="52" y="168">Alt lehim maskesi</text>
+    <text x="52" y="200">Üst baskı yazısı</text>
+    <text x="52" y="232">Alt baskı yazısı</text>
+    <text x="52" y="264">Kaplamalı delikler</text>
+    <text x="52" y="296">Kaplamasız delikler</text>
+  </g>
+</svg>

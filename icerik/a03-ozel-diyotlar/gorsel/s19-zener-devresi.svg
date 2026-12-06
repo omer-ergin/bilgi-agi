@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" font-family="sans-serif" font-size="15">
+  <title>Seri dirençli 5,1 V Zener devresi</title>
+  <desc>12 V hattından bir seri direnç, direncin arkasındaki ÇIKIŞ düğümü ile GND arasında 5,1 V Zener diyot. Diyot sembolündeki üçgenin ve katot çizgisinin yönü şemadan okunur.</desc>
+  <rect width="400" height="180" fill="#ffffff"/>
+  <g stroke="#222222" stroke-width="2" fill="none">
+    <line x1="70" y1="60" x2="100" y2="60"/>
+    <rect x="100" y="50" width="60" height="20"/>
+    <line x1="160" y1="60" x2="300" y2="60"/>
+    <circle cx="230" cy="60" r="3" fill="#222222"/>
+    <line x1="230" y1="60" x2="230" y2="92"/>
+    <polygon points="218,92 242,92 230,116" fill="#222222"/>
+    <polyline points="215,120 218,116 242,116 245,112"/>
+    <line x1="230" y1="116" x2="230" y2="150"/>
+    <line x1="216" y1="150" x2="244" y2="150"/>
+    <line x1="221" y1="156" x2="239" y2="156"/>
+    <line x1="226" y1="162" x2="234" y2="162"/>
+  </g>
+  <g fill="#222222">
+    <text x="10" y="65">12 V</text>
+    <text x="110" y="40">1 kΩ</text>
+    <text x="305" y="65">ÇIKIŞ</text>
+    <text x="250" y="110">5,1 V</text>
+    <text x="250" y="160">GND</text>
+  </g>
+</svg>

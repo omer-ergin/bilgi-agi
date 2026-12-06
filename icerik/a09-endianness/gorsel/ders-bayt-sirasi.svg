@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" font-family="sans-serif">
+  <title>0x12345678 sayısının iki bayt sırasında bellekteki yeri</title>
+  <desc>Dört adreslik bir tablo. Big-endian satırında adres +0'dan +3'e baytlar 12, 34, 56, 78; little-endian satırında 78, 56, 34, 12. Yüksek bayt 12 koyu kutuda: big-endian'da ilk adreste, little-endian'da son adreste. Baytların değeri değişmez, yalnız yeri değişir.</desc>
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff"/>
+  <text x="200" y="26" font-size="17" text-anchor="middle" fill="#222222">Sayı: 0x12345678</text>
+
+  <!-- adres satırı -->
+  <text x="10" y="64" font-size="15" fill="#222222">Adres</text>
+  <g font-size="15" text-anchor="middle" fill="#222222">
+    <text x="171" y="64">+0</text>
+    <text x="233" y="64">+1</text>
+    <text x="295" y="64">+2</text>
+    <text x="357" y="64">+3</text>
+  </g>
+
+  <!-- big-endian -->
+  <text x="10" y="106" font-size="15" fill="#222222">big-endian</text>
+  <g stroke="#222222" stroke-width="1.5">
+    <rect x="140" y="80" width="62" height="40" fill="#555555"/>
+    <rect x="202" y="80" width="62" height="40" fill="#ffffff"/>
+    <rect x="264" y="80" width="62" height="40" fill="#ffffff"/>
+    <rect x="326" y="80" width="62" height="40" fill="#ffffff"/>
+  </g>
+  <g font-size="18" text-anchor="middle">
+    <text x="171" y="106" fill="#ffffff">12</text>
+    <text x="233" y="106" fill="#222222">34</text>
+    <text x="295" y="106" fill="#222222">56</text>
+    <text x="357" y="106" fill="#222222">78</text>
+  </g>
+
+  <!-- little-endian -->
+  <text x="10" y="166" font-size="15" fill="#222222">little-endian</text>
+  <g stroke="#222222" stroke-width="1.5">
+    <rect x="140" y="140" width="62" height="40" fill="#ffffff"/>
+    <rect x="202" y="140" width="62" height="40" fill="#ffffff"/>
+    <rect x="264" y="140" width="62" height="40" fill="#ffffff"/>
+    <rect x="326" y="140" width="62" height="40" fill="#555555"/>
+  </g>
+  <g font-size="18" text-anchor="middle">
+    <text x="171" y="166" fill="#222222">78</text>
+    <text x="233" y="166" fill="#222222">56</text>
+    <text x="295" y="166" fill="#222222">34</text>
+    <text x="357" y="166" fill="#ffffff">12</text>
+  </g>
+
+  <text x="10" y="212" font-size="15" fill="#222222">Koyu kutu: yüksek bayt 0x12.</text>
+  <text x="10" y="236" font-size="15" fill="#222222">Bayt yer değiştirir, değeri aynı kalır.</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" font-family="sans-serif" font-size="16">
+  <title>Altı pedde basılmış pasta</title>
+  <desc>Tam üstten altı ped; pedlerin üstünde gri pasta tuğlaları çizili.</desc>
+  <rect width="400" height="160" fill="#ffffff"/>
+  <g fill="none" stroke="#b5651d" stroke-width="3"><rect x="55" y="30" width="24" height="70"/><rect x="105" y="30" width="24" height="70"/><rect x="155" y="30" width="24" height="70"/><rect x="205" y="30" width="24" height="70"/><rect x="255" y="30" width="24" height="70"/><rect x="305" y="30" width="24" height="70"/></g>
+  <g fill="#808080" fill-opacity="0.8"><rect x="58" y="33" width="18" height="64"/><rect x="108" y="65" width="18" height="32"/><rect x="158" y="33" width="18" height="64"/><rect x="208" y="33" width="18" height="64"/><rect x="258" y="65" width="18" height="32"/><rect x="308" y="33" width="18" height="64"/></g>
+  <text x="200" y="140" text-anchor="middle" fill="#000000">Altı ped, tam üstten</text>
+</svg>

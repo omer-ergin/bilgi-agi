@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" font-family="monospace" font-size="14">
+  <title>Terminalde git status çıktısı</title>
+  <desc>Terminalde git status komutu ve Git'in dal durumu hakkındaki yanıtı.</desc>
+  <rect width="400" height="170" fill="#ffffff"/>
+  <rect x="8" y="8" width="384" height="154" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="20" y="38" fill="#333333">$ git status</text>
+  <text x="20" y="64" fill="#333333">On branch main</text>
+  <text x="20" y="88" fill="#333333">Your branch is ahead of</text>
+  <text x="20" y="108" fill="#333333">  'origin/main' by 1 commit.</text>
+  <text x="20" y="140" fill="#333333">nothing to commit,</text>
+  <text x="20" y="158" fill="#333333">  working tree clean</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <title>Üç telin direnç pinlerine bağlanışı</title>
+  <desc>A, B ve C satırlarında birer tel soldan R1, R2 ve R3 dirençlerinin sol pinine doğru uzanıyor. C satırındaki teli dikey bir tel noktasız kesiyor.</desc>
+  <rect width="360" height="300" fill="#fff"/>
+  <g fill="none" stroke="#334155" stroke-width="2.5">
+    <path d="M50 60H200M200 60H240"/>
+    <rect x="240" y="50" width="60" height="20"/>
+    <path d="M50 150H190M200 150H240"/>
+    <rect x="240" y="140" width="60" height="20"/>
+    <circle cx="200" cy="150" r="4"/>
+    <path d="M50 240H200M200 240H240M130 200V280"/>
+    <rect x="240" y="230" width="60" height="20"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#0f172a">
+    <text x="16" y="66">A</text>
+    <text x="16" y="156">B</text>
+    <text x="16" y="246">C</text>
+    <text x="256" y="42">R1</text>
+    <text x="256" y="132">R2</text>
+    <text x="256" y="222">R3</text>
+  </g>
+</svg>

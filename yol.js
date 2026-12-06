@@ -1,5 +1,5 @@
 // Öğrenme yolunun saf mantığı (DOM yok): Rise seviyeleri sırasıyla, her seviye kendi içinde ön koşul sırasıyla.
-// Tarayıcıda düz betik olarak, Node'da `import './yol.js?v=993f9517f0'` ile yüklenir; ikisinde de globalThis.Yol.
+// Tarayıcıda düz betik olarak, Node'da `import './yol.js?v=4d5cd1749c'` ile yüklenir; ikisinde de globalThis.Yol.
 globalThis.Yol = (() => {
   'use strict';
 

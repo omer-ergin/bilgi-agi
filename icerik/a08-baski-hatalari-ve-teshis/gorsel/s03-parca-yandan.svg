@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" font-family="sans-serif">
+<title>Yandan görünen parça</title>
+<desc>Tabla üstünde iki bloktan oluşan bir parça; üstteki blok alttakine göre sağa doğru kaymış, iki bloğun kenarları hizalı değil.</desc>
+<rect width="300" height="180" fill="#ffffff"/>
+<g stroke="#333333" stroke-width="2">
+<rect x="20" y="150" width="260" height="10" fill="#333333"/>
+<rect x="60" y="100" width="140" height="50" fill="#7fa7c9"/>
+<rect x="100" y="40" width="140" height="60" fill="#7fa7c9"/>
+<path d="M60,117 H200 M60,133 H200 M100,60 H240 M100,80 H240" stroke-width="1"/>
+</g>
+</svg>

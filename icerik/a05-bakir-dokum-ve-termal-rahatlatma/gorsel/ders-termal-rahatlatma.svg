@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" font-family="sans-serif">
+  <title>Tam bağlantı ile termal rahatlatma</title>
+  <desc>Solda yuvarlak bir pad bakır dökümün içine boşluksuz gömülü. Sağda aynı pad, çevresinde dökümsüz bir halka ile dökümden ayrılmış ve dökümle yalnız dört ince kolla bağlı.</desc>
+  <rect width="400" height="230" fill="#ffffff"/>
+  <!-- sol: tam bağlantı -->
+  <rect x="15" y="20" width="170" height="160" fill="#c98a3c"/>
+  <circle cx="100" cy="100" r="30" fill="#c98a3c" stroke="#333333" stroke-width="2"/>
+  <circle cx="100" cy="100" r="10" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="100" y="205" text-anchor="middle" font-size="15" fill="#333333">Tam bağlantı</text>
+  <!-- sağ: termal rahatlatma -->
+  <rect x="215" y="20" width="170" height="160" fill="#c98a3c"/>
+  <circle cx="300" cy="100" r="46" fill="#ffffff"/>
+  <rect x="294" y="50" width="12" height="20" fill="#c98a3c"/>
+  <rect x="294" y="130" width="12" height="20" fill="#c98a3c"/>
+  <rect x="250" y="94" width="20" height="12" fill="#c98a3c"/>
+  <rect x="330" y="94" width="20" height="12" fill="#c98a3c"/>
+  <circle cx="300" cy="100" r="30" fill="#c98a3c" stroke="#333333" stroke-width="2"/>
+  <circle cx="300" cy="100" r="10" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="300" y="205" text-anchor="middle" font-size="15" fill="#333333">Termal rahatlatma</text>
+  <text x="352" y="76" font-size="14" fill="#333333">kol</text>
+  <line x1="350" y1="80" x2="336" y2="94" stroke="#333333" stroke-width="1.5"/>
+  <text x="222" y="170" font-size="14" fill="#333333">halka</text>
+  <line x1="250" y1="160" x2="272" y2="135" stroke="#333333" stroke-width="1.5"/>
+</svg>

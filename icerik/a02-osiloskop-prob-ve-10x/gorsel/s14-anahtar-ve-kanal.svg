@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" font-family="sans-serif">
+  <title>Prob anahtarı ve kanal etiketi</title>
+  <desc>Solda probun gövdesindeki sürgülü anahtar, sağda osiloskop ekranının kanal etiketi ve genlik okuması.</desc>
+  <rect width="400" height="200" fill="#ffffff"/>
+  <rect x="20" y="70" width="150" height="50" rx="20" fill="#dddddd" stroke="#333333" stroke-width="2"/>
+  <rect x="60" y="85" width="70" height="20" rx="4" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <rect x="98" y="87" width="30" height="16" rx="3" fill="#333333"/>
+  <text x="66" y="60" font-size="15" fill="#222222">1x</text>
+  <text x="104" y="60" font-size="15" fill="#222222">10x</text>
+  <text x="95" y="150" font-size="15" fill="#222222" text-anchor="middle">Prob anahtarı</text>
+  <rect x="210" y="40" width="175" height="120" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="222" y="70" font-size="15" fill="#222222">CH1  Prob: 1X</text>
+  <text x="222" y="100" font-size="15" fill="#222222">1 V/div</text>
+  <text x="222" y="130" font-size="15" fill="#222222">Genlik: 0,42 V</text>
+  <text x="297" y="185" font-size="15" fill="#222222" text-anchor="middle">Osiloskop ekranı</text>
+</svg>

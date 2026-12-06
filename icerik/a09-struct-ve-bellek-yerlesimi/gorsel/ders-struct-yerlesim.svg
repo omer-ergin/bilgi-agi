@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif" font-size="16">
+<title>struct olcum bellek yerleşimi: 12 bayt ve 8 bayt</title>
+<desc>Üstte alanlar yazıldığı sırayla dizilince kimlikten sonra 3, durumdan sonra 3 padding baytı oluşuyor ve sizeof 12 oluyor. Altta zaman_ms başa alınınca yalnız sonda 2 padding baytı kalıyor ve sizeof 8 oluyor.</desc>
+<rect width="400" height="240" fill="#ffffff"/>
+<text x="26" y="24" fill="#222222">Yazıldığı sırayla: sizeof 12</text>
+<rect x="26" y="34" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="40.0" y="57" text-anchor="middle" fill="#222222">k</text>
+<rect x="54" y="34" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="68.0" y="57" text-anchor="middle" fill="#222222">p</text>
+<rect x="82" y="34" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="96.0" y="57" text-anchor="middle" fill="#222222">p</text>
+<rect x="110" y="34" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="124.0" y="57" text-anchor="middle" fill="#222222">p</text>
+<rect x="138" y="34" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="152.0" y="57" text-anchor="middle" fill="#222222">z</text>
+<rect x="166" y="34" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="180.0" y="57" text-anchor="middle" fill="#222222">z</text>
+<rect x="194" y="34" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="208.0" y="57" text-anchor="middle" fill="#222222">z</text>
+<rect x="222" y="34" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="236.0" y="57" text-anchor="middle" fill="#222222">z</text>
+<rect x="250" y="34" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="264.0" y="57" text-anchor="middle" fill="#222222">d</text>
+<rect x="278" y="34" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="292.0" y="57" text-anchor="middle" fill="#222222">p</text>
+<rect x="306" y="34" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="320.0" y="57" text-anchor="middle" fill="#222222">p</text>
+<rect x="334" y="34" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="348.0" y="57" text-anchor="middle" fill="#222222">p</text>
+<text x="26" y="88" text-anchor="middle" font-size="14" fill="#222222">0</text>
+<text x="138" y="88" text-anchor="middle" font-size="14" fill="#222222">4</text>
+<text x="250" y="88" text-anchor="middle" font-size="14" fill="#222222">8</text>
+<text x="362" y="88" text-anchor="middle" font-size="14" fill="#222222">12</text>
+<text x="26" y="126" fill="#222222">Büyükten küçüğe: sizeof 8</text>
+<rect x="26" y="136" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="40.0" y="159" text-anchor="middle" fill="#222222">z</text>
+<rect x="54" y="136" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="68.0" y="159" text-anchor="middle" fill="#222222">z</text>
+<rect x="82" y="136" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="96.0" y="159" text-anchor="middle" fill="#222222">z</text>
+<rect x="110" y="136" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="124.0" y="159" text-anchor="middle" fill="#222222">z</text>
+<rect x="138" y="136" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="152.0" y="159" text-anchor="middle" fill="#222222">k</text>
+<rect x="166" y="136" width="28" height="34" fill="#ffffff" stroke="#222222"/>
+<text x="180.0" y="159" text-anchor="middle" fill="#222222">d</text>
+<rect x="194" y="136" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="208.0" y="159" text-anchor="middle" fill="#222222">p</text>
+<rect x="222" y="136" width="28" height="34" fill="#cccccc" stroke="#222222"/>
+<text x="236.0" y="159" text-anchor="middle" fill="#222222">p</text>
+<text x="26" y="190" text-anchor="middle" font-size="14" fill="#222222">0</text>
+<text x="138" y="190" text-anchor="middle" font-size="14" fill="#222222">4</text>
+<text x="250" y="190" text-anchor="middle" font-size="14" fill="#222222">8</text>
+<text x="26" y="226" font-size="14" fill="#222222">k: kimlik  z: zaman_ms  d: durum  p: padding</text>
+</svg>

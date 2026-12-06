@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260">
+  <title>Sipariş edilecek kartın üstten görünüşü</title>
+  <desc>Kartın ortasında U1 yazan kare bir parça yeri var; içinde 6 satır 6 sütun düzgün dizilmiş küçük yuvarlak pedler bulunuyor. Sağda R1 ve R2 yazan ikişer dikdörtgen pedli iki pasif parça yeri var.</desc>
+  <rect width="380" height="260" fill="#fff"/>
+  <rect x="10" y="10" width="360" height="240" rx="6" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <rect x="50" y="50" width="150" height="150" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+  <g fill="#b45309">
+    <circle cx="75" cy="75" r="6"/><circle cx="95" cy="75" r="6"/><circle cx="115" cy="75" r="6"/><circle cx="135" cy="75" r="6"/><circle cx="155" cy="75" r="6"/><circle cx="175" cy="75" r="6"/>
+    <circle cx="75" cy="95" r="6"/><circle cx="95" cy="95" r="6"/><circle cx="115" cy="95" r="6"/><circle cx="135" cy="95" r="6"/><circle cx="155" cy="95" r="6"/><circle cx="175" cy="95" r="6"/>
+    <circle cx="75" cy="115" r="6"/><circle cx="95" cy="115" r="6"/><circle cx="115" cy="115" r="6"/><circle cx="135" cy="115" r="6"/><circle cx="155" cy="115" r="6"/><circle cx="175" cy="115" r="6"/>
+    <circle cx="75" cy="135" r="6"/><circle cx="95" cy="135" r="6"/><circle cx="115" cy="135" r="6"/><circle cx="135" cy="135" r="6"/><circle cx="155" cy="135" r="6"/><circle cx="175" cy="135" r="6"/>
+    <circle cx="75" cy="155" r="6"/><circle cx="95" cy="155" r="6"/><circle cx="115" cy="155" r="6"/><circle cx="135" cy="155" r="6"/><circle cx="155" cy="155" r="6"/><circle cx="175" cy="155" r="6"/>
+    <circle cx="75" cy="175" r="6"/><circle cx="95" cy="175" r="6"/><circle cx="115" cy="175" r="6"/><circle cx="135" cy="175" r="6"/><circle cx="155" cy="175" r="6"/><circle cx="175" cy="175" r="6"/>
+    <rect x="250" y="70" width="24" height="30"/><rect x="310" y="70" width="24" height="30"/>
+    <rect x="250" y="150" width="24" height="30"/><rect x="310" y="150" width="24" height="30"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#0f172a">
+    <text x="110" y="226">U1</text>
+    <text x="280" y="62">R1</text>
+    <text x="280" y="142">R2</text>
+  </g>
+</svg>

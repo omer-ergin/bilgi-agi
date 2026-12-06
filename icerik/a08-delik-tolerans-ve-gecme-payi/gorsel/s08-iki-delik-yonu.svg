@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" font-family="sans-serif">
+  <title>Tablada basılmış blokta iki delik</title>
+  <desc>Önden görülen blok tablada duruyor. A deliğinin ekseni yukarı bakıyor, delik bloğun üst yüzünden aşağı iniyor; kesik çizgilerle gösterilmiş. B deliğinin ekseni tablaya paralel, delik bloğun ön yüzünde daire olarak görünüyor.</desc>
+  <rect width="360" height="220" fill="#ffffff"/>
+  <rect x="40" y="50" width="280" height="120" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+  <line x1="20" y1="170" x2="340" y2="170" stroke="#222222" stroke-width="3"/>
+  <line x1="88" y1="50" x2="88" y2="170" stroke="#222222" stroke-dasharray="6 4"/>
+  <line x1="132" y1="50" x2="132" y2="170" stroke="#222222" stroke-dasharray="6 4"/>
+  <circle cx="240" cy="110" r="22" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <text x="110" y="40" font-size="16" text-anchor="middle" fill="#222222">A</text>
+  <text x="240" y="40" font-size="16" text-anchor="middle" fill="#222222">B</text>
+  <text x="180" y="200" font-size="14" text-anchor="middle" fill="#222222">tabla</text>
+</svg>

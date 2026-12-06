@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" font-family="sans-serif">
+  <title>Probun karta bağlanışı</title>
+  <desc>Bir kartta GND, 5V ve TP3 adlı üç test noktası. Probun ucu ve toprak klipsi bu noktalardan ikisine takılı.</desc>
+  <rect width="400" height="210" fill="#ffffff"/>
+  <rect x="20" y="40" width="250" height="150" rx="6" fill="#e8efe3" stroke="#333333" stroke-width="2"/>
+  <circle cx="70" cy="150" r="9" fill="#c98a3c" stroke="#333333"/>
+  <circle cx="145" cy="150" r="9" fill="#c98a3c" stroke="#333333"/>
+  <circle cx="220" cy="150" r="9" fill="#c98a3c" stroke="#333333"/>
+  <text x="70" y="180" font-size="15" text-anchor="middle" fill="#222222">GND</text>
+  <text x="145" y="180" font-size="15" text-anchor="middle" fill="#222222">5V</text>
+  <text x="220" y="180" font-size="15" text-anchor="middle" fill="#222222">TP3</text>
+  <path d="M380 30 L300 30 L228 142" fill="none" stroke="#333333" stroke-width="4"/>
+  <text x="305" y="22" font-size="15" fill="#222222">prob ucu</text>
+  <path d="M300 30 Q240 80 152 142" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="282" y="95" font-size="15" fill="#222222">toprak klipsi</text>
+  <text x="30" y="28" font-size="15" fill="#222222">Kart (USB ile beslenir)</text>
+</svg>

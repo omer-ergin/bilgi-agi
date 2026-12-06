@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="sans-serif">
+<title>Altı baskı kusurunun görüntüsü</title>
+<desc>Altı küçük çizim: çarpılmada parçanın köşeleri tabladan kalkmış; ilk katman tutmayınca çizgiler tablanın üstünde gevşek duruyor; ipliklenmede iki kule arasında ince teller var; katman kaymasında üst kısım yana kaymış; yetersiz ekstrüzyonda duvarda delikler var; katman ayrılmasında katmanlar arasında yatay bir çatlak var.</desc>
+<rect width="400" height="540" fill="#ffffff"/>
+<g stroke="#333333" stroke-width="2">
+  <!-- 1 Çarpılma -->
+  <g transform="translate(5,5)">
+    <rect x="10" y="120" width="170" height="8" fill="#333333"/>
+    <path d="M30,104 Q95,136 160,104 L160,50 L30,50 Z" fill="#7fa7c9"/>
+    <text x="95" y="155" font-size="15" text-anchor="middle" fill="#333333" stroke="none">Çarpılma</text>
+  </g>
+  <!-- 2 İlk katman tutmuyor -->
+  <g transform="translate(205,5)">
+    <rect x="10" y="120" width="170" height="8" fill="#333333"/>
+    <path d="M20,112 q15,-14 30,0 t30,0 t30,0" fill="none" stroke="#7fa7c9" stroke-width="5"/>
+    <path d="M40,98 q20,-16 40,-4 t40,4" fill="none" stroke="#7fa7c9" stroke-width="5"/>
+    <polygon points="135,40 165,40 150,66" fill="#ffffff"/>
+    <path d="M150,66 q-8,20 -30,28" fill="none" stroke="#7fa7c9" stroke-width="5"/>
+    <text x="95" y="155" font-size="15" text-anchor="middle" fill="#333333" stroke="none">İlk katman tutmuyor</text>
+  </g>
+  <!-- 3 İpliklenme -->
+  <g transform="translate(5,183)">
+    <rect x="10" y="120" width="170" height="8" fill="#333333"/>
+    <rect x="30" y="45" width="35" height="75" fill="#7fa7c9"/>
+    <rect x="125" y="45" width="35" height="75" fill="#7fa7c9"/>
+    <path d="M65,58 L125,62 M65,72 q30,10 60,2 M65,88 q30,6 60,-4 M65,102 L125,98" fill="none" stroke-width="1"/>
+    <text x="95" y="155" font-size="15" text-anchor="middle" fill="#333333" stroke="none">İpliklenme</text>
+  </g>
+  <!-- 4 Katman kayması -->
+  <g transform="translate(205,183)">
+    <rect x="10" y="120" width="170" height="8" fill="#333333"/>
+    <rect x="35" y="84" width="100" height="36" fill="#7fa7c9"/>
+    <rect x="65" y="44" width="100" height="40" fill="#7fa7c9"/>
+    <path d="M35,96 H135 M35,108 H135 M65,57 H165 M65,70 H165" stroke-width="1"/>
+    <text x="95" y="155" font-size="15" text-anchor="middle" fill="#333333" stroke="none">Katman kayması</text>
+  </g>
+  <!-- 5 Yetersiz ekstrüzyon -->
+  <g transform="translate(5,361)">
+    <rect x="10" y="120" width="170" height="8" fill="#333333"/>
+    <rect x="40" y="45" width="110" height="75" fill="#7fa7c9"/>
+    <path d="M40,60 H150 M40,75 H150 M40,90 H150 M40,105 H150" stroke-width="1"/>
+    <g fill="#ffffff">
+      <rect x="55" y="62" width="14" height="10"/>
+      <rect x="98" y="47" width="18" height="10"/>
+      <rect x="118" y="78" width="14" height="10"/>
+      <rect x="70" y="93" width="20" height="10"/>
+    </g>
+    <text x="95" y="155" font-size="15" text-anchor="middle" fill="#333333" stroke="none">Yetersiz ekstrüzyon</text>
+  </g>
+  <!-- 6 Katman ayrılması -->
+  <g transform="translate(205,361)">
+    <rect x="10" y="120" width="170" height="8" fill="#333333"/>
+    <rect x="40" y="88" width="110" height="32" fill="#7fa7c9"/>
+    <path d="M40,80 Q95,90 150,80 L150,45 L40,45 Z" fill="#7fa7c9"/>
+    <path d="M40,58 H150 M40,70 H150 M40,104 H150" stroke-width="1"/>
+    <text x="95" y="155" font-size="15" text-anchor="middle" fill="#333333" stroke="none">Katman ayrılması</text>
+  </g>
+</g>
+</svg>

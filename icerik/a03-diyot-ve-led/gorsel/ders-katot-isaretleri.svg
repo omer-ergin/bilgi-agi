@@ -29,8 +29,8 @@
   <text x="20" y="400" font-size="16" font-weight="bold" fill="#222222">5 mm LED</text>
   <path d="M140,490 L140,445 A40,40 0 0 1 220,445 L220,490 Z" fill="#ffffff" stroke="#222222" stroke-width="2"/>
   <!-- taban halkası: sağ tarafı düz kesik -->
-  <path d="M130,490 L226,490 L226,504 L130,504 Z" fill="#ffffff" stroke="#222222" stroke-width="2"/>
-  <line x1="226" y1="488" x2="226" y2="506" stroke="#b03a2e" stroke-width="4"/>
+  <path d="M130,490 L220,490 L220,504 L130,504 Z" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+  <line x1="220" y1="488" x2="220" y2="506" stroke="#b03a2e" stroke-width="4"/>
   <line x1="165" y1="504" x2="165" y2="630" stroke="#888888" stroke-width="3"/>
   <line x1="200" y1="504" x2="200" y2="590" stroke="#888888" stroke-width="3"/>
   <text x="110" y="656" fill="#222222">anot: uzun bacak</text>

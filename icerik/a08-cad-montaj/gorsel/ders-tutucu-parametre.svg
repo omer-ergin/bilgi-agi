@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" font-family="sans-serif" font-size="15">
+  <title>Tutucuların parametreyle konumlanması</title>
+  <desc>Kutunun üstten görünüşü. Kartın dört deliğinin altında dört tutucu var. Yatay tutucu aralığı delik_x, dikey aralığı delik_y diye ölçülendirilmiş; tutucular bu iki parametreye bağlı.</desc>
+  <rect width="400" height="290" fill="#ffffff"/>
+  <!-- kutu duvarı -->
+  <rect x="30" y="30" width="340" height="210" fill="none" stroke="#333333" stroke-width="3"/>
+  <text x="38" y="52" fill="#333333">kutu gövdesi</text>
+  <!-- kart -->
+  <rect x="70" y="65" width="260" height="140" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="200" y="140" fill="#1f6fb2" text-anchor="middle">kart</text>
+  <!-- tutucular -->
+  <g fill="#ffffff" stroke="#333333" stroke-width="2">
+    <circle cx="90" cy="85" r="11"/>
+    <circle cx="310" cy="85" r="11"/>
+    <circle cx="90" cy="185" r="11"/>
+    <circle cx="310" cy="185" r="11"/>
+  </g>
+  <g fill="#333333">
+    <circle cx="90" cy="85" r="4"/>
+    <circle cx="310" cy="85" r="4"/>
+    <circle cx="90" cy="185" r="4"/>
+    <circle cx="310" cy="185" r="4"/>
+  </g>
+  <text x="108" y="108" fill="#333333">tutucu</text>
+  <!-- delik_x ölçüsü -->
+  <g stroke="#c0392b" stroke-width="1.5">
+    <line x1="90" y1="196" x2="90" y2="268"/>
+    <line x1="310" y1="196" x2="310" y2="268"/>
+    <line x1="90" y1="262" x2="310" y2="262"/>
+  </g>
+  <text x="200" y="256" fill="#c0392b" text-anchor="middle">delik_x</text>
+  <!-- delik_y ölçüsü -->
+  <g stroke="#c0392b" stroke-width="1.5">
+    <line x1="321" y1="85" x2="392" y2="85"/>
+    <line x1="321" y1="185" x2="392" y2="185"/>
+    <line x1="385" y1="85" x2="385" y2="185"/>
+  </g>
+  <text x="356" y="140" fill="#c0392b" text-anchor="middle" transform="rotate(-90 356 140)">delik_y</text>
+</svg>

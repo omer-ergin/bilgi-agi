@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<title>Gerilim bölücü ve çıkışa bağlanan yük</title>
+<desc>9 V girişten aşağı doğru 20 kΩ'luk R1 ve 10 kΩ'luk R2 seri bağlı, alt uç GND. İki direncin birleştiği nokta çıkış. Çıkıştan sağa giden hat, 10 kΩ'luk yükü GND'ye bağlıyor; yük R2'ye paralel duruyor.</desc>
+<rect width="400" height="300" fill="#ffffff"/>
+<g stroke="#333333" stroke-width="2" fill="none">
+  <circle cx="80" cy="26" r="5"/>
+  <path d="M80,31 V50 M80,110 V160 M80,220 V250 H260 V220 M260,160 V140 H80"/>
+  <rect x="68" y="50" width="24" height="60" fill="#ffffff"/>
+  <rect x="68" y="160" width="24" height="60" fill="#ffffff"/>
+  <rect x="248" y="160" width="24" height="60" fill="#ffffff" stroke="#3a6ea5" stroke-dasharray="6 4"/>
+  <path d="M155,250 V262 M140,262 H170 M146,268 H164 M152,274 H158"/>
+</g>
+<circle cx="80" cy="140" r="5" fill="#333333"/>
+<g font-size="15" fill="#333333">
+  <text x="95" y="31">Giriş 9 V</text>
+  <text x="102" y="85">R1 20 kΩ</text>
+  <text x="102" y="195">R2 10 kΩ</text>
+  <text x="120" y="132">Çıkış</text>
+  <text x="282" y="190" fill="#3a6ea5">Yük</text>
+  <text x="282" y="208" fill="#3a6ea5">10 kΩ</text>
+  <text x="172" y="292">GND</text>
+</g>
+</svg>

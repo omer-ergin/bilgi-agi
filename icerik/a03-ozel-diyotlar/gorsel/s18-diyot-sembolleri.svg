@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" font-family="sans-serif" font-size="16">
+  <title>Dört diyot sembolü</title>
+  <desc>D1, D2, D3 ve D4 adlı dört yatay diyot sembolü; katot çizgilerinin uç biçimleri birbirinden farklı.</desc>
+  <rect width="400" height="200" fill="#ffffff"/>
+  <g stroke="#222222" stroke-width="2" fill="none">
+    <!-- D1: duz diyot -->
+    <line x1="30" y1="60" x2="70" y2="60"/>
+    <polygon points="70,48 70,72 92,60" fill="#222222"/>
+    <line x1="92" y1="48" x2="92" y2="72"/>
+    <line x1="92" y1="60" x2="140" y2="60"/>
+    <!-- D2: Schottky -->
+    <line x1="230" y1="60" x2="270" y2="60"/>
+    <polygon points="270,48 270,72 292,60" fill="#222222"/>
+    <polyline points="298,52 298,48 292,48 292,72 286,72 286,68"/>
+    <line x1="292" y1="60" x2="340" y2="60"/>
+    <!-- D3: Zener -->
+    <line x1="30" y1="150" x2="70" y2="150"/>
+    <polygon points="70,138 70,162 92,150" fill="#222222"/>
+    <polyline points="86,134 92,138 92,162 98,166"/>
+    <line x1="92" y1="150" x2="140" y2="150"/>
+    <!-- D4: cift yonlu TVS -->
+    <line x1="220" y1="150" x2="250" y2="150"/>
+    <polygon points="250,138 250,162 272,150" fill="#222222"/>
+    <polyline points="266,134 272,138 272,162 278,166"/>
+    <polygon points="294,138 294,162 272,150" fill="#222222"/>
+    <line x1="294" y1="150" x2="340" y2="150"/>
+  </g>
+  <g fill="#222222">
+    <text x="70" y="30">D1</text>
+    <text x="270" y="30">D2</text>
+    <text x="70" y="122">D3</text>
+    <text x="262" y="122">D4</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" font-family="sans-serif">
+  <title>Kalibrasyon çıkışında kare dalga</title>
+  <desc>Osiloskop ekranında, prob kalibrasyon çıkışına bağlıyken görülen iki periyotluk bir kare dalga.</desc>
+  <rect width="320" height="180" fill="#ffffff"/>
+  <rect x="10" y="10" width="300" height="160" fill="none" stroke="#888888" stroke-width="1.5"/>
+  <path d="M20 130 H50 V95 Q55 55 95 55 H110 V90 Q115 130 155 130 H170 V95 Q175 55 215 55 H230 V90 Q235 130 275 130 H300" fill="none" stroke="#1f4e9a" stroke-width="2.5"/>
+</svg>

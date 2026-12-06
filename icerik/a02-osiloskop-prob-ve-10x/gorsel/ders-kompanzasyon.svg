@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" font-family="sans-serif">
+  <title>Prob kompanzasyonunun üç durumu</title>
+  <desc>Aynı 1 kHz kare dalga üç kez çizilmiş. Solda eksik kompanzasyonda yükselen kenarın köşesi yuvarlanmış, ortada doğru kompanzasyonda köşeler dik ve tepeler düz, sağda fazla kompanzasyonda yükselen kenarın hemen ardından sivri bir aşma var.</desc>
+  <rect width="400" height="170" fill="#ffffff"/>
+  <g fill="none" stroke="#1f4e9a" stroke-width="2.5">
+    <!-- eksik: yuvarlanmış köşe -->
+    <path d="M10 110 H30 V90 Q32 40 60 40 H70 V75 Q72 110 100 110 H115"/>
+    <!-- doğru -->
+    <path d="M145 110 H165 V40 H205 V110 H250"/>
+    <!-- fazla: aşma -->
+    <path d="M280 110 H300 V22 Q304 40 315 40 H340 V128 Q344 110 355 110 H390"/>
+  </g>
+  <g font-size="15" fill="#222222" text-anchor="middle">
+    <text x="62" y="155">Eksik</text>
+    <text x="197" y="155">Doğru</text>
+    <text x="335" y="155">Fazla</text>
+  </g>
+</svg>

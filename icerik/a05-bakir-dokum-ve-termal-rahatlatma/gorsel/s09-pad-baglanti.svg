@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" font-family="sans-serif">
+  <title>Dökümün içindeki pad</title>
+  <desc>Bakır dökümün ortasında delikli, yuvarlak bir pad ve pad ile döküm arasındaki bağlantı.</desc>
+  <rect width="300" height="220" fill="#ffffff"/>
+  <rect x="40" y="20" width="220" height="170" fill="#c98a3c"/>
+  <circle cx="150" cy="105" r="48" fill="#ffffff"/>
+  <rect x="143" y="55" width="14" height="22" fill="#c98a3c"/>
+  <rect x="143" y="133" width="14" height="22" fill="#c98a3c"/>
+  <rect x="100" y="98" width="22" height="14" fill="#c98a3c"/>
+  <rect x="178" y="98" width="22" height="14" fill="#c98a3c"/>
+  <circle cx="150" cy="105" r="30" fill="#c98a3c" stroke="#333333" stroke-width="2"/>
+  <circle cx="150" cy="105" r="10" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="150" y="212" text-anchor="middle" font-size="15" fill="#333333">GND dökümü ve J1 pini</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif" font-size="15">
+  <title>Mikro anahtarın iki hâli</title>
+  <desc>Üstte kol serbest: COM ucundan çıkan dil NC ucuna değiyor, NO boşta. Altta kol basılı: dil NO ucuna geçmiş, NC boşta.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+  <g stroke="#222222" stroke-width="2" fill="none">
+    <!-- ust: serbest -->
+    <line x1="30" y1="95" x2="114" y2="95"/>
+    <circle cx="120" cy="95" r="6"/>
+    <line x1="125" y1="92" x2="255" y2="62" stroke-width="3"/>
+    <circle cx="260" cy="60" r="6"/>
+    <circle cx="260" cy="125" r="6"/>
+    <line x1="266" y1="60" x2="370" y2="60"/>
+    <line x1="266" y1="125" x2="370" y2="125"/>
+    <!-- alt: basili -->
+    <line x1="30" y1="255" x2="114" y2="255"/>
+    <circle cx="120" cy="255" r="6"/>
+    <line x1="125" y1="258" x2="255" y2="283" stroke-width="3"/>
+    <circle cx="260" cy="220" r="6"/>
+    <circle cx="260" cy="285" r="6"/>
+    <line x1="266" y1="220" x2="370" y2="220"/>
+    <line x1="266" y1="285" x2="370" y2="285"/>
+  </g>
+  <g fill="#222222">
+    <text x="10" y="24" font-weight="bold">Kol serbest</text>
+    <text x="40" y="85">COM</text>
+    <text x="300" y="52">NC</text>
+    <text x="300" y="117">NO</text>
+    <text x="10" y="150">COM–NC bağlı, NO boşta</text>
+    <text x="10" y="184" font-weight="bold">Kol basılı</text>
+    <text x="40" y="245">COM</text>
+    <text x="300" y="212">NC</text>
+    <text x="300" y="277">NO</text>
+    <text x="10" y="312">COM–NO bağlı, NC boşta</text>
+  </g>
+</svg>

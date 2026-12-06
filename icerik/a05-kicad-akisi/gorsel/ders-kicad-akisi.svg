@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 528" font-family="sans-serif">
+  <title>KiCad tasarım akışı</title>
+  <desc>Beş durak yukarıdan aşağı: şema editörü, footprint ataması, PCB editörü, üretim çıktıları, Gerber görüntüleyici. Duraklar arasındaki oklarda geçiş kontrolü yazar: ERC 0 hata, F8 ile kartı güncelle, DRC 0 hata, dosyaları kontrol et. PCB editöründen şema editörüne kesikli bir dönüş oku çıkar: şema değişince yeniden F8 gerekir.</desc>
+  <rect width="400" height="528" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#222222"/>
+    </marker>
+    <marker id="okg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#888888"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#222222" stroke-width="2">
+    <rect x="60" y="16" width="240" height="56" rx="6"/>
+    <rect x="60" y="126" width="240" height="56" rx="6"/>
+    <rect x="60" y="236" width="240" height="56" rx="6"/>
+    <rect x="60" y="346" width="240" height="56" rx="6"/>
+    <rect x="60" y="456" width="240" height="56" rx="6"/>
+    <path d="M180 72 V124" marker-end="url(#ok)"/>
+    <path d="M180 182 V234" marker-end="url(#ok)"/>
+    <path d="M180 292 V344" marker-end="url(#ok)"/>
+    <path d="M180 402 V454" marker-end="url(#ok)"/>
+  </g>
+  <path d="M60 264 H28 V44 H58" fill="none" stroke="#888888" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#okg)"/>
+  <g fill="#222222" text-anchor="middle">
+    <text x="180" y="40" font-size="16" font-weight="bold">Şema editörü</text>
+    <text x="180" y="62" font-size="14">semboller, teller, etiketler</text>
+    <text x="180" y="150" font-size="16" font-weight="bold">Footprint ataması</text>
+    <text x="180" y="172" font-size="14">her sembole bir footprint</text>
+    <text x="180" y="260" font-size="16" font-weight="bold">PCB editörü</text>
+    <text x="180" y="282" font-size="14">yerleşim, iz, Edge.Cuts</text>
+    <text x="180" y="370" font-size="16" font-weight="bold">Üretim çıktıları</text>
+    <text x="180" y="392" font-size="14">.gbr ve .drl dosyaları</text>
+    <text x="180" y="480" font-size="16" font-weight="bold">Gerber görüntüleyici</text>
+    <text x="180" y="502" font-size="14">katmanları üst üste aç</text>
+  </g>
+  <g fill="#2a6fb0" font-size="14" font-weight="bold">
+    <text x="192" y="103">ERC: 0 hata</text>
+    <text x="192" y="213">F8: kartı güncelle</text>
+    <text x="192" y="323">DRC: 0 hata</text>
+    <text x="192" y="433">dosyaları kontrol et</text>
+  </g>
+  <text x="20" y="154" font-size="14" fill="#888888" text-anchor="middle" transform="rotate(-90 20 154)">şema değişince yine F8</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" font-family="sans-serif" font-size="16">
+  <title>Bir dikdörtgen eskizin serbestlik derecesi</title>
+  <desc>Üç panel üst üste. Birinci panelde orijinden uzakta ölçüsüz bir dikdörtgen, düz mavi çizgili: serbestlik 4. İkinci panelde aynı dikdörtgene genişlik 64 ve yükseklik 44 ölçüsü verilmiş, hâlâ orijinden ayrı ve düz mavi çizgili: serbestlik 2. Üçüncü panelde dikdörtgenin sol alt köşesi orijine oturmuş, çizgiler düz siyah: serbestlik 0, tam tanımlı.</desc>
+  <rect x="0" y="0" width="360" height="480" fill="#ffffff"/>
+
+  <!-- Panel 1 -->
+  <rect x="6" y="6" width="348" height="148" fill="none" stroke="#999999"/>
+  <text x="16" y="30" font-weight="bold" fill="#222222">1 · Ölçüsüz</text>
+  <text x="16" y="52" fill="#1f5fa8">serbestlik 4</text>
+  <g stroke="#222222" stroke-width="2"><line x1="22" y1="134" x2="42" y2="134"/><line x1="32" y1="124" x2="32" y2="144"/></g>
+  <text x="46" y="128" fill="#222222" font-size="14">orijin</text>
+  <rect x="190" y="40" width="120" height="70" fill="none" stroke="#1f5fa8" stroke-width="3"/>
+
+  <!-- Panel 2 -->
+  <rect x="6" y="166" width="348" height="148" fill="none" stroke="#999999"/>
+  <text x="16" y="190" font-weight="bold" fill="#222222">2 · İki ölçü</text>
+  <text x="16" y="212" fill="#1f5fa8">serbestlik 2</text>
+  <g stroke="#222222" stroke-width="2"><line x1="22" y1="294" x2="42" y2="294"/><line x1="32" y1="284" x2="32" y2="304"/></g>
+  <text x="46" y="288" fill="#222222" font-size="14">orijin</text>
+  <rect x="190" y="220" width="120" height="70" fill="none" stroke="#1f5fa8" stroke-width="3"/>
+  <text x="236" y="210" fill="#222222">64</text>
+  <text x="318" y="261" fill="#222222">44</text>
+
+  <!-- Panel 3 -->
+  <rect x="6" y="326" width="348" height="148" fill="none" stroke="#999999"/>
+  <text x="16" y="350" font-weight="bold" fill="#222222">3 · Köşe orijinde</text>
+  <text x="16" y="372" fill="#222222">serbestlik 0 · tam tanımlı</text>
+  <rect x="32" y="384" width="120" height="70" fill="none" stroke="#222222" stroke-width="3"/>
+  <circle cx="32" cy="454" r="5" fill="#222222"/>
+  <text x="80" y="408" fill="#222222">64</text>
+  <text x="160" y="425" fill="#222222">44</text>
+  <text x="44" y="470" fill="#222222" font-size="14">köşe = orijin</text>
+</svg>

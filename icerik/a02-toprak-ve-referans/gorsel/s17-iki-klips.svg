@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif" font-size="15">
+  <title>Osiloskobun iki probu kartta</title>
+  <desc>Solda iki kanallı osiloskop, sağda kart. CH1 ve CH2 problarının uçları ve toprak klipsleri kartın noktalarına takılı.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <rect x="16" y="40" width="120" height="180" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="76" y="30" text-anchor="middle" fill="#333333">osiloskop</text>
+  <text x="30" y="100" fill="#333333">CH1</text>
+  <text x="30" y="170" fill="#333333">CH2</text>
+  <rect x="250" y="40" width="134" height="180" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="317" y="30" text-anchor="middle" fill="#333333">kart</text>
+  <g fill="#333333">
+    <text x="300" y="70">SİNYAL</text>
+    <text x="300" y="115">GND</text>
+    <text x="300" y="160">SİNYAL 2</text>
+    <text x="300" y="205">5V</text>
+    <circle cx="285" cy="65" r="5"/><circle cx="285" cy="110" r="5"/>
+    <circle cx="285" cy="155" r="5"/><circle cx="285" cy="200" r="5"/>
+  </g>
+  <!-- CH1: uç SİNYAL, klips GND -->
+  <path d="M136,95 C200,95 220,65 280,65" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+  <path d="M136,105 C200,105 220,110 280,110" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- CH2: uç SİNYAL 2, klips 5V -->
+  <path d="M136,165 C200,165 220,155 280,155" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <path d="M136,175 C200,175 220,200 280,200" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="200" y="245" text-anchor="middle" fill="#333333">düz: prob ucu · kesik: toprak klipsi</text>
+</svg>

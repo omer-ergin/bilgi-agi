@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="15">
+  <title>Gönderilen komuta gelen cevap</title>
+  <desc>Seri monitör çizimi. Mesaj kutusunda MOTOR 0 yazıyor. Satır sonu menüsünde Both NL &amp; CR, hız menüsünde 115200 baud seçili. Çıktı alanında iki satır: HAZIR ve bilinmeyen: MOTOR 0.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+  <rect x="8" y="8" width="364" height="244" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+  <rect x="9" y="9" width="362" height="32" fill="#eeeeee"/>
+  <text x="20" y="31" font-weight="bold" fill="#222222">Serial Monitor</text>
+
+  <rect x="20" y="52" width="340" height="34" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="30" y="74" font-family="monospace" fill="#222222">MOTOR 0</text>
+
+  <rect x="20" y="98" width="160" height="34" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="30" y="120" fill="#222222">Both NL &amp; CR ▾</text>
+  <rect x="200" y="98" width="140" height="34" fill="#ffffff" stroke="#555555" stroke-width="1.5"/>
+  <text x="210" y="120" fill="#222222">115200 baud ▾</text>
+
+  <line x1="20" y1="148" x2="360" y2="148" stroke="#555555" stroke-width="1"/>
+  <g font-family="monospace" fill="#222222">
+    <text x="20" y="176">HAZIR</text>
+    <text x="20" y="202">bilinmeyen: MOTOR 0</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" role="img" aria-labelledby="title desc">
+  <title id="title">Tek parça ve yarılmış GND düzleminde dönüş akımı</title>
+  <desc id="desc">Üst çizimde tek parça GND düzlemi üzerinde U1'den U3'e düz bir SCK izi var; dönüş akımı izin hemen altından geri dönüyor. Alt çizimde aynı düzlemde, SCK izinin altından dik geçen bir LED izinin açtığı iki uçlu yarık var; dönüş akımı yarığın kenarı boyunca alt ucuna iniyor, ucu dolanıp karşı kenardan çıkıyor ve yine izin altından devam ediyor.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#1f5fa8"/>
+    </marker>
+  </defs>
+  <rect width="400" height="470" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="15" fill="#222222">
+    <text x="20" y="26" font-weight="700">1. Düzlem tek parça</text>
+    <rect x="20" y="40" width="360" height="140" fill="#e4e4e4" stroke="#999999"/>
+    <text x="28" y="60" font-size="14" fill="#555555">GND düzlemi (alt yüz)</text>
+    <rect x="30" y="92" width="44" height="32" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+    <text x="52" y="113" text-anchor="middle">U1</text>
+    <rect x="326" y="92" width="44" height="32" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+    <text x="348" y="113" text-anchor="middle">U3</text>
+    <line x1="74" y1="104" x2="326" y2="104" stroke="#222222" stroke-width="4"/>
+    <text x="200" y="94" text-anchor="middle">SCK izi (üst yüz)</text>
+    <line x1="326" y1="116" x2="80" y2="116" stroke="#1f5fa8" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ok)"/>
+    <text x="200" y="146" text-anchor="middle" fill="#1f5fa8">dönüş akımı izin altında</text>
+
+    <text x="20" y="226" font-weight="700">2. Alt yüzdeki iz düzlemi yarıyor</text>
+    <rect x="20" y="240" width="360" height="215" fill="#e4e4e4" stroke="#999999"/>
+    <rect x="188" y="250" width="24" height="150" fill="#ffffff" stroke="#999999"/>
+    <line x1="200" y1="256" x2="200" y2="394" stroke="#777777" stroke-width="3"/>
+    <text x="218" y="268" font-size="14" fill="#555555">yarık: LED izi</text>
+    <rect x="30" y="309" width="44" height="32" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+    <text x="52" y="330" text-anchor="middle">U1</text>
+    <rect x="326" y="309" width="44" height="32" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+    <text x="348" y="330" text-anchor="middle">U3</text>
+    <line x1="74" y1="321" x2="326" y2="321" stroke="#222222" stroke-width="4"/>
+    <text x="120" y="311" text-anchor="middle">SCK izi</text>
+    <path d="M326 333H218V412H182V333H80" fill="none" stroke="#1f5fa8" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ok)"/>
+    <text x="226" y="378" fill="#1f5fa8">dönüş yarığı</text>
+    <text x="226" y="396" fill="#1f5fa8">dolanıyor</text>
+  </g>
+</svg>

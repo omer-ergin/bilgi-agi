@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<title>Yüksüz gerilim bölücü</title>
+<desc>12 V girişten aşağı doğru 10 kΩ'luk R1 ve 30 kΩ'luk R2 seri bağlı, alt uç GND; iki direncin birleştiği noktadan boş bir çıkış ucu çıkıyor.</desc>
+<rect width="400" height="300" fill="#ffffff"/>
+<g stroke="#333333" stroke-width="2" fill="none">
+  <circle cx="80" cy="26" r="5"/>
+  <path d="M80,31 V50 M80,110 V160 M80,220 V250 H155 M155,250 V262 M140,262 H170 M146,268 H164 M152,274 H158"/>
+  <rect x="68" y="50" width="24" height="60" fill="#ffffff"/>
+  <rect x="68" y="160" width="24" height="60" fill="#ffffff"/>
+  <path d="M80,140 H200"/>
+  <circle cx="205" cy="140" r="5"/>
+</g>
+<circle cx="80" cy="140" r="5" fill="#333333"/>
+<g font-size="15" fill="#333333">
+  <text x="95" y="31">Giriş 12 V</text>
+  <text x="102" y="85">R1 10 kΩ</text>
+  <text x="102" y="195">R2 30 kΩ</text>
+  <text x="120" y="132">Çıkış</text>
+
+  <text x="172" y="292">GND</text>
+</g>
+</svg>
