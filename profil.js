@@ -1,4 +1,4 @@
-// Profil sayfasının saf hesapları (DOM yok). Tarayıcıda düz betik, Node'da `import './profil.js?v=ea3ec03322'`; ikisinde de globalThis.Profil.
+// Profil sayfasının saf hesapları (DOM yok). Tarayıcıda düz betik, Node'da `import './profil.js?v=62a45ccd08'`; ikisinde de globalThis.Profil.
 //   denemeler: [{ dugum_id, dogru, toplam, gecti, tarih }]   okumalar: [{ dugum_id, acilis, sure_sn }]
 globalThis.Profil = (() => {
   'use strict';
