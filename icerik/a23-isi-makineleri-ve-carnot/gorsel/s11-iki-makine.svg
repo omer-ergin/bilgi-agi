@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" font-family="sans-serif">
+<title>İki ısı makinesi şeması</title>
+<desc>Solda Makine A sıcak kaynaktan 100 J ısı alıyor ve 100 J iş veriyor; soğuk tarafı yok. Sağda Makine B 100 J ısı alıyor, 40 J iş veriyor ve 60 J ısıyı soğuk tarafa atıyor.</desc>
+<rect width="400" height="290" fill="#ffffff"/>
+<defs><marker id="u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker></defs>
+<text x="95" y="22" font-size="16" text-anchor="middle" font-weight="bold">Makine A</text>
+<rect x="20" y="32" width="150" height="40" fill="#e6e6e6" stroke="#000000"/>
+<text x="95" y="57" font-size="14" text-anchor="middle">Sıcak kaynak</text>
+<line x1="95" y1="72" x2="95" y2="128" stroke="#000000" stroke-width="3" marker-end="url(#u)"/>
+<text x="103" y="105" font-size="14" text-anchor="start">100 J</text>
+<circle cx="95" cy="155" r="26" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="95" y="160" font-size="14" text-anchor="middle">Makine</text>
+<line x1="121" y1="155" x2="165" y2="155" stroke="#000000" stroke-width="3" marker-end="url(#u)"/>
+<text x="143" y="145" font-size="14" text-anchor="middle">100 J</text>
+<text x="143" y="178" font-size="14" text-anchor="middle">iş</text>
+<text x="290" y="22" font-size="16" text-anchor="middle" font-weight="bold">Makine B</text>
+<rect x="215" y="32" width="150" height="40" fill="#e6e6e6" stroke="#000000"/>
+<text x="290" y="57" font-size="14" text-anchor="middle">Sıcak kaynak</text>
+<line x1="290" y1="72" x2="290" y2="128" stroke="#000000" stroke-width="3" marker-end="url(#u)"/>
+<text x="298" y="105" font-size="14" text-anchor="start">100 J</text>
+<circle cx="290" cy="155" r="26" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="290" y="160" font-size="14" text-anchor="middle">Makine</text>
+<line x1="316" y1="155" x2="360" y2="155" stroke="#000000" stroke-width="3" marker-end="url(#u)"/>
+<text x="338" y="145" font-size="14" text-anchor="middle">40 J</text>
+<text x="338" y="178" font-size="14" text-anchor="middle">iş</text>
+<line x1="290" y1="181" x2="290" y2="237" stroke="#000000" stroke-width="3" marker-end="url(#u)"/>
+<text x="298" y="214" font-size="14" text-anchor="start">60 J</text>
+<rect x="215" y="238" width="150" height="40" fill="#e6e6e6" stroke="#000000"/>
+<text x="290" y="263" font-size="14" text-anchor="middle">Soğuk taraf</text>
+</svg>

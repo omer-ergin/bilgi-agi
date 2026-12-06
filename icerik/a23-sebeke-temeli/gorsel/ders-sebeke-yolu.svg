@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="sans-serif" font-size="16">
+  <title>Santralden eve elektriğin yolu</title>
+  <desc>Yukarıdan aşağı beş kutu: santral, yükseltici trafo, indirici trafolar, dağıtım trafosu, ev. Kutular arasındaki oklarda gerilim yazar: iletim hattında 400 ya da 154 kV, dağıtımda 36 kV'a kadar, evde 230 V.</desc>
+  <rect width="400" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="5" refY="9" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,0 L5,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g fill="#dce6f0" stroke="#333333" stroke-width="2">
+    <rect x="20" y="20" width="180" height="40" rx="6"/>
+    <rect x="20" y="110" width="180" height="40" rx="6"/>
+    <rect x="20" y="200" width="180" height="40" rx="6"/>
+    <rect x="20" y="290" width="180" height="40" rx="6"/>
+    <rect x="20" y="380" width="180" height="40" rx="6"/>
+  </g>
+  <g fill="#000000" text-anchor="middle">
+    <text x="110" y="46">Santral</text>
+    <text x="110" y="136">Yükseltici trafo</text>
+    <text x="110" y="226">İndirici trafolar</text>
+    <text x="110" y="316">Dağıtım trafosu</text>
+    <text x="110" y="406">Ev (priz)</text>
+  </g>
+  <g stroke="#333333" stroke-width="2" marker-end="url(#ok)">
+    <line x1="110" y1="60" x2="110" y2="104"/>
+    <line x1="110" y1="150" x2="110" y2="194"/>
+    <line x1="110" y1="240" x2="110" y2="284"/>
+    <line x1="110" y1="330" x2="110" y2="374"/>
+  </g>
+  <g fill="#000000" font-size="15">
+    <text x="215" y="160">İletim hattı</text>
+    <text x="215" y="180">400 ya da 154 kV</text>
+    <text x="215" y="250">Dağıtım hattı</text>
+    <text x="215" y="270">36 kV'a kadar</text>
+    <text x="215" y="358">230 V</text>
+    <text x="215" y="44">Üretim</text>
+  </g>
+</svg>
