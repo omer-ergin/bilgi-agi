@@ -3,9 +3,18 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.31',
+    tarih: '2026-12-06',
+    baslik: 'Birinci seviye tamam',
+    maddeler: [
+      'Birinci seviyenin son 6 dersi ve testleri: yenilenebilir ve yenilenemez enerji kaynakları, ses seviyeleri, algılanan ses yüksekliği, sesin yayılımı, soğurma ve yalıtım.',
+      'Şebeke, verim, LED ve desibel derslerinin dili sadeleştirildi; bazı bilgiler ve test şıkları düzeltildi.',
+    ],
+  },
+  {
     no: '1.3',
     tarih: '2026-12-06',
-    baslik: 'Birinci seviyeye 54 yeni ders',
+    baslik: 'Birinci seviyeye 61 yeni ders',
     maddeler: [
       'Girişimcilik (MVP, müşteriyle konuşma, kur-ölç-öğren), akıl yürütme (olasılık, Bayes, düşünme tuzakları), malzeme ve kimya, enerji, ses ve kablosuz temelleri dersleri ve testleri açıldı.',
     ],

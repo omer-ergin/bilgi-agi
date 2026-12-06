@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif">
+  <title>PV panelin bir günlük üretimi ve kurulu gücü</title>
+  <desc>Yatay eksen günün saatleri, dikey eksen güç. Kesikli çizgi kurulu gücü gösterir ve gün boyu sabittir. Panelin gücü gece sıfırdır, sabah yükselir, öğlen en yüksek değerine çıkar ama kurulu güce ulaşmaz, akşam yeniden sıfıra iner. Eğrinin altındaki alan üretilen enerjidir ve kurulu güç dikdörtgeninin küçük bir parçasını kaplar.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <rect x="40" y="60" width="340" height="150" fill="none" stroke="#999999" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M125 210 C170 210 180 90 224 90 C268 90 278 210 323 210 Z" fill="#f2c14e" stroke="#1f4e79" stroke-width="2"/>
+  <line x1="40" y1="210" x2="380" y2="210" stroke="#1f4e79" stroke-width="2"/>
+  <line x1="40" y1="40" x2="40" y2="210" stroke="#1f4e79" stroke-width="2"/>
+  <text x="48" y="52" font-size="14" fill="#1f4e79">Kurulu güç (tam güçte bir gün)</text>
+  <text x="224" y="170" font-size="14" fill="#1f4e79" text-anchor="middle">Üretilen</text>
+  <text x="224" y="188" font-size="14" fill="#1f4e79" text-anchor="middle">enerji</text>
+  <text x="82" y="200" font-size="14" fill="#1f4e79" text-anchor="middle">gece: 0</text>
+  <text x="352" y="200" font-size="14" fill="#1f4e79" text-anchor="middle">gece: 0</text>
+  <text x="40" y="230" font-size="14" fill="#1f4e79" text-anchor="middle">00:00</text>
+  <text x="210" y="230" font-size="14" fill="#1f4e79" text-anchor="middle">12:00</text>
+  <text x="380" y="230" font-size="14" fill="#1f4e79" text-anchor="end">24:00</text>
+  <text x="210" y="252" font-size="14" fill="#1f4e79" text-anchor="middle">Saat</text>
+  <text x="14" y="130" font-size="14" fill="#1f4e79" text-anchor="middle" transform="rotate(-90 14 130)">Güç</text>
+</svg>
