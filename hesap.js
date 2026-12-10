@@ -12,6 +12,16 @@ export const eposta = ad => `${ad}@bilgi-agi.invalid`;
 // Aydınlatma metninin (aydinlatma.html) yürürlükteki sürümü. null: metin henüz onaylanmadı; kayıtta onay kutusu ve
 // girişten sonra onay penceresi çıkmaz. Metni doldurup hukuken onaylatınca buraya metindeki sürümü yaz (ör. '1').
 export const AYDINLATMA_SURUMU = null;
+// Bu cihazda son giriş yapan hesap ({ uid, profil }): internet yokken sayfa onun buradaki son durumuyla açılır
+// (ilerleme.js baglan cevrimdisi). Çıkışta silinir; şifre ve oturum anahtarı burada tutulmaz.
+const SON_ANAHTAR = 'muhendis-bilgi-agi.son.v1';
+const sonOku = () => { try { return JSON.parse(localStorage.getItem(SON_ANAHTAR)); } catch { return null; } };
+const sonYaz = son => { try { localStorage.setItem(SON_ANAHTAR, JSON.stringify(son)); } catch { /* depo kapalı: internetsiz açılış olmaz */ } };
+function sonSil() {
+  const son = sonOku();
+  if (son) globalThis.Ilerleme.anlikSil(son.uid);
+  try { localStorage.removeItem(SON_ANAHTAR); } catch { /* yok say */ }
+}
 
 // Supabase bir istekte en çok 1000 satır döndürür; sayfa sayfa çeker.
 export async function hepsi(sorgu) {
@@ -180,7 +190,7 @@ function hesapCipi(profil) {
   c.type = 'button';
   c.textContent = METIN.cikis;
   // local: sunucuya ulaşılamasa da bu cihazdaki oturum silinir (ortak bilgisayar).
-  c.onclick = async () => { await sb.auth.signOut({ scope: 'local' }); location.reload(); };
+  c.onclick = async () => { sonSil(); await sb.auth.signOut({ scope: 'local' }); location.reload(); };
   kap.append(c);
   return kap;
 }
@@ -244,6 +254,9 @@ function onayPenceresi() {
 
 async function oturumuKur(oturum) {
   const uid = oturum.user.id;
+  // İnternetsiz açılıştan sonraki eşitlemede: önce bekleyenler gitsin ki aşağıda çekilen kayıtlar onları içersin.
+  // shortcut: çekme sürerken (yaklaşık 1 sn) yazılıp gönderilen kayıt sonraki açılışa kadar listede görünmez; sunucuda durur.
+  await globalThis.Ilerleme.bosalt();
   const [p, d, o, g] = await Promise.all([
     // '*': 05-veri.sql'in eklediği sütunlar (kurum, aydinlatma_surumu) varsa gelir, yoksa sorgu bozulmaz.
     sb.from('profiller').select('*').eq('id', uid).single(),
@@ -262,9 +275,22 @@ async function oturumuKur(oturum) {
     document.getElementById('giris')?.remove();
     await onayPenceresi();
   }
+  sonYaz({ uid, profil: p.data });
+  hesabiBagla(uid, p.data, { d, o, g });
+}
+
+// Hesabı sayfaya bağlar. veri: sunucudan çekilen kayıtlar; null ise hesabın bu cihazdaki son durumu (internetsiz açılış).
+// Son durum yoksa false döner ve hiçbir şey bağlanmaz.
+function hesabiBagla(uid, profil, veri) {
+  const yazicilar = {
+    denemeler: yazici('denemeler', ['dugum_id', 'dogru', 'toplam', 'gecti', 'tarih'], uid),
+    okumalar: yazici('okumalar', ['dugum_id', 'acilis', 'sure_sn'], uid),
+    olaylar: yazici('olaylar', null, uid),
+  };
+  const onceki = globalThis.Hesap;
   // Profil sayfası (bulut.js) hesap bilgisini buradan okur.
   globalThis.Hesap = {
-    profil: p.data,
+    profil,
     aydinlatma: AYDINLATMA_SURUMU, // null: metin yürürlükte değil, bağlantısı gösterilmez
     async sifreDegistir(sifre) {
       const { error } = await sb.auth.updateUser({ password: sifre });
@@ -274,7 +300,7 @@ async function oturumuKur(oturum) {
     async verilerim() {
       const al = (t, sira) => hepsi(() => sb.from(t).select('*').eq('kullanici_id', uid).order(sira)).catch(() => null);
       const [denemeler, okumalar, olaylar] = await Promise.all([al('denemeler', 'tarih'), al('okumalar', 'acilis'), al('olaylar', 'zaman')]);
-      return { hesap: p.data, denemeler, okumalar, olaylar };
+      return { hesap: profil, denemeler, okumalar, olaylar };
     },
     // Hesap ve bütün kayıtlar silinir (supabase/05-veri.sql hesabimi_sil; cascade).
     async hesabiSil() {
@@ -282,31 +308,36 @@ async function oturumuKur(oturum) {
       if (error) throw new Error(/hesabimi_sil|PGRST202/i.test(`${error.message} ${error.code}`)
         ? 'Silme sunucuda henüz açık değil; yöneticine yaz.' : hataMetni(error));
       try { Object.keys(localStorage).filter(a => a.endsWith(uid)).forEach(a => localStorage.removeItem(a)); } catch { /* yok say */ }
+      sonSil();
       await sb.auth.signOut();
     },
   };
-  globalThis.Ilerleme.baglan({
-    kayitlar: kayitlariTopla(d),
-    denemeler: d,
-    okumalar: o.error ? null : o.data,
-    gorevler: g.filter(x => x.tur === 'gorev_tamam'),
-    tekrarlar: g.filter(x => x.tur === 'tekrar'),
+  const baglandi = globalThis.Ilerleme.baglan(veri ? {
+    kayitlar: kayitlariTopla(veri.d),
+    denemeler: veri.d,
+    okumalar: veri.o.error ? null : veri.o.data,
+    gorevler: veri.g.filter(x => x.tur === 'gorev_tamam'),
+    tekrarlar: veri.g.filter(x => x.tur === 'tekrar'),
     kimlik: uid,
-    yazicilar: {
-      denemeler: yazici('denemeler', ['dugum_id', 'dogru', 'toplam', 'gecti', 'tarih'], uid),
-      okumalar: yazici('okumalar', ['dugum_id', 'acilis', 'sure_sn'], uid),
-      olaylar: yazici('olaylar', null, uid),
-    },
-  });
+    yazicilar,
+  } : { kimlik: uid, yazicilar, cevrimdisi: true });
+  if (!baglandi) { globalThis.Hesap = onceki; return false; }
   // Geniş ekranda üst şeritte, dar ekranda Keşfet menüsünün sonunda görünür (bulut.css).
-  // Üst şeritte sağ grubun sonuna: [Yol] [Hazır dersler] [Rise] [hesap].
-  document.querySelectorAll('.ust .paket, #menuHesap').forEach(y => y.append(hesapCipi(p.data)));
+  // Üst şeritte sağ grubun sonuna: [Yol] [Hazır dersler] [Rise] [hesap]. Eşitlemede yeniden bağlanınca eski çip kalkar.
+  document.querySelectorAll('.ust .paket .hesap, #menuHesap .hesap').forEach(e => e.remove());
+  document.querySelectorAll('.ust .paket, #menuHesap').forEach(y => y.append(hesapCipi(profil)));
+  return true;
 }
 
 // Yalnız ana sayfada çalışır (yonetici.js bu modülü yalnız sb için içe aktarır).
 if (document.getElementById('kok')) {
+  globalThis.Cevrimdisi?.isit(); // bu modülün dış kitaplığı da önbelleğe girsin
   let ekran = null;
   let kuruldu = false;
+  // Önce yerel: bu cihazda daha önce giriş yapıldıysa sayfa sunucuyu beklemeden buradaki son durumla açılır;
+  // internet varsa hemen ardından sunucuyla eşitlenir, yoksa bağlantı gelince (esitle).
+  const son = sonOku();
+  let yerel = !!son && hesabiBagla(son.uid, son.profil, null); // true: sunucuyla henüz eşitlenmedi
   const durumaGore = async oturum => {
     if (!oturum) {
       if (!ekran) { ekran = girisEkrani(); document.body.append(ekran); document.body.classList.add('giris-acik'); }
@@ -321,18 +352,37 @@ if (document.getElementById('kok')) {
       ekran?.remove();
       ekran = null;
       document.body.classList.remove('giris-acik');
+      yerel = false;
     } catch (e) {
       kuruldu = false;
       console.error(e);
+      if (yerel) return; // sunucuya ulaşılamadı: buradaki son durumla sürer, kayıtlar kuyrukta bekler
       // Kayıtlı oturumla açılışta ekran yoktur; hesapsız sürdürmek sonuçları yalnız tarayıcıya yazar, sonra silinir.
       if (!ekran) { ekran = girisEkrani(); document.body.append(ekran); document.body.classList.add('giris-acik'); }
       ekran.querySelector('.giris-hata').textContent = METIN.hata.yukle;
     }
   };
-  const { data } = await sb.auth.getSession();
-  await durumaGore(data.session);
-  let uid = data.session?.user.id || null;
+  let uid = yerel ? son.uid : null;
+  // Oturumu doğrular ve sunucudaki kayıtları alır. İnternet yokken süresi dolmuş oturumu yenilemek 30 sn'ye kadar sürer;
+  // sayfa yerel durumla açıksa bu arkada kalır.
+  const esitle = async () => {
+    const { data, error } = await sb.auth.getSession().catch(e => ({ data: { session: null }, error: e }));
+    if (yerel && !data.session && (error?.name === 'AuthRetryableFetchError' || !navigator.onLine)) return; // internet yok
+    if (yerel && data.session?.user.id !== uid) {
+      // Oturum sunucuda kapatılmış (şifre sıfırlama) ya da başka hesaba geçilmiş: yerel durum bu oturumun değil.
+      sonSil();
+      location.reload();
+      return;
+    }
+    await durumaGore(data.session);
+    uid = data.session?.user.id || null;
+  };
+  await esitle();
+  addEventListener('online', () => { if (yerel) esitle(); });
+  // 'online' olayı her bağlantıda gelmez (ağ var, internet yokken): sekmeye dönünce de dene.
+  document.addEventListener('visibilitychange', () => { if (yerel && !document.hidden) esitle(); });
   sb.auth.onAuthStateChange((olay, oturum) => {
+    if (olay === 'SIGNED_OUT') sonSil();
     // Başka sekmede çıkış ya da hesap değişimi: bu sekme eski kullanıcının kuyruğunu yeni oturumla göndermesin.
     if (olay === 'SIGNED_OUT' && uid) { location.reload(); return; }
     if (olay === 'SIGNED_IN' && uid && oturum?.user.id !== uid) { location.reload(); return; }

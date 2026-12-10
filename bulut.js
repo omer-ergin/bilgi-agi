@@ -102,6 +102,92 @@ const METIN = {
   gorevTamam: (tarih, not) => `Görevi ${tarih} tarihinde yaptın.${not ? ` Notun: ${not}` : ''}`,
   bekleyen: n => `${n} kayıt gönderilemedi; bağlantı gelince kendiliğinden gider.`,
   simdiDene: 'Şimdi dene',
+  // İnternetsiz kullanım bölümü (#internetsiz). {menu} ve {paylas} satır içinde simgeye döner.
+  internetsiz: {
+    baslik: 'İnternetsiz kullanım',
+    alt: {
+      hazir: 'internetsiz açılır',
+      iniyor: (b, t) => `dersler iniyor: ${b} / ${t}`,
+      yarida: 'dersler yarıda kaldı',
+      yok: 'internetsiz: bu tarayıcıda yok',
+      bekle: 'internetsiz: hazırlanıyor',
+    },
+    hazir: 'Hazırsın: internet olmadan kullanabilirsin',
+    degil: 'Henüz hazır değil',
+    adim: {
+      uygulamaIci: 'Sağ üstteki **⋮** ya da **···** menüsünden **Tarayıcıda aç**’a dokun; uygulamanın içinde indirilenler kalmaz.',
+      tarayici: { android: 'Siteyi **Chrome** ile aç.', ios: 'Siteyi **Safari** ile aç.', masaustu: 'Siteyi **Chrome** ya da **Edge** ile aç.' },
+      giris: 'İnternet varken giriş yap.',
+      girisDugme: 'Giriş yap',
+      iniyor: (b, t) => `Dersler iniyor: ${b} / ${t}. Sayfayı kapatma.`,
+      basliyor: 'Dersler inmeye başladı. Sayfayı kapatma.',
+      internetYok: 'İnternet varken bu sayfayı aç; dersler o zaman iner.',
+      yarida: 'Dersler inerken bağlantı koptu.',
+      yenidenDene: 'Yeniden dene',
+      anaEkran: 'Siteyi ana ekrana ekle: aşağıdaki adımları izle.',
+      bekleyen: n => `${n} kaydın internet gelince gönderilir.`,
+      gonder: 'Şimdi gönder',
+      kur: 'İstersen siteyi telefonuna kur; simgesinden tek dokunuşla açılır.',
+      kurDugme: 'Telefona kur',
+    },
+    durum: {
+      indi: 'Dersler bu cihaza indi',
+      inmedi: 'Dersler henüz inmedi',
+      iniyor: (b, t) => `Dersler iniyor: ${b} / ${t}`,
+      yarida: 'Dersler yarıda kaldı',
+      giris: 'Bu cihazda giriş yaptın',
+      girisYok: 'Bu cihazda giriş yapmadın',
+      bekleyenYok: 'Gönderilmeyi bekleyen kaydın yok',
+      bekleyen: n => `${n} kaydın gönderilmeyi bekliyor`,
+      internet: 'Şu an internet var',
+      internetYok: 'Şu an internet yok; dersler ve testler yine açılır',
+      kalici: 'Tarayıcı indirilen dersleri silmeyecek',
+      kaliciDegil: 'Tarayıcı yer açmak için indirilen dersleri silebilir',
+      yer: mb => `Bu site cihazda ${mb} MB yer kullanıyor`,
+    },
+    tamam: 'Tamam: ',
+    eksik: 'Eksik: ',
+    ayrinti: 'Ayrıntı',
+    buCihaz: ad => `Bu cihazda: ${ad}`,
+    baskaCihaz: 'Başka cihaz',
+    cihazAd: { android: 'Android telefon', ios: 'iPhone ve iPad', masaustu: 'Bilgisayar' },
+    adimlar: {
+      android: [
+        'Siteyi **Chrome** ile aç ve giriş yap.',
+        'Bu bölümde **Hazırsın** yazana dek sayfayı kapatma.',
+        'Sağ üstteki {menu} menüsünden **Ana ekrana ekle**’ye ya da **Uygulamayı yükle**’ye dokun.',
+        'Siteyi bundan sonra ana ekrandaki simgeden aç.',
+      ],
+      ios: [
+        'Siteyi **Safari** ile aç.',
+        'Alttaki {paylas} düğmesine, sonra **Ana Ekrana Ekle**’ye dokun.',
+        'Siteyi ana ekrandaki simgeden aç ve giriş yap.',
+        '**Hazırsın** yazısını orada bekle; Safari’deki giriş ana ekrandakine geçmez.',
+      ],
+      masaustu: [
+        'Siteyi **Chrome** ya da **Edge** ile normal pencerede aç.',
+        'Giriş yap.',
+        'Bu bölümde **Hazırsın** yazana dek sayfayı kapatma.',
+      ],
+    },
+    iosNot: 'Ana ekrana eklemezsen Safari, 7 gün açmadığın sitenin indirdiklerini silebilir.',
+    menuEtiket: 'üç nokta menüsü',
+    paylasEtiket: 'Paylaş',
+    kurallarBaslik: 'Her cihazda',
+    kurallar: [
+      'Hep aynı cihazı ve aynı tarayıcıyı kullan.',
+      'Gizli sekme kullanma; kapatınca indirilenler silinir.',
+      'Tarayıcı geçmişini silersen gönderilmemiş testlerin de silinir.',
+      'İnternet yokken **Çıkış** yapma; yeniden giriş internet ister.',
+      'Haftada en az bir kez internet varken aç; çözdüklerin gider, yeni dersler iner.',
+    ],
+    guncelle: 'Güncelleme ara',
+    guncelleSonuc: { yeni: 'Yeni sürüm iniyor; bitince altta haber verilir.', yok: 'En yeni sürüm sende.', ag: 'Sunucuya ulaşılamadı; internet gelince yeniden dene.' },
+    gonderiliyor: 'Gönderiliyor…',
+    gonderSonuc: { tamam: 'Hepsi gönderildi.', bekliyor: n => `${n} kayıt gönderilemedi; internet gelince kendiliğinden gider.` },
+  },
+  guncelleme: 'Yeni sürüm indi. Yenileyince açılır.',
+  yenile: 'Yenile',
   seriAna: n => `${n} günlük seri`,
   verilerBolum: 'Verilerin',
   verilerAciklama: 'Test denemelerin, ders okuma kayıtların ve hesap bilgilerin.',
@@ -507,6 +593,7 @@ async function sahneKur() {
     $('webglYok').hidden = false;
     return;
   }
+  globalThis.Cevrimdisi?.isit(); // 3B kitaplıkları indi: internetsiz açılış için önbelleğe girsin
   const [{ default: ForceGraph3D }, three, { UnrealBloomPass }, { OutputPass }] = kitap;
   let isaretciOynadi = false;
   $('sahne').addEventListener('pointermove', () => { isaretciOynadi = true; }, { once: true });
@@ -1661,6 +1748,7 @@ const M = window.TestMotoru;
 function hashOku() {
   if (location.hash === '#yol' && paket) return { mod: 'yol', d: null };
   if (location.hash === '#profil') return { mod: 'profil', d: null };
+  if (location.hash === '#internetsiz') return { mod: 'internetsiz', d: null };
   const m = location.hash.match(/^#([dt])\/([a-z0-9-]+)$/);
   const d = m && dugumById.get(m[2]);
   return d && d.icerik ? { mod: m[1], d } : null;
@@ -1775,7 +1863,7 @@ function gorevKaydi(d) {
   return kap;
 }
 
-const SAYFA_MOD = new Set(['yol', 'profil', 'tekrar']); // düğüme bağlı olmayan sayfalar
+const SAYFA_MOD = new Set(['yol', 'profil', 'tekrar', 'internetsiz']); // düğüme bağlı olmayan sayfalar
 
 async function sayfaAc(mod, d = null) {
   if (!SAYFA_MOD.has(mod) && (!d.icerik || (mod === 't' && !d.soru_sayisi))) return;
@@ -1797,8 +1885,8 @@ async function sayfaAc(mod, d = null) {
   if (SAYFA_MOD.has(mod)) {
     alan.replaceChildren();
     $('sayfaBaslik').textContent = mod === 'yol' ? METIN.yolBaslik : mod === 'tekrar' ? METIN.tekrarBaslik
-      : globalThis.Hesap?.profil?.kullanici_adi || METIN.profilBaslik;
-    if (mod === 'yol') yolCiz(); else if (mod === 'tekrar') tekrarBaslat(no); else profilCiz();
+      : mod === 'internetsiz' ? METIN.internetsiz.baslik : globalThis.Hesap?.profil?.kullanici_adi || METIN.profilBaslik;
+    if (mod === 'yol') yolCiz(); else if (mod === 'tekrar') tekrarBaslat(no); else if (mod === 'internetsiz') internetsizCiz(); else profilCiz();
     sayfa.scrollTop = 0;
     $('sayfaBaslik').focus();
     return;
@@ -2155,11 +2243,12 @@ function ilerlemeEsle(kayit) {
     gecilenHalkalar.set(id, e);
   }
   kayitlar = kayit;
-  $('gecilen').replaceChildren(' · ', el('span', 'tik', METIN.gecilen(gecilenHalkalar.size)));
+  $('gecilen').replaceChildren(el('span', 'ayrac', ' · '), el('span', 'tik', METIN.gecilen(gecilenHalkalar.size)));
   if (durum.secili) paneliCiz(durum.secili);
   siradakiCiz();
   tekrarCiz();
   if (sayfaDurum?.mod === 'profil') profilCiz(); // giriş sonrası sunucu kayıtları geldi
+  if (sayfaDurum?.mod === 'internetsiz') internetsizYenile(); // hesap bağlandı
   if (graph) yenile(); // tamamlanan düğüm rengi ve etiketteki ✓
 }
 Ilerleme.dinle(ilerlemeEsle);
@@ -2169,10 +2258,178 @@ const bekleyenBant = el('div', 'bekleyen-bant');
 bekleyenBant.setAttribute('role', 'status');
 bekleyenBant.hidden = true;
 document.body.append(bekleyenBant);
-Ilerleme.bekleyenDinle(n => {
-  bekleyenBant.hidden = !n;
-  if (n) bekleyenBant.replaceChildren(el('span', null, METIN.bekleyen(n)), dugme(null, METIN.simdiDene, () => Ilerleme.bosalt()));
+// Aynı bant yeni sürümü de duyurur (cevrimdisi.js); yenileme bekleyen kayıtları silmez, bant sonra geri gelir.
+let bekleyenSayi = 0;
+let guncellemeVar = false;
+function bantCiz() {
+  bekleyenBant.hidden = !guncellemeVar && !bekleyenSayi;
+  bekleyenBant.classList.toggle('guncelleme', guncellemeVar);
+  if (guncellemeVar) bekleyenBant.replaceChildren(el('span', null, METIN.guncelleme), dugme(null, METIN.yenile, () => location.reload()));
+  else if (bekleyenSayi) bekleyenBant.replaceChildren(el('span', null, METIN.bekleyen(bekleyenSayi)), dugme(null, METIN.simdiDene, () => Ilerleme.bosalt()));
+}
+Ilerleme.bekleyenDinle(n => { bekleyenSayi = n; bantCiz(); internetsizYenile(); });
+
+// ---------- internetsiz kullanım (#internetsiz) ----------
+// Alt şeritte her zaman görünen düğme ve bölüm: en üstte tek hüküm ve tek sıradaki adım, altında durum, bu cihazın adımları.
+const NI = METIN.internetsiz;
+const kurulu = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const ORTAM = globalThis.Cevrimdisi?.ortam(navigator.userAgent, kurulu(), navigator.maxTouchPoints > 1)
+  || { cihaz: 'masaustu', uygulamaIci: false, kurulu: false };
+let cevrimdisi = { destek: false, hazir: false, guncelleme: false, iniyor: null, yarida: false };
+let kurIstegi = null; // Android Chrome: siteyi kurma isteği (beforeinstallprompt)
+let depoBilgi = null; // { kalici, mb }
+let internetsizCanli = null; // bölümün durumla değişen kısmı
+const altDugme = el('button', 'alt-dugme');
+altDugme.type = 'button';
+altDugme.addEventListener('click', () => sayfaAc('internetsiz'));
+$('gecilen').after(' · ', altDugme);
+const menuInternetsiz = el('button', 'menu-surum', NI.baslik);
+menuInternetsiz.type = 'button';
+menuInternetsiz.addEventListener('click', () => { sayfaAc('internetsiz'); menuKapat(false); }); // önce sayfa: geri koruması ona kalsın (Yol satırı gibi)
+grupNav.querySelector('.menu-surum').before(menuInternetsiz);
+
+function altDugmeCiz() {
+  const d = cevrimdisi;
+  altDugme.textContent = !d.destek ? NI.alt.yok : d.hazir ? NI.alt.hazir : d.yarida ? NI.alt.yarida
+    : d.iniyor ? NI.alt.iniyor(d.iniyor.bitti, d.iniyor.toplam) : NI.alt.bekle;
+  altDugme.classList.toggle('hazir', d.destek && d.hazir);
+}
+// Hüküm ve tek sıradaki adım: { hazir, adim, metin, dugme: [metin, işlev] }. Sıra önemlidir: ilk eksik kazanır.
+function hukum() {
+  const d = cevrimdisi;
+  const A = NI.adim;
+  if (ORTAM.uygulamaIci) return { hazir: false, adim: 'uygulamaIci', metin: A.uygulamaIci };
+  if (!d.destek) return { hazir: false, adim: 'tarayici', metin: A.tarayici[ORTAM.cihaz] };
+  if (!globalThis.Hesap) return { hazir: false, adim: 'giris', metin: A.giris, dugme: [A.girisDugme, () => location.reload()] };
+  if (!d.hazir && d.yarida) return { hazir: false, adim: 'yarida', metin: A.yarida, dugme: [A.yenidenDene, () => location.reload()] };
+  if (!d.hazir) {
+    const metin = d.iniyor ? A.iniyor(d.iniyor.bitti, d.iniyor.toplam) : navigator.onLine ? A.basliyor : A.internetYok;
+    return { hazir: false, adim: 'indir', metin };
+  }
+  if (ORTAM.cihaz === 'ios' && !ORTAM.kurulu) return { hazir: false, adim: 'anaEkran', metin: A.anaEkran };
+  if (bekleyenSayi) return { hazir: true, adim: 'gonder', metin: A.bekleyen(bekleyenSayi), dugme: [A.gonder, gonderDene] };
+  if (kurIstegi && ORTAM.cihaz === 'android') return { hazir: true, adim: 'kur', metin: A.kur, dugme: [A.kurDugme, kur] };
+  return { hazir: true, adim: 'yok' };
+}
+const isaretli = (etiket, tamam, metin) => {
+  const e = el(etiket, tamam ? 'tamam' : 'eksik');
+  e.append(el('span', 'isaret', tamam ? '✓' : '!'), el('span', 'gizli', tamam ? NI.tamam : NI.eksik), el('span', null, metin));
+  e.firstChild.setAttribute('aria-hidden', 'true');
+  return e;
+};
+function internetsizCanliCiz() {
+  const d = cevrimdisi;
+  const h = hukum();
+  const odak = document.activeElement?.dataset?.odak;
+  const kart = el('section', `internetsiz-hukum hud ${h.hazir ? 'hazir' : 'degil'}`);
+  Object.assign(kart.dataset, { hukum: h.hazir ? 'hazir' : 'degil', adim: h.adim });
+  kart.append(isaretli('p', h.hazir, h.hazir ? NI.hazir : NI.degil));
+  kart.firstChild.classList.add('internetsiz-karar');
+  if (h.metin) kart.append(satirIciEl('p', 'internetsiz-adim', h.metin));
+  if (h.dugme) {
+    const b = dugme('birincil', h.dugme[0], h.dugme[1]);
+    b.dataset.odak = h.adim;
+    const eylem = el('div', 'sayfa-eylem');
+    eylem.append(b);
+    kart.append(eylem);
+  }
+  const satir = (ad, tamam, metin) => { const e = isaretli('li', tamam, metin); e.dataset.satir = ad; return e; };
+  const liste = el('ul', 'internetsiz-durum');
+  liste.append(
+    satir('indi', d.hazir, d.hazir ? NI.durum.indi : d.yarida ? NI.durum.yarida : d.iniyor ? NI.durum.iniyor(d.iniyor.bitti, d.iniyor.toplam) : NI.durum.inmedi),
+    satir('giris', !!globalThis.Hesap, globalThis.Hesap ? NI.durum.giris : NI.durum.girisYok),
+    satir('bekleyen', !bekleyenSayi, bekleyenSayi ? NI.durum.bekleyen(bekleyenSayi) : NI.durum.bekleyenYok),
+    satir('baglanti', navigator.onLine, navigator.onLine ? NI.durum.internet : NI.durum.internetYok),
+  );
+  const parcalar = [kart, liste];
+  if (depoBilgi) {
+    const ayrinti = el('details', 'internetsiz-ayrinti');
+    ayrinti.open = !!internetsizCanli?.querySelector('details[open]');
+    const ic = el('ul', 'internetsiz-durum');
+    ic.append(satir('kalici', depoBilgi.kalici, depoBilgi.kalici ? NI.durum.kalici : NI.durum.kaliciDegil));
+    if (depoBilgi.mb !== null) ic.append(el('li', 'bilgi', NI.durum.yer(depoBilgi.mb)));
+    ayrinti.append(el('summary', null, NI.ayrinti), ic);
+    parcalar.push(ayrinti);
+  }
+  internetsizCanli.replaceChildren(...parcalar);
+  if (odak) internetsizCanli.querySelector(`[data-odak="${odak}"]`)?.focus();
+}
+function internetsizYenile() {
+  if (sayfaDurum?.mod === 'internetsiz' && internetsizCanli?.isConnected) internetsizCanliCiz();
+}
+// Adım metni: **kalın** ve satır içi simgeler ({menu}: ⋮, {paylas}: iOS paylaş simgesi).
+const PAYLAS_SVG = '<svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v11M4 5l4-4 4 4M3 8H1v9h14V8h-2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>';
+function adimEl(metin) {
+  const li = el('li');
+  metin.split(/\{(menu|paylas)\}/).forEach((p, i) => {
+    if (!(i % 2)) { li.append(satirIci(p)); return; }
+    const s = el('span', 'simge-ic');
+    s.setAttribute('role', 'img');
+    if (p === 'menu') { s.textContent = '⋮'; s.setAttribute('aria-label', NI.menuEtiket); } else { s.innerHTML = PAYLAS_SVG; s.setAttribute('aria-label', NI.paylasEtiket); }
+    li.append(s);
+  });
+  return li;
+}
+function cihazAdimlari(cihaz) {
+  const ol = el('ol', 'internetsiz-adimlar');
+  ol.dataset.cihaz = cihaz;
+  NI.adimlar[cihaz].forEach(a => ol.append(adimEl(a)));
+  return cihaz === 'ios' ? [ol, el('p', 'internetsiz-not', NI.iosNot)] : [ol];
+}
+function internetsizCiz() {
+  internetsizCanli = el('div', 'internetsiz-canli');
+  internetsizCanliCiz();
+  const baska = el('details', 'internetsiz-ayrinti');
+  baska.append(el('summary', null, NI.baskaCihaz));
+  for (const c of ['android', 'ios', 'masaustu']) if (c !== ORTAM.cihaz) baska.append(el('h3', null, NI.cihazAd[c]), ...cihazAdimlari(c));
+  const kurallar = el('ul', 'internetsiz-kurallar');
+  NI.kurallar.forEach(k => kurallar.append(satirIciEl('li', null, k)));
+  const not = el('p', 'internetsiz-not');
+  not.setAttribute('role', 'status');
+  const ara = dugme(null, NI.guncelle, async () => {
+    ara.disabled = true;
+    const sonuc = await (globalThis.Cevrimdisi?.guncelle() ?? null);
+    ara.disabled = false;
+    not.textContent = sonuc === true ? NI.guncelleSonuc.yeni : sonuc === false ? NI.guncelleSonuc.yok : NI.guncelleSonuc.ag;
+  });
+  const eylem = el('div', 'sayfa-eylem');
+  eylem.append(ara);
+  sayfaGovde.replaceChildren(internetsizCanli, profilBolum(NI.buCihaz(NI.cihazAd[ORTAM.cihaz]), ...cihazAdimlari(ORTAM.cihaz)), baska,
+    profilBolum(NI.kurallarBaslik, kurallar), eylem, not);
+  // Ayrıntı: tarayıcının indirilenleri silmeme sözü ve kullanılan yer (destek yoksa satır çıkmaz).
+  const st = navigator.storage;
+  if (st?.persisted) {
+    Promise.all([st.persisted(), st.estimate?.().catch(() => null)]).then(([kalici, t]) => {
+      depoBilgi = { kalici, mb: t?.usage != null ? Math.round(t.usage / 1e6) : null };
+      internetsizYenile();
+    }, () => {});
+  }
+}
+async function gonderDene() {
+  const n = bekleyenSayi;
+  internetsizCanli.querySelector('.internetsiz-adim').textContent = NI.gonderiliyor;
+  // Oturum süresi dolmuşken internetsiz gönderim uzun sürebilir: en çok 10 sn beklenir, kayıtlar kuyrukta kalır.
+  await Promise.race([Ilerleme.bosalt(), new Promise(c => setTimeout(c, 10000))]);
+  if (bekleyenSayi === n) internetsizYenile(); // sayı değişmediyse bekleyenDinle çağrılmamış olabilir
+}
+async function kur() {
+  const k = kurIstegi;
+  kurIstegi = null;
+  await k?.prompt();
+  internetsizYenile();
+}
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); kurIstegi = e; internetsizYenile(); });
+addEventListener('appinstalled', () => { kurIstegi = null; internetsizYenile(); });
+addEventListener('online', internetsizYenile);
+addEventListener('offline', internetsizYenile);
+globalThis.Cevrimdisi?.dinle(d => {
+  cevrimdisi = d;
+  guncellemeVar = d.guncelleme;
+  bantCiz();
+  altDugmeCiz();
+  internetsizYenile();
 });
+altDugmeCiz();
 // Ders içindeki [[id]] bağlantısı adres gezinmesi yapmadan açılır: dar ekranda gezinme, geri tuşu
 // korumasına (popstate) takılıp dersi kapatıyordu.
 // Ders görseline dokununca büyüteç açılır: görsel ekrana sığar; dokununca gerçek boyutuna büyür ve iki yönde

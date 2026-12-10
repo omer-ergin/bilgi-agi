@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.4',
+    tarih: '2026-12-10',
+    baslik: 'İnternetsiz kullanım',
+    maddeler: [
+      'Siteyi internet varken bir kez açıp giriş yapman yeter; alt şeritte "internetsiz açılır" yazınca dersler ve testler internet olmadan da açılır.',
+      'İnternetsizken çözdüğün testler ve okuduğun dersler bu cihazda saklanır; bağlantı gelince kendiliğinden gönderilir.',
+      'Yeni dersler ve düzeltmeler bağlantı gelince kendiliğinden iner; çıkan "Yenile" düğmesine basman yeter.',
+      'Alt şeritteki "internetsiz" yazısına dokun: telefonun hazır mı, ne yapman gerektiğini adım adım görürsün; siteyi telefonuna da kurabilirsin.',
+    ],
+  },
+  {
     no: '1.31',
     tarih: '2026-12-06',
     baslik: 'Birinci seviye tamam',

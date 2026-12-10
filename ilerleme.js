@@ -13,6 +13,8 @@
 //   bekleyenDinle(fn)              → fn(n): sunucuya gönderilemeyip bekleyen kayıt sayısı (gönderim denemesinden sonra)
 //   bosalt()                       → bekleyenleri yeniden göndermeyi dener
 //   baglan({ kayitlar, denemeler, okumalar, gorevler, tekrarlar, kimlik, yazicilar: { denemeler, okumalar, olaylar } }) → hesap girişinden sonra
+//   baglan({ kimlik, yazicilar, cevrimdisi: true }) → sunucuya ulaşılamadan: hesabın bu cihazdaki son durumuyla açar; durum yoksa false
+//   anlikSil(kimlik)               → hesabın bu cihazdaki son durumunu siler (çıkışta; gönderilmemiş kuyruk kalır)
 // Hesap yokken ilerleme bu tarayıcıda (localStorage, yoksa sayfa belleği) tutulur.
 // Hesapla her kayıt önce kullanıcıya özel bir kuyruğa (localStorage) yazılır, sonra sunucuya gönderilir. Ağ yoksa ya da
 // sekme kapanırken istek yarıda kalırsa kayıt kuyrukta kalır; sonraki girişte ya da bağlantı gelince gönderilir.
@@ -25,6 +27,7 @@ globalThis.Ilerleme = (() => {
   const KUYRUK_ANAHTAR = 'muhendis-bilgi-agi.kuyruk.v1';
   const GOREV_ANAHTAR = 'muhendis-bilgi-agi.gorevler.v1';
   const TEKRAR_ANAHTAR = 'muhendis-bilgi-agi.tekrarlar.v1';
+  const ANLIK_ANAHTAR = 'muhendis-bilgi-agi.anlik.v1';
   const KUYRUK_SINIR = 2000;
   const PARTI = 200;
   const TABLOLAR = ['denemeler', 'okumalar', 'olaylar'];
@@ -48,6 +51,13 @@ globalThis.Ilerleme = (() => {
   let yazicilar = null;
   let kuyrukAnahtari = null;
   let kuyruk = []; // [{ tablo, satir }]
+  // Hesabın bu cihazdaki son durumu (sunucudan gelen + burada yazılan): internet yokken sayfa bununla açılır.
+  // shortcut: her kayıtta bütün geçmiş yeniden yazılır ve iki sekmede son yazan kazanır; localStorage sınırına
+  // (yaklaşık 5 MB, on binlerce deneme) yaklaşılırsa IndexedDB'ye taşı.
+  let anlikAnahtari = null;
+  const anlikYaz = () => {
+    if (anlikAnahtari) yerelYaz(anlikAnahtari, { kayit, denemeler, okumalar, gorevler, tekrarlar, okumaSunucuda: !!yazicilar?.okumalar });
+  };
   let bosaltiliyor = null;
   let yeniGeldi = false;
   const gonderilen = new Set(); // bu sekmenin sunucuya yazdığı istemci_kimlik'ler
@@ -68,7 +78,8 @@ globalThis.Ilerleme = (() => {
   // Kullanıcıya yalnız kendi kayıtları (deneme, okuma) sayılır; olaylar sayılmaz. Yazıcısı olmayan tablo
   // (okuma tablosu yok) "gönderilemedi" sayılmaz; bilerek bekletiliyor.
   const bekleyen = () => kuyruk.filter(k => k.tablo !== 'olaylar' && yazicilar?.[k.tablo]).length;
-  const bekleyenHaber = () => { const n = bekleyen(); bekleyenDinleyiciler.forEach(fn => fn(n)); };
+  let sonBekleyen = 0; // son bildirilen sayı
+  const bekleyenHaber = () => { const n = sonBekleyen = bekleyen(); bekleyenDinleyiciler.forEach(fn => fn(n)); };
 
   const gecmisSatiri = s => ({ dugum_id: s.dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih });
   // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5; hesap.js kayitlariTopla aynı kural).
@@ -81,6 +92,9 @@ globalThis.Ilerleme = (() => {
     kuyruk.push({ tablo, satir: { istemci_kimlik: kimlikUret(), ...satir } });
     kuyrukKaydet();
     yeniGeldi = true;
+    // Gönderim sürüyor ve bekleyen zaten görünüyorsa sayı hemen artar: internetsiz ve oturum süresi dolmuşken
+    // gönderim, supabase-js oturum yenilemeyi denedikçe dakikalarca bitmeyebilir.
+    if (bosaltiliyor && sonBekleyen) bekleyenHaber();
     bosalt();
   }
 
@@ -115,7 +129,7 @@ globalThis.Ilerleme = (() => {
           const biten = new Set(await gonder(tablo, parti));
           if (biten.size) {
             biten.forEach(k => gonderilen.add(anahtarOf(k)));
-            kuyruk = kuyruk.filter(k => !biten.has(k));
+            kuyruk = kuyruk.filter(k => !gonderilen.has(anahtarOf(k))); // kimlikle: baglan araya girip kuyruğu yeniden yüklemiş olabilir
             // Depodan, bu sekmenin gönderdiklerini de sil (kuyrukKaydet yalnız eklemez, gönderileni de ayıklar).
             yerelYaz(kuyrukAnahtari, yerelOku(kuyrukAnahtari, []).filter(k => !gonderilen.has(anahtarOf(k))));
             kuyrukKaydet();
@@ -128,6 +142,8 @@ globalThis.Ilerleme = (() => {
     return bosaltiliyor;
   }
   globalThis.addEventListener?.('online', () => bosalt());
+  // 'online' olayı her bağlantıda gelmez (ağ var, internet yokken): sekmeye dönünce de dene.
+  globalThis.document?.addEventListener('visibilitychange', () => document.hidden || bosalt());
 
   return {
     oku,
@@ -136,14 +152,14 @@ globalThis.Ilerleme = (() => {
       const satir = { ...sonuc, dugum_id: id };
       denemeler.push(gecmisSatiri(satir));
       kayitIsle(satir);
-      if (yazicilar) kuyrugaEkle('denemeler', satir);
+      if (yazicilar) { kuyrugaEkle('denemeler', satir); anlikYaz(); }
       else yerelYaz(ANAHTAR, kayit);
       haberVer();
     },
     okumaYaz(dugum_id, acilis, sure_sn) {
       const o = { dugum_id, acilis, sure_sn };
       okumalar.push(o);
-      if (yazicilar) kuyrugaEkle('okumalar', o);
+      if (yazicilar) { kuyrugaEkle('okumalar', o); anlikYaz(); }
       else yerelYaz(okumaAnahtari, okumalar.slice(-1000));
     },
     olayYaz(tur, dugum_id = null, veri = null) {
@@ -152,14 +168,14 @@ globalThis.Ilerleme = (() => {
     gorevYaz(dugum_id, not = '') {
       const tarih = new Date().toISOString();
       gorevIsle(dugum_id, tarih, not);
-      if (yazicilar) kuyrugaEkle('olaylar', { tur: 'gorev_tamam', dugum_id, veri: { not }, istemci_zamani: tarih });
+      if (yazicilar) { kuyrugaEkle('olaylar', { tur: 'gorev_tamam', dugum_id, veri: { not }, istemci_zamani: tarih }); anlikYaz(); }
       else yerelYaz(GOREV_ANAHTAR, gorevler);
     },
     gorevler: () => kopya(gorevler),
     tekrarYaz(dugum_id, dogru, sorular = []) {
       const tarih = new Date().toISOString();
       tekrarlar.push(tekrarSatiri(dugum_id, tarih, { dogru }));
-      if (yazicilar) kuyrugaEkle('olaylar', { tur: 'tekrar', dugum_id, veri: { dogru, soru: sorular }, istemci_zamani: tarih });
+      if (yazicilar) { kuyrugaEkle('olaylar', { tur: 'tekrar', dugum_id, veri: { dogru, soru: sorular }, istemci_zamani: tarih }); anlikYaz(); }
       else yerelYaz(TEKRAR_ANAHTAR, tekrarlar);
     },
     tekrarlar: () => kopya(tekrarlar),
@@ -172,8 +188,12 @@ globalThis.Ilerleme = (() => {
       return () => bekleyenDinleyiciler.delete(fn);
     },
     bosalt,
-    baglan({ kayitlar, denemeler: dn = [], okumalar: ok = null, gorevler: gv = [], tekrarlar: tk = [], kimlik = 'yerel', yazicilar: y = {} }) {
-      yazicilar = { denemeler: y.denemeler || null, okumalar: ok ? y.okumalar || null : null, olaylar: y.olaylar || null };
+    anlikSil: kimlik => yerelSil(`${ANLIK_ANAHTAR}.${kimlik}`),
+    baglan({ kayitlar, denemeler: dn = [], okumalar: ok = null, gorevler: gv = [], tekrarlar: tk = [], kimlik = 'yerel', yazicilar: y = {}, cevrimdisi = false }) {
+      const anlik = cevrimdisi ? yerelOku(`${ANLIK_ANAHTAR}.${kimlik}`, null) : null;
+      if (cevrimdisi && !anlik) return false;
+      yazicilar = { denemeler: y.denemeler || null, okumalar: (anlik ? anlik.okumaSunucuda : ok) ? y.okumalar || null : null, olaylar: y.olaylar || null };
+      anlikAnahtari = `${ANLIK_ANAHTAR}.${kimlik}`;
       kuyrukAnahtari = `${KUYRUK_ANAHTAR}.${kimlik}`;
       kuyruk = yerelOku(kuyrukAnahtari, []);
       // Önceki sürüm, okuma tablosu yokken okumaları ayrı anahtarda tutuyordu: kuyruğa taşı.
@@ -183,6 +203,18 @@ globalThis.Ilerleme = (() => {
         eski.forEach(o => kuyruk.push({ tablo: 'okumalar', satir: { istemci_kimlik: kimlikUret(), ...o } }));
         yerelYaz(kuyrukAnahtari, kuyruk);
         yerelSil(okumaAnahtari);
+      }
+      if (anlik) {
+        // Son durum kuyruktaki kayıtları zaten içerir; kuyruk yalnız gönderilmek için yüklenir.
+        kayit = anlik.kayit || {};
+        denemeler = anlik.denemeler || [];
+        okumalar = anlik.okumalar || [];
+        gorevler = anlik.gorevler || {};
+        tekrarlar = anlik.tekrarlar || [];
+        haberVer();
+        bekleyenHaber(); // önceki açılıştan kalanlar gönderilemedi; gönderim denemesini beklemeden görünsün
+        bosalt();
+        return true;
       }
       kayit = kayitlar;
       denemeler = dn;
@@ -198,8 +230,10 @@ globalThis.Ilerleme = (() => {
         if (tablo === 'denemeler') { denemeler.push(gecmisSatiri(satir)); kayitIsle(satir); }
         if (tablo === 'okumalar') okumalar.push({ dugum_id: satir.dugum_id, acilis: satir.acilis, sure_sn: satir.sure_sn });
       }
+      anlikYaz();
       haberVer();
       bosalt();
+      return true;
     },
   };
 })();

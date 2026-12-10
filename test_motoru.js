@@ -1,5 +1,5 @@
 // Düğüm testinin saf mantığı (DOM yok): soru seçimi, karıştırma, parametre üretimi, formül, denetim, puan.
-// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=ef2982a48a'` ile yüklenir; ikisinde de globalThis.TestMotoru.
+// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=4ff8465b57'` ile yüklenir; ikisinde de globalThis.TestMotoru.
 globalThis.TestMotoru = (() => {
   'use strict';
   const SORU_SAYISI = 10; // docs/01 §2.4: varsayılan 10 soru, 8 doğru geçer (≥ %80)

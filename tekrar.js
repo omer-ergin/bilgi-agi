@@ -1,5 +1,5 @@
 // "Bugünün tekrarı"nın saf mantığı (DOM yok): düğüm durumu, vadeliler, oturum seçimi (docs/02 §3'ün en küçük hali).
-// Tarayıcıda düz betik olarak, Node'da `import './tekrar.js?v=ef2982a48a'` ile yüklenir; ikisinde de globalThis.Tekrar. TestMotoru önce yüklenir.
+// Tarayıcıda düz betik olarak, Node'da `import './tekrar.js?v=4ff8465b57'` ile yüklenir; ikisinde de globalThis.Tekrar. TestMotoru önce yüklenir.
 // shortcut: FSRS yok, sabit [1, 7, 30] gün basamakları; kapsar üzerinden örtük tekrar, günlük tavan ayarı, karistirilir çiftleri,
 // "önce görülmemiş soru" tercihi ve yönetici görünümü yok (docs/02 §3). Gerçek tekrar verisi birikince FSRS'ye geçilir.
 globalThis.Tekrar = (() => {
