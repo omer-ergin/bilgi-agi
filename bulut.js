@@ -209,6 +209,7 @@ const METIN = {
   dogruCevap: 'Doğru cevap',
   seninCevabin: 'Senin cevabın',
   aciklama: 'Açıklama',
+  aciklamaOrnek: 'Açıklama (aynı yol, başka sayılarla)',
   secimYap: 'Önce bir şık seç.',
   sayiGir: 'Bir sayı yaz (ör. 3,5).',
   cevabin: 'Cevabın',
@@ -2120,14 +2121,14 @@ function soruCiz(t) {
       else if (e.dataset.anahtar === cevap) e.dataset.durum = 'yanlis';
     });
     const parca = [el('p', `hukum ${sonuc.dogru ? 'dogru' : 'yanlis'}`, sonuc.dogru ? METIN.dogru : cevap === null ? METIN.bilinmedi : METIN.yanlis)];
-    if (sonuc.neden) parca.push(satirIciEl('p', 'neden', sonuc.neden));
+    if (sonuc.neden) parca.push(satirIciEl('p', 'neden', M.doldur(sonuc.neden, o)));
     if (!sonuc.dogru) {
       const p = el('p');
       p.append(el('b', null, `${METIN.dogruCevap}: `), satirIci(cevapMetni(o, o.dogru)));
       parca.push(p);
     }
     const aciklama = el('p', 'aciklama');
-    aciklama.append(el('b', null, `${METIN.aciklama}: `), satirIci(s.aciklama));
+    aciklama.append(el('b', null, `${o.ornekDisi ? METIN.aciklamaOrnek : METIN.aciklama}: `), satirIci(M.doldur(s.aciklama, o)));
     parca.push(aciklama, bildirimDugmesi(d, s.id));
     geri.replaceChildren(...parca);
     const son = t.sonuclar.length === t.sorular.length;

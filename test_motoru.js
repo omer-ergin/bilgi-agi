@@ -1,5 +1,5 @@
 // Düğüm testinin saf mantığı (DOM yok): soru seçimi, karıştırma, parametre üretimi, formül, denetim, puan.
-// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=2fa270463e'` ile yüklenir; ikisinde de globalThis.TestMotoru.
+// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=387b93dd66'` ile yüklenir; ikisinde de globalThis.TestMotoru.
 globalThis.TestMotoru = (() => {
   'use strict';
   const SORU_SAYISI = 10; // docs/01 §2.4: varsayılan 10 soru, 8 doğru geçer (≥ %80)
@@ -82,14 +82,34 @@ globalThis.TestMotoru = (() => {
   // Düz metinde ondalık virgül (docs/04 §2.5).
   const sayiYaz = x => String(Number(x.toPrecision(12))).replace('.', ',');
 
+  // Metindeki {ad} parametre değeriyle, {cevap} bu denemenin doğru cevabıyla dolar; parametresiz soruda metin aynen kalır.
+  const doldur = (metin, o) => (o.degerler && metin
+    ? metin.replace(/\{(\w+)\}/g, (m, ad) => (ad in o.degerler ? sayiYaz(o.degerler[ad]) : ad === 'cevap' ? sayiYaz(o.dogru) : m))
+    : metin);
+
+  function cakisiyor(soru, degerler, dogru) {
+    const v = (soru.neden_yanlis || []).map(m => {
+      try { return 'formul' in m ? formulHesapla(m.formul, degerler) : Number(m.cevap); } catch { return NaN; }
+    }).filter(Number.isFinite);
+    const tol = soru.tolerans || 0;
+    return v.some((a, i) => yakin(a, dogru, tol) || v.slice(i + 1).some(b => yakin(a, b, tol)));
+  }
+
   // Bir denemelik soru örneği: şıklar karıştırılmış, parametreler üretilmiş.
   function hazirla(soru, rnd = Math.random) {
     const o = { soru, kok: soru.kok, dogru: soru.dogru };
     if (soru.tur === 'sayisal') {
       if (soru.parametreler) {
-        o.degerler = parametreUret(soru.parametreler, rnd);
-        o.kok = soru.kok.replace(/\{(\w+)\}/g, (m, ad) => (ad in o.degerler ? sayiYaz(o.degerler[ad]) : m));
-        o.dogru = formulHesapla(soru.formul, o.degerler);
+        // Yanlış yöntemin doğru sayıyı ya da iki yanlış yöntemin aynı sayıyı verdiği değerler atlanır (en çok 50 deneme).
+        for (let k = 0; k < 50; k++) {
+          o.degerler = parametreUret(soru.parametreler, rnd);
+          o.dogru = formulHesapla(soru.formul, o.degerler);
+          if (!cakisiyor(soru, o.degerler, o.dogru)) break;
+        }
+        o.kok = doldur(soru.kok, o);
+        // Açıklama yer tutucusuzsa sabit örnek sayılarla yazılmıştır; öğrencinin sayıları başkaysa bu söylenir.
+        o.ornekDisi = !/\{\w+\}/.test(soru.aciklama || '')
+          && Object.entries(soru.parametreler).some(([ad, p]) => p.ornek !== undefined && o.degerler[ad] !== p.ornek);
       }
       return o;
     }
@@ -145,5 +165,5 @@ globalThis.TestMotoru = (() => {
     return { dogru, toplam, gecti: toplam > 0 && dogru * 5 >= toplam * 4 };
   }
 
-  return { SORU_SAYISI, sorulabilir, karistir, soruSec, formulHesapla, parametreUret, sayiYaz, hazirla, sayiOku, denetle, puanla };
+  return { SORU_SAYISI, sorulabilir, karistir, soruSec, formulHesapla, parametreUret, sayiYaz, doldur, cakisiyor, hazirla, sayiOku, denetle, puanla };
 })();

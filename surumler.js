@@ -3,6 +3,16 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.54',
+    tarih: '2026-12-14',
+    baslik: 'Sayı sorularında açıklama senin sayılarınla',
+    maddeler: [
+      'Sayıları her denemede değişen sorularda açıklama artık senin gördüğün sayılarla yazılıyor; örnek sayılarla yazılmışsa bu açıkça belirtiliyor.',
+      'Yanlış bir yolun da doğru sayıyı verdiği ya da iki farklı hatanın aynı sayıya çıktığı değerler artık sorulmuyor; yanlış cevapta gösterilen neden yaptığın hatayla eşleşiyor.',
+      'Birkaç sorudaki kaynak işaretleri temizlendi; marj dersinin hatırlatma kutusu düzeltildi.',
+    ],
+  },
+  {
     no: '1.53',
     tarih: '2026-12-14',
     baslik: 'PETG dersine güneş, su ve mutfak',
