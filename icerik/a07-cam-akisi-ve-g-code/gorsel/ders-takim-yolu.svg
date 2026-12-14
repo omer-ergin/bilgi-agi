@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" font-family="sans-serif" font-size="14">
+<title>Örnek dosyanın takım yolu, üstten görünüş</title>
+<desc>İş sıfırından X yönünde 40 mm düz kesim (G1), merkezi (40, 10) olan 10 mm yarıçaplı sola dönen yay (G3) ve Y yönünde 20 mm düz kesim (G1). Ölçek: 1 mm 5 piksel.</desc>
+<rect width="400" height="270" fill="#ffffff"/>
+<rect x="60" y="40" width="300" height="170" fill="none" stroke="#999999" stroke-dasharray="6 4"/>
+<text x="250" y="32" fill="#555555">ham parça</text>
+<line x1="60" y1="210" x2="60" y2="235" stroke="#555555"/>
+<line x1="35" y1="210" x2="60" y2="210" stroke="#555555"/>
+<text x="10" y="255" fill="#555555">iş sıfırı (0, 0)</text>
+<path d="M60,210 L260,210 A50,50 0 0 0 310,160 L310,60" fill="none" stroke="#1f5fa8" stroke-width="4"/>
+<polygon points="310,52 302,68 318,68" fill="#1f5fa8"/>
+<circle cx="60" cy="210" r="5" fill="#1f5fa8"/>
+<circle cx="260" cy="160" r="4" fill="#555555"/>
+<line x1="260" y1="160" x2="260" y2="210" stroke="#555555" stroke-dasharray="4 3"/>
+<text x="135" y="152" fill="#555555">merkez (40, 10)</text>
+<text x="120" y="200" fill="#1f5fa8">G1 X40</text>
+<text x="225" y="235" fill="#1f5fa8">G3 (40, 0)→(50, 10)</text>
+<text x="320" y="115" fill="#1f5fa8">G1</text>
+<text x="320" y="133" fill="#1f5fa8">Y30</text>
+<text x="300" y="50" fill="#1f5fa8" text-anchor="end">(50, 30)</text>
+<text x="10" y="80" fill="#555555">+Y</text>
+<line x1="25" y1="90" x2="25" y2="130" stroke="#555555"/>
+<polygon points="25,86 20,96 30,96" fill="#555555"/>
+</svg>

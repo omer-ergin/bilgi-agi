@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="sans-serif">
+  <title>Negatif filmden fotorezist maskeye</title>
+  <desc>Üç sıra. Üstte negatif film: zemin siyah, iki iz şeffaf çizgi. Ortada UV pozlamadan sonra plaka: şeffaf çizgilerin altındaki fotorezist sertleşmiş (dolu), siyahın altındaki yumuşak kalmış (taralı). Altta geliştiriciden sonra plaka: yalnız iz çizgilerinde fotorezist kalmış, gerisinde bakır açıkta. Filmde şeffaf olan yer plakada korunan iz olur.</desc>
+  <rect width="400" height="330" fill="#ffffff"/>
+  <defs>
+    <pattern id="tara" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ffffff"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2a7f62" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- 1: negatif film -->
+  <text x="10" y="58" font-size="15" font-weight="bold" fill="#333333">1. Negatif film</text>
+  <text x="10" y="80" font-size="14" fill="#333333">izler şeffaf</text>
+  <rect x="200" y="30" width="190" height="70" fill="#333333"/>
+  <rect x="200" y="52" width="190" height="12" fill="#ffffff"/>
+  <rect x="300" y="64" width="12" height="36" fill="#ffffff"/>
+  <!-- ok -->
+  <text x="290" y="122" font-size="14" fill="#333333" text-anchor="middle">UV ↓</text>
+  <!-- 2: pozlama sonrası -->
+  <text x="10" y="158" font-size="15" font-weight="bold" fill="#333333">2. UV sonrası</text>
+  <text x="10" y="180" font-size="14" fill="#333333">dolu: sertleşti</text>
+  <text x="10" y="198" font-size="14" fill="#333333">taralı: yumuşak</text>
+  <rect x="200" y="130" width="190" height="70" fill="url(#tara)" stroke="#2a7f62" stroke-width="1.5"/>
+  <rect x="200" y="152" width="190" height="12" fill="#2a7f62"/>
+  <rect x="300" y="164" width="12" height="36" fill="#2a7f62"/>
+  <!-- ok -->
+  <text x="290" y="222" font-size="14" fill="#333333" text-anchor="middle">geliştirici ↓</text>
+  <!-- 3: geliştirme sonrası -->
+  <text x="10" y="258" font-size="15" font-weight="bold" fill="#333333">3. Geliştirme sonrası</text>
+  <text x="10" y="280" font-size="14" fill="#333333">bakır açıkta,</text>
+  <text x="10" y="298" font-size="14" fill="#333333">izde film kaldı</text>
+  <rect x="200" y="230" width="190" height="70" fill="#c77b30"/>
+  <rect x="200" y="252" width="190" height="12" fill="#2a7f62"/>
+  <rect x="300" y="264" width="12" height="36" fill="#2a7f62"/>
+</svg>

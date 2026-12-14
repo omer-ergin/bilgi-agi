@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.5',
+    tarih: '2026-12-14',
+    baslik: 'İkinci seviyeye 32 yeni ders',
+    maddeler: [
+      'İkinci seviyeden 32 yeni ders ve testleri: konnektör türleri, Ethernet kablosu ve PoE, ağ katmanları, PCIe ve SSD seçimi, bellek türleri, CNC ve G-code, asitle aşındırma ve maske aktarma.',
+      'Kondansatör ve pil kimyaları, Shore sertliği, yapıştırıcı seçimi, RMS değer, karakter kodlama, KVKK, RAG; SWOT, Scrum, Kanban, birim maliyet ve fikri mülkiyet dersleri de açıldı.',
+    ],
+  },
+  {
     no: '1.4',
     tarih: '2026-12-10',
     baslik: 'İnternetsiz kullanım',

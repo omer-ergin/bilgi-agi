@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" font-family="sans-serif">
+  <title>Çözeltiden kaldırılan plaka, üstten</title>
+  <desc>Dikdörtgen plaka üstten görülüyor. Yatay iki maskeli iz var. İzlerin arasında açık renkli zemin, ortasında izden ize uzanan ince turuncu bir şerit.</desc>
+  <rect width="360" height="230" fill="#ffffff"/>
+  <rect x="20" y="20" width="320" height="170" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <rect x="40" y="70" width="280" height="22" fill="#9aa0a6" stroke="#333333" stroke-width="1"/>
+  <rect x="40" y="120" width="280" height="22" fill="#9aa0a6" stroke="#333333" stroke-width="1"/>
+  <rect x="200" y="92" width="10" height="28" fill="#c77b30"/>
+  <text x="180" y="214" font-size="14" text-anchor="middle" fill="#333333">gri: maskeli iz · turuncu: bakır</text>
+</svg>

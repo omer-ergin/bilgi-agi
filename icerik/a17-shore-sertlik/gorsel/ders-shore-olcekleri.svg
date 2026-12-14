@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" font-family="sans-serif">
+  <title>Shore 00, A ve D ölçeklerinin kapladığı sertlik aralıkları</title>
+  <desc>Yumuşaktan serte uzanan yatay bir eksenin üstünde üç çubuk var. Shore 00 çubuğu en solda, Shore A ortada, Shore D sağda. Çubuklar kenarlarında üst üste biniyor. Her çubuğun altında örnek bir malzeme yazıyor: Shore 00 altında sakız 20, Shore A altında lastik bant 25 ve TPU 95, Shore D altında baret 75. Çizim ölçekli değildir; yalnız sırayı ve üst üste binmeyi gösterir.</desc>
+  <rect width="400" height="250" fill="#ffffff"/>
+  <!-- Shore 00 -->
+  <rect x="10" y="20" width="160" height="34" fill="#e8eaed" stroke="#333333" stroke-width="1.5"/>
+  <text x="90" y="42" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">Shore 00</text>
+  <text x="90" y="74" font-size="14" text-anchor="middle" fill="#333333">sakız: 20</text>
+  <!-- Shore A -->
+  <rect x="95" y="90" width="210" height="34" fill="#e8eaed" stroke="#333333" stroke-width="1.5"/>
+  <text x="200" y="112" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">Shore A</text>
+  <text x="200" y="144" font-size="14" text-anchor="middle" fill="#333333">lastik bant: 25 · TPU: 95</text>
+  <!-- Shore D -->
+  <rect x="230" y="160" width="160" height="34" fill="#e8eaed" stroke="#333333" stroke-width="1.5"/>
+  <text x="310" y="182" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">Shore D</text>
+  <text x="310" y="214" font-size="14" text-anchor="middle" fill="#333333">baret: 75</text>
+  <!-- eksen -->
+  <line x1="20" y1="234" x2="380" y2="234" stroke="#333333" stroke-width="1.5"/>
+  <path d="M380,234 L370,229 L370,239 Z" fill="#333333"/>
+  <text x="20" y="228" font-size="14" fill="#333333">yumuşak</text>
+  <text x="360" y="228" font-size="14" text-anchor="end" fill="#333333">sert</text>
+</svg>

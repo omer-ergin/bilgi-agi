@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="sans-serif">
+<title>Kartların Test sütununda yığıldığı Kanban panosu</title>
+<desc>Dört sütun: Yapılacak 4 kart, Yapılıyor 2 kart, Test 6 kart, Bitti 1 kart. Test sütunu darboğaz olarak işaretli.</desc>
+<rect width="400" height="300" fill="#ffffff"/>
+<rect x="6" y="6" width="94" height="240" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="53.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Yapılacak</text>
+<rect x="16" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="16" y="71" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="16" y="99" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="16" y="127" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="104" y="6" width="94" height="240" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="151.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Yapılıyor</text>
+<rect x="114" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="114" y="71" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="202" y="6" width="94" height="240" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="249.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Test</text>
+<rect x="212" y="43" width="74" height="22" fill="#e8a33d" stroke="#333333" rx="3"/>
+<rect x="212" y="71" width="74" height="22" fill="#e8a33d" stroke="#333333" rx="3"/>
+<rect x="212" y="99" width="74" height="22" fill="#e8a33d" stroke="#333333" rx="3"/>
+<rect x="212" y="127" width="74" height="22" fill="#e8a33d" stroke="#333333" rx="3"/>
+<rect x="212" y="155" width="74" height="22" fill="#e8a33d" stroke="#333333" rx="3"/>
+<rect x="212" y="183" width="74" height="22" fill="#e8a33d" stroke="#333333" rx="3"/>
+<rect x="300" y="6" width="94" height="240" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="347.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Bitti</text>
+<rect x="310" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<text x="249.0" y="270" font-size="15" font-weight="bold" text-anchor="middle" fill="#333333">darboğaz</text>
+<path d="M249.0 252 l-6 -10 h12 z" fill="#333333"/>
+</svg>

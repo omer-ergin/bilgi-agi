@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="16">
+  <title>Bir M.2 SSD'nin üstündeki etiket</title>
+  <desc>Bir M.2 SSD kartı ve üstündeki etiket. Etikette şu satırlar var: M.2 2242, SATA III 6 Gb/s, B+M, 256 GB, 150 TBW. Kartın konnektör kenarında iki çentik görünüyor.</desc>
+  <rect x="0" y="0" width="380" height="260" fill="#ffffff"/>
+  <rect x="40" y="10" width="300" height="200" fill="#e8eef5" stroke="#222222" stroke-width="2"/>
+  <rect x="60" y="24" width="260" height="146" fill="#ffffff" stroke="#222222"/>
+  <text x="76" y="52" fill="#222222" font-weight="bold">M.2 2242</text>
+  <text x="76" y="84" fill="#222222">SATA III 6 Gb/s</text>
+  <text x="76" y="116" fill="#222222">B+M</text>
+  <text x="76" y="148" fill="#222222">256 GB · 150 TBW</text>
+  <line x1="40" y1="190" x2="340" y2="190" stroke="#222222" stroke-dasharray="4 3"/>
+  <rect x="88" y="190" width="28" height="22" fill="#ffffff"/>
+  <polyline points="88,210 88,190 116,190 116,210" fill="none" stroke="#222222" stroke-width="2"/>
+  <rect x="276" y="190" width="28" height="22" fill="#ffffff"/>
+  <polyline points="276,210 276,190 304,190 304,210" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="190" y="240" fill="#1f5fa8" text-anchor="middle" font-size="14">Konnektör kenarı</text>
+</svg>

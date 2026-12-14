@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif">
+  <title>U/UTP, F/UTP ve S/FTP kablonun kesiti</title>
+  <desc>Üç Ethernet kablosu kesitten çizilmiş; her birinde dört bükümlü çift var. Solda U/UTP: kılıfın içinde yalnız dört çift, ekran yok. Ortada F/UTP: dört çiftin hepsini tek bir folyo sarıyor, çiftlerin kendi ekranı yok. Sağda S/FTP: en dışta örgü var, her çiftin de ayrı folyosu var. Kesikli çizgi folyoyu, kalın noktalı halka örgüyü gösterir.</desc>
+  <rect width="400" height="260" fill="#ffffff"/>
+  <circle cx="67" cy="88" r="56" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <circle cx="45" cy="72" r="6" fill="#888888"/><circle cx="57" cy="72" r="6" fill="#888888"/>
+  <circle cx="45" cy="104" r="6" fill="#888888"/><circle cx="57" cy="104" r="6" fill="#888888"/>
+  <circle cx="77" cy="72" r="6" fill="#888888"/><circle cx="89" cy="72" r="6" fill="#888888"/>
+  <circle cx="77" cy="104" r="6" fill="#888888"/><circle cx="89" cy="104" r="6" fill="#888888"/>
+  <circle cx="200" cy="88" r="56" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <circle cx="200" cy="88" r="44" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="6 3"/>
+  <circle cx="178" cy="72" r="6" fill="#888888"/><circle cx="190" cy="72" r="6" fill="#888888"/>
+  <circle cx="178" cy="104" r="6" fill="#888888"/><circle cx="190" cy="104" r="6" fill="#888888"/>
+  <circle cx="210" cy="72" r="6" fill="#888888"/><circle cx="222" cy="72" r="6" fill="#888888"/>
+  <circle cx="210" cy="104" r="6" fill="#888888"/><circle cx="222" cy="104" r="6" fill="#888888"/>
+  <circle cx="333" cy="88" r="56" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <circle cx="333" cy="88" r="49" fill="none" stroke="#333333" stroke-width="4" stroke-dasharray="1.5 3"/>
+  <circle cx="317" cy="72" r="13" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <circle cx="311" cy="72" r="6" fill="#888888"/><circle cx="323" cy="72" r="6" fill="#888888"/>
+  <circle cx="317" cy="104" r="13" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <circle cx="311" cy="104" r="6" fill="#888888"/><circle cx="323" cy="104" r="6" fill="#888888"/>
+  <circle cx="349" cy="72" r="13" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <circle cx="343" cy="72" r="6" fill="#888888"/><circle cx="355" cy="72" r="6" fill="#888888"/>
+  <circle cx="349" cy="104" r="13" fill="none" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <circle cx="343" cy="104" r="6" fill="#888888"/><circle cx="355" cy="104" r="6" fill="#888888"/>
+  <text x="67" y="172" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">U/UTP</text>
+  <text x="67" y="194" font-size="14" text-anchor="middle" fill="#333333">ekran yok</text>
+  <text x="200" y="172" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">F/UTP</text>
+  <text x="200" y="194" font-size="14" text-anchor="middle" fill="#333333">tüm kabloda</text>
+  <text x="200" y="212" font-size="14" text-anchor="middle" fill="#333333">folyo</text>
+  <text x="333" y="172" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">S/FTP</text>
+  <text x="333" y="194" font-size="14" text-anchor="middle" fill="#333333">dışta örgü,</text>
+  <text x="333" y="212" font-size="14" text-anchor="middle" fill="#333333">çiftte folyo</text>
+  <text x="200" y="246" font-size="14" text-anchor="middle" fill="#333333">Kesikli çizgi folyo, kalın noktalı halka örgü.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" font-family="sans-serif">
+  <title>Su damlası testi: PP ve ABS yüzeyi</title>
+  <desc>Solda PP yüzeyinde su damlası yuvarlak bir top gibi duruyor, yüzeyle arasındaki açı geniş. Sağda ABS yüzeyinde damla basık ve yayılmış, açı dar. Damlanın top olması yüzey enerjisinin düşük olduğunu gösterir.</desc>
+  <rect width="400" height="220" fill="#ffffff"/>
+  <text x="100" y="28" font-size="16" text-anchor="middle" fill="#222222">PP kapak</text>
+  <text x="300" y="28" font-size="16" text-anchor="middle" fill="#222222">ABS tutucu</text>
+  <rect x="20" y="130" width="160" height="22" fill="#999999"/>
+  <rect x="220" y="130" width="160" height="22" fill="#999999"/>
+  <path d="M74 130 A30 30 0 1 1 126 130 Z" fill="#1f4e79"/>
+  <path d="M245 130 Q300 92 355 130 Z" fill="#1f4e79"/>
+  <text x="100" y="178" font-size="15" text-anchor="middle" fill="#222222">Damla top olur</text>
+  <text x="100" y="198" font-size="14" text-anchor="middle" fill="#222222">düşük yüzey enerjisi</text>
+  <text x="300" y="178" font-size="15" text-anchor="middle" fill="#222222">Damla yayılır</text>
+  <text x="300" y="198" font-size="14" text-anchor="middle" fill="#222222">yüksek yüzey enerjisi</text>
+</svg>

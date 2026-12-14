@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif">
+  <title>Kart üstünde iki uçlu bir parça</title>
+  <desc>Kartın üstünde kutu biçiminde iki bölmeli bir parça var. Her bölmenin üstünde düz başlı bir vida, ön yüzünde kare bir delik görülüyor. Deliklerden birine ucu soyulmuş bir kablo giriyor.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+  <rect x="20" y="170" width="360" height="50" fill="#e6e6e6" stroke="#333333" stroke-width="2"/>
+  <rect x="120" y="70" width="160" height="100" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <line x1="200" y1="70" x2="200" y2="170" stroke="#333333" stroke-width="2"/>
+  <g fill="#ffffff" stroke="#333333" stroke-width="2">
+    <circle cx="160" cy="95" r="16"/><circle cx="240" cy="95" r="16"/>
+  </g>
+  <g stroke="#333333" stroke-width="3">
+    <line x1="148" y1="95" x2="172" y2="95"/><line x1="228" y1="95" x2="252" y2="95"/>
+  </g>
+  <g fill="#333333">
+    <rect x="146" y="128" width="28" height="24"/><rect x="226" y="128" width="28" height="24"/>
+  </g>
+  <rect x="20" y="134" width="110" height="12" fill="#1f5fa8"/>
+  <rect x="130" y="136" width="30" height="8" fill="#c77b30"/>
+</svg>

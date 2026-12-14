@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" font-family="sans-serif">
+<title>Atölyenin onarım panosu</title>
+<desc>Dört sütunlu pano: Bekliyor, Onarım, Test ve Bitti sütunlarında farklı sayıda kart var.</desc>
+<rect width="400" height="270" fill="#ffffff"/>
+<rect x="6" y="6" width="94" height="210" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="53.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Bekliyor</text>
+<rect x="16" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="16" y="71" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="16" y="99" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="104" y="6" width="94" height="210" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="151.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Onarım</text>
+<rect x="114" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="114" y="71" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="114" y="99" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="114" y="127" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="114" y="155" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="114" y="183" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="202" y="6" width="94" height="210" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="249.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Test</text>
+<rect x="212" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="300" y="6" width="94" height="210" fill="none" stroke="#333333" stroke-width="1.5" rx="4"/>
+<text x="347.0" y="26" font-size="14" text-anchor="middle" fill="#333333">Bitti</text>
+<rect x="310" y="43" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+<rect x="310" y="71" width="74" height="22" fill="#dddddd" stroke="#333333" rx="3"/>
+</svg>

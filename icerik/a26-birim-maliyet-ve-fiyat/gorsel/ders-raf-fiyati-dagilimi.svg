@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" font-family="sans-serif">
+  <title>900 TL raf fiyatının dağılımı</title>
+  <desc>Tek bir sütun 900 TL raf fiyatını beş dilime böler. Alttan üste: malzeme listesi 180 TL, diğer maliyetler 100 TL, üreticinin brüt kârı 152 TL, dağıtıcı payı 108 TL, satıcı payı 360 TL. Üreticinin eline alttaki üç dilim, yani 432 TL geçer.</desc>
+  <rect width="400" height="390" fill="#ffffff"/>
+  <text x="200" y="22" font-size="16" text-anchor="middle" font-weight="bold">Raf fiyatı: 900 TL</text>
+  <g stroke="#222222" stroke-width="1.5">
+    <rect x="60" y="34" width="110" height="120" fill="#e6e6e6"/>
+    <rect x="60" y="154" width="110" height="36" fill="#e6e6e6"/>
+    <rect x="60" y="190" width="110" height="51" fill="#4a7bb7"/>
+    <rect x="60" y="241" width="110" height="33" fill="#bdbdbd"/>
+    <rect x="60" y="274" width="110" height="60" fill="#bdbdbd"/>
+  </g>
+  <g font-size="14" fill="#222222">
+    <text x="182" y="99">Satıcı payı: 360 TL</text>
+    <text x="182" y="177">Dağıtıcı payı: 108 TL</text>
+    <text x="182" y="220">Senin brüt kârın: 152 TL</text>
+    <text x="182" y="262">Diğer maliyet: 100 TL</text>
+    <text x="182" y="309">BOM: 180 TL</text>
+  </g>
+  <path d="M48 190 H40 V334 H48" fill="none" stroke="#222222" stroke-width="1.5"/>
+  <text x="200" y="362" font-size="14" text-anchor="middle">Soldaki ayraç: eline geçen 432 TL</text>
+  <text x="200" y="382" font-size="14" text-anchor="middle">Birim maliyet: 180 + 100 = 280 TL</text>
+</svg>

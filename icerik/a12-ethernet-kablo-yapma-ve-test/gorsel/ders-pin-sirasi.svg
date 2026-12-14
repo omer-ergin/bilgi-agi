@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif">
+  <title>RJ45 fişinde pin sırası</title>
+  <desc>Bir RJ45 fişi üstten görülüyor. Kontaklar yukarıda, kilit tırnağı fişin altında, kablo okura doğru aşağı uzanıyor. Fişin yuvaya giren ucu yukarıda. Sekiz kontak soldan sağa 1'den 8'e numaralı; 1. pin en soldadır.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+  <text x="190" y="24" font-size="14" text-anchor="middle" fill="#333333">yuvaya giren uç</text>
+  <line x1="190" y1="30" x2="190" y2="44" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="184,36 190,28 196,36" fill="#333333"/>
+  <rect x="60" y="50" width="260" height="130" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <g fill="#b8860b">
+    <rect x="72" y="62" width="18" height="60"/>
+    <rect x="103" y="62" width="18" height="60"/>
+    <rect x="134" y="62" width="18" height="60"/>
+    <rect x="165" y="62" width="18" height="60"/>
+    <rect x="196" y="62" width="18" height="60"/>
+    <rect x="227" y="62" width="18" height="60"/>
+    <rect x="258" y="62" width="18" height="60"/>
+    <rect x="289" y="62" width="18" height="60"/>
+  </g>
+  <g font-size="15" font-weight="bold" text-anchor="middle" fill="#333333">
+    <text x="81" y="145">1</text>
+    <text x="112" y="145">2</text>
+    <text x="143" y="145">3</text>
+    <text x="174" y="145">4</text>
+    <text x="205" y="145">5</text>
+    <text x="236" y="145">6</text>
+    <text x="267" y="145">7</text>
+    <text x="298" y="145">8</text>
+  </g>
+  <text x="190" y="170" font-size="14" text-anchor="middle" fill="#333333">kontaklar üstte, tırnak altta</text>
+  <rect x="150" y="180" width="80" height="80" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="190" y="285" font-size="14" text-anchor="middle" fill="#333333">kablo sana doğru</text>
+</svg>

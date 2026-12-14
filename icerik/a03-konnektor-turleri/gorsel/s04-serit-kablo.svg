@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif">
+  <title>Bir kartın kenarındaki konnektör</title>
+  <desc>Kartın kenarında alçak, geniş bir yuva var; üstünde menteşeli küçük bir kapak açık duruyor. Yuvaya ince, düz, şerit gibi bir kablo giriyor. Kablonun üstünde çok sık aralıklı ince çizgiler, yani iletkenler, görülüyor.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+  <rect x="20" y="150" width="360" height="70" fill="#e6e6e6" stroke="#333333" stroke-width="2"/>
+  <text x="40" y="200" font-size="14" fill="#333333">kart</text>
+  <rect x="110" y="128" width="180" height="26" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <rect x="110" y="104" width="180" height="12" fill="#c77b30" stroke="#333333" stroke-width="1.5" transform="rotate(-20 110 116)"/>
+  <rect x="130" y="20" width="140" height="112" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <g stroke="#333333" stroke-width="1">
+    <line x1="140" y1="24" x2="140" y2="130"/><line x1="148" y1="24" x2="148" y2="130"/>
+    <line x1="156" y1="24" x2="156" y2="130"/><line x1="164" y1="24" x2="164" y2="130"/>
+    <line x1="172" y1="24" x2="172" y2="130"/><line x1="180" y1="24" x2="180" y2="130"/>
+    <line x1="188" y1="24" x2="188" y2="130"/><line x1="196" y1="24" x2="196" y2="130"/>
+    <line x1="204" y1="24" x2="204" y2="130"/><line x1="212" y1="24" x2="212" y2="130"/>
+    <line x1="220" y1="24" x2="220" y2="130"/><line x1="228" y1="24" x2="228" y2="130"/>
+    <line x1="236" y1="24" x2="236" y2="130"/><line x1="244" y1="24" x2="244" y2="130"/>
+    <line x1="252" y1="24" x2="252" y2="130"/><line x1="260" y1="24" x2="260" y2="130"/>
+  </g>
+  <text x="300" y="112" font-size="14" fill="#333333">kapak</text>
+</svg>

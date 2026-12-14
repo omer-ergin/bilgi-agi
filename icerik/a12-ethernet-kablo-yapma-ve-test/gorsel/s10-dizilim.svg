@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif">
+  <title>Sıkılmış bir fişte tellerin sırası</title>
+  <desc>Bir RJ45 fişi üstten görülüyor; kontaklar 1'den 8'e numaralı. Her pinin altına o pine giden telin rengi yazılmış.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+  <rect x="35" y="20" width="310" height="70" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <rect x="53" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="60" y="80" font-size="14" text-anchor="middle" fill="#333333">1</text>
+  <line x1="60" y1="90" x2="60" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(65,118) rotate(90)" font-size="14" fill="#333333">beyaz-yeşil</text>
+  <rect x="93" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="100" y="80" font-size="14" text-anchor="middle" fill="#333333">2</text>
+  <line x1="100" y1="90" x2="100" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(105,118) rotate(90)" font-size="14" fill="#333333">yeşil</text>
+  <rect x="133" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="140" y="80" font-size="14" text-anchor="middle" fill="#333333">3</text>
+  <line x1="140" y1="90" x2="140" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(145,118) rotate(90)" font-size="14" fill="#333333">beyaz-turuncu</text>
+  <rect x="173" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="180" y="80" font-size="14" text-anchor="middle" fill="#333333">4</text>
+  <line x1="180" y1="90" x2="180" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(185,118) rotate(90)" font-size="14" fill="#333333">mavi</text>
+  <rect x="213" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="220" y="80" font-size="14" text-anchor="middle" fill="#333333">5</text>
+  <line x1="220" y1="90" x2="220" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(225,118) rotate(90)" font-size="14" fill="#333333">beyaz-mavi</text>
+  <rect x="253" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="260" y="80" font-size="14" text-anchor="middle" fill="#333333">6</text>
+  <line x1="260" y1="90" x2="260" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(265,118) rotate(90)" font-size="14" fill="#333333">turuncu</text>
+  <rect x="293" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="300" y="80" font-size="14" text-anchor="middle" fill="#333333">7</text>
+  <line x1="300" y1="90" x2="300" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(305,118) rotate(90)" font-size="14" fill="#333333">beyaz-kahverengi</text>
+  <rect x="333" y="30" width="14" height="30" fill="#b8860b"/>
+  <text x="340" y="80" font-size="14" text-anchor="middle" fill="#333333">8</text>
+  <line x1="340" y1="90" x2="340" y2="110" stroke="#333333" stroke-width="2"/>
+  <text transform="translate(345,118) rotate(90)" font-size="14" fill="#333333">kahverengi</text>
+  <text x="190" y="285" font-size="14" text-anchor="middle" fill="#333333">tırnak altta, kablo sana doğru</text>
+</svg>
