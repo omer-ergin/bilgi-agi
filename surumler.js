@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.53',
+    tarih: '2026-12-14',
+    baslik: 'PETG dersine güneş, su ve mutfak',
+    maddeler: [
+      'PETG dersinde yeni bölüm: dış mekânda kullanım, makaranın nem çekmesi ve basılmış parçanın neden yemek kabı olmadığı; testte bu yönleri soran iki yeni soru var.',
+      'PoE dersinin güvenlik notu netleşti: kartı yakan gerilimi sormadan basan pasif enjektördür.',
+    ],
+  },
+  {
     no: '1.52',
     tarih: '2026-12-14',
     baslik: 'Tekrar önce hatalarını soruyor',
