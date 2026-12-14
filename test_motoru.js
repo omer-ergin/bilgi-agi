@@ -1,5 +1,5 @@
 // Düğüm testinin saf mantığı (DOM yok): soru seçimi, karıştırma, parametre üretimi, formül, denetim, puan.
-// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=387b93dd66'` ile yüklenir; ikisinde de globalThis.TestMotoru.
+// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=de4a7c60fd'` ile yüklenir; ikisinde de globalThis.TestMotoru.
 globalThis.TestMotoru = (() => {
   'use strict';
   const SORU_SAYISI = 10; // docs/01 §2.4: varsayılan 10 soru, 8 doğru geçer (≥ %80)
@@ -82,9 +82,13 @@ globalThis.TestMotoru = (() => {
   // Düz metinde ondalık virgül (docs/04 §2.5).
   const sayiYaz = x => String(Number(x.toPrecision(12))).replace('.', ',');
 
+  // Cevap toleransın basamağına yuvarlanır (0,005 ve 0,02 → 2 basamak, 0,1 → 1, 0,5 → 0); tolerans 0 ise olduğu gibi.
+  const cevapYaz = (x, tol) => (tol > 0 ? x.toFixed(Math.max(0, Math.ceil(-Math.log10(2 * tol) - 1e-9))).replace('.', ',') : sayiYaz(x));
+
   // Metindeki {ad} parametre değeriyle, {cevap} bu denemenin doğru cevabıyla dolar; parametresiz soruda metin aynen kalır.
   const doldur = (metin, o) => (o.degerler && metin
-    ? metin.replace(/\{(\w+)\}/g, (m, ad) => (ad in o.degerler ? sayiYaz(o.degerler[ad]) : ad === 'cevap' ? sayiYaz(o.dogru) : m))
+    ? metin.replace(/\{(\w+)\}/g, (m, ad) => (ad in o.degerler ? sayiYaz(o.degerler[ad])
+      : ad === 'cevap' ? cevapYaz(o.dogru, o.soru.tolerans || 0) : m))
     : metin);
 
   function cakisiyor(soru, degerler, dogru) {

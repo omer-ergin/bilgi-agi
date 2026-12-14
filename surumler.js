@@ -3,6 +3,14 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.55',
+    tarih: '2026-12-14',
+    baslik: 'Açıklamadaki cevap istenen basamakla',
+    maddeler: [
+      'Sayı sorularının açıklamasında cevap artık sorunun istediği basamakla yazılıyor (2,12132034356 yerine 2,12).',
+    ],
+  },
+  {
     no: '1.54',
     tarih: '2026-12-14',
     baslik: 'Sayı sorularında açıklama senin sayılarınla',
