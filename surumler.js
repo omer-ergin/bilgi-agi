@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.51',
+    tarih: '2026-12-14',
+    baslik: 'Sayı cevapları ve küçük düzeltmeler',
+    maddeler: [
+      'Sayı sorularında "1.500" gibi binlik noktalı cevap artık doğru okunuyor; kutunun yanındaki ± düğmesiyle eksi işareti de yazılabiliyor.',
+      'Aramada â, î, û harfli konular bulunuyor ("rüzgar türbini" gibi); Ürün ve girişimcilik konuları bulutta kendi renginde.',
+      'Telefonda uygulamadan çıkınca okuma süren kaybolmuyor; bağlantı kısa süre kesilince sonuçların kaydı kaybolmuyor.',
+      'İnternetsizken "Verilerimi indir" cihazdaki kayıtları veriyor; aynı şifreyi yeniden girince doğru uyarı çıkıyor.',
+    ],
+  },
+  {
     no: '1.5',
     tarih: '2026-12-14',
     baslik: 'İkinci seviyeye 32 yeni ders',

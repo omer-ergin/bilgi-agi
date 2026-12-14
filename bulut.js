@@ -62,7 +62,6 @@ const METIN = {
   araYer: 'Ara: konu adı ya da terim',
   sonucYok: 'Eşleşen konu yok',
   gruplar: 'Gruplar',
-  paketDugme: 'Rise',
   hazirDugme: n => (matchMedia('(max-width: 760px)').matches ? `Dersler (${n})` : `Hazır dersler (${n})`),
   dersVar: 'ders',
   seviyeIlk: (n, sa) => `${n} konu · ${sa} sa`,
@@ -213,6 +212,7 @@ const METIN = {
   secimYap: 'Önce bir şık seç.',
   sayiGir: 'Bir sayı yaz (ör. 3,5).',
   cevabin: 'Cevabın',
+  isaretDegistir: 'İşaret değiştir',
   yukari: m => `Yukarı taşı: ${m}`,
   asagi: m => `Aşağı taşı: ${m}`,
   tasindi: (m, n) => `${m}: ${n}. sıra`,
@@ -224,7 +224,6 @@ const METIN = {
   yanlislar: 'Yanlış yaptığın sorular',
   hepsiDogru: 'Bütün soruları doğru cevapladın.',
   dersiYenidenAc: 'Dersi yeniden aç',
-  yenidenDene: 'Yeniden dene',
   bulutaDon: 'Buluta dön',
   sayac: (d, a, b) => `${d} konu · ${a} alan · ${b} bağlantı`,
   dokunIpucu: 'Açmak için tekrar dokun',
@@ -253,13 +252,14 @@ const CDN = {
   cikis: 'https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/OutputPass.js/+esm',
 };
 
-// Neon ama renk körlüğünde ayrışan beş ton; altın yalnız pakete ayrıldı.
+// Neon ama renk körlüğünde ayrışan altı ton; altın yalnız pakete ayrıldı.
 const GRUP_RENK = {
   elektronik: '#3fd8ff',
   'gomulu-ve-sensor': '#52f5b0',
   yazilim: '#ff4fa6',
   'uretim-ve-mekanik': '#ff9440',
   'calisma-kulturu': '#dce8ff',
+  'urun-ve-girisim': '#4d6bff',
 };
 const PAKET_RENK = '#ffc94a';
 // Yalnız "tamamlandı" anlamına gelir; başka hiçbir şey bu rengi kullanmaz (bulut.css --gecti ile aynı).
@@ -269,6 +269,7 @@ const KENAR_RENK = { on_kosul: '#cfe6ff', devami: '#52f5b0', iliskili: '#7f9cc4'
 const SOLUK_KENAR = '#8fb4ff';
 
 const V = window.VERI;
+for (const g of V.gruplar) console.assert(GRUP_RENK[g.id], 'GRUP_RENK eksik:', g.id); // renksiz grup başka düğümün rengini alır
 const param = new URLSearchParams(location.search);
 const SABIT = param.has('sabit') || matchMedia('(prefers-reduced-motion: reduce)').matches;
 const UCUS_MS = SABIT ? 0 : 1100;
@@ -1058,7 +1059,7 @@ const ara = $('ara');
 const sonuclar = $('sonuclar');
 let bulunan = [];
 let etkin = -1;
-const katla = s => s.toLocaleLowerCase('tr').replace(/[çğıöşü]/g, c => 'cgiosu'['çğıöşü'.indexOf(c)]);
+const katla = s => s.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g, c => 'cgiosuaiu'['çğıöşüâîû'.indexOf(c)]);
 // "Hazır dersler" süzgeci açıkken boş arama kutusu içeriği hazır düğümlerin tam listesini gösterir.
 const hazirListe = () => !!durum.suzgec && durum.suzgec.tur === 'hazir';
 const aranacak = V.dugumler.map(d => ({ d, ad: katla(d.ad), terim: d.terimler.map(katla), id: d.id }));
@@ -1778,25 +1779,22 @@ function satirIci(metin) {
 const satirIciEl = (etiket, sinif, metin) => { const e = el(etiket, sinif); e.append(satirIci(metin)); return e; };
 const gerekenDogru = n => Math.ceil((n * 4) / 5);
 
-// Ders okuma süresi: yalnız sekme görünürken sayılır; ders sayfasından çıkınca (5 sn'den uzunsa) kaydedilir.
-let okuma = null; // { id, acilis, ms, son }
-function okumaDuraklat() {
-  if (okuma && okuma.son !== null) { okuma.ms += performance.now() - okuma.son; okuma.son = null; }
-}
+// Ders okuma süresi: yalnız sekme görünürken sayılır; sekme gizlenince ya da ders sayfasından çıkınca (5 sn'den uzunsa) kaydedilir.
+// Telefonda arka plana atılan sekme pagehide almadan kapanabilir; bu yüzden gizlenince yazılır, dönünce yeni kayıt başlar.
+let okuma = null; // { id, acilis, bas }
 function okumaBitir() {
   if (!okuma) return;
-  okumaDuraklat();
-  const sn = Math.round(okuma.ms / 1000);
+  const sn = Math.round((performance.now() - okuma.bas) / 1000);
   if (sn >= 5) Ilerleme.okumaYaz(okuma.id, okuma.acilis, Math.min(sn, 14400));
   okuma = null;
 }
 function okumaBasla(d) {
   okumaBitir();
-  okuma = { id: d.id, acilis: new Date().toISOString(), ms: 0, son: document.hidden ? null : performance.now() };
+  if (!document.hidden) okuma = { id: d.id, acilis: new Date().toISOString(), bas: performance.now() };
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) okumaDuraklat();
-  else if (okuma) okuma.son = performance.now();
+  if (document.hidden) okumaBitir();
+  else if (sayfaDurum?.mod === 'd') okumaBasla(sayfaDurum.d);
 });
 window.addEventListener('pagehide', () => { okumaBitir(); testBirak(); });
 
@@ -2021,8 +2019,14 @@ function soruCiz(t) {
     const girdi = el('input');
     Object.assign(girdi, { type: 'text', inputMode: 'decimal', autocomplete: 'off', spellcheck: false });
     girdi.setAttribute('aria-describedby', 'soruKok');
+    // iPhone'un sayı klavyesinde eksi yok; düğme cevap hakkında ipucu vermez, her sayı sorusunda durur.
+    const isaret = dugme(null, '±', () => { girdi.value = girdi.value.startsWith('-') ? girdi.value.slice(1) : `-${girdi.value}`; girdi.focus(); });
+    isaret.setAttribute('aria-label', METIN.isaretDegistir);
     etiket.append(el('span', 'gizli', METIN.cevabin), girdi, el('span', 'birim', s.birim));
-    form.append(etiket);
+    // Düğme etiketin dışında: içeride olsa adı kutunun adına karışır.
+    const alan = el('div', 'sayi-alan');
+    alan.append(etiket, isaret);
+    form.append(alan);
     cevapOku = () => M.sayiOku(girdi.value) ?? undefined;
   } else if (s.tur === 'sirala') {
     const sira = [...o.sira];
@@ -2090,6 +2094,8 @@ function soruCiz(t) {
   function cevapIsle(cevap) {
     if (t.sonuclar.length !== i) return; // çift tık
     const sonuc = M.denetle(o, cevap);
+    // "1.500" iki okumalı gelir ([1500, 1.5]); kayda ve ekrana doğru sayılan okuma, yoksa ilki girer.
+    if (s.tur === 'sayisal' && Array.isArray(cevap)) cevap = cevap.find(c => M.denetle(o, c).dogru) ?? cevap[0];
     t.sonuclar.push({ o, cevap, ...sonuc, sure_ms: Math.round(performance.now() - soruBasla) });
     form.querySelectorAll('input, button').forEach(x => { x.disabled = true; });
     form.querySelectorAll('.secenek').forEach(e => {
@@ -2195,7 +2201,7 @@ async function tekrarBaslat(no) {
   soruCiz(aktifTest);
 }
 
-const tekrarSonuclari = t => Tekrar.dugumSonuclari(t.sonuclar.map(x => ({ dugum_id: x.o.d.id, soru: `${x.o.d.id}/${x.o.soru.id}`, dogru: x.dogru })));
+const tekrarSonuclari = t => Tekrar.dugumSonuclari(t.sonuclar.map(x => ({ dugum_id: x.o.d.id, soru: x.o.soru.id, dogru: x.dogru })));
 // Düğüm başına bir olay, oturum sonunda.
 function tekrarKaydet(t) {
   aktifTest = null;

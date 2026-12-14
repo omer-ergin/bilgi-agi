@@ -1,5 +1,5 @@
 // Düğüm testinin saf mantığı (DOM yok): soru seçimi, karıştırma, parametre üretimi, formül, denetim, puan.
-// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=3bb1922243'` ile yüklenir; ikisinde de globalThis.TestMotoru.
+// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=eae6685537'` ile yüklenir; ikisinde de globalThis.TestMotoru.
 globalThis.TestMotoru = (() => {
   'use strict';
   const SORU_SAYISI = 10; // docs/01 §2.4: varsayılan 10 soru, 8 doğru geçer (≥ %80)
@@ -100,22 +100,32 @@ globalThis.TestMotoru = (() => {
     return o;
   }
 
-  // "3,5", "3.5", " 3,5 " kabul; başka biçim null.
+  // "3,5", "3.5", " 3,5 ", "1.500,5", "1.500.000" kabul; başka biçim null.
+  // "1.500" hem binlik (1500) hem ondalık (1,5) okunabilir: iki okuma [1500, 1.5] döner, denetle ikisini de dener.
   function sayiOku(metin) {
-    const s = String(metin).trim().replace(',', '.');
+    let s = String(metin).trim();
+    if (/^[-+]?[1-9]\d{0,2}(\.\d{3})+(,\d*)?$/.test(s)) {
+      if (!s.includes(',') && s.split('.').length === 2) return [Number(s.replace('.', '')), Number(s)];
+      s = s.replace(/\./g, '');
+    }
+    s = s.replace(',', '.');
     return /^[-+]?(\d+(\.\d*)?|\.\d+)$/.test(s) ? Number(s) : null;
   }
   const yakin = (a, b, tol) => Math.abs(a - b) <= tol + 1e-9 * Math.max(1, Math.abs(b));
 
-  // cevap: seçmeli türde harf, sirala'da harf listesi, sayisal'da sayı; null = bilmiyorum.
+  // cevap: seçmeli türde harf, sirala'da harf listesi, sayisal'da sayı ya da sayiOku'nun iki okuması; null = bilmiyorum.
   // Döner: { dogru, neden } — neden yalnız yanlış cevabın neden_yanlis karşılığı varsa dolu.
   function denetle(o, cevap) {
     const s = o.soru;
     if (cevap === null || cevap === undefined) return { dogru: false, neden: null };
     if (s.tur === 'sayisal') {
-      if (yakin(cevap, o.dogru, s.tolerans)) return { dogru: true, neden: null };
+      const adaylar = [].concat(cevap);
+      if (adaylar.some(c => yakin(c, o.dogru, s.tolerans))) return { dogru: true, neden: null };
       const m = (s.neden_yanlis || []).find(m => {
-        try { return yakin(cevap, 'formul' in m ? formulHesapla(m.formul, o.degerler || {}) : m.cevap, s.tolerans); } catch { return false; }
+        try {
+          const h = 'formul' in m ? formulHesapla(m.formul, o.degerler || {}) : m.cevap;
+          return adaylar.some(c => yakin(c, h, s.tolerans));
+        } catch { return false; }
       });
       return { dogru: false, neden: m ? m.neden : null };
     }

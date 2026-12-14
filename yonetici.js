@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=3bb1922243';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=eae6685537';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -207,7 +207,7 @@ async function icgoruGoster() {
     const k = r.sik_yanlis == null ? null : String(r.sik_yanlis);
     // Şık anahtarı istemciden gelir: yalnız sorunun gerçekten sahip olduğu anahtar metne çevrilir.
     const yanlis = k === null ? '–' : s?.secenekler && Object.hasOwn(s.secenekler, k) ? `${k}: ${kisalt(s.secenekler[k], 50)}` : k;
-    // 06-soru-surumu.sql: satır bir soru sürümüdür; metni sonradan değişen sorunun eski cevapları ayrı görünür.
+    // 05-veri.sql soru_istatistigi: satır bir soru sürümüdür; metni sonradan değişen sorunun eski cevapları ayrı görünür.
     const eski = r.soru_hash && s?.soru_hash && r.soru_hash !== s.soru_hash ? ' (eski sürüm)' : '';
     return { hucreler: [dugumAdi.get(r.dugum_id) || r.dugum_id, (kisalt(s?.kok) || r.soru_id) + eski, r.cevap, `%${Math.round(r.dogru_orani * 100)}`, yanlis, r.bilmiyorum, r.ort_sure_sn ?? '–'] };
   }));

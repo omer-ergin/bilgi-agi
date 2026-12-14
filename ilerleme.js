@@ -34,7 +34,9 @@ globalThis.Ilerleme = (() => {
   const yerelOku = (a, bos) => { try { return JSON.parse(localStorage.getItem(a)) || bos; } catch { return bos; } };
   const yerelYaz = (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); } catch { /* gizli pencere ya da kapalı depo: bellekte kalır */ } };
   const yerelSil = a => { try { localStorage.removeItem(a); } catch { /* yok say */ } };
-  const kimlikUret = () => globalThis.crypto?.randomUUID?.() ?? null;
+  // randomUUID yoksa (eski iOS) getRandomValues ile v4 kimlik; null kimlik sunucuda çift kayıt bırakır.
+  const kimlikUret = () => globalThis.crypto?.randomUUID?.()
+    ?? '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, c => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16));
   // Yalnız veri ve kısıt hataları (SQLSTATE 22xxx, 23xxx) kalıcıdır: satırın kendisi bozuk, yeniden göndermek düzeltmez.
   // Geri kalan her şey geçicidir ve satır kuyrukta kalır: ağ, oturum düşmesi (42501), zaman aşımı, PGRST…
   const kalici = e => typeof e?.code === 'string' && /^2[23][0-9A-Z]{3}$/.test(e.code);

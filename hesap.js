@@ -59,6 +59,8 @@ const METIN = {
     alinmis: 'Bu kullanıcı adı alınmış.',
     ag: 'Sunucuya ulaşılamadı. Bağlantını kontrol edip yeniden dene.',
     yukle: 'İlerleme yüklenemedi; sayfayı yenile.',
+    ayniSifre: 'Yeni şifre eskisiyle aynı olamaz.',
+    sonYonetici: 'Son yönetici hesabını silemezsin; önce başka bir yönetici ekle.',
   },
 };
 
@@ -68,6 +70,8 @@ function hataMetni(e) {
   if (/davet_kodu_gecersiz|database error saving new user/i.test(m)) return METIN.hata.davet;
   if (/already registered|already exists|duplicate/i.test(m)) return METIN.hata.alinmis;
   if (/invalid login credentials/i.test(m)) return METIN.hata.yanlis;
+  if (/different from the old/i.test(m)) return METIN.hata.ayniSifre;
+  if (/son_yonetici/i.test(m)) return METIN.hata.sonYonetici;
   if (/password/i.test(m)) return METIN.hata.sifre;
   if (/fetch|network/i.test(m)) return METIN.hata.ag;
   return m || METIN.hata.ag;
@@ -195,29 +199,13 @@ function hesapCipi(profil) {
   return kap;
 }
 
-// supabase/05-veri.sql çalıştırılmadıysa yeni sütunlar (ayrinti, istemci_kimlik…) ve olay tablosu yoktur.
-// Yazıcı o durumda temel sütunlarla yazar, olayları sessizce atar; giriş ve ilerleme bozulmaz.
-const SUTUN_YOK = new Set(['PGRST204', '42703', '42P10']);
-const TABLO_YOK = new Set(['PGRST205', '42P01']);
-function yazici(tablo, temel, uid) {
-  let zengin = true;
+function yazici(tablo, uid) {
   return async satirlar => {
     // Kuyruk bu kullanıcınındır; oturum düştüyse ya da başka hesaba geçildiyse gönderme (kayıt kuyrukta kalır).
     const { data } = await sb.auth.getSession();
     if (data.session?.user.id !== uid) throw Object.assign(new Error('oturum bu kullanıcıya ait değil'), { code: '' });
-    if (zengin) {
-      // istemci_kimlik benzersiz: yarıda kalıp yeniden gönderilen satır ikinci kez yazılmaz.
-      const { error } = await sb.from(tablo).upsert(satirlar, { onConflict: 'istemci_kimlik', ignoreDuplicates: true });
-      if (!error) return;
-      // Kod ya da metin eksik şemayı gösteriyorsa (sürüm farkıyla kod değişebilir) geri düş.
-      // 22xxx/23xxx: satırın kendisi hatalı (kısıt ihlali); mesajında "relation" geçse de şema eksikliği değildir.
-      const sema = !/^2[23]/.test(error.code || '') && (SUTUN_YOK.has(error.code) || TABLO_YOK.has(error.code) || /column|on conflict|schema cache|relation/i.test(error.message || ''));
-      if (!temel && sema) return; // olay tablosu yok: olay atılır
-      if (!temel || !sema) throw error;
-      zengin = false;
-      console.warn(`${tablo}: yeni sütunlar yok (supabase/05-veri.sql çalıştırılmadı); temel sütunlarla yazılıyor.`);
-    }
-    const { error } = await sb.from(tablo).insert(satirlar.map(s => Object.fromEntries(temel.map(k => [k, s[k]]))));
+    // istemci_kimlik benzersiz: yarıda kalıp yeniden gönderilen satır ikinci kez yazılmaz.
+    const { error } = await sb.from(tablo).upsert(satirlar, { onConflict: 'istemci_kimlik', ignoreDuplicates: true });
     if (error) throw error;
   };
 }
@@ -283,9 +271,9 @@ async function oturumuKur(oturum) {
 // Son durum yoksa false döner ve hiçbir şey bağlanmaz.
 function hesabiBagla(uid, profil, veri) {
   const yazicilar = {
-    denemeler: yazici('denemeler', ['dugum_id', 'dogru', 'toplam', 'gecti', 'tarih'], uid),
-    okumalar: yazici('okumalar', ['dugum_id', 'acilis', 'sure_sn'], uid),
-    olaylar: yazici('olaylar', null, uid),
+    denemeler: yazici('denemeler', uid),
+    okumalar: yazici('okumalar', uid),
+    olaylar: yazici('olaylar', uid),
   };
   const onceki = globalThis.Hesap;
   // Profil sayfası (bulut.js) hesap bilgisini buradan okur.
@@ -296,10 +284,11 @@ function hesabiBagla(uid, profil, veri) {
       const { error } = await sb.auth.updateUser({ password: sifre });
       if (error) throw new Error(hataMetni(error));
     },
-    // KVKK md. 11: sunucudaki bütün kayıtlar (soru ayrıntısı ve olaylar dahil); tablo yoksa o bölüm boş gelir.
+    // KVKK md. 11: sunucudaki bütün kayıtlar (soru ayrıntısı ve olaylar dahil); okumalar ya da olaylar tablosu yoksa o bölüm boş gelir.
+    // denemeler okunamazsa (internet yok, oturum düştü) hata fırlar; bulut.js o zaman yerel geçmişi indirir.
     async verilerim() {
-      const al = (t, sira) => hepsi(() => sb.from(t).select('*').eq('kullanici_id', uid).order(sira)).catch(() => null);
-      const [denemeler, okumalar, olaylar] = await Promise.all([al('denemeler', 'tarih'), al('okumalar', 'acilis'), al('olaylar', 'zaman')]);
+      const al = (t, sira) => hepsi(() => sb.from(t).select('*').eq('kullanici_id', uid).order(sira));
+      const [denemeler, okumalar, olaylar] = await Promise.all([al('denemeler', 'tarih'), al('okumalar', 'acilis').catch(() => null), al('olaylar', 'zaman').catch(() => null)]);
       return { hesap: profil, denemeler, okumalar, olaylar };
     },
     // Hesap ve bütün kayıtlar silinir (supabase/05-veri.sql hesabimi_sil; cascade).
