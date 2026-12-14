@@ -6,8 +6,8 @@
 //   olayYaz(tur, dugum_id, veri)   → olay günlüğü (yalnız hesapla; supabase/05-veri.sql)
 //   gorevYaz(dugum_id, not)        → pratik görev "yaptım" kaydı (olay: gorev_tamam; hesapsızken bu tarayıcıda)
 //   gorevler()                     → { <dugum_id>: { tarih, not } }
-//   tekrarYaz(dugum_id, dogru, sorular) → "Bugünün tekrarı" sonucu (olay: tekrar; hesapsızken bu tarayıcıda)
-//   tekrarlar()                    → [{ dugum_id, tarih, dogru }]
+//   tekrarYaz(dugum_id, dogru, sorular, sonuc?, vadesiz?) → "Bugünün tekrarı" sonucu (olay: tekrar; hesapsızken bu tarayıcıda)
+//   tekrarlar()                    → [{ dugum_id, tarih, dogru, sonuc?, vadesiz? }]
 //   gecmis()                       → { denemeler: [...], okumalar: [...], okumaSunucuda }
 //   dinle(fn)                      → fn(oku()) her değişimde; dönen işlev aboneliği bitirir
 //   bekleyenDinle(fn)              → fn(n): sunucuya gönderilemeyip bekleyen kayıt sayısı (gönderim denemesinden sonra)
@@ -49,7 +49,10 @@ globalThis.Ilerleme = (() => {
   let gorevler = yerelOku(GOREV_ANAHTAR, {});
   const gorevIsle = (dugum_id, tarih, not) => { if (dugum_id) gorevler[dugum_id] = { tarih, not: not || '' }; };
   let tekrarlar = yerelOku(TEKRAR_ANAHTAR, []);
-  const tekrarSatiri = (dugum_id, tarih, veri) => ({ dugum_id, tarih, dogru: !!veri?.dogru });
+  // sonuc: soru başına sonuç (açık hata hesabı, web/tekrar.js); eski olaylarda yok.
+  const tekrarSatiri = (dugum_id, tarih, veri) => ({
+    dugum_id, tarih, dogru: !!veri?.dogru, ...(veri?.sonuc && { sonuc: veri.sonuc }), ...(veri?.vadesiz && { vadesiz: true }),
+  });
   let yazicilar = null;
   let kuyrukAnahtari = null;
   let kuyruk = []; // [{ tablo, satir }]
@@ -83,11 +86,14 @@ globalThis.Ilerleme = (() => {
   let sonBekleyen = 0; // son bildirilen sayı
   const bekleyenHaber = () => { const n = sonBekleyen = bekleyen(); bekleyenDinleyiciler.forEach(fn => fn(n)); };
 
-  const gecmisSatiri = s => ({ dugum_id: s.dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih });
+  // ayrinti burada yalnız soru ve doğru olarak tutulur (açık hata hesabı, web/tekrar.js); tamamı sunucuya gider.
+  const kisaAyrinti = a => a?.map(({ soru, dogru }) => ({ soru, dogru }));
+  const gecmisSatiri = s => ({ dugum_id: s.dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih, ayrinti: kisaAyrinti(s.ayrinti) });
   // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5; hesap.js kayitlariTopla aynı kural).
+  // Hesapsız geçmiş kayit'tan kurulur; ayrinti bu yüzden kayit'ta da durur.
   function kayitIsle(s) {
     const o = kayit[s.dugum_id];
-    if (!o || !o.gecti || s.gecti) kayit[s.dugum_id] = { dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih };
+    if (!o || !o.gecti || s.gecti) kayit[s.dugum_id] = { dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih, ayrinti: kisaAyrinti(s.ayrinti) };
   }
 
   function kuyrugaEkle(tablo, satir) {
@@ -174,10 +180,11 @@ globalThis.Ilerleme = (() => {
       else yerelYaz(GOREV_ANAHTAR, gorevler);
     },
     gorevler: () => kopya(gorevler),
-    tekrarYaz(dugum_id, dogru, sorular = []) {
+    tekrarYaz(dugum_id, dogru, sorular = [], sonuc = null, vadesiz = false) {
       const tarih = new Date().toISOString();
-      tekrarlar.push(tekrarSatiri(dugum_id, tarih, { dogru }));
-      if (yazicilar) { kuyrugaEkle('olaylar', { tur: 'tekrar', dugum_id, veri: { dogru, soru: sorular }, istemci_zamani: tarih }); anlikYaz(); }
+      const veri = { dogru, soru: sorular, ...(sonuc && { sonuc }), ...(vadesiz && { vadesiz }) };
+      tekrarlar.push(tekrarSatiri(dugum_id, tarih, veri));
+      if (yazicilar) { kuyrugaEkle('olaylar', { tur: 'tekrar', dugum_id, veri, istemci_zamani: tarih }); anlikYaz(); }
       else yerelYaz(TEKRAR_ANAHTAR, tekrarlar);
     },
     tekrarlar: () => kopya(tekrarlar),
@@ -219,7 +226,7 @@ globalThis.Ilerleme = (() => {
         return true;
       }
       kayit = kayitlar;
-      denemeler = dn;
+      denemeler = dn.map(gecmisSatiri); // sunucunun tam ayrinti'si bu cihazın son durumunu şişirmesin
       okumalar = ok || [];
       gorevler = {};
       for (const g of gv) gorevIsle(g.dugum_id, g.zaman, g.veri?.not); // sunucudaki gorev_tamam olayları (zaman sırasıyla)

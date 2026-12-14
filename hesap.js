@@ -248,7 +248,7 @@ async function oturumuKur(oturum) {
   const [p, d, o, g] = await Promise.all([
     // '*': 05-veri.sql'in eklediği sütunlar (kurum, aydinlatma_surumu) varsa gelir, yoksa sorgu bozulmaz.
     sb.from('profiller').select('*').eq('id', uid).single(),
-    hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih').eq('kullanici_id', uid).order('tarih')),
+    hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih, ayrinti').eq('kullanici_id', uid).order('tarih')),
     hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'))
       .then(data => ({ data }), error => ({ error })),
     // Pratik görev ve tekrar kayıtları (olay: gorev_tamam, tekrar). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.

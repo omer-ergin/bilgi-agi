@@ -3,6 +3,16 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.52',
+    tarih: '2026-12-14',
+    baslik: 'Tekrar önce hatalarını soruyor',
+    maddeler: [
+      'Bugünün tekrarı önce yanlış yaptığın soruları getiriyor; doğru cevaplayınca o hata kapanıyor. Sayılar her seferinde değişiyor, ezber işe yaramıyor.',
+      'Vadesi gelmemiş derslerdeki hatalardan da günde en çok iki soru geliyor; bugün yaptığın hata bugün sorulmuyor.',
+      '25 dersin testinde aynı bilgiyi tekrar tekrar soran sorular değişti: PLA, PETG, NFC, ADC, PCIe, MOSFET ve diğerleri artık konunun farklı yönlerini soruyor.',
+    ],
+  },
+  {
     no: '1.51',
     tarih: '2026-12-14',
     baslik: 'Sayı cevapları ve küçük düzeltmeler',

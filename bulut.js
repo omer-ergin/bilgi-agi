@@ -1352,21 +1352,38 @@ function siradakiCiz() {
     eylem);
 }
 
-// Bugünün tekrarı (web/tekrar.js): geçilen dersler 1, 7, 30 gün sonra kısa tekrara düşer. Vadeli ders yoksa kart görünmez.
+// Bugünün tekrarı (web/tekrar.js): geçilen dersler 1, 7, 30 gün sonra kısa tekrara düşer; vadesi gelmemiş derslerin açık
+// hataları (en son cevabı yanlış soru) da en çok 2 tane eklenir. İkisi de yoksa kart görünmez.
 const tekrarKart = $('tekrar');
-// Ağda artık olmayan ya da sorulabilir sorusu kalmayan düğüm sessizce atlanır; oturuma ilk 5'i girer.
-const tekrarDugumleri = () => Tekrar.vadeliler(Tekrar.durumlar(kayitlar, Ilerleme.tekrarlar()), Date.now())
-  .map(id => dugumById.get(id)).filter(d => d && d.icerik && d.soru_sayisi > 0).slice(0, Tekrar.OTURUM);
+// Ağda artık olmayan ya da sorulabilir sorusu kalmayan düğüm sessizce atlanır; oturuma ilk 5 vadeli girer.
+// Bugün yapılan hata sorulmaz: doğru cevap az önce görüldü, ertesi gün sormak hatırlamayı ölçer.
+function tekrarDugumleri() {
+  const sorulur = d => d && d.icerik && d.soru_sayisi > 0;
+  const tekrarlar = Ilerleme.tekrarlar();
+  const vadeliIdler = Tekrar.vadeliler(Tekrar.durumlar(kayitlar, tekrarlar), Date.now());
+  const acik = Tekrar.acikHatalar(kayitlar, Ilerleme.gecmis().denemeler, tekrarlar);
+  const bugun = new Date().toDateString();
+  for (const [s, t] of acik) if (new Date(t).toDateString() === bugun) acik.delete(s);
+  const vadesiz = !Tekrar.vadesizHakki(tekrarlar, Date.now()) ? [] : [...acik].map(([s, t]) => [s.split('/')[0], t]).filter(([id]) => !vadeliIdler.includes(id) && sorulur(dugumById.get(id)))
+    .sort((a, b) => Date.parse(a[1]) - Date.parse(b[1])).slice(0, Tekrar.VADESIZ).map(([id]) => id);
+  return {
+    vadeli: vadeliIdler.map(id => dugumById.get(id)).filter(sorulur).slice(0, Tekrar.OTURUM),
+    hatali: [...new Set(vadesiz)].map(id => dugumById.get(id)),
+    vadesizHata: vadesiz.length,
+    acik,
+  };
+}
 function tekrarCiz() {
-  const ds = tekrarDugumleri();
-  tekrarKart.hidden = !ds.length;
-  if (!ds.length) return;
+  const { vadeli, hatali, vadesizHata } = tekrarDugumleri();
+  const konu = vadeli.length + hatali.length;
+  tekrarKart.hidden = !konu;
+  if (!konu) return;
   const ad = el('p', 'siradaki-ad', METIN.tekrarBaslik);
   ad.id = 'tekrarAd';
   const eylem = el('div', 'siradaki-eylem');
   eylem.append(dugme('birincil', METIN.basla, () => sayfaAc('tekrar')));
-  const soru = Math.min(Tekrar.OTURUM, ds.reduce((t, d) => t + d.soru_sayisi, 0)); // soru_sayisi yalnız sorulabilirleri sayar
-  tekrarKart.replaceChildren(ad, el('p', 'siradaki-bilgi', METIN.tekrarBilgi(ds.length, soru)), eylem);
+  const soru = Math.min(Tekrar.OTURUM, vadeli.reduce((t, d) => t + d.soru_sayisi, vadesizHata)); // soru_sayisi yalnız sorulabilirleri sayar
+  tekrarKart.replaceChildren(ad, el('p', 'siradaki-bilgi', METIN.tekrarBilgi(konu, soru)), eylem);
 }
 
 function yolCiz() {
@@ -2184,8 +2201,10 @@ function sonucCiz(t) {
 async function tekrarBaslat(no) {
   sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.yukleniyor));
   let havuzlar;
+  const { vadeli, hatali, acik } = tekrarDugumleri();
+  const yukle = async (d, v) => ({ dugum_id: d.id, vadeli: v, sorular: (await icerikGetir(d.id)).sorular });
   try {
-    havuzlar = await Promise.all(tekrarDugumleri().map(async d => ({ dugum_id: d.id, sorular: (await icerikGetir(d.id)).sorular })));
+    havuzlar = await Promise.all([...vadeli.map(d => yukle(d, true)), ...hatali.map(d => yukle(d, false))]);
   } catch (hata) {
     console.warn('tekrar içeriği yüklenemedi', hata);
     if (no === sayfaNo) sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi), dugme('birincil', METIN.yenidenYukle, () => sayfaAc('tekrar')));
@@ -2193,19 +2212,19 @@ async function tekrarBaslat(no) {
   }
   if (no !== sayfaNo) return;
   // Bazı parametre değerlerinde hesaplanamayan soru atlanır (testBaslat ile aynı).
-  const sorular = Tekrar.oturum(havuzlar).flatMap(({ dugum_id, soru }) => {
+  const sorular = Tekrar.oturum(havuzlar, acik).flatMap(({ dugum_id, soru }) => {
     try { return [{ ...M.hazirla(soru), d: dugumById.get(dugum_id) }]; } catch (e) { console.warn(soru.id, e); return []; }
   });
   if (!sorular.length) { sayfaGovde.replaceChildren(el('p', 'sayfa-bilgi', METIN.icerikYuklenemedi)); return; }
-  aktifTest = { tekrar: true, d: null, sorular, sonuclar: [], basla: performance.now() };
+  aktifTest = { tekrar: true, d: null, vadesiz: new Set(hatali.map(d => d.id)), sorular, sonuclar: [], basla: performance.now() };
   soruCiz(aktifTest);
 }
 
 const tekrarSonuclari = t => Tekrar.dugumSonuclari(t.sonuclar.map(x => ({ dugum_id: x.o.d.id, soru: x.o.soru.id, dogru: x.dogru })));
-// Düğüm başına bir olay, oturum sonunda.
+// Düğüm başına bir olay, oturum sonunda; soru başına sonuç açık hataları kapatır ya da açar.
 function tekrarKaydet(t) {
   aktifTest = null;
-  for (const x of tekrarSonuclari(t)) Ilerleme.tekrarYaz(x.dugum_id, x.dogru, x.sorular);
+  for (const x of tekrarSonuclari(t)) Ilerleme.tekrarYaz(x.dugum_id, x.dogru, x.sorular, x.sonuc, t.vadesiz.has(x.dugum_id));
   tekrarCiz();
 }
 
