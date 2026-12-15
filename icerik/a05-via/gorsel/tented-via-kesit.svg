@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-labelledby="title desc">
+  <title id="title">Açık ağızlı ve maskeyle örtülü via karşılaştırması</title>
+  <desc id="desc">İki dört katmanlı through-hole via kesiti. Üstteki örnekte lehim maskesi deliğin ağzını açık bırakır. Alttaki maskeyle örtülü örnekte lehim maskesi hem üst hem alt ağzın üstüne köprü gibi gerilir, ancak deliğin içi boş kalır ve delik yine 1. katmandan 4. katmana uzanır.</desc>
+  <rect width="360" height="440" fill="#ffffff"/>
+  <text x="16" y="30" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="700">Açık ağızlı ve tented via</text>
+
+  <g font-family="sans-serif">
+    <rect x="12" y="44" width="336" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="66" fill="#0f172a" font-size="15" font-weight="700">Açık ağızlı through-hole via</text>
+    <rect x="36" y="84" width="194" height="96" fill="#e2e8f0" stroke="#64748b"/>
+    <path d="M36 84H119M147 84H230M36 116H101M165 116H230M36 148H101M165 148H230M36 180H119M147 180H230" fill="none" stroke="#b45309" stroke-width="5"/>
+    <rect x="119" y="84" width="28" height="96" fill="#ffffff"/>
+    <path d="M119 84V180M147 84V180" fill="none" stroke="#b45309" stroke-width="5"/>
+    <path d="M36 78H103M163 78H230M36 186H103M163 186H230" fill="none" stroke="#15803d" stroke-width="5"/>
+    <text x="242" y="106" fill="#0f172a" font-size="14">Ağız açık</text>
+    <text x="242" y="136" fill="#475569" font-size="14">Prob değer</text>
+    <text x="242" y="166" fill="#475569" font-size="14">İçi boş</text>
+  </g>
+
+  <g font-family="sans-serif">
+    <rect x="12" y="214" width="336" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="236" fill="#0f172a" font-size="15" font-weight="700">Maskeyle örtülü (tented) via</text>
+    <rect x="36" y="254" width="194" height="96" fill="#e2e8f0" stroke="#64748b"/>
+    <path d="M36 254H119M147 254H230M36 286H101M165 286H230M36 318H101M165 318H230M36 350H119M147 350H230" fill="none" stroke="#b45309" stroke-width="5"/>
+    <rect x="119" y="254" width="28" height="96" fill="#ffffff"/>
+    <path d="M119 254V350M147 254V350" fill="none" stroke="#b45309" stroke-width="5"/>
+    <path d="M36 248H230M36 356H230" fill="none" stroke="#15803d" stroke-width="5"/>
+    <text x="242" y="266" fill="#15803d" font-size="14" font-weight="600">Maske köprü</text>
+    <text x="242" y="306" fill="#0f172a" font-size="14">İçi hâlâ boş</text>
+    <text x="242" y="346" fill="#475569" font-size="14">Tür değişmez</text>
+  </g>
+
+  <g font-family="sans-serif" font-size="14" fill="#1e293b">
+    <path d="M16 394H40" stroke="#b45309" stroke-width="5"/>
+    <text x="46" y="399">Bakır</text>
+    <rect x="100" y="387" width="20" height="14" fill="#e2e8f0" stroke="#64748b"/>
+    <text x="126" y="399">Yalıtkan</text>
+    <path d="M196 394H220" stroke="#15803d" stroke-width="5"/>
+    <text x="226" y="399">Lehim maskesi</text>
+    <text x="16" y="426" fill="#475569">İki yüzü örtülü (IPC-4761 Tip I-b) örnek.</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250">
+  <rect width="380" height="250" fill="#ffffff" />
+  <title>RFID Bantları İçinde NFC'nin Konumu</title>
+  <desc>RFID ailesi LF 125 kHz, HF 13,56 MHz ve UHF 868 MHz bantlarına ayrılır. NFC yalnızca HF 13,56 MHz bölmesinin içinde ve 4-10 cm menzil sınırıyla yer alır.</desc>
+  <rect x="14" y="14" width="352" height="222" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="28" y="38" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">RFID Ailesi (Frekans Bantları)</text>
+
+  <rect x="24" y="52" width="94" height="170" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="71" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#334155">LF</text>
+  <text x="71" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">125 kHz</text>
+  <text x="71" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">NFC değil</text>
+
+  <rect x="126" y="52" width="132" height="170" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="192" y="76" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">HF</text>
+  <text x="192" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">13,56 MHz</text>
+  <rect x="136" y="106" width="112" height="108" rx="6" fill="#2563eb" />
+  <text x="192" y="132" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#ffffff">NFC</text>
+  <text x="192" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#dbeafe">~4-10 cm</text>
+  <text x="192" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff">Telefon</text>
+  <text x="192" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff">okur/yazar</text>
+
+  <rect x="266" y="52" width="90" height="170" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="311" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#334155">UHF</text>
+  <text x="311" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">868 MHz</text>
+  <text x="311" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">NFC değil</text>
+</svg>

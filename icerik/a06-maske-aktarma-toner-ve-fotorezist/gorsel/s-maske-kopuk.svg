@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect x="0" y="0" width="380" height="230" fill="#ffffff" />
+  <title>Toner transfer sonrası kalın ve ince iz görünümü</title>
+  <desc>Bakır plaka üzerinde siyah toner maskesi: üstte SEN-7 yazısı soldan sağa düz okunuyor; dört pedi bağlayan iki yatay izden üstteki kalın ve kesintisiz, alttaki ince izin ortasında bakırın göründüğü açık bir boşluk var; izler arasında temas yok.</desc>
+
+  <rect x="20" y="18" width="340" height="194" rx="8" fill="#e5a566" stroke="#8c5319" stroke-width="2" />
+
+  <text x="190" y="58" text-anchor="middle" font-family="monospace, sans-serif" font-size="18" font-weight="700" fill="#18181b">SEN-7</text>
+
+  
+  <line x1="72" y1="104" x2="308" y2="104" stroke="#18181b" stroke-width="12" />
+
+  
+  <line x1="72" y1="162" x2="174" y2="162" stroke="#18181b" stroke-width="6" />
+  <line x1="208" y1="162" x2="308" y2="162" stroke="#18181b" stroke-width="6" />
+
+  
+  <circle cx="72" cy="104" r="14" fill="#18181b" />
+  <circle cx="72" cy="104" r="4.5" fill="#e5a566" />
+  <circle cx="308" cy="104" r="14" fill="#18181b" />
+  <circle cx="308" cy="104" r="4.5" fill="#e5a566" />
+  <circle cx="72" cy="162" r="12" fill="#18181b" />
+  <circle cx="72" cy="162" r="4" fill="#e5a566" />
+  <circle cx="308" cy="162" r="12" fill="#18181b" />
+  <circle cx="308" cy="162" r="4" fill="#e5a566" />
+</svg>

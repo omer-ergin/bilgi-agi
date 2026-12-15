@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 365">
+  <rect width="400" height="365" fill="#ffffff" />
+  <title>Mikrodenetleyici ve SBC açılış katmanları karşılaştırması</title>
+  <desc>Solda mikrodenetleyicide enerjiden sonra Flash'taki tek programın doğrudan başlayıp pinlere eriştiği, sağda ise SBC'de enerji sonrası önyükleyici, Linux çekirdeği, servisler ve en son kullanıcının programının SD karttan yüklendiği gösteriliyor.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Açılış ve çalışma katmanları</text>
+
+  <line x1="200" y1="44" x2="200" y2="350" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5" />
+
+  <text x="104" y="54" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f766e">Mikrodenetleyici</text>
+
+  <rect x="22" y="68" width="164" height="34" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="104" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Enerji gelir</text>
+
+  <line x1="104" y1="102" x2="104" y2="122" stroke="#475569" stroke-width="1.8" />
+  <polygon points="104,124 99,116 109,116" fill="#475569" />
+
+  <rect x="22" y="124" width="164" height="50" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.8" />
+  <text x="104" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#134e4a">Flash'taki tek</text>
+  <text x="104" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#134e4a">program başlar</text>
+
+  <line x1="104" y1="174" x2="104" y2="194" stroke="#475569" stroke-width="1.8" />
+  <polygon points="104,196 99,188 109,188" fill="#475569" />
+
+  <rect x="22" y="196" width="164" height="50" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="104" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Pinlere doğrudan</text>
+  <text x="104" y="237" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">erişim</text>
+
+  <text x="104" y="326" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">İşletim sistemi yok</text>
+  <text x="104" y="346" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Hemen başlar</text>
+
+  <text x="296" y="54" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">SBC (Linux)</text>
+
+  <rect x="214" y="68" width="164" height="34" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="296" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Enerji gelir</text>
+
+  <line x1="296" y1="102" x2="296" y2="114" stroke="#475569" stroke-width="1.8" />
+  <polygon points="296,116 291,109 301,109" fill="#475569" />
+
+  <rect x="214" y="116" width="164" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="296" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Önyükleyici</text>
+
+  <line x1="296" y1="150" x2="296" y2="162" stroke="#475569" stroke-width="1.8" />
+  <polygon points="296,164 291,157 301,157" fill="#475569" />
+
+  <rect x="214" y="164" width="164" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="296" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Linux çekirdeği</text>
+
+  <line x1="296" y1="198" x2="296" y2="210" stroke="#475569" stroke-width="1.8" />
+  <polygon points="296,212 291,205 301,205" fill="#475569" />
+
+  <rect x="214" y="212" width="164" height="34" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="296" y="234" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Servisler</text>
+
+  <line x1="296" y1="246" x2="296" y2="258" stroke="#475569" stroke-width="1.8" />
+  <polygon points="296,260 291,253 301,253" fill="#475569" />
+
+  <rect x="214" y="260" width="164" height="38" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8" />
+  <text x="296" y="284" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Senin programın</text>
+
+  <text x="296" y="326" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">SD karttan yüklenir</text>
+  <text x="296" y="346" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Saniyeler sürer</text>
+</svg>

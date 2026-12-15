@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-labelledby="title desc">
+  <title id="title">Dört katmanlı kart kesiti</title>
+  <desc id="desc">Dört bakır katmanlı kart kesiti. Kaplamalı delik 1. üst dış katmandan 4. alt dış katmana kadar uzanır ve içi boştur. 2. ve 3. katmanlardaki bakırlar delik duvarından boşlukla ayrılmıştır. Yeşil yüzey katmanı 1. üst yüzde delik ağzını açık bırakır, 4. alt yüzde ise deliğin ağzı boyunca kesintisiz uzanır.</desc>
+  <rect width="360" height="250" fill="#ffffff"/>
+  <text x="16" y="28" fill="#0f172a" font-family="sans-serif" font-size="16" font-weight="700">Dört katmanlı kart kesiti</text>
+
+  <rect x="50" y="56" width="276" height="126" fill="#e2e8f0" stroke="#64748b"/>
+  <path d="M50 56H174M202 56H326M50 98H152M224 98H326M50 140H152M224 140H326M50 182H174M202 182H326" fill="none" stroke="#b45309" stroke-width="5"/>
+  <rect x="174" y="56" width="28" height="126" fill="#ffffff"/>
+  <path d="M174 56V182M202 56V182" fill="none" stroke="#b45309" stroke-width="5"/>
+  <path d="M50 50H156M220 50H326M50 188H326" fill="none" stroke="#15803d" stroke-width="5"/>
+
+  <g font-family="sans-serif" font-size="14" fill="#334155">
+    <text x="26" y="61">1</text>
+    <text x="26" y="103">2</text>
+    <text x="26" y="145">3</text>
+    <text x="26" y="187">4</text>
+  </g>
+
+  <g font-family="sans-serif" font-size="14" fill="#1e293b">
+    <path d="M16 224H40" stroke="#b45309" stroke-width="5"/>
+    <text x="46" y="229">Bakır</text>
+    <rect x="100" y="217" width="20" height="14" fill="#e2e8f0" stroke="#64748b"/>
+    <text x="126" y="229">Yalıtkan</text>
+    <path d="M196 224H220" stroke="#15803d" stroke-width="5"/>
+    <text x="226" y="229">Lehim maskesi</text>
+  </g>
+</svg>

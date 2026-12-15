@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" width="400" height="322">
+  <title>M.2 anahtar türleri ve çentik pin aralıkları</title>
+  <desc>M, B+M ve E anahtarlı üç M.2 kartının konnektör kenarları: M anahtarında pin 59-66, B+M anahtarında pin 12-19 ve pin 59-66, E anahtarında pin 24-31 aralığında çentik bulunur.</desc>
+  <rect x="0" y="0" width="400" height="322" fill="#ffffff"/>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">M.2 anahtar türleri ve çentik yerleri</text>
+
+  <text x="20" y="56" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">M anahtarı — SATA / PCIe x4 (NVMe)</text>
+  <rect x="20" y="64" width="360" height="28" rx="4" fill="#e8f0fe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="20" y="80" width="360" height="12" fill="#d97706"/>
+  <rect x="298" y="74" width="38" height="20" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="299" y="90" width="36" height="5" fill="#ffffff"/>
+  <text x="317" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">pin 59–66</text>
+
+  <text x="20" y="136" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065f46">B+M anahtarı — SATA / PCIe x2</text>
+  <rect x="20" y="144" width="360" height="28" rx="4" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+  <rect x="20" y="160" width="360" height="12" fill="#d97706"/>
+  <rect x="73" y="154" width="38" height="20" fill="#ffffff" stroke="#047857" stroke-width="1.5"/>
+  <rect x="74" y="170" width="36" height="5" fill="#ffffff"/>
+  <rect x="298" y="154" width="38" height="20" fill="#ffffff" stroke="#047857" stroke-width="1.5"/>
+  <rect x="299" y="170" width="36" height="5" fill="#ffffff"/>
+  <text x="92" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">pin 12–19</text>
+  <text x="317" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">pin 59–66</text>
+
+  <text x="20" y="216" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">E anahtarı — Wi-Fi / Bluetooth</text>
+  <rect x="20" y="224" width="360" height="28" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="20" y="240" width="360" height="12" fill="#d97706"/>
+  <rect x="130" y="234" width="38" height="20" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="131" y="250" width="36" height="5" fill="#ffffff"/>
+  <text x="149" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">pin 24–31</text>
+
+  <text x="20" y="294" font-family="sans-serif" font-size="14" fill="#334155">B+M kart M yuvasına fiziksel olarak oturur;</text>
+  <text x="20" y="312" font-family="sans-serif" font-size="14" fill="#334155">çalışmayı kılavuzdaki arayüz satırı belirler.</text>
+</svg>
+

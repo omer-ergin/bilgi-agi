@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350">
+  <rect width="400" height="350" fill="#ffffff" />
+  <title>Köprüleşme, lehim topu ve ıslatmama karşılaştırması</title>
+  <desc>Üç yatay panelde üç yaygın lehim kusuru gösteriliyor: üstte iki komşu entegre pad'ini birleştiren köprüleşme, ortada direnç yakınında yeşil maske üstünde ayrı duran lehim topu, altta ise bakır pad üstünde yayılmadan top kalmış ıslatmama.</desc>
+
+  
+  <rect x="16" y="14" width="368" height="98" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="28" y="28" width="154" height="70" rx="4" fill="#2e7d32" />
+  <rect x="44" y="28" width="122" height="18" fill="#1e293b" />
+  
+  <rect x="50" y="54" width="22" height="34" rx="2" fill="#d99b26" />
+  <rect x="94" y="54" width="22" height="34" rx="2" fill="#d99b26" />
+  <rect x="138" y="54" width="22" height="34" rx="2" fill="#d99b26" />
+  
+  <rect x="55" y="46" width="12" height="34" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+  
+  <path d="M 96 58 L 158 58 L 158 84 L 96 84 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <rect x="99" y="46" width="12" height="28" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="143" y="46" width="12" height="28" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <text x="196" y="50" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Köprüleşme</text>
+  <text x="196" y="72" font-family="sans-serif" font-size="14" fill="#334155">Komşu pad'ler</text>
+  <text x="196" y="92" font-family="sans-serif" font-size="14" fill="#334155">lehimle birleşik</text>
+
+  
+  <rect x="16" y="126" width="368" height="98" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="28" y="140" width="154" height="70" rx="4" fill="#2e7d32" />
+  
+  <rect x="44" y="160" width="20" height="30" rx="2" fill="#d99b26" />
+  <rect x="108" y="160" width="20" height="30" rx="2" fill="#d99b26" />
+  <rect x="47" y="163" width="16" height="24" rx="2" fill="#cbd5e1" />
+  <rect x="109" y="163" width="16" height="24" rx="2" fill="#cbd5e1" />
+  <rect x="60" y="164" width="52" height="22" rx="2" fill="#1e293b" />
+  <rect x="60" y="164" width="8" height="22" fill="#e2e8f0" />
+  <rect x="104" y="164" width="8" height="22" fill="#e2e8f0" />
+  
+  <circle cx="154" cy="162" r="7" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <circle cx="152" cy="160" r="2" fill="#ffffff" />
+  <circle cx="154" cy="162" r="14" fill="none" stroke="#fde047" stroke-width="1.5" stroke-dasharray="3,2" />
+  <text x="196" y="162" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Lehim topu</text>
+  <text x="196" y="184" font-family="sans-serif" font-size="14" fill="#334155">Maske üstünde</text>
+  <text x="196" y="204" font-family="sans-serif" font-size="14" fill="#334155">ayrı küçük tane</text>
+
+  
+  <rect x="16" y="238" width="368" height="98" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="28" y="252" width="154" height="70" rx="4" fill="#2e7d32" />
+  
+  <rect x="52" y="266" width="106" height="42" rx="3" fill="#d99b26" stroke="#92400e" stroke-width="1.5" />
+  
+  <circle cx="86" cy="287" r="14" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <ellipse cx="82" cy="282" rx="4" ry="3" fill="#ffffff" />
+  <text x="196" y="274" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Islatmama</text>
+  <text x="196" y="296" font-family="sans-serif" font-size="14" fill="#334155">Lehim top olur,</text>
+  <text x="196" y="316" font-family="sans-serif" font-size="14" fill="#334155">pad yüzeyi açık</text>
+</svg>

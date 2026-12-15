@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206">
+  <title>K12 kartının 9 günlük tekrar kaydı</title>
+  <desc>1. günden 9. güne uzanan çizgide K12 kartının kaydı. 1. günde ilk öğrenme karesi, +1 gün sonra 2. günde Y işareti, +1 gün sonra 3. günde D işareti, +2 gün sonra 5. günde Y işareti ve +4 gün sonra 9. günde Y işareti yer alıyor.</desc>
+  <rect x="0" y="0" width="400" height="206" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Açıklama -->
+    <rect x="16" y="13" width="13" height="13" fill="#334155"/>
+    <text x="35" y="24">İlk öğrenme</text>
+    <circle cx="152" cy="19" r="7" fill="#15803d"/>
+    <text x="166" y="24">D: tam doğru</text>
+    <circle cx="22" cy="43" r="7" fill="#b91c1c"/>
+    <text x="35" y="48">Y: hatırlanamadı veya eksik</text>
+
+    <!-- Gün başlıkları -->
+    <text x="14" y="84" font-weight="bold" fill="#475569">Gün</text>
+    <g text-anchor="middle" fill="#475569">
+      <text x="52" y="84">1</text>
+      <text x="92" y="84">2</text>
+      <text x="132" y="84">3</text>
+      <text x="172" y="84">4</text>
+      <text x="212" y="84">5</text>
+      <text x="252" y="84">6</text>
+      <text x="292" y="84">7</text>
+      <text x="332" y="84">8</text>
+      <text x="372" y="84">9</text>
+    </g>
+
+    <!-- Dikey gün çizgileri -->
+    <g stroke="#f1f5f9" stroke-width="1">
+      <line x1="52" y1="92" x2="52" y2="170"/>
+      <line x1="92" y1="92" x2="92" y2="170"/>
+      <line x1="132" y1="92" x2="132" y2="170"/>
+      <line x1="172" y1="92" x2="172" y2="170"/>
+      <line x1="212" y1="92" x2="212" y2="170"/>
+      <line x1="252" y1="92" x2="252" y2="170"/>
+      <line x1="292" y1="92" x2="292" y2="170"/>
+      <line x1="332" y1="92" x2="332" y2="170"/>
+      <line x1="372" y1="92" x2="372" y2="170"/>
+    </g>
+
+    <!-- K12 satırı -->
+    <text x="14" y="159" font-weight="bold">K12</text>
+    <line x1="52" y1="154" x2="372" y2="154" stroke="#cbd5e1" stroke-width="2"/>
+    <g fill="none" stroke="#334155" stroke-width="2">
+      <path d="M52 146Q72 122 92 142"/>
+      <path d="M92 142Q112 122 132 142"/>
+      <path d="M132 142Q172 110 212 142"/>
+      <path d="M212 142Q292 98 372 142"/>
+    </g>
+    <g text-anchor="middle" fill="#334155">
+      <text x="72" y="120">+1</text>
+      <text x="112" y="120">+1</text>
+      <text x="172" y="116">+2</text>
+      <text x="292" y="112">+4</text>
+    </g>
+    <rect x="45" y="147" width="14" height="14" fill="#334155"/>
+    <circle cx="92" cy="154" r="11" fill="#b91c1c"/>
+    <circle cx="132" cy="154" r="11" fill="#15803d"/>
+    <circle cx="212" cy="154" r="11" fill="#b91c1c"/>
+    <circle cx="372" cy="154" r="11" fill="#b91c1c"/>
+    <g fill="#ffffff" font-weight="bold" text-anchor="middle">
+      <text x="92" y="159">Y</text>
+      <text x="132" y="159">D</text>
+      <text x="212" y="159">Y</text>
+      <text x="372" y="159">Y</text>
+    </g>
+
+    <text x="16" y="192" fill="#475569">Yay üstü: gün cinsinden tekrar aralığı</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 330" font-family="sans-serif">
+  <title>PLA için sıcaklık basamakları</title>
+  <desc>0 ile 220 °C arasındaki dikey sıcaklık çubuğu PLA'nın üç bölgesini gösterir: 0-60 °C sert kullanım aralığı (mavi), 60-150 °C yumuşama aralığı (turuncu), 150-220 °C erime ve baskı aralığı (kırmızı). Sağda 25 °C oda, 47 °C araç kabin havası, 60-65 °C Tg yumuşama eşiği, 69 °C güneşte torpido, 150-160 °C erime aralığı ve 210 °C baskı ucu işaretlidir.</desc>
+  <rect width="380" height="330" fill="#ffffff"/>
+
+  <text x="190" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">PLA sıcaklık basamakları</text>
+
+  <!-- Dikey sıcaklık çubuğu: 0°C=309, 220°C=45 (1.2 px / °C) -->
+  <rect x="54" y="45" width="22" height="84" fill="#dc2626"/>
+  <rect x="54" y="129" width="22" height="108" fill="#ea580c"/>
+  <rect x="54" y="237" width="22" height="72" fill="#2563eb"/>
+  <rect x="54" y="45" width="22" height="264" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Sol eksen değerleri -->
+  <line x1="49" y1="69" x2="54" y2="69" stroke="#334155" stroke-width="1.2"/>
+  <text x="46" y="74" text-anchor="end" font-size="14" fill="#475569">200°</text>
+
+  <line x1="49" y1="129" x2="54" y2="129" stroke="#334155" stroke-width="1.2"/>
+  <text x="46" y="134" text-anchor="end" font-size="14" fill="#475569">150°</text>
+
+  <line x1="49" y1="237" x2="54" y2="237" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="46" y="242" text-anchor="end" font-size="14" font-weight="bold" fill="#c2410c">60°</text>
+
+  <line x1="49" y1="309" x2="54" y2="309" stroke="#334155" stroke-width="1.2"/>
+  <text x="46" y="314" text-anchor="end" font-size="14" fill="#475569">0°</text>
+
+  <!-- 210 °C Baskı ucu -->
+  <polyline points="76,57 108,57" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="76" cy="57" r="3" fill="#dc2626"/>
+  <text x="114" y="62" font-size="14" fill="#1f2937">~210 °C  Baskı ucu (nozzle)</text>
+
+  <!-- 150-160 °C Erime -->
+  <polyline points="76,123 108,116" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="76" cy="123" r="3" fill="#dc2626"/>
+  <text x="114" y="121" font-size="14" fill="#1f2937">~150–160 °C  Erime aralığı</text>
+
+  <!-- 69 °C Güneşte torpido -->
+  <polyline points="76,226 88,226 88,172 108,172" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="76" cy="226" r="3" fill="#ea580c"/>
+  <text x="114" y="177" font-size="14" fill="#1f2937">~69 °C  Güneşte torpido</text>
+
+  <!-- 60-65 °C Tg yumuşama eşiği (vurgulu) -->
+  <polyline points="76,234 98,234 98,217 108,217" fill="none" stroke="#c2410c" stroke-width="1.5"/>
+  <circle cx="76" cy="234" r="3.5" fill="#c2410c"/>
+  <rect x="108" y="202" width="256" height="30" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="118" y="222" font-size="14" font-weight="bold" fill="#9a3412">~60–65 °C  Tg (yumuşama)</text>
+
+  <!-- 47 °C Kabin havası -->
+  <polyline points="76,253 98,253 98,262 108,262" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="76" cy="253" r="3" fill="#2563eb"/>
+  <text x="114" y="267" font-size="14" fill="#1f2937">~47 °C  Araç kabin havası</text>
+
+  <!-- 25 °C Oda -->
+  <polyline points="76,279 88,279 88,303 108,303" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="76" cy="279" r="3" fill="#2563eb"/>
+  <text x="114" y="308" font-size="14" fill="#1f2937">~25 °C  Oda (sert; sünme)</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 374" width="400" height="374">
+  <rect width="400" height="374" fill="#ffffff"/>
+  <title>Ortak kanalda ana akış ve ileti dizisi karşılaştırması</title>
+  <desc>Üst kutuda aynı kanalda iki ayrı soruya gelen yanıtların ana akışa düz yazıldığı ve konuların birbirine karıştığı görülür. Alt kutuda her yanıt kendi sorusunun altında ileti dizisi olarak girintili biçimde toplanmıştır.</desc>
+
+  <!-- Üst kutu: Ana akışa saçılmış -->
+  <rect x="14" y="14" width="372" height="162" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="28" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Ana akışta karışan yanıtlar</text>
+
+  <rect x="26" y="52" width="348" height="24" rx="5" fill="#ffffff"/>
+  <text x="36" y="69" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b">A: 3B yazıcı bugün boş mu?</text>
+
+  <rect x="26" y="82" width="348" height="24" rx="5" fill="#ffffff"/>
+  <text x="36" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b">B: Sensör sürücüsü nerede?</text>
+
+  <rect x="26" y="112" width="348" height="24" rx="5" fill="#ffffff"/>
+  <text x="36" y="129" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">C: 15.00'ten sonra boş.</text>
+
+  <rect x="26" y="142" width="348" height="24" rx="5" fill="#ffffff"/>
+  <text x="36" y="159" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">D: Depoda v2 altında.</text>
+
+  <!-- Alt kutu: İleti dizisiyle ayrılmış -->
+  <rect x="14" y="192" width="372" height="168" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="28" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#065f46">İleti dizisiyle (thread) ayrılmış</text>
+
+  <!-- 1. konu -->
+  <rect x="26" y="230" width="348" height="24" rx="5" fill="#ffffff"/>
+  <text x="36" y="247" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">A: 3B yazıcı bugün boş mu?</text>
+
+  <line x1="42" y1="256" x2="42" y2="282" stroke="#059669" stroke-width="2.2"/>
+  <rect x="52" y="260" width="322" height="24" rx="5" fill="#ffffff"/>
+  <text x="62" y="277" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">C: 15.00'ten sonra boş.</text>
+
+  <!-- 2. konu -->
+  <rect x="26" y="294" width="348" height="24" rx="5" fill="#ffffff"/>
+  <text x="36" y="311" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">B: Sensör sürücüsü nerede?</text>
+
+  <line x1="42" y1="320" x2="42" y2="346" stroke="#059669" stroke-width="2.2"/>
+  <rect x="52" y="324" width="322" height="24" rx="5" fill="#ffffff"/>
+  <text x="62" y="341" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">D: Depoda v2 altında.</text>
+</svg>

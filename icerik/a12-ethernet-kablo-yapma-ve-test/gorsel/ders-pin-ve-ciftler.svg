@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 312">
+  <rect width="400" height="312" fill="#ffffff" />
+  <title>RJ45 pin sırası, T568A ve T568B çift yerleşimi</title>
+  <desc>Üstte kontakları yukarıda, tırnağı altta ve kablosu aşağı dönük RJ45 fişinde 1'den 8'e pinler soldan sağa sıralı. Altta T568A ve T568B renk dizilimleri yan yana; 1-2 ile 3-6 çiftlerinde turuncu ve yeşil yer değiştiriyor, 4-5 mavi ve 7-8 kahverengi sabit kalıyor, 3 ve 6 numaralı pinler mavi çiftin üzerinden tek çift olarak birleşiyor.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Üstten bakış: kontaklar üstte, tırnak altta</text>
+
+  
+  <rect x="52" y="36" width="296" height="60" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <rect x="172" y="96" width="56" height="22" fill="#cbd5e1" stroke="#334155" stroke-width="1.5" />
+  <text x="238" y="113" font-family="sans-serif" font-size="14" fill="#475569">kablo sana doğru</text>
+
+  
+  <g fill="#eab308" stroke="#854d0e" stroke-width="1">
+    <rect x="66" y="40" width="16" height="22" rx="2" />
+    <rect x="102" y="40" width="16" height="22" rx="2" />
+    <rect x="138" y="40" width="16" height="22" rx="2" />
+    <rect x="174" y="40" width="16" height="22" rx="2" />
+    <rect x="210" y="40" width="16" height="22" rx="2" />
+    <rect x="246" y="40" width="16" height="22" rx="2" />
+    <rect x="282" y="40" width="16" height="22" rx="2" />
+    <rect x="318" y="40" width="16" height="22" rx="2" />
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="74" y="84">1</text>
+    <text x="110" y="84">2</text>
+    <text x="146" y="84">3</text>
+    <text x="182" y="84">4</text>
+    <text x="218" y="84">5</text>
+    <text x="254" y="84">6</text>
+    <text x="290" y="84">7</text>
+    <text x="326" y="84">8</text>
+  </g>
+
+  <line x1="16" y1="130" x2="384" y2="130" stroke="#e2e8f0" stroke-width="1.5" />
+
+  
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569" text-anchor="middle">
+    <text x="92" y="150">1</text>
+    <text x="130" y="150">2</text>
+    <text x="168" y="150">3</text>
+    <text x="206" y="150">4</text>
+    <text x="244" y="150">5</text>
+    <text x="282" y="150">6</text>
+    <text x="320" y="150">7</text>
+    <text x="358" y="150">8</text>
+  </g>
+
+  
+  <text x="16" y="177" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">T568A</text>
+  <rect x="76" y="158" width="32" height="28" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="114" y="158" width="32" height="28" rx="4" fill="#16a34a" stroke="#15803d" stroke-width="1.5" />
+  <rect x="152" y="158" width="32" height="28" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="190" y="158" width="32" height="28" rx="4" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="228" y="158" width="32" height="28" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="266" y="158" width="32" height="28" rx="4" fill="#ea580c" stroke="#c2410c" stroke-width="1.5" />
+  <rect x="304" y="158" width="32" height="28" rx="4" fill="#fef3c7" stroke="#78350f" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="342" y="158" width="32" height="28" rx="4" fill="#78350f" stroke="#451a03" stroke-width="1.5" />
+  <g font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="92" y="177" fill="#14532d">BY</text>
+    <text x="130" y="177" fill="#ffffff">Y</text>
+    <text x="168" y="177" fill="#7c2d12">BT</text>
+    <text x="206" y="177" fill="#ffffff">M</text>
+    <text x="244" y="177" fill="#1e3a8a">BM</text>
+    <text x="282" y="177" fill="#ffffff">T</text>
+    <text x="320" y="177" fill="#451a03">BK</text>
+    <text x="358" y="177" fill="#ffffff">K</text>
+  </g>
+
+  
+  <text x="16" y="218" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">T568B</text>
+  <rect x="76" y="199" width="32" height="28" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="114" y="199" width="32" height="28" rx="4" fill="#ea580c" stroke="#c2410c" stroke-width="1.5" />
+  <rect x="152" y="199" width="32" height="28" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="190" y="199" width="32" height="28" rx="4" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="228" y="199" width="32" height="28" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="266" y="199" width="32" height="28" rx="4" fill="#16a34a" stroke="#15803d" stroke-width="1.5" />
+  <rect x="304" y="199" width="32" height="28" rx="4" fill="#fef3c7" stroke="#78350f" stroke-width="1.5" stroke-dasharray="4 2" />
+  <rect x="342" y="199" width="32" height="28" rx="4" fill="#78350f" stroke="#451a03" stroke-width="1.5" />
+  <g font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="92" y="218" fill="#7c2d12">BT</text>
+    <text x="130" y="218" fill="#ffffff">T</text>
+    <text x="168" y="218" fill="#14532d">BY</text>
+    <text x="206" y="218" fill="#ffffff">M</text>
+    <text x="244" y="218" fill="#1e3a8a">BM</text>
+    <text x="282" y="218" fill="#ffffff">Y</text>
+    <text x="320" y="218" fill="#451a03">BK</text>
+    <text x="358" y="218" fill="#ffffff">K</text>
+  </g>
+
+  
+  <path d="M92,231 V244 H130 V231" fill="none" stroke="#334155" stroke-width="2" />
+  <path d="M206,231 V241 H244 V231" fill="none" stroke="#2563eb" stroke-width="2" />
+  <path d="M168,231 V252 H282 V231" fill="none" stroke="#15803d" stroke-width="2" />
+  <path d="M320,231 V244 H358 V231" fill="none" stroke="#78350f" stroke-width="2" />
+
+  
+  <text x="200" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">B: beyaz çizgili · T: turuncu · Y: yeşil</text>
+  <text x="200" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">M: mavi · K: kahverengi · 3–6 aynı çift</text>
+</svg>

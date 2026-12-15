@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236" width="400" height="236">
+  <rect width="400" height="236" fill="#ffffff"/>
+  <title>Üretim dağılımı üzerinde min, tip ve maks sınırları</title>
+  <desc>Yatay eksen üzerinde çan biçimli bir üretim dağılımı. Solda Min garanti çizgisi, ortada garanti olmayan Tip tepe noktası, sağda Maks garanti çizgisi ve Tip çevresinde toplanmış beş prototip noktası.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Üretim dağılımı ve sınırlar</text>
+
+  <!-- Dağılım eğrisi -->
+  <path d="M 44 172 C 96 172, 128 60, 200 60 C 272 60, 304 172, 356 172 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+
+  <!-- Taban ekseni -->
+  <line x1="28" y1="172" x2="372" y2="172" stroke="#334155" stroke-width="2"/>
+
+  <!-- Min garanti çizgisi -->
+  <line x1="68" y1="48" x2="68" y2="172" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <text x="68" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">Min</text>
+  <text x="68" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">garanti</text>
+
+  <!-- Tip çizgisi -->
+  <line x1="200" y1="48" x2="200" y2="172" stroke="#64748b" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="200" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">Tip</text>
+  <text x="200" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">garanti değil</text>
+
+  <!-- Maks garanti çizgisi -->
+  <line x1="332" y1="48" x2="332" y2="172" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <text x="332" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">Maks</text>
+  <text x="332" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">garanti</text>
+
+  <!-- Beş prototip örneği -->
+  <circle cx="176" cy="154" r="5" fill="#ea580c"/>
+  <circle cx="189" cy="144" r="5" fill="#ea580c"/>
+  <circle cx="202" cy="156" r="5" fill="#ea580c"/>
+  <circle cx="212" cy="142" r="5" fill="#ea580c"/>
+  <circle cx="225" cy="153" r="5" fill="#ea580c"/>
+
+  <!-- Prototip çağrısı -->
+  <line x1="229" y1="149" x2="278" y2="86" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="284" y="82" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">5 prototip</text>
+  <text x="284" y="100" font-family="sans-serif" font-size="14" fill="#c2410c">ortada kalır</text>
+</svg>
+

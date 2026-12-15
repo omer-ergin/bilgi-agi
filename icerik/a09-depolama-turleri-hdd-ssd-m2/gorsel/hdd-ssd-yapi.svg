@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="264" fill="#ffffff" />
+  <title>HDD ve SSD iç yapı karşılaştırması</title>
+  <desc>Solda dönen manyetik plaka ve hareketli okuma kafasına sahip HDD; sağda hareketli parça içermeyen NAND flash yongalı SSD karşılaştırması.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">HDD ve SSD iç yapı farkı</text>
+
+  <rect x="14" y="44" width="178" height="204" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="103" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">HDD</text>
+
+  <circle cx="98" cy="122" r="34" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <circle cx="98" cy="122" r="21" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+  <circle cx="98" cy="122" r="7" fill="#475569" />
+  <path d="M 60 110 A 40 40 0 0 1 78 86" fill="none" stroke="#0284c7" stroke-width="2" />
+  <polygon points="81,84 72,85 77,92" fill="#0284c7" />
+  <polygon points="146,152 138,148 112,114 116,111" fill="#334155" />
+  <circle cx="144" cy="150" r="6" fill="#64748b" />
+  <rect x="109" y="109" width="6" height="5" rx="1" fill="#0f172a" />
+
+  <text x="103" y="184" text-anchor="middle" font-size="14" fill="#1e293b">Dönen plaka + kafa</text>
+  <text x="103" y="206" text-anchor="middle" font-size="14" fill="#1e293b">Erişim: 2,9–12 ms</text>
+  <text x="103" y="228" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">Darbeye hassas</text>
+
+  <rect x="208" y="44" width="178" height="204" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <text x="297" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">SSD</text>
+
+  <rect x="242" y="92" width="110" height="58" rx="6" fill="#1e293b" stroke="#0f172a" stroke-width="1.5" />
+  <rect x="252" y="104" width="24" height="34" rx="2" fill="#475569" stroke="#94a3b8" stroke-width="1" />
+  <rect x="284" y="104" width="24" height="34" rx="2" fill="#475569" stroke="#94a3b8" stroke-width="1" />
+  <rect x="316" y="104" width="24" height="34" rx="2" fill="#475569" stroke="#94a3b8" stroke-width="1" />
+  <rect x="348" y="106" width="5" height="30" rx="1" fill="#eab308" />
+
+  <text x="297" y="184" text-anchor="middle" font-size="14" fill="#1e293b">Sabit flash yonga</text>
+  <text x="297" y="206" text-anchor="middle" font-size="14" fill="#1e293b">Erişim: 0,05–0,2 ms</text>
+  <text x="297" y="228" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">Darbeye dayanıklı</text>
+</svg>

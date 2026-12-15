@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440" font-family="sans-serif" font-size="14">
+  <title>BLE'de advertising ve bağlantı farkı</title>
+  <desc>Üst bölümde temel (legacy) advertising: sensör kartı (peripheral) 37, 38 ve 39 numaralı kanallarda en çok 31 baytlık tek yönlü paket yayınlar, iki telefon (central) bu yayını dinler. Alt bölümde bağlantı: telefon (central) bağlantı isteği başlatır, ardından sensör kartı ile tek telefon arasında 0–36 veri kanallarında çift yönlü özel oturum kurulur.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="440" fill="#ffffff"/>
+
+  <!-- Üst bölüm: Advertising -->
+  <text x="190" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">Temel advertising (yayın)</text>
+  <rect x="26" y="38" width="328" height="26" rx="13" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="190" y="56" text-anchor="middle" fill="#1e3a8a">Kanal 37, 38, 39 · en çok 31 bayt</text>
+
+  <rect x="20" y="106" width="116" height="56" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="78" y="130" text-anchor="middle" font-weight="bold" fill="#0f172a">Sensör kartı</text>
+  <text x="78" y="150" text-anchor="middle" fill="#475569">peripheral</text>
+
+  <rect x="244" y="76" width="116" height="52" rx="10" fill="#eef2ff" stroke="#334155" stroke-width="1.5"/>
+  <text x="302" y="99" text-anchor="middle" font-weight="bold" fill="#0f172a">Telefon 1</text>
+  <text x="302" y="118" text-anchor="middle" fill="#475569">central</text>
+
+  <rect x="244" y="142" width="116" height="52" rx="10" fill="#eef2ff" stroke="#334155" stroke-width="1.5"/>
+  <text x="302" y="165" text-anchor="middle" font-weight="bold" fill="#0f172a">Telefon 2</text>
+  <text x="302" y="184" text-anchor="middle" fill="#475569">central</text>
+
+  <line x1="138" y1="124" x2="240" y2="103" stroke="#1e293b" stroke-width="1.8" marker-end="url(#ok)"/>
+  <line x1="138" y1="144" x2="240" y2="167" stroke="#1e293b" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <text x="190" y="216" text-anchor="middle" fill="#334155">Tek yönlü; yakındaki herkes dinler</text>
+
+  <!-- Ayırıcı -->
+  <line x1="18" y1="234" x2="362" y2="234" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Alt bölüm: Bağlantı -->
+  <text x="190" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">Bağlantı (connection)</text>
+  <rect x="40" y="272" width="300" height="26" rx="13" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="190" y="290" text-anchor="middle" fill="#065f46">Veri kanalları 0–36 (37 kanal)</text>
+
+  <rect x="20" y="324" width="116" height="56" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="78" y="348" text-anchor="middle" font-weight="bold" fill="#0f172a">Sensör kartı</text>
+  <text x="78" y="368" text-anchor="middle" fill="#475569">peripheral</text>
+
+  <rect x="244" y="324" width="116" height="56" rx="10" fill="#eef2ff" stroke="#334155" stroke-width="1.5"/>
+  <text x="302" y="348" text-anchor="middle" font-weight="bold" fill="#0f172a">Telefon</text>
+  <text x="302" y="368" text-anchor="middle" fill="#475569">central</text>
+
+  <line x1="240" y1="338" x2="140" y2="338" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#ok-mavi)"/>
+  <text x="190" y="330" text-anchor="middle" fill="#1d4ed8">istek</text>
+
+  <line x1="140" y1="366" x2="240" y2="366" stroke="#1e293b" stroke-width="2" marker-start="url(#ok)" marker-end="url(#ok)"/>
+  <text x="190" y="386" text-anchor="middle" fill="#1e293b">çift yönlü</text>
+
+  <text x="190" y="420" text-anchor="middle" fill="#334155">Central başlatır; özel iki yönlü oturum</text>
+</svg>

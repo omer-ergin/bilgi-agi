@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <title>Pasif ve aktif RFID sistem mimarisi</title>
+  <desc>Üst bölümde pilsiz pasif etiketin okuyucudan radyo dalgasıyla enerji ve sorgu alıp yanıt göndermesi, alt bölümde pilli aktif etiketin kimliğini kendisinin yayınlaması gösterilir.</desc>
+
+  <!-- Pasif bölüm -->
+  <rect x="12" y="12" width="376" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Pasif etiket (pilsiz)</text>
+
+  <rect x="24" y="48" width="104" height="82" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="76" y="83" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Okuyucu</text>
+  <text x="76" y="105" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">+ anten</text>
+
+  <rect x="248" y="48" width="128" height="82" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="312" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">Etiket</text>
+  <text x="312" y="94" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">Yonga + anten</text>
+  <text x="312" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Pil yok</text>
+
+  <line x1="134" y1="76" x2="236" y2="76" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="244,76 234,71 234,81" fill="#2563eb"/>
+  <text x="188" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">Enerji, sorgu</text>
+
+  <line x1="242" y1="104" x2="140" y2="104" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="132,104 142,99 142,109" fill="#16a34a"/>
+  <text x="188" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">Yanıt</text>
+
+  <!-- Aktif bölüm -->
+  <rect x="12" y="156" width="376" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="178" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Aktif etiket (kendi pilli)</text>
+
+  <rect x="24" y="192" width="104" height="82" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="76" y="227" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Okuyucu</text>
+  <text x="76" y="249" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">+ anten</text>
+
+  <rect x="248" y="192" width="128" height="82" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="312" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">Etiket</text>
+  <text x="312" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Yonga + anten</text>
+  <text x="312" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Pil var</text>
+
+  <line x1="242" y1="232" x2="140" y2="232" stroke="#d97706" stroke-width="2.5"/>
+  <polygon points="132,232 142,227 142,237" fill="#d97706"/>
+  <text x="188" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309">Kimlik yayını</text>
+  <text x="188" y="254" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Daha uzak</text>
+</svg>
+

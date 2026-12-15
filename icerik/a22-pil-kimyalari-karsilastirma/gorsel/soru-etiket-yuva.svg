@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230">
+  <rect x="0" y="0" width="400" height="230" fill="#ffffff" />
+  <title>Cihaz pil yuvası ve takılacak hücre etiketi</title>
+  <desc>Solda üzerinde 2 × AA seri ve Giriş: 2,4 – 3,3 V yazan bir cihaz pil yuvası; sağda ise AA yuvaya sığan ve üzerinde 14500 ile 3,7 V Li-ion yazan iki hücre gösterilir.</desc>
+
+  <rect x="14" y="14" width="180" height="202" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="104" y="38" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Cihaz pil yuvası</text>
+
+  <rect x="56" y="54" width="38" height="84" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" />
+  <text x="75" y="75" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">+</text>
+  <text x="75" y="128" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">−</text>
+
+  <rect x="114" y="54" width="38" height="84" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" />
+  <text x="133" y="75" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">−</text>
+  <text x="133" y="128" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">+</text>
+
+  <line x1="75" y1="144" x2="133" y2="144" stroke="#334155" stroke-width="2.5" />
+
+  <text x="104" y="170" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="14" fill="#334155">2 × AA (seri)</text>
+  <text x="104" y="196" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Giriş: 2,4 – 3,3 V</text>
+
+  <rect x="206" y="14" width="180" height="202" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="296" y="38" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Takılacak hücre (×2)</text>
+
+  <rect x="222" y="72" width="136" height="66" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <rect x="358" y="92" width="10" height="26" rx="3" fill="#475569" />
+  <text x="290" y="99" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">14500</text>
+  <text x="290" y="122" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="14" fill="#1e293b">3,7 V · Li-ion</text>
+
+  <text x="296" y="170" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="14" fill="#334155">AA yuvaya sığar</text>
+  <text x="296" y="196" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="14" fill="#334155">2 adet takılacak</text>
+</svg>

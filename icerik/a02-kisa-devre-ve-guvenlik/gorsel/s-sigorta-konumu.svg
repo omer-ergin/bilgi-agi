@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>12 V besleme, 1 A sigorta, 24 Ω yük ve istenmeyen köprü şeması</title>
+  <desc>Solda 12 V kaynak, üst hatta 1 A sigorta ve sağda 24 Ω yük bulunur. Kaynak ile 1 A sigorta arasındaki üst hat noktasından alt GND hattına 0,2 Ω etiketli kırmızı bir köprü bağlanmıştır.</desc>
+  <rect width="400" height="220" fill="#ffffff" />
+
+  <rect x="12" y="12" width="376" height="196" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="92" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">12 V hattı</text>
+
+  <polyline points="58,84 58,56 198,56" fill="none" stroke="#1e293b" stroke-width="2" />
+  <polyline points="294,56 337,56 337,82" fill="none" stroke="#1e293b" stroke-width="2" />
+  <polyline points="337,134 337,162 58,162 58,132" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <line x1="126" y1="56" x2="126" y2="162" stroke="#dc2626" stroke-width="3" />
+  <circle cx="126" cy="56" r="4" fill="#dc2626" />
+  <circle cx="126" cy="162" r="4" fill="#dc2626" />
+  <text x="136" y="104" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Köprü</text>
+  <text x="136" y="122" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">0,2 Ω</text>
+
+  <circle cx="58" cy="108" r="24" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+  <text x="58" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">12 V</text>
+
+  <rect x="198" y="42" width="96" height="28" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.8" />
+  <text x="246" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1 A Sigorta</text>
+
+  <rect x="302" y="82" width="70" height="52" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="337" y="103" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Yük</text>
+  <text x="337" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">24 Ω</text>
+
+  <text x="246" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">GND</text>
+</svg>

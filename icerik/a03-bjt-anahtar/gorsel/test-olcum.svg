@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Gerilim ölçümleri işaretlenmiş NPN transistör devresi</title>
+  <desc>Alçak taraf NPN transistör devresi: besleme +12 V, yük besleme ile kolektör arasında, emitör GND (0 V). Pin ucu 5,0 V, baz direnci 10 kΩ, baz düğümü 0,75 V, kolektör düğümü 6,4 V olarak işaretlenmiştir.</desc>
+
+  
+  <text x="236" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">+12 V</text>
+  <line x1="236" y1="32" x2="236" y2="46" stroke="#212529" stroke-width="2" />
+  <rect x="210" y="46" width="52" height="44" rx="4" fill="#f8f9fa" stroke="#212529" stroke-width="2" />
+  <text x="236" y="73" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">Yük</text>
+  <line x1="236" y1="90" x2="236" y2="146" stroke="#212529" stroke-width="2" />
+
+  
+  <circle cx="236" cy="122" r="4" fill="#c92a2a" />
+  <line x1="240" y1="122" x2="270" y2="122" stroke="#c92a2a" stroke-width="1.5" stroke-dasharray="4,3" />
+  <rect x="270" y="106" width="116" height="32" rx="6" fill="#fff5f5" stroke="#c92a2a" stroke-width="1.5" />
+  <text x="328" y="127" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c92a2a">V_C = 6,4 V</text>
+
+  
+  <circle cx="228" cy="170" r="26" fill="#f8f9fa" stroke="#212529" stroke-width="2" />
+  <line x1="216" y1="154" x2="216" y2="186" stroke="#212529" stroke-width="3" />
+  <line x1="216" y1="162" x2="236" y2="146" stroke="#212529" stroke-width="2" />
+  <line x1="216" y1="178" x2="236" y2="194" stroke="#212529" stroke-width="2" />
+  <polygon points="234,192 224,190 230,183" fill="#212529" />
+
+  
+  <line x1="236" y1="194" x2="236" y2="236" stroke="#212529" stroke-width="2" />
+  <line x1="220" y1="236" x2="252" y2="236" stroke="#212529" stroke-width="2" />
+  <line x1="226" y1="242" x2="246" y2="242" stroke="#212529" stroke-width="2" />
+  <line x1="231" y1="248" x2="241" y2="248" stroke="#212529" stroke-width="2" />
+  <text x="236" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#212529">GND (0 V)</text>
+
+  
+  <rect x="14" y="106" width="110" height="32" rx="6" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5" />
+  <text x="69" y="127" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1971c2">Pin: 5,0 V</text>
+  <line x1="36" y1="138" x2="36" y2="166" stroke="#1971c2" stroke-width="1.5" stroke-dasharray="4,3" />
+  <circle cx="36" cy="170" r="4" fill="#1971c2" />
+  <line x1="40" y1="170" x2="74" y2="170" stroke="#212529" stroke-width="2" />
+  <rect x="74" y="156" width="68" height="28" rx="4" fill="#f8f9fa" stroke="#212529" stroke-width="2" />
+  <text x="108" y="175" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#212529">10 kΩ</text>
+  <line x1="142" y1="170" x2="216" y2="170" stroke="#212529" stroke-width="2" />
+
+  
+  <circle cx="176" cy="170" r="4" fill="#1971c2" />
+  <line x1="176" y1="174" x2="176" y2="212" stroke="#1971c2" stroke-width="1.5" stroke-dasharray="4,3" />
+  <rect x="66" y="212" width="126" height="32" rx="6" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5" />
+  <text x="129" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1971c2">V_B = 0,75 V</text>
+</svg>

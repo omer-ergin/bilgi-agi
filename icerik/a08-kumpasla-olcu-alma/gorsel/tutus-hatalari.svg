@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 390">
+  <title>Üç temel tutuş hatası ve ölçüm yönü</title>
+  <desc>Üç yatay kutuda kumpas tutuş hataları: üstte dış ölçümde eğik çene çapraz mesafe ölçer ve sonucu büyütür; ortada delikte merkezden kayık iç çene çap yerine kiriş ölçer ve sonucu küçültür; altta derinlik ölçümünde eğik gövde alnı çubuğu çapraz indirir ve cebi derin gösterir.</desc>
+  <rect width="380" height="390" fill="#ffffff"/>
+
+  <!-- KART 1: Dış ölçümde eğik çene -->
+  <rect x="12" y="12" width="356" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- dikdörtgen blok: x=44..100, y=48..88 -->
+  <rect x="44" y="48" width="56" height="40" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- paralel eğik çeneler (sol (44,48) ve sağ (100,88) köşelerine tam teğet) -->
+  <line x1="26.4" y1="92" x2="50.4" y2="32" stroke="#dc2626" stroke-width="3"/>
+  <line x1="93.6" y1="104" x2="117.6" y2="44" stroke="#dc2626" stroke-width="3"/>
+  <!-- iki eğik çene arası dik (çapraz) ölçüm çizgisi -->
+  <line x1="44" y1="48" x2="106.5" y2="73" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="140" y="44" font-weight="700">1. Dışta eğik çene</text>
+    <text x="140" y="68">Çapraz mesafe ölçülür</text>
+    <text x="140" y="96" font-weight="700" fill="#b91c1c">Sonuç: büyük çıkar</text>
+  </g>
+
+  <!-- KART 2: Delikte kayık çene -->
+  <rect x="12" y="138" width="356" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- delik ve merkez artısı -->
+  <circle cx="72" cy="195" r="38" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <path d="M66 195 H78 M72 189 V201" stroke="#475569" stroke-width="1.5"/>
+  <!-- gerçek çap (yeşil kesikli) -->
+  <line x1="34" y1="195" x2="110" y2="195" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- kayık kiriş ve iç çene uçları (y=172, yarım kiriş = sqrt(38^2 - 23^2) = 30.2 => 41.8..102.2) -->
+  <line x1="42" y1="172" x2="102" y2="172" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="42,172 52,166 52,178" fill="#dc2626"/>
+  <polygon points="102,172 92,166 92,178" fill="#dc2626"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="140" y="170" font-weight="700">2. Delikte kayık çene</text>
+    <text x="140" y="194">Çap yerine kiriş ölçülür</text>
+    <text x="140" y="222" font-weight="700" fill="#b91c1c">Sonuç: küçük çıkar</text>
+  </g>
+
+  <!-- KART 3: Derinlikte eğik gövde -->
+  <rect x="12" y="264" width="356" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- cepli kesit: üst yüzey y=316, cep x=52..96, taban y=358 -->
+  <path d="M24 316 H52 V358 H96 V316 H122 V366 H24 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- eğik gövde (sol köşe (48,316) üst yüzeyde, sağ köşe havada) ve çapraz çubuk -->
+  <g transform="translate(48 316) rotate(-18) translate(8 0)">
+    <rect x="-8" y="-36" width="16" height="36" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+    <rect x="-2" y="0" width="4" height="46" fill="#dc2626"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="140" y="296" font-weight="700">3. Derinlikte eğik gövde</text>
+    <text x="140" y="320">Çubuk tabana çapraz iner</text>
+    <text x="140" y="348" font-weight="700" fill="#b91c1c">Sonuç: büyük çıkar</text>
+  </g>
+</svg>

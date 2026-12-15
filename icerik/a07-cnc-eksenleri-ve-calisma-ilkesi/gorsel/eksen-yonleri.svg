@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265">
+  <rect width="400" height="265" fill="#ffffff"/>
+  <title>Dikey iş milli CNC frezede X, Y ve Z artı eksen yönleri</title>
+  <desc>Eğik görünümde CNC freze tablası, üstünde iş parçası ve dikey iş mili yer alıyor. Kesici ucun yanında X+ sağa, Y+ arkaya ve Z+ yukarı doğru üç ok çizili. Tablanın ön kenarında operatör konumu belirtilmiş.</desc>
+
+  <!-- Tabla -->
+  <polygon points="30,212 250,212 340,140 120,140" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="30,212 250,212 250,224 30,224" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <polygon points="250,212 340,140 340,152 250,224" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- İş parçası -->
+  <polygon points="100,178 200,178 240,146 140,146" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="100,178 200,178 200,200 100,200" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="200,178 240,146 240,168 200,200" fill="#60a5fa" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="150" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Parça</text>
+
+  <!-- İş mili ve kesici uç -->
+  <rect x="147" y="18" width="36" height="48" rx="4" fill="#475569"/>
+  <rect x="155" y="66" width="20" height="14" fill="#64748b"/>
+  <rect x="161" y="80" width="8" height="46" fill="#1e293b"/>
+  <text x="136" y="47" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">İş mili</text>
+
+  <!-- Z+ oku (yukarı) -->
+  <line x1="206" y1="126" x2="206" y2="50" stroke="#2563eb" stroke-width="3.5"/>
+  <polygon points="206,36 199,52 213,52" fill="#2563eb"/>
+  <text x="218" y="42" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Z+ (yukarı)</text>
+
+  <!-- Y+ oku (arkaya) -->
+  <line x1="206" y1="126" x2="274" y2="72" stroke="#15803d" stroke-width="3.5"/>
+  <polygon points="285,63 268,67 277,78" fill="#15803d"/>
+  <text x="292" y="76" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Y+ (arkaya)</text>
+
+  <!-- X+ oku (sağa) -->
+  <line x1="206" y1="126" x2="294" y2="126" stroke="#dc2626" stroke-width="3.5"/>
+  <polygon points="308,126 292,119 292,133" fill="#dc2626"/>
+  <text x="314" y="131" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">X+ (sağa)</text>
+
+  <!-- Eksen birleşim noktası -->
+  <circle cx="206" cy="126" r="3.5" fill="#0f172a"/>
+
+  <!-- Operatör konumu -->
+  <text x="140" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Operatör (ön)</text>
+</svg>
+

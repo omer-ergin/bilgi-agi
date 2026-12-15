@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Yandan parça görünümü</title>
+  <desc>Tabla üzerinde düz oturan L biçimli bir braketin yandan görünümü. Dikey duvarın üst yarısında, iki yatay katman arasında duvar boyunca açılmış belirgin bir yatay yarık bulunuyor; yan kenarlar hizalı.</desc>
+
+  <rect x="36" y="182" width="328" height="12" rx="3" fill="#475569" />
+  <text x="342" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Tabla</text>
+
+  <path d="M 104 182 L 104 98 L 168 98 L 168 148 L 296 148 L 296 182 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
+  <path d="M 104 88 L 104 38 L 168 38 L 168 92 Q 136 93 104 88 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
+
+  <path d="M 104 90 Q 136 96 168 94 L 168 98 L 104 98 Z" fill="#fee2e2" />
+  <path d="M 104 90 Q 136 96 168 94" fill="none" stroke="#dc2626" stroke-width="1.8" />
+
+  <line x1="106" y1="56" x2="166" y2="56" stroke="#93c5fd" stroke-width="1" />
+  <line x1="106" y1="74" x2="166" y2="74" stroke="#93c5fd" stroke-width="1" />
+  <line x1="106" y1="118" x2="166" y2="118" stroke="#93c5fd" stroke-width="1" />
+  <line x1="106" y1="138" x2="166" y2="138" stroke="#93c5fd" stroke-width="1" />
+  <line x1="106" y1="164" x2="294" y2="164" stroke="#93c5fd" stroke-width="1" />
+</svg>

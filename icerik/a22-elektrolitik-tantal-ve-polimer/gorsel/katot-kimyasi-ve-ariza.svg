@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 314" width="400" height="314">
+  <rect x="0" y="0" width="400" height="314" fill="#ffffff"/>
+  <title>Üç kondansatör ailesinde katot kimyası ve tipik arıza</title>
+  <desc>Alüminyum elektrolitik, MnO2'li tantal ve polimer kondansatörlerin anot, ince oksit yalıtkan ve katot katmanları ile tipik arıza biçimlerini gösteren üç satırlı şema.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Üç ailede katmanlar ve tipik arıza</text>
+
+  <!-- Alüminyum elektrolitik -->
+  <rect x="14" y="42" width="372" height="72" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="64" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Alüminyum elektrolitik</text>
+  <text x="374" y="64" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">Kurur (C ↓, ESR ↑)</text>
+  <rect x="26" y="76" width="110" height="28" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="81" y="95" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Al folyo</text>
+  <rect x="142" y="76" width="70" height="28" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="177" y="95" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Oksit</text>
+  <rect x="218" y="76" width="156" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="296" y="95" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Sıvı elektrolit</text>
+
+  <!-- MnO2'li tantal -->
+  <rect x="14" y="124" width="372" height="72" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="26" y="146" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">MnO2'li tantal</text>
+  <text x="374" y="146" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Kısa devre / yanma</text>
+  <rect x="26" y="158" width="110" height="28" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="81" y="177" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Tantal tozu</text>
+  <rect x="142" y="158" width="70" height="28" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="177" y="177" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Oksit</text>
+  <rect x="218" y="158" width="156" height="28" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="296" y="177" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#7f1d1d">Katı MnO2</text>
+
+  <!-- Polimer -->
+  <rect x="14" y="206" width="372" height="72" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="26" y="228" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Polimer kondansatör</text>
+  <text x="374" y="228" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#15803d">Kusuru yalıtır</text>
+  <rect x="26" y="240" width="110" height="28" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="81" y="259" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Al / Tantal</text>
+  <rect x="142" y="240" width="70" height="28" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="177" y="259" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Oksit</text>
+  <rect x="218" y="240" width="156" height="28" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="296" y="259" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">Katı polimer</text>
+
+  <text x="200" y="300" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Bloklar: Anot  |  Yalıtkan oksit  |  Katot</text>
+</svg>
+

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="14">
+  <title>Çalışma sonrası tutucu görünümü</title>
+  <desc>Yandan görünüş: yatay tabana sabitlenmiş L biçimli plastik tutucu. Kesikli çizgi dikey olması gereken ilk biçimi gösteriyor; parçanın dikey kolu kırılmadan yumuşak bir yay çizerek öne doğru sarkmış.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+
+  <!-- Montaj yüzeyi -->
+  <line x1="28" y1="220" x2="352" y2="220" stroke="#64748b" stroke-width="2.5"/>
+
+  <!-- İlk dik biçim (kesikli referans) -->
+  <path d="M70,220 L70,56 L96,56 L96,196 L236,196 L236,220 Z" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="110" y="66" fill="#64748b">İlk biçim</text>
+
+  <!-- Yön oku -->
+  <path d="M114,82 Q162,84 192,110" fill="none" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="186,113 197,114 193,104" fill="#64748b"/>
+
+  <!-- Yumuşak biçimde sarkmış tutucu -->
+  <path d="M70,220 L236,220 L236,196 L100,196 Q114,142 208,136 L202,112 Q90,120 70,194 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="224" y="130" fill="#0369a1">Son durum</text>
+</svg>

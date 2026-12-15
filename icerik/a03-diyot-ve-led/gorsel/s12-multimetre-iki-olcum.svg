@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 285" font-family="sans-serif" font-size="14">
+  <title>İşareti silinmiş diyodun iki yönlü ölçümü</title>
+  <desc>Diyot kademesinde iki ölçüm yan yana gösteriliyor. Gövde işareti olmayan diyodun iki ucu X ve Y ile etiketli. Ölçüm 1'de kırmızı prob X ucuna, siyah prob Y ucuna değiyor ve ekranda OL yazıyor. Ölçüm 2'de kırmızı prob Y ucuna, siyah prob X ucuna değiyor ve ekranda 0.66 V yazıyor.</desc>
+  <rect width="380" height="285" fill="#ffffff"/>
+
+  <!-- Sol kart: Ölçüm 1 -->
+  <rect x="12" y="12" width="172" height="261" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="98" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Ölçüm 1</text>
+
+  <rect x="34" y="48" width="128" height="50" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <text x="98" y="81" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">OL</text>
+
+  <!-- Kırmızı -> X (sol), Siyah -> Y (sağ) -->
+  <line x1="62" y1="98" x2="62" y2="132" stroke="#dc2626" stroke-width="3"/>
+  <line x1="62" y1="132" x2="40" y2="164" stroke="#dc2626" stroke-width="3"/>
+  <line x1="134" y1="98" x2="134" y2="132" stroke="#1e293b" stroke-width="3"/>
+  <line x1="134" y1="132" x2="156" y2="164" stroke="#1e293b" stroke-width="3"/>
+  <text x="40" y="122" text-anchor="middle" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+  <text x="156" y="122" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">−</text>
+
+  <!-- İşaretsiz diyot -->
+  <line x1="28" y1="176" x2="64" y2="176" stroke="#64748b" stroke-width="3"/>
+  <rect x="64" y="162" width="68" height="28" rx="5" fill="#334155"/>
+  <line x1="132" y1="176" x2="168" y2="176" stroke="#64748b" stroke-width="3"/>
+  <text x="38" y="204" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">X</text>
+  <text x="158" y="204" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Y</text>
+
+  <text x="98" y="236" text-anchor="middle" font-size="14" fill="#dc2626">kırmızı → X</text>
+  <text x="98" y="256" text-anchor="middle" font-size="14" fill="#1e293b">siyah → Y</text>
+
+  <!-- Sağ kart: Ölçüm 2 -->
+  <rect x="196" y="12" width="172" height="261" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="282" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Ölçüm 2</text>
+
+  <rect x="218" y="48" width="128" height="50" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <text x="282" y="81" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">0.66 V</text>
+
+  <!-- Siyah -> X (sol), Kırmızı -> Y (sağ) -->
+  <line x1="246" y1="98" x2="246" y2="132" stroke="#1e293b" stroke-width="3"/>
+  <line x1="246" y1="132" x2="224" y2="164" stroke="#1e293b" stroke-width="3"/>
+  <line x1="318" y1="98" x2="318" y2="132" stroke="#dc2626" stroke-width="3"/>
+  <line x1="318" y1="132" x2="340" y2="164" stroke="#dc2626" stroke-width="3"/>
+  <text x="224" y="122" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">−</text>
+  <text x="340" y="122" text-anchor="middle" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+
+  <!-- İşaretsiz diyot -->
+  <line x1="212" y1="176" x2="248" y2="176" stroke="#64748b" stroke-width="3"/>
+  <rect x="248" y="162" width="68" height="28" rx="5" fill="#334155"/>
+  <line x1="316" y1="176" x2="352" y2="176" stroke="#64748b" stroke-width="3"/>
+  <text x="222" y="204" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">X</text>
+  <text x="342" y="204" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Y</text>
+
+  <text x="282" y="236" text-anchor="middle" font-size="14" fill="#dc2626">kırmızı → Y</text>
+  <text x="282" y="256" text-anchor="middle" font-size="14" fill="#1e293b">siyah → X</text>
+</svg>

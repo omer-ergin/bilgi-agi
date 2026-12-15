@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256" role="img">
+  <title>Üç düzeneğin sekizer barkod okuma süresi</title>
+  <desc>100 ile 140 ms arasındaki yatay eksende üç düzeneğin sekizer deneme noktası: K düzeneği 128,5 ile 131,5 ms arasında dar kümede; L düzeneği 104 ile 136 ms arasında geniş yayılmış; M düzeneği 110 ile 122 ms arasında orta genişlikte dağılmış.</desc>
+  <rect width="400" height="256" fill="#ffffff"/>
+
+  <!-- Düşey kılavuz çizgileri -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="56" y1="22" x2="56" y2="198"/>
+    <line x1="134" y1="22" x2="134" y2="198"/>
+    <line x1="212" y1="22" x2="212" y2="198"/>
+    <line x1="290" y1="22" x2="290" y2="198"/>
+    <line x1="368" y1="22" x2="368" y2="198"/>
+  </g>
+
+  <!-- Düzenek K -->
+  <text x="24" y="53" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">K</text>
+  <line x1="56" y1="48" x2="368" y2="48" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g fill="#2563eb" stroke="#ffffff" stroke-width="1.2">
+    <circle cx="278.3" cy="48" r="4"/>
+    <circle cx="282.2" cy="36" r="4"/>
+    <circle cx="286.1" cy="60" r="4"/>
+    <circle cx="290.0" cy="43" r="4"/>
+    <circle cx="290.0" cy="53" r="4"/>
+    <circle cx="293.9" cy="36" r="4"/>
+    <circle cx="297.8" cy="60" r="4"/>
+    <circle cx="301.7" cy="48" r="4"/>
+  </g>
+
+  <!-- Düzenek L -->
+  <text x="24" y="113" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">L</text>
+  <line x1="56" y1="108" x2="368" y2="108" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g fill="#d97706" stroke="#ffffff" stroke-width="1.2">
+    <circle cx="87.2" cy="108" r="4.5"/>
+    <circle cx="126.2" cy="108" r="4.5"/>
+    <circle cx="165.2" cy="108" r="4.5"/>
+    <circle cx="196.4" cy="108" r="4.5"/>
+    <circle cx="227.6" cy="108" r="4.5"/>
+    <circle cx="258.8" cy="108" r="4.5"/>
+    <circle cx="297.8" cy="108" r="4.5"/>
+    <circle cx="336.8" cy="108" r="4.5"/>
+  </g>
+
+  <!-- Düzenek M -->
+  <text x="24" y="171" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">M</text>
+  <line x1="56" y1="166" x2="368" y2="166" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g fill="#0f766e" stroke="#ffffff" stroke-width="1.2">
+    <circle cx="134.0" cy="166" r="4.5"/>
+    <circle cx="149.6" cy="166" r="4.5"/>
+    <circle cx="165.2" cy="166" r="4.5"/>
+    <circle cx="180.8" cy="160" r="4.5"/>
+    <circle cx="180.8" cy="172" r="4.5"/>
+    <circle cx="196.4" cy="166" r="4.5"/>
+    <circle cx="212.0" cy="166" r="4.5"/>
+    <circle cx="227.6" cy="166" r="4.5"/>
+  </g>
+
+  <!-- Yatay eksen -->
+  <line x1="56" y1="198" x2="368" y2="198" stroke="#334155" stroke-width="1.5"/>
+  <g stroke="#334155" stroke-width="1.5">
+    <line x1="56" y1="198" x2="56" y2="204"/>
+    <line x1="134" y1="198" x2="134" y2="204"/>
+    <line x1="212" y1="198" x2="212" y2="204"/>
+    <line x1="290" y1="198" x2="290" y2="204"/>
+    <line x1="368" y1="198" x2="368" y2="204"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="56" y="219">100</text>
+    <text x="134" y="219">110</text>
+    <text x="212" y="219">120</text>
+    <text x="290" y="219">130</text>
+    <text x="368" y="219">140</text>
+    <text x="212" y="242" fill="#475569">Okuma süresi (ms)</text>
+  </g>
+</svg>

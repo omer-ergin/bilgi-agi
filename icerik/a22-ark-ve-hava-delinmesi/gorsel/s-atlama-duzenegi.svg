@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290">
+  <rect width="400" height="290" fill="#ffffff" />
+  <title>Üç farklı elektrot düzeneği</title>
+  <desc>Aynı kuru hava ortamında kurulu üç test düzeneği gösterilir: Düzenek 1 aralarında 4 mm boşluk olan iki düz plaka, Düzenek 2 aralarında 4 mm boşluk olan iki sivri uçlu elektrot, Düzenek 3 aralarında 8 mm boşluk olan iki düz plaka içerir.</desc>
+
+  
+  <rect x="14" y="14" width="372" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="59" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Düzenek 1</text>
+  <rect x="196" y="38" width="12" height="44" rx="2" fill="#475569" />
+  <rect x="262" y="38" width="12" height="44" rx="2" fill="#475569" />
+  <line x1="208" y1="32" x2="262" y2="32" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="208" y1="27" x2="208" y2="37" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="262" y1="27" x2="262" y2="37" stroke="#1e293b" stroke-width="1.5" />
+  <text x="235" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">4 mm</text>
+
+  
+  <rect x="14" y="105" width="372" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="150" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Düzenek 2</text>
+  <polygon points="164,136 208,150 164,164" fill="#475569" />
+  <polygon points="306,136 262,150 306,164" fill="#475569" />
+  <line x1="208" y1="123" x2="262" y2="123" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="208" y1="118" x2="208" y2="128" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="262" y1="118" x2="262" y2="128" stroke="#1e293b" stroke-width="1.5" />
+  <text x="235" y="119" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">4 mm</text>
+
+  
+  <rect x="14" y="196" width="372" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="241" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Düzenek 3</text>
+  <rect x="169" y="220" width="12" height="44" rx="2" fill="#475569" />
+  <rect x="289" y="220" width="12" height="44" rx="2" fill="#475569" />
+  <line x1="181" y1="214" x2="289" y2="214" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="181" y1="209" x2="181" y2="219" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="289" y1="209" x2="289" y2="219" stroke="#1e293b" stroke-width="1.5" />
+  <text x="235" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">8 mm</text>
+</svg>

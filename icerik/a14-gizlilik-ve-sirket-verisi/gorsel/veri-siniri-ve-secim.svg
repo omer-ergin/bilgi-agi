@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 468" width="400" height="468" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Şirket ağı sınırı ve veri sınıfına göre model seçimi</title>
+  <desc id="d1">Dört veri sınıfının şirket ağı sınırında nasıl ayrıldığını gösterir: parola ve API anahtarı hiçbir modele yazılmaz; gizli bilgi ve kişisel veri şirket ağı içinde kalır, onaylı yerel modelde işlenir ya da yapay örneğe indirgenir; yalnızca kamuya açık veri ve arındırılmış yapay örnek şirket sınırını geçip dış bulut modele gider.</desc>
+  <rect width="400" height="468" fill="#ffffff"/>
+
+  <!-- Şirket ağı içi bölgesi -->
+  <rect x="14" y="14" width="372" height="256" rx="10" fill="#f0f5fa" stroke="#3b6ea5" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">ŞİRKET AĞI İÇİ (Veri dışarı çıkmaz)</text>
+
+  <!-- Kart 1: Parola ve anahtar -->
+  <rect x="26" y="50" width="348" height="64" rx="8" fill="#fff1f0" stroke="#cf1322" stroke-width="1.5"/>
+  <text x="40" y="74" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#a8071a">Parola ve API anahtarı</text>
+  <text x="40" y="97" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">Hiçbir modele yazma → &lt;ANAHTAR&gt;</text>
+
+  <!-- Kart 2: Gizli bilgi -->
+  <rect x="26" y="124" width="348" height="64" rx="8" fill="#ffffff" stroke="#4a7bb5" stroke-width="1.5"/>
+  <text x="40" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">Gizli bilgi (kod, şema, PCB, rapor)</text>
+  <text x="40" y="171" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">Onaylı yerel model ya da yapay örnek</text>
+
+  <!-- Kart 3: Kişisel veri -->
+  <rect x="26" y="198" width="348" height="60" rx="8" fill="#ffffff" stroke="#4a7bb5" stroke-width="1.5"/>
+  <text x="40" y="221" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">Kişisel veri (ad, e-posta, seri no)</text>
+  <text x="40" y="244" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">Dışa gönderme; gerekirse anonimleştir</text>
+
+  <!-- Şirket sınırı çizgisi -->
+  <line x1="14" y1="298" x2="386" y2="298" stroke="#b45309" stroke-width="2" stroke-dasharray="7,5"/>
+  <rect x="62" y="283" width="276" height="30" rx="15" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="200" y="303" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#92400e">ŞİRKET SINIRI (Geri dönmez)</text>
+
+  <!-- Dış sunucu (bulut model) bölgesi -->
+  <rect x="14" y="328" width="372" height="126" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="28" y="353" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#92400e">DIŞ SUNUCU (Bulut model)</text>
+
+  <!-- Kart 4: Kamuya açık / Yapay örnek -->
+  <rect x="26" y="366" width="348" height="74" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="40" y="390" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#166534">Kamuya açık veri ve yapay örnek</text>
+  <text x="40" y="412" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">Bulut model uygun</text>
+  <text x="40" y="432" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#6b7280">Veri saklama koşullarına tabidir</text>
+</svg>

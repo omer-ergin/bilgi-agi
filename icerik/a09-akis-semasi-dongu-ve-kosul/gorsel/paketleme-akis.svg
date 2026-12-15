@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 608" font-family="sans-serif" font-size="14">
+  <title>Üç sağlam parçayı kutulayan akış şeması</title>
+  <desc>Başla adımından kutudaki sıfırlama işlemine ve kutudaki küçük mü 3 karar kutusuna inilir. Hayır kolu kutuyu kapat ve Bitir adımına gider. Evet kolu parça bekle ve tart adımından geçip ağırlık 95 ile 105 aralığında mı karar kutusuna ulaşır. Evet kolu kutuya koyup sayacı bir artırır, Hayır kolu parçayı ayırır; iki kol parça çıkana dek bekle adımında birleşip döngü kararına geri döner.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="608" fill="#ffffff"/>
+
+  <!-- Basla ve baslangic -->
+  <rect x="84" y="14" width="112" height="36" rx="18" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="37" text-anchor="middle" font-weight="bold" fill="#0f172a">BAŞLA</text>
+
+  <rect x="64" y="70" width="152" height="38" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="94" text-anchor="middle" fill="#0f172a">kutudaki = 0</text>
+
+  <!-- Dongu karari -->
+  <polygon points="140,128 224,166 140,204 56,166" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="171" text-anchor="middle" fill="#0f172a">kutudaki &lt; 3 ?</text>
+
+  <!-- Cikis kolu: Kutuyu kapat ve Bitir -->
+  <polygon points="246,252 258,206 366,206 354,252" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="306" y="226" text-anchor="middle" fill="#0f172a">Kutuyu</text>
+  <text x="306" y="244" text-anchor="middle" fill="#0f172a">kapat</text>
+
+  <rect x="256" y="274" width="100" height="36" rx="18" fill="#fee2e2" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="306" y="297" text-anchor="middle" font-weight="bold" fill="#0f172a">BİTİR</text>
+
+  <!-- Parca oku -->
+  <polygon points="42,272 58,234 238,234 222,272" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="258" text-anchor="middle" fill="#0f172a">Parça bekle, tart</text>
+
+  <!-- Agirlik karari -->
+  <polygon points="140,296 234,344 140,392 46,344" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="340" text-anchor="middle" fill="#0f172a">95 ≤ ağırlık</text>
+  <text x="140" y="358" text-anchor="middle" fill="#0f172a">≤ 105 ?</text>
+
+  <!-- Saglam kolu -->
+  <rect x="44" y="420" width="192" height="50" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="441" text-anchor="middle" fill="#0f172a">Kutuya koy</text>
+  <text x="140" y="460" text-anchor="middle" fill="#0f172a">kutudaki = kutudaki + 1</text>
+
+  <!-- Bozuk kolu -->
+  <polygon points="246,468 258,422 366,422 354,468" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="306" y="442" text-anchor="middle" fill="#0f172a">Parçayı</text>
+  <text x="306" y="460" text-anchor="middle" fill="#0f172a">ayır</text>
+
+  <!-- Parca cikisini bekle -->
+  <polygon points="42,548 58,504 238,504 222,548" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="523" text-anchor="middle" fill="#0f172a">Parça çıkana</text>
+  <text x="140" y="541" text-anchor="middle" fill="#0f172a">dek bekle</text>
+
+  <!-- Oklar -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <line x1="140" y1="50" x2="140" y2="68" marker-end="url(#ok)"/>
+    <line x1="140" y1="108" x2="140" y2="126" marker-end="url(#ok)"/>
+    <path d="M224,166 H306 V204" marker-end="url(#ok)"/>
+    <line x1="306" y1="252" x2="306" y2="272" marker-end="url(#ok)"/>
+    <line x1="140" y1="204" x2="140" y2="232" marker-end="url(#ok)"/>
+    <line x1="140" y1="272" x2="140" y2="294" marker-end="url(#ok)"/>
+    <line x1="140" y1="392" x2="140" y2="418" marker-end="url(#ok)"/>
+    <path d="M234,344 H306 V420" marker-end="url(#ok)"/>
+    <line x1="140" y1="470" x2="140" y2="502" marker-end="url(#ok)"/>
+    <path d="M306,468 V488 H140"/>
+  </g>
+  <path d="M140,548 V574 H20 V166 H54" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <!-- Etiketler -->
+  <text x="268" y="158" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+  <text x="166" y="224" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="166" y="411" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="270" y="362" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+  <text x="190" y="596" text-anchor="middle" fill="#475569">Koşul her tur başında sınanır</text>
+</svg>

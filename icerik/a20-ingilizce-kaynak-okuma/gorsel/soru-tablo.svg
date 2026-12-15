@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356" role="img" aria-labelledby="t3 d3">
+  <title id="t3">RX-204 teknik belge kesiti: Bölüm 5 tabloları</title>
+  <desc id="d3">Üst tabloda 5.1 Absolute Maximum Ratings başlığı altında VDD için MIN -0.3 V ve MAX 4.6 V ile dipnot (1) Stress ratings only; not for operation yazar. Alt tabloda 5.2 Recommended Operating Conditions başlığı altında VDD için MIN 1.8 V, NOM 3.3 V, MAX 3.6 V ve Wake-up time için MAX 12 ms ile Condition: Low-power mode only satırı bulunur.</desc>
+  <rect width="400" height="356" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">RX-204 Datasheet — Section 5</text>
+
+  <!-- Table 5.1 (neutral styling) -->
+  <rect x="16" y="44" width="368" height="118" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M24 44 H376 Q384 44 384 52 V76 H16 V52 Q16 44 24 44 Z" fill="#f1f5f9"/>
+  <text x="28" y="65" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b">5.1 Absolute Maximum Ratings</text>
+
+  <text x="28" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#111827">VDD</text>
+  <text x="90" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">MIN: -0.3 V</text>
+  <text x="218" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">MAX: 4.6 V</text>
+
+  <line x1="28" y1="116" x2="372" y2="116" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">(1) Stress ratings only; not for operation.</text>
+
+  <!-- Table 5.2 (same neutral styling) -->
+  <rect x="16" y="180" width="368" height="160" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M24 180 H376 Q384 180 384 188 V212 H16 V188 Q16 180 24 180 Z" fill="#f1f5f9"/>
+  <text x="28" y="201" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b">5.2 Recommended Operating Conditions</text>
+
+  <text x="28" y="238" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#111827">VDD</text>
+  <text x="82" y="238" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">MIN 1.8 V</text>
+  <text x="172" y="238" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">NOM 3.3 V</text>
+  <text x="268" y="238" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">MAX 3.6 V</text>
+
+  <line x1="28" y1="254" x2="372" y2="254" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="282" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#111827">Wake-up time</text>
+  <text x="164" y="282" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">MAX: 12 ms</text>
+  <text x="28" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">Condition: Low-power mode only</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="180" fill="#ffffff" />
+  <title>Üç plastik numunede su damlası testi</title>
+  <desc>Alkolle temizlenip kurutulmuş K, L ve M etiketli üç düz numune yan yana görünüyor. K üzerindeki su damlası yüksek ve top biçiminde toplanmış; L üzerindeki damla orta yükseklikte ve kısmen yayılmış; M üzerindeki damla yüzeye iyice yayılıp basıklaşmış.</desc>
+
+  <rect x="12" y="16" width="118" height="148" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="22" y="108" width="98" height="16" rx="3" fill="#94a3b8" />
+  <path d="M 52 108 C 42 84, 50 62, 71 62 C 92 62, 100 84, 90 108 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2" />
+  <text x="71" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">K</text>
+
+  <rect x="141" y="16" width="118" height="148" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="151" y="108" width="98" height="16" rx="3" fill="#94a3b8" />
+  <path d="M 168 108 C 172 88, 184 82, 200 82 C 216 82, 228 88, 232 108 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2" />
+  <text x="200" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">L</text>
+
+  <rect x="270" y="16" width="118" height="148" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="280" y="108" width="98" height="16" rx="3" fill="#94a3b8" />
+  <path d="M 286 108 C 296 98, 312 95, 329 95 C 346 95, 362 98, 372 108 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2" />
+  <text x="329" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">M</text>
+</svg>

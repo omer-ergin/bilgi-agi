@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 228" font-family="sans-serif" font-size="14">
+  <title>Aynı parçanın iki farklı yan panel görünümü</title>
+  <desc>İki CAD yan paneli yan yana. A etiketli sol panelde Özellik ağacı başlığı altında yalnızca küp simgeli Katı_Gövde_1 satırı var. B etiketli sağ panelde Özellik ağacı başlığı altında sırayla 1. Taban_Eskizi, 2. Kalınlık_10mm, 3. Dört_Delik ve 4. Kenar_Pahı satırları sıralanmış.</desc>
+  <rect x="0" y="0" width="380" height="228" fill="#ffffff"/>
+
+  <!-- Sol panel A -->
+  <rect x="10" y="10" width="174" height="208" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <path d="M16 10 H178 Q184 10 184 16 V44 H10 V16 Q10 10 16 10 Z" fill="#e2e8f0"/>
+  <line x1="10" y1="44" x2="184" y2="44" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="33" font-size="15" font-weight="bold" fill="#0f172a">A · Özellik ağacı</text>
+
+  <!-- Küp simgesi + tek gövde -->
+  <g stroke="#334155" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M24 68 L32 64 L40 68 L32 72 Z" fill="#f1f5f9"/>
+    <path d="M24 68 L32 72 V81 L24 77 Z" fill="#cbd5e1"/>
+    <path d="M32 72 L40 68 V77 L32 81 Z" fill="#94a3b8"/>
+  </g>
+  <text x="48" y="78" font-size="14" fill="#0f172a">Katı_Gövde_1</text>
+
+  <!-- Sağ panel B -->
+  <rect x="196" y="10" width="174" height="208" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <path d="M202 10 H364 Q370 10 370 16 V44 H196 V16 Q196 10 202 10 Z" fill="#e2e8f0"/>
+  <line x1="196" y1="44" x2="370" y2="44" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="210" y="33" font-size="15" font-weight="bold" fill="#0f172a">B · Özellik ağacı</text>
+
+  <g fill="#0f172a" font-size="14">
+    <text x="210" y="78">1. Taban_Eskizi</text>
+    <text x="210" y="108">2. Kalınlık_10mm</text>
+    <text x="210" y="138">3. Dört_Delik</text>
+    <text x="210" y="168">4. Kenar_Pahı</text>
+  </g>
+</svg>

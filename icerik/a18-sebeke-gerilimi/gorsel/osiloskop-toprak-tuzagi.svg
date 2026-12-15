@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" width="400" height="380">
+  <title>Osiloskop toprak ucu kısa devre döngüsü ve toprak iptal tehlikesi</title>
+  <desc>Üst panelde topraklı osiloskobun normal prob kıskacı prizden beslenen karttaki yüksek gerilimli noktaya takıldığında bina toprağı üzerinden kısa devre döngüsü oluşur. Alt panelde osiloskobun fişindeki toprak bağlantısı iptal edildiğinde kısa devre olmaz ancak osiloskobun metal gövdesi şebeke gerilimine çıkar.</desc>
+  <rect width="400" height="380" fill="#ffffff"/>
+
+  <!-- Panel 1: Toprakli osiloskop + normal prob -->
+  <rect x="12" y="12" width="376" height="172" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="36" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1. Topraklı osiloskop + normal prob</text>
+
+  <rect x="24" y="50" width="66" height="50" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="57" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Priz</text>
+  <text x="57" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">230 V</text>
+
+  <line x1="90" y1="75" x2="124" y2="75" stroke="#334155" stroke-width="2"/>
+
+  <rect x="124" y="50" width="84" height="50" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="166" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Güç Kartı</text>
+  <text x="166" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Yüksek V</text>
+
+  <rect x="272" y="50" width="102" height="50" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="323" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Osiloskop</text>
+  <text x="323" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0369a1">Topraklı</text>
+
+  <!-- Short circuit loop -->
+  <path d="M 208 75 L 272 75" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <text x="240" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Kıskaç</text>
+
+  <path d="M 323 100 L 323 130 L 57 130 L 57 104" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <polygon points="52,110 57,100 62,110" fill="#dc2626"/>
+  <text x="190" y="123" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Bina toprağı hattı</text>
+
+  <rect x="94" y="144" width="212" height="28" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="200" y="163" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Kısa devre döngüsü!</text>
+
+  <!-- Panel 2: Fiste toprak iptal edilirse -->
+  <rect x="12" y="196" width="376" height="172" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="220" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">2. Fişte toprak iptal edilirse</text>
+
+  <rect x="24" y="234" width="66" height="50" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="57" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Priz</text>
+  <text x="57" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">230 V</text>
+
+  <line x1="90" y1="259" x2="124" y2="259" stroke="#334155" stroke-width="2"/>
+
+  <rect x="124" y="234" width="84" height="50" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="166" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Güç Kartı</text>
+  <text x="166" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Yüksek V</text>
+
+  <line x1="208" y1="259" x2="264" y2="259" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="236" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Kıskaç</text>
+
+  <rect x="264" y="234" width="110" height="50" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="319" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Osiloskop</text>
+  <text x="319" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Gövde: 230 V</text>
+
+  <!-- Broken earth -->
+  <line x1="319" y1="284" x2="319" y2="298" stroke="#64748b" stroke-width="2"/>
+  <line x1="312" y1="298" x2="326" y2="312" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="326" y1="298" x2="312" y2="312" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="319" y="330" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Toprak kopuk</text>
+
+  <rect x="24" y="328" width="232" height="28" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="140" y="347" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Gövdeye dokunan çarpılır!</text>
+</svg>

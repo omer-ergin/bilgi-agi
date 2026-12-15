@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 438">
+  <rect width="380" height="438" fill="#ffffff"/>
+  <title>PCB üst yüzeyi ve içten dışa kesit katmanları</title>
+  <desc>Üst bölümde yeşil lehim maskeli bir PCB yüzeyi görülüyor: iki açık gri metal pad, maske altında açık yeşil bakır izler ve beyaz R1 serigrafi yazısı. Alt bölümde çift katmanlı kartın ölçekli olmayan yan kesiti içten dışa sıralanıyor: ortada FR-4 gövde, iki yüzünde bakır katman, üstlerinde lehim maskesi ve en üstte serigrafi.</desc>
+
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Üstten görünüm -->
+    <text x="16" y="30" font-size="16" font-weight="bold">Üstten görünüm</text>
+
+    <rect x="16" y="44" width="192" height="132" rx="6" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+    <path d="M16 106 H62" stroke="#5bb360" stroke-width="8" fill="none"/>
+    <path d="M154 106 H180 V150 H208" stroke="#5bb360" stroke-width="8" fill="none"/>
+
+    <rect x="62" y="90" width="32" height="32" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <rect x="122" y="90" width="32" height="32" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+
+    <path d="M56 78 H160 M56 134 H160" stroke="#ffffff" stroke-width="2" fill="none"/>
+    <text x="108" y="70" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">R1</text>
+
+    <g stroke="#0f172a" stroke-width="1.2" fill="none">
+      <path d="M124 64 H222"/>
+      <path d="M154 98 H222"/>
+      <path d="M192 126 H222"/>
+      <path d="M180 154 H222"/>
+    </g>
+    <text x="228" y="69">serigrafi (R1)</text>
+    <text x="228" y="103">açık pad</text>
+    <text x="228" y="131">lehim maskesi</text>
+    <text x="228" y="159">maske altı iz</text>
+
+    <line x1="16" y1="194" x2="364" y2="194" stroke="#cbd5e1" stroke-width="1.5"/>
+
+    <!-- Yan kesit -->
+    <text x="16" y="220" font-size="16" font-weight="bold">Yan kesit (ölçekli değil)</text>
+
+    <rect x="64" y="240" width="52" height="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+    <rect x="16" y="250" width="192" height="14" fill="#2e7d32"/>
+    <rect x="16" y="264" width="192" height="12" fill="#c2611a"/>
+    <rect x="16" y="276" width="192" height="62" fill="#e6dec5" stroke="#b5aa8a" stroke-width="1"/>
+    <rect x="16" y="338" width="192" height="12" fill="#c2611a"/>
+    <rect x="16" y="350" width="192" height="14" fill="#2e7d32"/>
+
+    <g stroke="#0f172a" stroke-width="1.2" fill="none">
+      <path d="M116 245 H214 L222 242"/>
+      <path d="M208 257 H214 L222 265"/>
+      <path d="M208 270 H214 L222 288"/>
+      <path d="M208 312 H222"/>
+      <path d="M208 344 H222"/>
+      <path d="M208 357 H214 L222 369"/>
+    </g>
+    <text x="228" y="247">serigrafi</text>
+    <text x="228" y="270">lehim maskesi</text>
+    <text x="228" y="293">bakır katman</text>
+    <text x="228" y="317">FR-4 gövde</text>
+    <text x="228" y="349">bakır katman</text>
+    <text x="228" y="374">lehim maskesi</text>
+
+    <text x="16" y="404" fill="#334155">1 oz bakır (≈35 µm), 1,6 mm kartın</text>
+    <text x="16" y="423" fill="#334155">yaklaşık 1/45'i kalınlığındadır.</text>
+  </g>
+</svg>

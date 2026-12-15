@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 572">
+  <title>Saat yönünün tersine pin sayımı ve alttan aynalanma</title>
+  <desc>Üst kutuda 8 bacaklı iki kenarlı entegrede üstten bakarken pin 1'den 8'e saat yönünün tersine U yolu gösteriliyor. Orta kutuda 12 bacaklı dört kenarlı kare entegrede sol üst noktadan başlayıp dört kenarda saat yönünün tersine 1'den 12'ye sayım yer alıyor. Alt kutuda kart ters çevrildiğinde sol ve sağ kenarların yer değiştirip sayım yönünün saat yönüne döndüğü gösteriliyor.</desc>
+  <rect width="380" height="572" fill="#ffffff"/>
+  <defs>
+    <marker id="ok-beyaz" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#ffffff"/>
+    </marker>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#0369a1"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Panel 1: İki kenarlı U yolu -->
+    <rect x="12" y="12" width="356" height="166" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="34" font-weight="bold">Üstten: iki kenarlı gövde (U yolu)</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="74" y="60" width="22" height="10" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="74" y="86" width="22" height="10"/>
+      <rect x="74" y="112" width="22" height="10"/>
+      <rect x="74" y="138" width="22" height="10"/>
+      <rect x="160" y="60" width="22" height="10" fill="#38bdf8" stroke="#0369a1"/>
+      <rect x="160" y="86" width="22" height="10"/>
+      <rect x="160" y="112" width="22" height="10"/>
+      <rect x="160" y="138" width="22" height="10"/>
+    </g>
+    <rect x="96" y="48" width="64" height="114" rx="4" fill="#334155"/>
+    <path d="M118 48A10 10 0 0 0 138 48Z" fill="#f8fafc"/>
+    <path d="M112 64V142Q112 150 120 150H136Q144 150 144 142V68" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#ok-beyaz)"/>
+    <text x="58" y="70" fill="#dc2626" font-weight="bold" text-anchor="middle">1</text>
+    <text x="58" y="96" text-anchor="middle">2</text>
+    <text x="58" y="122" text-anchor="middle">3</text>
+    <text x="58" y="148" text-anchor="middle">4</text>
+    <text x="196" y="148" text-anchor="middle">5</text>
+    <text x="196" y="122" text-anchor="middle">6</text>
+    <text x="196" y="96" text-anchor="middle">7</text>
+    <text x="196" y="70" fill="#0369a1" font-weight="bold" text-anchor="middle">8</text>
+    <text x="220" y="74">Saat yönünün</text>
+    <text x="220" y="94">tersine U çizer.</text>
+    <text x="220" y="128" fill="#0369a1" font-weight="bold">Son pin (8)</text>
+    <text x="220" y="148">pin 1 karşısında.</text>
+
+    <!-- Panel 2: Dört kenarlı kare gövde -->
+    <rect x="12" y="190" width="356" height="210" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="212" font-weight="bold">Üstten: dört kenarlı kare gövde</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <!-- Sol (1-3) -->
+      <rect x="52" y="278" width="16" height="10" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="52" y="307" width="16" height="10"/>
+      <rect x="52" y="336" width="16" height="10"/>
+      <!-- Alt (4-6) -->
+      <rect x="82" y="360" width="10" height="16"/>
+      <rect x="111" y="360" width="10" height="16"/>
+      <rect x="140" y="360" width="10" height="16"/>
+      <!-- Sağ (7-9) -->
+      <rect x="164" y="336" width="16" height="10"/>
+      <rect x="164" y="307" width="16" height="10"/>
+      <rect x="164" y="278" width="16" height="10"/>
+      <!-- Üst (10-12) -->
+      <rect x="140" y="248" width="10" height="16"/>
+      <rect x="111" y="248" width="10" height="16"/>
+      <rect x="82" y="248" width="10" height="16" fill="#38bdf8" stroke="#0369a1"/>
+    </g>
+    <rect x="68" y="264" width="96" height="96" rx="4" fill="#334155"/>
+    <circle cx="82" cy="278" r="5" fill="#ffffff"/>
+    <path d="M90 292V340H142V284H98" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#ok-beyaz)"/>
+    <text x="38" y="288" fill="#dc2626" font-weight="bold" text-anchor="middle">1</text>
+    <text x="38" y="317" text-anchor="middle">2</text>
+    <text x="38" y="346" text-anchor="middle">3</text>
+    <text x="87" y="392" text-anchor="middle">4</text>
+    <text x="116" y="392" text-anchor="middle">5</text>
+    <text x="145" y="392" text-anchor="middle">6</text>
+    <text x="194" y="346" text-anchor="middle">7</text>
+    <text x="194" y="317" text-anchor="middle">8</text>
+    <text x="194" y="288" text-anchor="middle">9</text>
+    <text x="145" y="242" text-anchor="middle">10</text>
+    <text x="116" y="242" text-anchor="middle">11</text>
+    <text x="87" y="242" fill="#0369a1" font-weight="bold" text-anchor="middle">12</text>
+    <text x="220" y="282">Köşeden saat</text>
+    <text x="220" y="302">yönünün tersine</text>
+    <text x="220" y="322">4 kenar dönülür.</text>
+    <text x="220" y="354" fill="#0369a1" font-weight="bold">12 ile 1</text>
+    <text x="220" y="374">aynı köşede.</text>
+
+    <!-- Panel 3: Alttan görünüm (ayna) -->
+    <rect x="12" y="412" width="356" height="148" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="434" font-weight="bold">Kart ters çevrilince (alttan ayna)</text>
+    <!-- Sol: Üstten 8 bacaklı -->
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="59" y="460" width="14" height="7" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="59" y="476" width="14" height="7"/>
+      <rect x="59" y="492" width="14" height="7"/>
+      <rect x="59" y="508" width="14" height="7"/>
+      <rect x="119" y="460" width="14" height="7" fill="#38bdf8" stroke="#0369a1"/>
+      <rect x="119" y="476" width="14" height="7"/>
+      <rect x="119" y="492" width="14" height="7"/>
+      <rect x="119" y="508" width="14" height="7"/>
+    </g>
+    <rect x="73" y="452" width="46" height="72" rx="3" fill="#334155"/>
+    <path d="M88 452A8 8 0 0 0 104 452Z" fill="#f8fafc"/>
+    <path d="M85 466V512H107V468" fill="none" stroke="#ffffff" stroke-width="2" marker-end="url(#ok-beyaz)"/>
+    <text x="46" y="468" fill="#dc2626" font-weight="bold" text-anchor="middle">1</text>
+    <text x="145" y="468" fill="#0369a1" font-weight="bold" text-anchor="middle">8</text>
+    <text x="96" y="546" text-anchor="middle">Üstten: ters yön</text>
+
+    <!-- Orta: Çevir -->
+    <line x1="168" y1="488" x2="210" y2="488" stroke="#0369a1" stroke-width="2.5" marker-end="url(#ok-koyu)"/>
+    <text x="190" y="478" fill="#0369a1" font-weight="bold" text-anchor="middle">çevir</text>
+
+    <!-- Sağ: Alttan 8 bacaklı -->
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="247" y="460" width="14" height="7" fill="#38bdf8" stroke="#0369a1"/>
+      <rect x="247" y="476" width="14" height="7"/>
+      <rect x="247" y="492" width="14" height="7"/>
+      <rect x="247" y="508" width="14" height="7"/>
+      <rect x="307" y="460" width="14" height="7" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="307" y="476" width="14" height="7"/>
+      <rect x="307" y="492" width="14" height="7"/>
+      <rect x="307" y="508" width="14" height="7"/>
+    </g>
+    <rect x="261" y="452" width="46" height="72" rx="3" fill="#64748b"/>
+    <path d="M276 452A8 8 0 0 0 292 452Z" fill="#f8fafc"/>
+    <path d="M295 466V512H273V468" fill="none" stroke="#ffffff" stroke-width="2" marker-end="url(#ok-beyaz)"/>
+    <text x="334" y="468" fill="#dc2626" font-weight="bold" text-anchor="middle">1</text>
+    <text x="234" y="468" fill="#0369a1" font-weight="bold" text-anchor="middle">8</text>
+    <text x="284" y="546" text-anchor="middle">Alttan: saat yönü</text>
+  </g>
+</svg>

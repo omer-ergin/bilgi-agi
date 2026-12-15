@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 336" width="400" height="336">
+  <rect width="400" height="336" fill="#ffffff" />
+  <title>1000 TL raf fiyatının kanal ve maliyet dağılımı</title>
+  <desc>Taşınabilir hava kalitesi ölçerin 1000 TL vergisiz raf fiyatını beş dilime ayıran yığılmış çubuk: üstten alta 350 TL satıcı payı, 130 TL dağıtıcı payı, 190 TL üretici brüt kârı, 130 TL diğer birim maliyetler ve 200 TL BOM.</desc>
+
+  <text x="20" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">1000 TL raf fiyatı nereye gider?</text>
+  <text x="20" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Hava kalitesi ölçer (vergisiz)</text>
+
+  <rect x="24" y="72" width="96" height="84" fill="#f97316" />
+  <text x="72" y="119" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">350 TL</text>
+
+  <rect x="24" y="156" width="96" height="31" fill="#f59e0b" />
+  <text x="72" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">130 TL</text>
+
+  <rect x="24" y="187" width="96" height="46" fill="#10b981" />
+  <text x="72" y="215" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">190 TL</text>
+
+  <rect x="24" y="233" width="96" height="31" fill="#64748b" />
+  <text x="72" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">130 TL</text>
+
+  <rect x="24" y="264" width="96" height="48" fill="#1e293b" />
+  <text x="72" y="293" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">200 TL</text>
+
+  <text x="136" y="106" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c2410c">Satıcı payı (%35)</text>
+  <text x="136" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Dağıtıcı satışı: 650 TL</text>
+
+  <text x="136" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Dağıtıcı (%20) → 520 TL</text>
+
+  <line x1="126" y1="187" x2="384" y2="187" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  <text x="136" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#047857">Senin brüt kârın</text>
+  <text x="136" y="226" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#047857">190 ÷ 520 ≈ %36,5 marj</text>
+
+  <text x="136" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">Diğer birim maliyetler</text>
+
+  <text x="136" y="293" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">BOM (yalnız parçalar)</text>
+</svg>

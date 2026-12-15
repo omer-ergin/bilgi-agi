@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245">
+  <title>İki deliğin merkez uzaklığı ve kenar ölçüleri</title>
+  <desc>Bir plaka üzerinde çapları d olan iki delik. En üstte en uzak kenarlar arası D_dış, ortada delik merkezleri arası L, altta en yakın kenarlar arası D_iç ölçü çizgileriyle gösterilir.</desc>
+  <rect width="380" height="245" fill="#ffffff"/>
+
+  <!-- plaka -->
+  <rect x="26" y="78" width="328" height="90" rx="6" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <!-- iki delik (merkezler x=106 ve x=274, r=26, d=52) -->
+  <circle cx="106" cy="123" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="274" cy="123" r="26" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <!-- merkez artıları -->
+  <path d="M99 123 H113 M106 116 V130 M267 123 H281 M274 116 V130" stroke="#0f172a" stroke-width="1.5"/>
+
+  <!-- yardımcı uzatma çizgileri -->
+  <g stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3">
+    <!-- D_dış uçları: x=80 ve x=300 -->
+    <line x1="80" y1="30" x2="80" y2="123"/>
+    <line x1="300" y1="30" x2="300" y2="123"/>
+    <!-- merkezler: x=106 ve x=274 -->
+    <line x1="106" y1="58" x2="106" y2="123"/>
+    <line x1="274" y1="58" x2="274" y2="123"/>
+    <!-- D_iç uçları: x=132 ve x=248 -->
+    <line x1="132" y1="123" x2="132" y2="212"/>
+    <line x1="248" y1="123" x2="248" y2="212"/>
+    <!-- sol delik dış kenarı aşağı uzatma -->
+    <line x1="80" y1="123" x2="80" y2="188"/>
+  </g>
+
+  <!-- D_dış ölçü çizgisi (y=36) -->
+  <line x1="80" y1="36" x2="300" y2="36" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="80,36 90,31 90,41" fill="#0284c7"/>
+  <polygon points="300,36 290,31 290,41" fill="#0284c7"/>
+
+  <!-- L merkez uzaklığı çizgisi (y=64) -->
+  <line x1="106" y1="64" x2="274" y2="64" stroke="#15803d" stroke-width="2.2"/>
+  <polygon points="106,64 116,59 116,69" fill="#15803d"/>
+  <polygon points="274,64 264,59 264,69" fill="#15803d"/>
+
+  <!-- sol delik çap göstergesi (y=182) -->
+  <line x1="80" y1="182" x2="132" y2="182" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="80,182 88,178 88,186" fill="#0f172a"/>
+  <polygon points="132,182 124,178 124,186" fill="#0f172a"/>
+
+  <!-- D_iç ölçü çizgisi (y=204) -->
+  <line x1="132" y1="204" x2="248" y2="204" stroke="#b45309" stroke-width="2"/>
+  <polygon points="132,204 142,199 142,209" fill="#b45309"/>
+  <polygon points="248,204 238,199 238,209" fill="#b45309"/>
+
+  <!-- etiketler -->
+  <g font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="190" y="26" font-weight="700" fill="#0369a1">D_dış (en uzak kenarlar)</text>
+    <text x="190" y="57" font-weight="700" fill="#15803d">L (merkez uzaklığı)</text>
+    <text x="106" y="199" font-weight="700">d</text>
+    <text x="190" y="230" font-weight="700" fill="#b45309">D_iç (en yakın kenarlar)</text>
+  </g>
+</svg>

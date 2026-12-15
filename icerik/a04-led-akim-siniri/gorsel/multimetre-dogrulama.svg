@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Multimetre ile seri direnç üzerinden akım doğrulama</title>
+  <desc>Solda Vs besleme, seri direnç R, LED ve GND hattı; sağda DC V modundaki multimetrenin kırmızı ve siyah problarının R direncinin iki ucuna paralel bağlanarak Vr gerilimini ölçtüğünü ve If = Vr / R hesabıyla akımın bulunduğunu gösteren şema.</desc>
+
+  
+  <text x="95" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Vs</text>
+  <circle cx="95" cy="42" r="4" fill="#1e293b" />
+  <line x1="95" y1="46" x2="95" y2="66" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <rect x="83" y="66" width="24" height="54" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+  <text x="72" y="98" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">R</text>
+  <line x1="95" y1="120" x2="95" y2="148" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <polygon points="81,148 109,148 95,174" fill="#fef2f2" stroke="#1e293b" stroke-width="2" />
+  <line x1="81" y1="174" x2="109" y2="174" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="114" y1="152" x2="127" y2="163" stroke="#dc2626" stroke-width="1.8" />
+  <polygon points="131,166 122,164 127,158" fill="#dc2626" />
+  <line x1="114" y1="164" x2="127" y2="175" stroke="#dc2626" stroke-width="1.8" />
+  <polygon points="131,178 122,176 127,170" fill="#dc2626" />
+  <text x="72" y="166" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">LED</text>
+
+  
+  <line x1="95" y1="174" x2="95" y2="206" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="79" y1="206" x2="111" y2="206" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="84" y1="213" x2="106" y2="213" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="90" y1="220" x2="100" y2="220" stroke="#1e293b" stroke-width="2.2" />
+  <text x="95" y="240" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">GND</text>
+
+  
+  <circle cx="95" cy="56" r="4" fill="#dc2626" />
+  <line x1="95" y1="56" x2="212" y2="56" stroke="#dc2626" stroke-width="2.2" />
+  <text x="196" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+
+  <circle cx="95" cy="132" r="4" fill="#334155" />
+  <line x1="95" y1="132" x2="212" y2="132" stroke="#334155" stroke-width="2.2" />
+  <text x="196" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#334155">−</text>
+
+  
+  <rect x="212" y="30" width="168" height="128" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <rect x="226" y="44" width="140" height="48" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" />
+  <text x="296" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#065f46">Vr</text>
+  <text x="296" y="116" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Multimetre (DC V)</text>
+  <text x="296" y="140" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#059669">Dirence paralel</text>
+
+  
+  <rect x="212" y="174" width="168" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" />
+  <text x="296" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">Devreyi açmadan</text>
+  <text x="296" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">If = Vr / R</text>
+</svg>

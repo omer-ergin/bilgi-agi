@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <title>CAD modelinden farklı denetleyiciler için G-code üretim akışı</title>
+  <desc>CAD katı modelinin CAM aşamasında takım yoluna dönüştüğünü, ardından iki ayrı denetleyici için iki farklı post-processor ile iki farklı G-code dosyasına çevrildiğini gösteren akış şeması.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect x="30" y="16" width="340" height="54" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="200" y="38" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1. CAD</text>
+  <text x="200" y="58" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Parça geometrisi (yalnız biçim)</text>
+
+  <line x1="200" y1="70" x2="200" y2="92" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="30" y="96" width="340" height="56" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <text x="200" y="119" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0c4a6e">2. CAM</text>
+  <text x="200" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0c4a6e">Takım yolu (toolpath) ve simülasyon</text>
+
+  <path d="M 150 152 L 104 182" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <path d="M 250 152 L 296 182" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="18" y="186" width="172" height="54" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="104" y="209" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">3. Post-processor A</text>
+  <text x="104" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Denetleyici A</text>
+
+  <rect x="210" y="186" width="172" height="54" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="296" y="209" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">3. Post-processor B</text>
+  <text x="296" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Denetleyici B</text>
+
+  <line x1="104" y1="240" x2="104" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="296" y1="240" x2="296" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="18" y="266" width="172" height="38" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="104" y="290" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">A için G-code</text>
+
+  <rect x="210" y="266" width="172" height="38" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="296" y="290" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">B için G-code</text>
+</svg>
+

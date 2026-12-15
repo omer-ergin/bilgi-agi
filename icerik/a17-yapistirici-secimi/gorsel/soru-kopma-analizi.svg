@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="200" fill="#ffffff" />
+  <title>Çekme denemesi sonrası X ve Y şeritleri</title>
+  <desc>Çekme denemesiyle ayrılmış X ve Y etiketli iki düz şerit üst üste görünüyor. X şeridinin birleşme bölgesi tamamen temiz ve çıplak; koyu gri yapıştırıcı katmanının tamamı Y şeridinin üst yüzeyinde kalmış.</desc>
+
+  <rect x="12" y="12" width="376" height="176" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="34" y="61" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">X</text>
+  <rect x="58" y="42" width="304" height="26" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5" />
+
+  <line x1="120" y1="68" x2="120" y2="114" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="300" y1="68" x2="300" y2="114" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <rect x="120" y="102" width="180" height="12" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.2" />
+
+  <text x="34" y="133" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Y</text>
+  <rect x="58" y="114" width="304" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+
+  <rect x="112" y="156" width="24" height="12" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1" />
+  <text x="146" y="167" font-size="14" fill="#334155">Yapıştırıcı katmanı</text>
+</svg>

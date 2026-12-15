@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="400" height="264" fill="#ffffff"/>
+  <title>Anlamsal sürümde değişiklik türüne göre sayı artışı ve sıfırlama</title>
+  <desc>1.4.2 başlangıç sürümünden uyumsuz değişiklikle 2.0.0, geriye uyumlu yeni özellikle 1.5.0, geriye uyumlu hata düzeltmesiyle 1.4.3 sürümlerine geçişi ve artan sayının sağındaki bileşenlerin sıfırlanmasını gösterir.</desc>
+
+  <defs>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+  <!-- Baslik -->
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Artan sayının sağındakiler sıfırlanır</text>
+
+  <!-- Baslangic surum kutusu -->
+  <rect x="14" y="114" width="76" height="58" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="52" y="138" text-anchor="middle" font-size="14" fill="#475569">Mevcut</text>
+  <text x="52" y="160" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">1.4.2</text>
+
+  <!-- Baglanti oklari -->
+  <path d="M 90 130 C 106 130, 102 74, 120 74" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#ok-kirmizi)"/>
+  <line x1="90" y1="143" x2="120" y2="143" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)"/>
+  <path d="M 90 156 C 106 156, 102 212, 120 212" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#ok-yesil)"/>
+
+  <!-- 1. Satir: MAJOR -->
+  <rect x="124" y="44" width="262" height="58" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="136" y="68" font-size="14" font-weight="700" fill="#991b1b">Uyumsuz değişiklik</text>
+  <text x="136" y="90" font-size="14" fill="#7f1d1d">MAJOR +1, ikisi 0</text>
+  <rect x="306" y="57" width="68" height="32" rx="6" fill="#b91c1c"/>
+  <text x="340" y="79" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2.0.0</text>
+
+  <!-- 2. Satir: MINOR -->
+  <rect x="124" y="114" width="262" height="58" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="136" y="138" font-size="14" font-weight="700" fill="#1e40af">Uyumlu yeni özellik</text>
+  <text x="136" y="160" font-size="14" fill="#1e3a8a">MINOR +1, sonu 0</text>
+  <rect x="306" y="127" width="68" height="32" rx="6" fill="#1d4ed8"/>
+  <text x="340" y="149" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1.5.0</text>
+
+  <!-- 3. Satir: PATCH -->
+  <rect x="124" y="184" width="262" height="58" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="136" y="208" font-size="14" font-weight="700" fill="#166534">Uyumlu düzeltme</text>
+  <text x="136" y="230" font-size="14" fill="#14532d">Yalnız PATCH +1</text>
+  <rect x="306" y="197" width="68" height="32" rx="6" fill="#15803d"/>
+  <text x="340" y="219" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1.4.3</text>
+</svg>

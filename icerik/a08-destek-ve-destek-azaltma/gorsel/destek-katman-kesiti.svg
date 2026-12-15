@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Destek arayüzü ve Z mesafesi kesiti</title>
+  <desc>Büyütülmüş yandan kesitte baskı tablası üstünde seyrek destek gövdesi, gövdenin tepesinde sık destek arayüzü katmanları, üstünde dikey Z mesafesi boşluğu ve en üstte sarkan parça yüzeyi yer almaktadır.</desc>
+
+  
+  <text x="200" y="26" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">Destek temas kesiti (büyütülmüş)</text>
+
+  
+  <rect x="26" y="48" width="180" height="36" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5" />
+  <line x1="26" y1="60" x2="206" y2="60" stroke="#93c5fd" stroke-width="1" />
+  <line x1="26" y1="72" x2="206" y2="72" stroke="#93c5fd" stroke-width="1" />
+
+  
+  <line x1="216" y1="86" x2="216" y2="108" stroke="#dc2626" stroke-width="2" />
+  <polygon points="216,84 212,91 220,91" fill="#dc2626" />
+  <polygon points="216,110 212,103 220,103" fill="#dc2626" />
+  <line x1="206" y1="84" x2="224" y2="84" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2" />
+  <line x1="206" y1="110" x2="224" y2="110" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2" />
+
+  
+  <rect x="26" y="110" width="180" height="26" fill="#fde68a" stroke="#b45309" stroke-width="1.5" />
+  <line x1="26" y1="116" x2="206" y2="116" stroke="#b45309" stroke-width="1.2" />
+  <line x1="26" y1="123" x2="206" y2="123" stroke="#b45309" stroke-width="1.2" />
+  <line x1="26" y1="130" x2="206" y2="130" stroke="#b45309" stroke-width="1.2" />
+
+  
+  <rect x="26" y="136" width="180" height="82" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <line x1="56" y1="136" x2="56" y2="218" stroke="#d97706" stroke-width="1.4" />
+  <line x1="86" y1="136" x2="86" y2="218" stroke="#d97706" stroke-width="1.4" />
+  <line x1="116" y1="136" x2="116" y2="218" stroke="#d97706" stroke-width="1.4" />
+  <line x1="146" y1="136" x2="146" y2="218" stroke="#d97706" stroke-width="1.4" />
+  <line x1="176" y1="136" x2="176" y2="218" stroke="#d97706" stroke-width="1.4" />
+
+  
+  <rect x="16" y="218" width="200" height="14" fill="#334155" />
+
+  
+  <line x1="208" y1="66" x2="226" y2="66" stroke="#1d4ed8" stroke-width="1.2" />
+  <text x="232" y="71" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Sarkan parça</text>
+
+  <text x="232" y="102" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Z mesafesi</text>
+
+  <line x1="208" y1="123" x2="226" y2="123" stroke="#b45309" stroke-width="1.2" />
+  <text x="232" y="128" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Destek arayüzü</text>
+
+  <line x1="208" y1="176" x2="226" y2="176" stroke="#475569" stroke-width="1.2" />
+  <text x="232" y="173" font-family="sans-serif" font-size="14" fill="#475569">Seyrek destek</text>
+  <text x="232" y="191" font-family="sans-serif" font-size="14" fill="#475569">gövdesi</text>
+
+  <text x="232" y="230" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Baskı tablası</text>
+</svg>

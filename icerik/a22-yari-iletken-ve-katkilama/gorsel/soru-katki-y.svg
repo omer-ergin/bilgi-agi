@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 244" width="400" height="244">
+  <rect x="0" y="0" width="400" height="244" fill="#ffffff" />
+  <title>Silisyum kafesinde Y atomunun bağ şeması</title>
+  <desc>Merkezdeki Y atomu dört Si atomuyla çevrilidir. Dört bağın hepsinde ikişer dolu nokta bulunur; bunların dışında, bağlardan ayrı konumda okla gösterilen fazladan bir dolu nokta yer alır.</desc>
+
+  <rect x="16" y="14" width="368" height="216" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="200" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Silisyum kafesinde Y atomu</text>
+
+  
+  <g stroke="#64748b" stroke-width="1.5">
+    <line x1="196" y1="89" x2="196" y2="114" />
+    <line x1="204" y1="89" x2="204" y2="114" />
+    <line x1="196" y1="154" x2="196" y2="179" />
+    <line x1="204" y1="154" x2="204" y2="179" />
+    <line x1="147" y1="130" x2="180" y2="130" />
+    <line x1="147" y1="138" x2="180" y2="138" />
+    <line x1="220" y1="130" x2="253" y2="130" />
+    <line x1="220" y1="138" x2="253" y2="138" />
+  </g>
+
+  <g fill="#334155">
+    <circle cx="196" cy="101.5" r="3.5" />
+    <circle cx="204" cy="101.5" r="3.5" />
+    <circle cx="196" cy="166.5" r="3.5" />
+    <circle cx="204" cy="166.5" r="3.5" />
+    <circle cx="163.5" cy="130" r="3.5" />
+    <circle cx="163.5" cy="138" r="3.5" />
+    <circle cx="236.5" cy="130" r="3.5" />
+    <circle cx="236.5" cy="138" r="3.5" />
+  </g>
+
+  
+  <circle cx="244" cy="94" r="6.5" fill="#334155" />
+  <path d="M 253 89 Q 268 80 282 77" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" />
+  <polygon points="287,76 277,73 279,82" fill="#334155" />
+
+  
+  <circle cx="200" cy="134" r="20" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <text x="200" y="140" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Y</text>
+
+  <g fill="#ffffff" stroke="#64748b" stroke-width="1.5">
+    <circle cx="200" cy="72" r="17" />
+    <circle cx="200" cy="196" r="17" />
+    <circle cx="130" cy="134" r="17" />
+    <circle cx="270" cy="134" r="17" />
+  </g>
+  <g text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">
+    <text x="200" y="77">Si</text>
+    <text x="200" y="201">Si</text>
+    <text x="130" y="139">Si</text>
+    <text x="270" y="139">Si</text>
+  </g>
+</svg>

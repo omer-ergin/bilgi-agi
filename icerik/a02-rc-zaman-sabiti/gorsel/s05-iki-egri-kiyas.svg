@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245">
+  <title>Aynı gerilimden boşalan iki eğrinin karşılaştırılması</title>
+  <desc>Aynı V₀ başlangıç geriliminden sıfıra doğru inen iki üstel eğri. X eğrisi daha dik inerek sıfıra çabuk yaklaşıyor; Y eğrisi daha yatık inerek sıfıra çok daha geç yaklaşıyor.</desc>
+  <rect width="400" height="245" fill="#ffffff" />
+
+  
+  <text x="50" y="26" font-family="sans-serif" font-size="14" fill="#334155">Gerilim</text>
+
+  
+  <line x1="50" y1="42" x2="365" y2="42" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4" />
+
+  
+  <line x1="50" y1="38" x2="50" y2="195" stroke="#0f172a" stroke-width="2" />
+  <line x1="50" y1="195" x2="372" y2="195" stroke="#0f172a" stroke-width="2" />
+
+  
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="3" points="50,42 69.2,95.3 88.4,130.0 114,158.4 146,177.0 178,186.2 242,192.9 306,194.5 365,194.9" />
+
+  
+  <polyline fill="none" stroke="#c2410c" stroke-width="3" points="50,42 82,69.7 114,92.4 146,111.0 178,126.3 210,138.7 242,148.9 274,157.3 306,164.1 338,169.7 365,173.8" />
+
+  
+  <text x="148" y="164" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1d4ed8">X</text>
+  <text x="234" y="131" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">Y</text>
+
+  
+  <text x="42" y="47" text-anchor="end" font-family="sans-serif" font-size="14" fill="#0f172a">V₀</text>
+  <text x="42" y="200" text-anchor="end" font-family="sans-serif" font-size="14" fill="#0f172a">0</text>
+  <text x="210" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Zaman</text>
+</svg>

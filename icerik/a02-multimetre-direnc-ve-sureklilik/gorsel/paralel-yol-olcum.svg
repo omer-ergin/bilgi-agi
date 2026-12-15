@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff" />
+  <title>Kart üstünde paralel yolun direnç ölçümüne etkisi</title>
+  <desc>Üst şemada 20 kΩ direnç, karttaki 30 kΩ paralel yolla birlikte ölçüldüğünde ekran 12,0 kΩ gösterir. Alt şemada bir bacak ayrılınca akım yalnız 20 kΩ dirençten geçer ve ekran 20,0 kΩ gösterir.</desc>
+
+  
+  <rect x="14" y="12" width="372" height="132" rx="8" fill="#fff8f0" stroke="#c2410c" stroke-width="1.5" />
+  <text x="28" y="36" font-size="15" font-weight="700" fill="#9a3412">Kart üstünde: akım iki yola bölünür</text>
+
+  
+  <polyline points="52,90 74,90 74,66 98,66" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="174,66 198,66 198,90 214,90" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="74,90 74,114 98,114" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="174,114 198,114 198,90" fill="none" stroke="#334155" stroke-width="2" />
+
+  <rect x="98" y="54" width="76" height="24" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.8" />
+  <text x="136" y="71" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">20 kΩ</text>
+
+  <rect x="98" y="102" width="76" height="24" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8" />
+  <text x="136" y="119" font-size="14" fill="#9a3412" text-anchor="middle">30 kΩ</text>
+
+  <circle cx="52" cy="90" r="6" fill="#dc2626" />
+  <circle cx="214" cy="90" r="6" fill="#1e293b" />
+
+  <rect x="234" y="54" width="138" height="72" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.2" />
+  <text x="303" y="80" font-size="14" fill="#475569" text-anchor="middle">Ekran okuması</text>
+  <text x="303" y="108" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">12,0 kΩ</text>
+
+  
+  <rect x="14" y="156" width="372" height="132" rx="8" fill="#f4f8f5" stroke="#2e7d32" stroke-width="1.5" />
+  <text x="28" y="180" font-size="15" font-weight="700" fill="#1b5e20">Bir bacak ayrık: akım tek yoldan geçer</text>
+
+  <polyline points="52,234 74,234 74,210 98,210" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="174,210 198,210 198,234 214,234" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="74,234 74,258 98,258" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3" />
+  <line x1="174" y1="258" x2="184" y2="258" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3" />
+
+  
+  <line x1="186" y1="252" x2="196" y2="264" stroke="#dc2626" stroke-width="2.2" />
+  <line x1="196" y1="252" x2="186" y2="264" stroke="#dc2626" stroke-width="2.2" />
+
+  <rect x="98" y="198" width="76" height="24" rx="3" fill="#ffffff" stroke="#1b5e20" stroke-width="1.8" />
+  <text x="136" y="215" font-size="14" font-weight="700" fill="#1b5e20" text-anchor="middle">20 kΩ</text>
+
+  <rect x="98" y="246" width="76" height="24" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="136" y="263" font-size="14" fill="#64748b" text-anchor="middle">30 kΩ</text>
+
+  <circle cx="52" cy="234" r="6" fill="#dc2626" />
+  <circle cx="214" cy="234" r="6" fill="#1e293b" />
+
+  <rect x="234" y="198" width="138" height="72" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.2" />
+  <text x="303" y="224" font-size="14" fill="#475569" text-anchor="middle">Ekran okuması</text>
+  <text x="303" y="252" font-size="18" font-weight="700" fill="#1b5e20" text-anchor="middle">20,0 kΩ</text>
+</svg>

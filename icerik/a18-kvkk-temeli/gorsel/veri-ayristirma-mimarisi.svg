@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <title>Ayrıştırma ve Eşleştirme Bağı</title>
+  <desc>Hesap tablosu ile ölçüm tablosu birbirinden ayrılsa bile ortak cihaz kimliği eşleşmesi sürdüğü için ölçüm tablosunun anonimleşmediğini gösteren şema.</desc>
+  <defs>
+    <marker id="ok2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="400" height="316" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Ayrıştırma ve Eşleştirme Bağı</text>
+
+  
+  <rect x="14" y="50" width="164" height="112" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="96" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Hesap Tablosu</text>
+  <line x1="28" y1="86" x2="164" y2="86" stroke="#bfdbfe" stroke-width="1.2" />
+  <text x="96" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">ad_soyad, eposta</text>
+  <text x="96" y="130" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">cihaz_id</text>
+  <text x="96" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Kısıtlı erişim</text>
+
+  
+  <rect x="222" y="50" width="164" height="112" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="304" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Ölçüm Tablosu</text>
+  <line x1="236" y1="86" x2="372" y2="86" stroke="#fecaca" stroke-width="1.2" />
+  <text x="304" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">zaman, solunum</text>
+  <text x="304" y="130" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">cihaz_id</text>
+  <text x="304" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Ad yok, şifreli</text>
+
+  
+  <line x1="181" y1="125" x2="219" y2="125" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,4" />
+  <line x1="200" y1="125" x2="200" y2="190" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ok2)" />
+
+  
+  <rect x="20" y="194" width="360" height="104" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="1.5" />
+  <text x="200" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">cihaz_id eşleşmesi sürdüğü sürece</text>
+  <text x="200" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">ölçüm tablosu anonim değildir;</text>
+  <text x="200" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">hâlâ özel nitelikli kişisel veridir.</text>
+</svg>

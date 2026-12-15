@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="400" height="265" fill="#ffffff"/>
+  <title>Hücre sayısı arttıkça en az bir hatalı hücre olasılığı (%1 hata oranı)</title>
+  <desc>Hücre başına %1 bağımsız hata oranında 1 − 0,99ⁿ eğrisi n=100'de %63,4'e, n=500'de %99,3'e ulaşır; yanlış n × %1 doğrusu ise n=100'de %100'e çarpar.</desc>
+
+  <!-- Başlık -->
+  <text x="200" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Hücre sayısı arttıkça hata olasılığı (%1)</text>
+
+  <!-- Gösterge -->
+  <line x1="28" y1="45" x2="54" y2="45" stroke="#2563eb" stroke-width="3"/>
+  <text x="60" y="50" font-size="14" fill="#1e293b">Doğru: 1 − 0,99ⁿ</text>
+  <line x1="204" y1="45" x2="230" y2="45" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="236" y="50" font-size="14" fill="#1e293b">Yanlış: n × %1</text>
+
+  <!-- Yatay kılavuz çizgileri -->
+  <line x1="58" y1="72" x2="368" y2="72" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="58" y1="142" x2="368" y2="142" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Eksenler -->
+  <line x1="58" y1="68" x2="58" y2="212" stroke="#334155" stroke-width="1.5"/>
+  <line x1="58" y1="212" x2="372" y2="212" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Y ekseni etiketleri -->
+  <text x="50" y="77" text-anchor="end" font-size="14" fill="#334155">100%</text>
+  <text x="50" y="147" text-anchor="end" font-size="14" fill="#334155">50%</text>
+  <text x="50" y="217" text-anchor="end" font-size="14" fill="#334155">0%</text>
+
+  <!-- X ekseni etiketleri -->
+  <text x="58" y="233" text-anchor="middle" font-size="14" fill="#334155">0</text>
+  <text x="120" y="233" text-anchor="middle" font-size="14" fill="#334155">100</text>
+  <text x="213" y="233" text-anchor="middle" font-size="14" fill="#334155">250</text>
+  <text x="368" y="233" text-anchor="middle" font-size="14" fill="#334155">500</text>
+  <text x="213" y="255" text-anchor="middle" font-size="14" font-weight="600" fill="#1e293b">Hücre sayısı (n)</text>
+
+  <!-- n=100 düşey kılavuz -->
+  <line x1="120" y1="123.2" x2="120" y2="212" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Yanlış doğrusal toplama: n * %1 (n=0..100 arası 0%..100%) -->
+  <line x1="58" y1="212" x2="120" y2="72" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+
+  <!-- Doğru bağımsız olasılık eğrisi: 1 - 0,99^n -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+    points="58.0,212.0 61.1,205.1 64.2,198.6 70.4,186.5 76.6,175.6 89.0,156.7 104.5,137.9 120.0,123.2 135.5,111.9 151.0,103.0 182.0,90.8 213.0,83.3 244.0,78.9 275.0,76.2 306.0,74.5 337.0,73.5 368.0,72.9"/>
+
+  <!-- Öne çıkan noktalar -->
+  <circle cx="120.0" cy="123.2" r="4.5" fill="#2563eb"/>
+  <line x1="123" y1="127" x2="134" y2="141" stroke="#64748b" stroke-width="1.2"/>
+  <text x="136" y="154" font-size="14" font-weight="600" fill="#1d4ed8">100 → %63,4</text>
+
+  <circle cx="368.0" cy="72.9" r="4.5" fill="#2563eb"/>
+  <line x1="364" y1="77" x2="344" y2="95" stroke="#64748b" stroke-width="1.2"/>
+  <text x="364" y="111" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">500 → %99,3</text>
+</svg>

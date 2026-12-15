@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280">
+  <title>Numaralı arka panel bağlantı yuvaları</title>
+  <desc>Bir masaüstü bilgisayarın arka panelinde dört farklı yuva grubu numaralanmıştır: 1 numaralı yuva üst üste iki dar dikdörtgen ve içinde yatay temas dili olan yapıdadır; 2 numaralı yuva iki alt köşesi pahlı yassı bir biçimdedir; 3 numaralı yuva üst kenarında sekiz metal temas ve alt kenarında kilit dili oyuğu bulunan kareye yakın bir biçimdedir; 4 numaralı alan yan yana üç yuvarlak delikten oluşur.</desc>
+  <rect x="0" y="0" width="380" height="280" fill="#ffffff"/>
+
+  <rect x="16" y="18" width="348" height="244" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+
+  <!-- 1: İki dar dikdörtgen yuva -->
+  <g fill="#334155">
+    <rect x="64" y="42" width="64" height="20" rx="2"/>
+    <rect x="64" y="70" width="64" height="20" rx="2"/>
+  </g>
+  <g fill="#cbd5e1">
+    <rect x="70" y="47" width="52" height="6"/>
+    <rect x="70" y="75" width="52" height="6"/>
+  </g>
+
+  <!-- 2: İki alt köşesi pahlı yassı yuva -->
+  <path d="M232 54H304V72L295 82H241L232 72Z" fill="#334155"/>
+  <rect x="244" y="63" width="48" height="5" fill="#cbd5e1"/>
+
+  <!-- 3: Sekiz temaslı, kilit dilli kareye yakın yuva -->
+  <path d="M66 156H126V202H108V211H84V202H66Z" fill="#334155"/>
+  <g fill="#ca8a04">
+    <rect x="72" y="160" width="3" height="10"/><rect x="78" y="160" width="3" height="10"/>
+    <rect x="84" y="160" width="3" height="10"/><rect x="90" y="160" width="3" height="10"/>
+    <rect x="96" y="160" width="3" height="10"/><rect x="102" y="160" width="3" height="10"/>
+    <rect x="108" y="160" width="3" height="10"/><rect x="114" y="160" width="3" height="10"/>
+  </g>
+
+  <!-- 4: Üç yuvarlak delik -->
+  <g fill="#334155">
+    <circle cx="228" cy="182" r="12"/>
+    <circle cx="268" cy="182" r="12"/>
+    <circle cx="308" cy="182" r="12"/>
+  </g>
+  <g fill="#e2e8f0">
+    <circle cx="228" cy="182" r="5"/>
+    <circle cx="268" cy="182" r="5"/>
+    <circle cx="308" cy="182" r="5"/>
+  </g>
+
+  <!-- Numaralı etiket rozetleri -->
+  <g font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+    <circle cx="96" cy="116" r="15" fill="#b91c1c"/>
+    <text x="96" y="121" fill="#ffffff">1</text>
+
+    <circle cx="268" cy="116" r="15" fill="#b91c1c"/>
+    <text x="268" y="121" fill="#ffffff">2</text>
+
+    <circle cx="96" cy="238" r="15" fill="#b91c1c"/>
+    <text x="96" y="243" fill="#ffffff">3</text>
+
+    <circle cx="268" cy="238" r="15" fill="#b91c1c"/>
+    <text x="268" y="243" fill="#ffffff">4</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" width="400" height="228" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="400" height="228" fill="#ffffff"/>
+  <title>Ön testli ve testsiz seçeneklerin kasa başına beklenen süre karşılaştırması</title>
+  <desc>Seçenek A her kasada 3,0 dakika ön test ve %4 olasılıkla 15 dakika atölye onarımı ile toplam 3,6 dakika beklenen süre verir. Seçenek B testi atlar ancak %4 olasılıkla 110 dakika saha onarımı yüzünden toplam 4,4 dakika beklenen süreye ulaşır.</desc>
+
+  <!-- Başlık -->
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Kasa başına beklenen süre (dakika)</text>
+
+  <!-- Seçenek A -->
+  <text x="24" y="60" font-size="14" font-weight="700" fill="#1e293b">A: Ön test yap</text>
+  <text x="376" y="60" text-anchor="end" font-size="14" font-weight="700" fill="#1d4ed8">3,6 dk</text>
+
+  <rect x="24" y="68" width="198" height="28" rx="4" fill="#2563eb"/>
+  <text x="123" y="87" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">3,0 dk test</text>
+
+  <rect x="224" y="68" width="40" height="28" rx="4" fill="#d97706"/>
+  <text x="272" y="87" font-size="14" font-weight="600" fill="#b45309">+0,6 dk</text>
+
+  <text x="24" y="116" font-size="14" fill="#475569">Her kasa test (3 dk) + %4 × 15 dk onarım</text>
+
+  <!-- Ayırıcı -->
+  <line x1="24" y1="131" x2="376" y2="131" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Seçenek B -->
+  <text x="24" y="153" font-size="14" font-weight="700" fill="#1e293b">B: Testi atla</text>
+  <text x="376" y="153" text-anchor="end" font-size="14" font-weight="700" fill="#b91c1c">4,4 dk</text>
+
+  <rect x="24" y="161" width="290" height="28" rx="4" fill="#dc2626"/>
+  <text x="169" y="180" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">4,4 dk beklenen saha onarımı</text>
+
+  <text x="24" y="209" font-size="14" fill="#475569">Sağlam %96 × 0 dk + sızdıran %4 × 110 dk</text>
+</svg>

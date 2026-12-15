@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 304" font-family="sans-serif" font-size="14">
+  <title>Çalışma alanı fotoğrafında kadraj katmanlarının incelenmesi</title>
+  <desc>Kamera kadrajı içinde iki katman gösterilir. Arka planda solda Sensör ve Kart kutularından oluşan bir beyaz tahta çizimi, sağda ise Teklif_v3 ve Teslim: Cuma yazan açık bir ekran kesikli kırmızı çerçeveyle işaretlenmiştir. Ön planda masadaki standart parça ve cetvel yeşil çerçeveyle işaretlenmiştir. Altta ön planın genel araç olduğu, arka planın ise şema ve açık ekran riski taşıdığı açıklanır.</desc>
+  <rect width="380" height="304" fill="#ffffff"/>
+
+  <!-- Kamera kadraji -->
+  <rect x="16" y="14" width="348" height="206" rx="6" fill="#f7f9fb" stroke="#4a5568" stroke-width="2"/>
+
+  <!-- Beyaz tahta (arka plan) -->
+  <rect x="28" y="26" width="186" height="88" rx="4" fill="#ffffff" stroke="#c53030" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="38" y="38" width="66" height="30" rx="3" fill="#edf2f7" stroke="#2d3748" stroke-width="1.5"/>
+  <text x="71" y="58" text-anchor="middle" fill="#1a202c">Sensör</text>
+  <line x1="104" y1="53" x2="132" y2="53" stroke="#2d3748" stroke-width="2"/>
+  <polygon points="132,48 140,53 132,58" fill="#2d3748"/>
+  <rect x="140" y="38" width="62" height="30" rx="3" fill="#edf2f7" stroke="#2d3748" stroke-width="1.5"/>
+  <text x="171" y="58" text-anchor="middle" fill="#1a202c">Kart</text>
+  <path d="M40 90 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#718096" stroke-width="2"/>
+
+  <!-- Acik ekran (arka plan) -->
+  <rect x="226" y="26" width="126" height="88" rx="4" fill="#ffffff" stroke="#c53030" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="228" y="28" width="122" height="24" fill="#e2e8f0"/>
+  <text x="236" y="45" fill="#1a202c">Teklif_v3</text>
+  <line x1="236" y1="68" x2="332" y2="68" stroke="#a0aec0" stroke-width="4"/>
+  <text x="236" y="96" fill="#1a202c">Teslim: Cuma</text>
+
+  <!-- Masa yuzeyi -->
+  <rect x="18" y="128" width="344" height="90" fill="#edf2f7"/>
+
+  <!-- On plan: standart parca ve cetvel -->
+  <rect x="64" y="138" width="252" height="70" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="2"/>
+  <rect x="86" y="150" width="128" height="20" rx="2" fill="#cbd5e0" stroke="#4a5568" stroke-width="1.5"/>
+  <path d="M100 150 v8 M114 150 v12 M128 150 v8 M142 150 v12 M156 150 v8 M170 150 v12 M184 150 v8 M198 150 v12" stroke="#2d3748" stroke-width="1.5"/>
+  <polygon points="248,148 264,148 272,160 264,172 248,172 240,160" fill="#a0aec0" stroke="#2d3748" stroke-width="1.5"/>
+  <circle cx="256" cy="160" r="5" fill="#f0fff4" stroke="#2d3748" stroke-width="1.5"/>
+  <text x="190" y="198" text-anchor="middle" fill="#22543d">Standart parça ve cetvel</text>
+
+  <!-- Aciklama seridi -->
+  <rect x="20" y="234" width="16" height="16" rx="3" fill="#f0fff4" stroke="#2f855a" stroke-width="2"/>
+  <text x="46" y="247" fill="#22543d">Ön plan: genel araç, gizli veri yok</text>
+
+  <rect x="20" y="266" width="16" height="16" rx="3" fill="#ffffff" stroke="#c53030" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="46" y="279" fill="#9b2c2c">Arka plan: şema ve açık ekran riski</text>
+</svg>

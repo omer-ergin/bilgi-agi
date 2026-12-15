@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 560" font-family="sans-serif" font-size="14">
+  <title>THT, dışa bacaklı SMD ve bacaksız SMD (QFN) montaj kesiti</title>
+  <desc>Üç farklı kılıf tipinin baskı devre kartı üzerindeki yandan kesiti alt alta gösterilir. Üstte THT bacakları karttaki deliklerden geçip alt yüzde lehimlenir. Ortada SOIC gibi dışa bacaklı SMD kılıfın bacakları kıvrılarak üst yüzdeki bakır pad'lere oturur. Altta QFN kılıfın dışa çıkan bacağı yoktur; kenar pad'leri ve ortadaki termal pad gövdenin altında kalır.</desc>
+  <rect width="380" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- THT (üst) -->
+  <g>
+    <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">THT (ör. DIP)</text>
+    <text x="190" y="48" text-anchor="middle" fill="#333333">Bacak delikten geçer, altta lehimlenir</text>
+    <rect x="24" y="108" width="332" height="28" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+    <text x="346" y="127" text-anchor="end" fill="#2d4a2d" font-weight="bold">PCB</text>
+    <rect x="126" y="60" width="128" height="34" rx="3" fill="#2f343a"/>
+    <rect x="140" y="108" width="14" height="28" fill="#ffffff" stroke="#c87a24" stroke-width="2"/>
+    <rect x="226" y="108" width="14" height="28" fill="#ffffff" stroke="#c87a24" stroke-width="2"/>
+    <path d="M147 94 V152 M233 94 V152" stroke="#7d8590" stroke-width="5"/>
+    <path d="M132 136 Q147 152 162 136 Z" fill="#c87a24"/>
+    <path d="M218 136 Q233 152 248 136 Z" fill="#c87a24"/>
+    <text x="190" y="170" text-anchor="middle" fill="#333333">Arka yüzde bacak ucu ve lehim var</text>
+  </g>
+
+  <line x1="24" y1="184" x2="356" y2="184" stroke="#e2e2e2" stroke-width="1"/>
+
+  <!-- Dışa bacaklı SMD (orta) -->
+  <g>
+    <text x="190" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Dışa bacaklı SMD (ör. SOIC)</text>
+    <text x="190" y="230" text-anchor="middle" fill="#333333">Bacak kıvrılıp üst yüzdeki pad'e oturur</text>
+    <rect x="24" y="294" width="332" height="28" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+    <rect x="136" y="248" width="108" height="30" rx="3" fill="#2f343a"/>
+    <rect x="96" y="288" width="32" height="6" fill="#c87a24"/>
+    <rect x="252" y="288" width="32" height="6" fill="#c87a24"/>
+    <path d="M136 263 H122 V290 H102" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M244 263 H258 V290 H278" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+    <text x="190" y="344" text-anchor="middle" fill="#333333">Delik yok; arka yüzde bacak çıkmaz</text>
+  </g>
+
+  <line x1="24" y1="360" x2="356" y2="360" stroke="#e2e2e2" stroke-width="1"/>
+
+  <!-- Bacaksız SMD / QFN (alt) -->
+  <g>
+    <text x="190" y="386" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Bacaksız SMD (QFN)</text>
+    <text x="190" y="406" text-anchor="middle" fill="#333333">Pad'ler ve termal pad gövdenin altında</text>
+    <rect x="24" y="458" width="332" height="28" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+    <rect x="126" y="422" width="128" height="30" rx="2" fill="#2f343a"/>
+    <rect x="128" y="452" width="18" height="6" fill="#c87a24"/>
+    <rect x="162" y="452" width="56" height="6" fill="#c87a24"/>
+    <rect x="234" y="452" width="18" height="6" fill="#c87a24"/>
+    <path d="M190 500 V463" stroke="#222222" stroke-width="1.5" marker-end="url(#ok)"/>
+    <text x="190" y="518" text-anchor="middle" fill="#333333">Ortada termal pad (havya erişemez)</text>
+  </g>
+
+  <text x="190" y="546" text-anchor="middle" fill="#555555">Turuncu: bakır pad ve lehim</text>
+</svg>

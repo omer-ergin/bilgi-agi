@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <title>Wi-Fi çalışma modları: STA, AP ve AP+STA</title>
+  <desc>Üç satırda Wi-Fi cihaz rolleri gösterilir: STA modunda kart mevcut AP'ye katılır; AP modunda kart ağı açar ve telefon ona internetsiz de katılır; AP+STA modunda telefon karta katılırken kart aynı anda ana AP'ye katılır.</desc>
+  <rect x="0" y="0" width="400" height="316" fill="#ffffff"/>
+
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Cihazın üç Wi-Fi rolü</text>
+
+  <rect x="16" y="42" width="368" height="72" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="26" y="54" width="116" height="48" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="84" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Kart (STA)</text>
+  <text x="84" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">istemci</text>
+  <line x1="148" y1="78" x2="230" y2="78" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <rect x="240" y="54" width="132" height="48" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+  <text x="306" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Mevcut AP</text>
+  <text x="306" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">ağı açar</text>
+
+  <rect x="16" y="126" width="368" height="72" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="26" y="138" width="116" height="48" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="84" y="158" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Kart (AP)</text>
+  <text x="84" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">ağı açar</text>
+  <line x1="234" y1="162" x2="152" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <rect x="240" y="138" width="132" height="48" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+  <text x="306" y="158" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Telefon (STA)</text>
+  <text x="306" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">internetsiz de</text>
+
+  <rect x="16" y="210" width="368" height="72" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="26" y="222" width="92" height="48" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+  <text x="72" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Telefon</text>
+  <text x="72" y="261" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(STA)</text>
+  <line x1="121" y1="246" x2="144" y2="246" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <rect x="150" y="222" width="102" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="201" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Kart</text>
+  <text x="201" y="261" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">(AP+STA)</text>
+  <line x1="255" y1="246" x2="278" y2="246" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <rect x="284" y="222" width="88" height="48" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+  <text x="328" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Ana AP</text>
+  <text x="328" y="261" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">ağı açar</text>
+
+  <text x="200" y="302" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Ok yönü: ağa katılan → ağı açan</text>
+</svg>

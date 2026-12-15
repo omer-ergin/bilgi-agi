@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250">
+  <rect width="380" height="250" fill="#ffffff"/>
+  <title>Üç commit boyunca dosya sürümleri</title>
+  <desc>K1, K2 ve K3 sütunlarında üç dosya: sensor.c için K1 s1 dolu kutu, K2 kesikli kutu ve sola okla K1'e bağlı, K3 kesikli kutu ve sola okla K2'ye bağlı. pinler.h için K1 s1, K2 s2 ve K3 s3 üçü de dolu kutu. not.md için K1 s1 dolu kutu, K2 kesikli kutu ve sola okla K1'e bağlı, K3 s2 dolu kutu.</desc>
+  <defs>
+    <marker id="ok-geri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+    </marker>
+    <marker id="ok-ileri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="72" y="30" font-size="15" font-weight="700" text-anchor="middle">K1</text>
+    <line x1="94" y1="25" x2="164" y2="25" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ok-ileri)"/>
+    <text x="190" y="30" font-size="15" font-weight="700" text-anchor="middle">K2</text>
+    <line x1="212" y1="25" x2="282" y2="25" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ok-ileri)"/>
+    <text x="308" y="30" font-size="15" font-weight="700" text-anchor="middle">K3</text>
+
+    <!-- Satır 1: sensor.c -->
+    <rect x="24" y="48" width="96" height="50" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+    <text x="72" y="69" font-size="14" font-weight="700" text-anchor="middle">sensor.c</text>
+    <text x="72" y="88" font-size="14" fill="#78350f" text-anchor="middle">s1</text>
+
+    <rect x="142" y="48" width="96" height="50" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="190" y="78" font-size="14" fill="#475569" text-anchor="middle">sensor.c</text>
+    <line x1="142" y1="73" x2="123" y2="73" stroke="#475569" stroke-width="2" marker-end="url(#ok-geri)"/>
+
+    <rect x="260" y="48" width="96" height="50" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="308" y="78" font-size="14" fill="#475569" text-anchor="middle">sensor.c</text>
+    <line x1="260" y1="73" x2="241" y2="73" stroke="#475569" stroke-width="2" marker-end="url(#ok-geri)"/>
+
+    <!-- Satır 2: pinler.h -->
+    <rect x="24" y="114" width="96" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="72" y="135" font-size="14" font-weight="700" text-anchor="middle">pinler.h</text>
+    <text x="72" y="154" font-size="14" fill="#1e3a8a" text-anchor="middle">s1</text>
+
+    <rect x="142" y="114" width="96" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="190" y="135" font-size="14" font-weight="700" text-anchor="middle">pinler.h</text>
+    <text x="190" y="154" font-size="14" fill="#1e3a8a" text-anchor="middle">s2</text>
+
+    <rect x="260" y="114" width="96" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="308" y="135" font-size="14" font-weight="700" text-anchor="middle">pinler.h</text>
+    <text x="308" y="154" font-size="14" fill="#1e3a8a" text-anchor="middle">s3</text>
+
+    <!-- Satır 3: not.md -->
+    <rect x="24" y="180" width="96" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="72" y="201" font-size="14" font-weight="700" text-anchor="middle">not.md</text>
+    <text x="72" y="220" font-size="14" fill="#14532d" text-anchor="middle">s1</text>
+
+    <rect x="142" y="180" width="96" height="50" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="190" y="210" font-size="14" fill="#475569" text-anchor="middle">not.md</text>
+    <line x1="142" y1="205" x2="123" y2="205" stroke="#475569" stroke-width="2" marker-end="url(#ok-geri)"/>
+
+    <rect x="260" y="180" width="96" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="308" y="201" font-size="14" font-weight="700" text-anchor="middle">not.md</text>
+    <text x="308" y="220" font-size="14" fill="#14532d" text-anchor="middle">s2</text>
+  </g>
+</svg>

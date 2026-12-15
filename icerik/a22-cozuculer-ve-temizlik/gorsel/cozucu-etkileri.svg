@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 312" width="400" height="312" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Üç berrak çözücünün devre kartındaki etkisi</title>
+  <desc id="d1">Yüzde 99 IPA ile temizlenen kartta bacaklar temiz, plastik konnektör ve J1 yazısı sağlam görünür. Yüzde 70 alkol kullanılan kartta bacakların çevresinde beyaz pus ve nem kalır. Aseton değen kartta plastik konnektörün kenarı matlaşıp pürüzlenir ve J1 yazısı silikleşir.</desc>
+  <rect width="400" height="312" fill="#ffffff"/>
+
+  <!-- Satir 1: %99 IPA -->
+  <rect x="14" y="14" width="372" height="84" rx="8" fill="#f4f9f4" stroke="#a5d6a7" stroke-width="1.5"/>
+  <rect x="26" y="26" width="110" height="60" rx="4" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+  <rect x="36" y="34" width="44" height="24" rx="2" fill="#263238" stroke="#102027" stroke-width="1.5"/>
+  <rect x="42" y="39" width="32" height="14" rx="1" fill="#37474f"/>
+  <text x="92" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">J1</text>
+  <circle cx="44" cy="72" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="58" cy="72" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="72" cy="72" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="86" cy="72" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <text x="150" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1b5e20">%99 IPA</text>
+  <text x="150" y="61" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#263238">Flux çözülür, iz kalmaz</text>
+  <text x="150" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#263238">Plastik ve yazı sağlam</text>
+
+  <!-- Satir 2: %70 Alkol -->
+  <rect x="14" y="112" width="372" height="84" rx="8" fill="#f4f8fd" stroke="#90caf9" stroke-width="1.5"/>
+  <rect x="26" y="124" width="110" height="60" rx="4" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+  <rect x="36" y="132" width="44" height="24" rx="2" fill="#263238" stroke="#102027" stroke-width="1.5"/>
+  <rect x="42" y="137" width="32" height="14" rx="1" fill="#37474f"/>
+  <text x="92" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">J1</text>
+  <ellipse cx="64" cy="170" rx="34" ry="11" fill="#ffffff" fill-opacity="0.58"/>
+  <ellipse cx="52" cy="167" rx="16" ry="7" fill="#e3f2fd" fill-opacity="0.72"/>
+  <ellipse cx="78" cy="172" rx="15" ry="6" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="44" cy="170" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="58" cy="170" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="72" cy="170" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="86" cy="170" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="65" cy="162" r="3" fill="#bbdefb" stroke="#64b5f6" stroke-width="1"/>
+  <text x="150" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d47a1">%70 alkol (%30 su)</text>
+  <text x="150" y="159" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#263238">Su geç kurur, nem kalır</text>
+  <text x="150" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#263238">Bacaklarda beyaz pus</text>
+
+  <!-- Satir 3: Aseton -->
+  <rect x="14" y="210" width="372" height="84" rx="8" fill="#fdf4f4" stroke="#ef9a9a" stroke-width="1.5"/>
+  <rect x="26" y="222" width="110" height="60" rx="4" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+  <path d="M36,230 L78,230 L81,236 L78,242 L82,248 L76,255 L64,254 L54,256 L36,254 Z" fill="#455a64" stroke="#b0bec5" stroke-width="1.8"/>
+  <path d="M58,233 L77,233 L79,252 L54,253 Z" fill="#90a4ae" fill-opacity="0.72"/>
+  <rect x="90" y="237" width="24" height="14" rx="3" fill="#cfd8dc" fill-opacity="0.28"/>
+  <text x="92" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#cfd8dc" opacity="0.52">J1</text>
+  <circle cx="44" cy="268" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="58" cy="268" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="72" cy="268" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <circle cx="86" cy="268" r="5" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <text x="150" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#b71c1c">Aseton</text>
+  <text x="150" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#263238">Plastik matlaşır, bozulur</text>
+  <text x="150" y="277" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#263238">Yazı ve kaplama aşınır</text>
+</svg>

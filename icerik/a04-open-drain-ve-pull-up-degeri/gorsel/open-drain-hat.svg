@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250">
+  <rect width="380" height="250" fill="#ffffff"/>
+  <title>Open-drain çıkışların ortak hatta wired-AND bağlantısı</title>
+  <desc>VDD beslemesinden Rp pull-up direnciyle beslenen ortak hata bağlı iki open-drain çıkış ve GND'ye inen Cb hat kapasitansı.</desc>
+
+  <!-- VDD besleme -->
+  <line x1="170" y1="28" x2="210" y2="28" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="190" y="21" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">VDD</text>
+
+  <!-- Rp pull-up direnci -->
+  <line x1="190" y1="28" x2="190" y2="42" stroke="#1e293b" stroke-width="2"/>
+  <rect x="180" y="42" width="20" height="40" rx="2" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="190" y1="82" x2="190" y2="104" stroke="#1e293b" stroke-width="2"/>
+  <text x="208" y="67" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Rp</text>
+
+  <!-- Ortak hat -->
+  <line x1="34" y1="104" x2="330" y2="104" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="190" cy="104" r="3.5" fill="#0f172a"/>
+  <circle cx="90" cy="104" r="3.5" fill="#0f172a"/>
+  <circle cx="218" cy="104" r="3.5" fill="#0f172a"/>
+  <circle cx="318" cy="104" r="3.5" fill="#0f172a"/>
+  <text x="34" y="95" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ortak hat</text>
+
+  <!-- Cihaz 1 (cekiyor) -->
+  <rect x="30" y="124" width="120" height="74" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="90" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Cihaz 1</text>
+  <line x1="90" y1="104" x2="90" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="90" cy="152" r="2.5" fill="#dc2626"/>
+  <line x1="90" y1="152" x2="90" y2="174" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="90" cy="174" r="2.5" fill="#dc2626"/>
+  <line x1="90" y1="174" x2="90" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <text x="90" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Çeker</text>
+
+  <!-- Cihaz 2 (birakir) -->
+  <rect x="160" y="124" width="116" height="74" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+  <text x="218" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Cihaz 2</text>
+  <line x1="218" y1="104" x2="218" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="218" cy="152" r="2.5" fill="#475569"/>
+  <line x1="218" y1="152" x2="232" y2="171" stroke="#475569" stroke-width="2"/>
+  <circle cx="218" cy="174" r="2.5" fill="#475569"/>
+  <line x1="218" y1="174" x2="218" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <text x="218" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Bırakır</text>
+
+  <!-- Hat kapasitansi Cb -->
+  <line x1="318" y1="104" x2="318" y2="150" stroke="#1e293b" stroke-width="2"/>
+  <line x1="302" y1="150" x2="334" y2="150" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="302" y1="160" x2="334" y2="160" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="318" y1="160" x2="318" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <text x="342" y="160" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Cb</text>
+
+  <!-- GND sembolleri -->
+  <line x1="78" y1="212" x2="102" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <line x1="82" y1="217" x2="98" y2="217" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="86" y1="222" x2="94" y2="222" stroke="#1e293b" stroke-width="1.5"/>
+
+  <line x1="206" y1="212" x2="230" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <line x1="210" y1="217" x2="226" y2="217" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="214" y1="222" x2="222" y2="222" stroke="#1e293b" stroke-width="1.5"/>
+
+  <line x1="306" y1="212" x2="330" y2="212" stroke="#1e293b" stroke-width="2"/>
+  <line x1="310" y1="217" x2="326" y2="217" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="314" y1="222" x2="322" y2="222" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Alt ozet -->
+  <text x="190" y="241" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Biri çekerse LOW; hepsi bırakınca Rp doldurur</text>
+</svg>
+

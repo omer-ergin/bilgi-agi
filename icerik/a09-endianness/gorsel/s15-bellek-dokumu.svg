@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 152" width="400" height="152">
+  <rect x="0" y="0" width="400" height="152" fill="#ffffff" />
+  <title>Dört baytlık bellek dökümü</title>
+  <desc>Artan bellek adreslerinde dört baytlık döküm: +0 adresinde 5C, +1 adresinde 02, +2 adresinde 00, +3 adresinde 00 yer alır.</desc>
+
+  <text x="200" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Bellek dökümü (4 bayt)</text>
+
+  <text x="62" y="62" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+0</text>
+  <text x="154" y="62" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+1</text>
+  <text x="246" y="62" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+2</text>
+  <text x="338" y="62" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+3</text>
+
+  <rect x="22" y="72" width="80" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="62" y="100" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">5C</text>
+
+  <rect x="114" y="72" width="80" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="154" y="100" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">02</text>
+
+  <rect x="206" y="72" width="80" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="246" y="100" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">00</text>
+
+  <rect x="298" y="72" width="80" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="338" y="100" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">00</text>
+
+  <text x="200" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Adresler soldan sağa artar</text>
+</svg>

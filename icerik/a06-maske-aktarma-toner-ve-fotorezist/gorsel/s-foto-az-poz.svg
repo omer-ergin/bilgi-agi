@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect x="0" y="0" width="380" height="230" fill="#ffffff" />
+  <title>Geliştirme sonrası fotorezist deneme şeridi görünümü</title>
+  <desc>Bakır plaka üzerinde geliştirilmiş mavi-yeşil fotorezist maskesi: dört pedin kenarları küçülmüş ve düzensiz; iki yatay iz olması gerekenden ince, kenarları tırtıklı ve alttaki izin ortasında film tamamen soyulup bakır açığa çıkmış; izlerin arasındaki bakır yüzey tamamen temiz.</desc>
+
+  <rect x="20" y="18" width="340" height="194" rx="8" fill="#e5a566" stroke="#8c5319" stroke-width="2" />
+
+  
+  <path d="M 74 88 L 122 86 L 158 90 L 210 87 L 254 89 L 306 88" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="32 5 22 4 38 4" />
+
+  
+  <path d="M 74 152 L 118 150 L 160 153" fill="none" stroke="#0f766e" stroke-width="4" />
+  <path d="M 216 151 L 262 153 L 306 152" fill="none" stroke="#0f766e" stroke-width="4" />
+
+  
+  <path d="M 65 82 Q 74 78 81 84 Q 84 92 75 96 Q 64 95 65 82 Z" fill="#0f766e" />
+  <circle cx="73" cy="88" r="3.5" fill="#e5a566" />
+  <path d="M 298 81 Q 308 79 314 85 Q 315 94 305 96 Q 296 93 298 81 Z" fill="#0f766e" />
+  <circle cx="306" cy="88" r="3.5" fill="#e5a566" />
+  <path d="M 66 146 Q 74 142 81 148 Q 82 157 74 159 Q 64 157 66 146 Z" fill="#0f766e" />
+  <circle cx="73" cy="152" r="3.5" fill="#e5a566" />
+  <path d="M 299 145 Q 309 143 314 150 Q 314 158 304 159 Q 297 156 299 145 Z" fill="#0f766e" />
+  <circle cx="306" cy="152" r="3.5" fill="#e5a566" />
+</svg>

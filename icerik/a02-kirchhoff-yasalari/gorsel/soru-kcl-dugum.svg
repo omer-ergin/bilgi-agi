@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>Dört kollu düğümde akım yönleri</title>
+  <desc>Merkezdeki düğüme soldan 60 mA ve üstten 15 mA akım girer; sağdan 40 mA akım çıkar. Alttaki kolda düğüme doğru yönlendirilmiş Ix akım oku bulunur.</desc>
+
+  
+  <line x1="55" y1="110" x2="194" y2="110" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+  <polygon points="142,110 128,103 128,117" fill="#1e293b" />
+  <text x="115" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">60 mA</text>
+
+  
+  <line x1="200" y1="22" x2="200" y2="104" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+  <polygon points="200,74 193,60 207,60" fill="#1e293b" />
+  <text x="218" y="56" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">15 mA</text>
+
+  
+  <line x1="206" y1="110" x2="345" y2="110" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+  <polygon points="286,110 272,103 272,117" fill="#1e293b" />
+  <text x="285" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">40 mA</text>
+
+  
+  <line x1="200" y1="116" x2="200" y2="198" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+  <polygon points="200,146 193,160 207,160" fill="#1d4ed8" />
+  <text x="218" y="168" text-anchor="start" font-family="sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Ix</text>
+
+  
+  <circle cx="200" cy="110" r="7" fill="#1e293b" />
+</svg>

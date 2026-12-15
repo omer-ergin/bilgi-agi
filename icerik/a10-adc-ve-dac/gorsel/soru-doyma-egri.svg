@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+  <title>ESP32 12 bit sensör okumasının zaman grafiği</title>
+  <desc>0 ile 30 ms arasında düzenli aralıklarla alınan 12 bitlik kodlar 500 civarından yükseliyor, 10 ile 20 ms arasındaki işaretli bölgede 4095 çizgisinde düz bir hat izliyor ve sonra yeniden düşüyor.</desc>
+  <rect width="400" height="225" fill="#ffffff" />
+
+  
+  <rect x="166" y="34" width="106" height="24" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 3" />
+  <text x="219" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">İşaretli bölge</text>
+
+  
+  <line x1="66" y1="44" x2="372" y2="44" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3" />
+  <line x1="66" y1="110" x2="372" y2="110" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="66" y1="36" x2="66" y2="176" stroke="#334155" stroke-width="1.8" />
+  <line x1="66" y1="176" x2="374" y2="176" stroke="#334155" stroke-width="1.8" />
+
+  
+  <polyline points="66,158 92,144 118,120 144,84 170,44 196,44 222,44 248,44 268,44 294,84 320,122 346,146 370,160" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+  <circle cx="66" cy="158" r="3" fill="#1d4ed8" />
+  <circle cx="92" cy="144" r="3" fill="#1d4ed8" />
+  <circle cx="118" cy="120" r="3" fill="#1d4ed8" />
+  <circle cx="144" cy="84" r="3" fill="#1d4ed8" />
+  <circle cx="170" cy="44" r="3" fill="#1d4ed8" />
+  <circle cx="196" cy="44" r="3" fill="#1d4ed8" />
+  <circle cx="222" cy="44" r="3" fill="#1d4ed8" />
+  <circle cx="248" cy="44" r="3" fill="#1d4ed8" />
+  <circle cx="268" cy="44" r="3" fill="#1d4ed8" />
+  <circle cx="294" cy="84" r="3" fill="#1d4ed8" />
+  <circle cx="320" cy="122" r="3" fill="#1d4ed8" />
+  <circle cx="346" cy="146" r="3" fill="#1d4ed8" />
+  <circle cx="370" cy="160" r="3" fill="#1d4ed8" />
+
+  
+  <text x="16" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kod</text>
+  <text x="58" y="49" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4095</text>
+  <text x="58" y="115" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2048</text>
+  <text x="58" y="181" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  <text x="66" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="168" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="270" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="372" y="196" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">30</text>
+
+  <text x="219" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Zaman (ms)</text>
+</svg>

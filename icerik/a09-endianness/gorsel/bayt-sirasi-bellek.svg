@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282">
+  <rect x="0" y="0" width="400" height="282" fill="#ffffff"/>
+  <title>0x1A2B3C4D sayısının big-endian ve little-endian bellek yerleşimi</title>
+  <desc>Üstte 0x1A2B3C4D sayısı; ortada big-endian satırında +0 ile +3 adreslerinde 1A, 2B, 3C, 4D; altta little-endian satırında +0 ile +3 adreslerinde 4D, 3C, 2B, 1A yer alır. 1A yüksek bayt, 4D düşük bayt olarak renkle ayrılır.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Sayı: 0x1A2B3C4D</text>
+
+  <rect x="42" y="42" width="14" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="64" y="54" font-family="system-ui, sans-serif" font-size="14" fill="#1e3a8a">Yüksek: 1A</text>
+
+  <rect x="216" y="42" width="14" height="14" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="238" y="54" font-family="system-ui, sans-serif" font-size="14" fill="#9a3412">Düşük: 4D</text>
+
+  <text x="62" y="84" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+0</text>
+  <text x="154" y="84" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+1</text>
+  <text x="246" y="84" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+2</text>
+  <text x="338" y="84" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">+3</text>
+
+  <text x="22" y="110" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Big-endian (yüksek bayt ilk adreste)</text>
+
+  <rect x="22" y="120" width="80" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="62" y="146" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#1e3a8a">1A</text>
+
+  <rect x="114" y="120" width="80" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="154" y="146" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">2B</text>
+
+  <rect x="206" y="120" width="80" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="246" y="146" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">3C</text>
+
+  <rect x="298" y="120" width="80" height="40" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="338" y="146" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#9a3412">4D</text>
+
+  <text x="22" y="192" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Little-endian (düşük bayt ilk adreste)</text>
+
+  <rect x="22" y="202" width="80" height="40" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="62" y="228" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#9a3412">4D</text>
+
+  <rect x="114" y="202" width="80" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="154" y="228" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">3C</text>
+
+  <rect x="206" y="202" width="80" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="246" y="228" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#0f172a">2B</text>
+
+  <rect x="298" y="202" width="80" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="338" y="228" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#1e3a8a">1A</text>
+
+  <text x="200" y="268" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Bayt sırası değişir, bayt içi değişmez</text>
+</svg>
+

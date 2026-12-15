@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340">
+  <title>Cep derinliği ölçümünde kumpas tutuşu</title>
+  <desc>Yandan kesit görünüşü. Bloğun üst yüzeyinde düz tabanlı bir cep var. Derinlik çubuğu cebin tabanına değiyor; ancak kumpas gövdesinin düz alnı bloğun üst yüzeyine tam oturmuyor, sol köşesi havada kalarak gövde açılı duruyor. Ekranda sayı yok.</desc>
+  <rect width="380" height="340" fill="#ffffff"/>
+  <!-- cepli blok kesiti: üst yüzey y=250, cep x=136..226, taban y=310 -->
+  <path d="M30 250 H136 V310 H226 V250 H350 V326 H30 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- kumpas: sağ alın köşesi (234,250) noktasında, +15° eğik -->
+  <g transform="translate(234 250) rotate(15) translate(-13 0)" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" fill="#cbd5e1">
+    <!-- derinlik çubuğu (tabana kadar uzanır) -->
+    <rect x="-3" y="0" width="6" height="65" fill="#94a3b8"/>
+    <!-- ana cetvel -->
+    <rect x="-13" y="-212" width="26" height="212"/>
+    <!-- sabit çeneler (üstte) -->
+    <polygon points="-13,-212 -90,-212 -98,-200 -90,-188 -13,-188"/>
+    <polygon points="13,-212 13,-194 46,-202 52,-208"/>
+    <!-- sürgü -->
+    <rect x="-25" y="-134" width="50" height="68" rx="6" fill="#e2e8f0"/>
+    <!-- hareketli çeneler -->
+    <polygon points="-25,-134 -90,-134 -98,-122 -90,-110 -25,-110"/>
+    <polygon points="25,-134 25,-116 52,-124 58,-130"/>
+    <!-- boş ekran ve düğme -->
+    <rect x="-15" y="-124" width="30" height="32" rx="2" fill="#ffffff" stroke-width="1.5"/>
+    <circle cx="0" cy="-78" r="7" fill="#ffffff" stroke-width="1.5"/>
+  </g>
+</svg>

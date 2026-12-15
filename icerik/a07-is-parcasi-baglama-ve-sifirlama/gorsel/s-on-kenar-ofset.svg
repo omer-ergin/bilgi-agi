@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245" font-family="sans-serif">
+  <rect x="0" y="0" width="400" height="245" fill="#ffffff" />
+  <title>Ön kenara kâğıt yöntemiyle dokunuş</title>
+  <desc>Üstten görünüşte +Y ekseni plakanın içine doğru bakar. Ön kenar ile Ø 8 mm uç arasında 0,1 mm kalınlığında kâğıt şerit vardır ve ucun merkezi ön kenarın dışında durur.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Üstten: ön kenara kâğıtla dokunuş</text>
+
+  <rect x="60" y="42" width="280" height="84" fill="#fef3c7" stroke="#92400e" stroke-width="2" />
+  <text x="150" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">İş parçası</text>
+  <text x="72" y="116" font-size="14" font-weight="bold" fill="#92400e">Ön kenar (Y = 0)</text>
+
+  <line x1="278" y1="112" x2="278" y2="62" stroke="#1e293b" stroke-width="2" />
+  <polygon points="273,62 278,52 283,62" fill="#1e293b" />
+  <text x="292" y="72" font-size="14" font-weight="bold" fill="#1e293b">+Y</text>
+
+  <rect x="115" y="126" width="155" height="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="278" y="136" font-size="14" fill="#1d4ed8">Kâğıt 0,1 mm</text>
+
+  <circle cx="200" cy="178" r="44" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <circle cx="200" cy="178" r="3.5" fill="#dc2626" />
+  <text x="200" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Ø 8 mm</text>
+  <text x="200" y="202" text-anchor="middle" font-size="14" fill="#dc2626">Merkez</text>
+</svg>

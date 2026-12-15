@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <title>Güneş santralinin 24 saatlik güç eğrisi ve kapasite faktörü alanı</title>
+  <desc>Yatay eksende 00 ile 24 saat, dikey eksende güç gösteriliyor. Kesikli dikdörtgen kurulu güç tavanını, ortadaki turuncu çan eğrisi ise güneş santralinin 06 ile 18 saatleri arasındaki gerçek üretimini gösteriyor.</desc>
+  <rect width="400" height="264" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Güneş santralinin 24 saatlik gücü</text>
+  <text x="64" y="54" font-family="sans-serif" font-size="14" fill="#475569">Kurulu güç tavanı (tam güç)</text>
+
+  <rect x="64" y="64" width="288" height="132" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <path d="M 136 196 C 164 196, 180 82, 208 82 C 236 82, 252 196, 280 196 Z" fill="#f59e0b" fill-opacity="0.35" stroke="#d97706" stroke-width="2.5"/>
+
+  <line x1="64" y1="58" x2="64" y2="196" stroke="#334155" stroke-width="1.5"/>
+  <line x1="64" y1="196" x2="360" y2="196" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="16" y="136" font-family="sans-serif" font-size="14" fill="#334155">Güç</text>
+  <text x="54" y="201" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <text x="208" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Gerçek</text>
+  <text x="208" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">üretim</text>
+
+  <text x="64" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">00</text>
+  <text x="136" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">06</text>
+  <text x="208" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">12</text>
+  <text x="280" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">18</text>
+  <text x="352" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">24 h</text>
+
+  <text x="200" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Kapasite faktörü = Taralı alan ÷ Tüm kutu</text>
+</svg>
+

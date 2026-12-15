@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 490" width="380" height="490">
+  <rect width="380" height="490" fill="#ffffff" />
+  <title>KiCad tasarım akışı ve F8 köprüsü</title>
+  <desc>Yukarıdan aşağı beş aşama: Şema editörü (.kicad_sch) içinde numaralama ve ERC, ardından footprint ataması, F8: Update PCB köprüsü, PCB editörü (.kicad_pcb) içinde Edge.Cuts, izler ve DRC, son olarak üretim çıktıları (.gbr, .drl ve GerbView doğrulaması). Sağ kenardaki kesikli ok, şema değiştiğinde yeniden F8 gerektiğini gösterir.</desc>
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2d3748" />
+    </marker>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c53030" />
+    </marker>
+  </defs>
+
+  
+  <rect x="18" y="16" width="268" height="76" rx="8" fill="#eef5fc" stroke="#2b6cb0" stroke-width="2" />
+  <text x="152" y="43" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a365d">Şema editörü (.kicad_sch)</text>
+  <text x="152" y="69" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2c5282">Numaralama + ERC (0 hata)</text>
+
+  <line x1="152" y1="92" x2="152" y2="116" stroke="#2d3748" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  
+  <rect x="18" y="118" width="268" height="52" rx="8" fill="#fef9e7" stroke="#b7791f" stroke-width="2" />
+  <text x="152" y="149" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#744210">Footprint ataması</text>
+
+  <line x1="152" y1="170" x2="152" y2="198" stroke="#2d3748" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  
+  <rect x="44" y="200" width="216" height="52" rx="26" fill="#1e4e8c" stroke="#1a365d" stroke-width="2" />
+  <text x="152" y="231" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">F8: Update PCB</text>
+
+  <line x1="152" y1="252" x2="152" y2="278" stroke="#2d3748" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  
+  <rect x="18" y="280" width="268" height="76" rx="8" fill="#eef9f2" stroke="#2f855a" stroke-width="2" />
+  <text x="152" y="307" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#22543d">PCB editörü (.kicad_pcb)</text>
+  <text x="152" y="333" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#276749">Edge.Cuts + izler + DRC</text>
+
+  <line x1="152" y1="356" x2="152" y2="380" stroke="#2d3748" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  
+  <rect x="18" y="382" width="268" height="90" rx="8" fill="#f4f6f8" stroke="#4a5568" stroke-width="2" />
+  <text x="152" y="408" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a202c">Üretim çıktıları</text>
+  <text x="152" y="432" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">.gbr + .drl dosyaları</text>
+  <text x="152" y="454" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">GerbView doğrulaması</text>
+
+  
+  <path d="M 286 318 L 328 318 L 328 54 L 290 54" fill="none" stroke="#c53030" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#ok-kirmizi)" />
+  <text x="354" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c53030" transform="rotate(-90 354 186)">Şema değişirse → yeniden F8</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Örnek 4,5 V MOSFET için Rds(on) – Vgs eğrisi</title>
+  <desc id="d1">Vgs arttıkça Rds(on) direncinin değişimini gösteren grafik. Yaklaşık 2 V eşiğinde (250 µA) direnç çok yüksektir, 3,3 V noktasında eğri hâlâ dik bir yamaçtadır ve garanti yoktur; 4,5 V ile 10 V tablo satırlarında eğri düzleşir.</desc>
+  <rect x="0" y="0" width="400" height="265" fill="#ffffff"/>
+
+  <!-- Baslik -->
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Örnek 4,5 V MOSFET: Rds(on) – Vgs</text>
+
+  <!-- Bolge bantlari -->
+  <rect x="56" y="44" width="60" height="160" fill="#f1f5f9"/>
+  <rect x="116" y="44" width="102" height="160" fill="#fef2f2"/>
+  <rect x="218" y="44" width="156" height="160" fill="#f0fdf4"/>
+
+  <!-- Eksenler -->
+  <line x1="56" y1="42" x2="56" y2="204" stroke="#334155" stroke-width="2"/>
+  <line x1="56" y1="204" x2="378" y2="204" stroke="#334155" stroke-width="2"/>
+
+  <!-- Eksen adlari -->
+  <text x="22" y="124" text-anchor="middle" transform="rotate(-90 22 124)" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Rds(on)</text>
+  <text x="217" y="250" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Gate–source gerilimi, Vgs</text>
+
+  <!-- X ekseni isaretleri -->
+  <line x1="104" y1="204" x2="104" y2="210" stroke="#334155" stroke-width="1.5"/>
+  <text x="104" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2 V</text>
+
+  <line x1="162" y1="204" x2="162" y2="210" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="162" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">3,3 V</text>
+
+  <line x1="218" y1="204" x2="218" y2="210" stroke="#15803d" stroke-width="1.5"/>
+  <text x="218" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">4,5 V</text>
+
+  <line x1="352" y1="204" x2="352" y2="210" stroke="#15803d" stroke-width="1.5"/>
+  <text x="352" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">10 V</text>
+
+  <!-- Referans kesikli cizgiler -->
+  <line x1="104" y1="44" x2="104" y2="204" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="162" y1="136" x2="162" y2="204" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="218" y1="183" x2="218" y2="204" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Rds(on) egrisi -->
+  <path d="M 104 46 C 114 55, 132 76, 152 115 C 164 140, 184 176, 218 183 C 258 189, 305 190, 360 191" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Noktalar -->
+  <circle cx="104" cy="48" r="4.5" fill="#475569"/>
+  <circle cx="162" cy="136" r="5" fill="#dc2626"/>
+  <circle cx="218" cy="183" r="5" fill="#15803d"/>
+  <circle cx="352" cy="191" r="5" fill="#15803d"/>
+
+  <!-- Etiketler -->
+  <line x1="112" y1="52" x2="146" y2="58" stroke="#64748b" stroke-width="1.2"/>
+  <text x="150" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Vgs(th): 250 µA</text>
+
+  <text x="176" y="106" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">3,3 V: dik bölge</text>
+  <text x="176" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Garanti yok</text>
+
+  <text x="296" y="156" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">Tablo satırları</text>
+  <text x="296" y="173" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">(4,5 V ve 10 V)</text>
+</svg>
+

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>İki hoparlörün aynı zaman eksenindeki basınç dalgaları</title>
+  <desc>Aynı zaman ekseninde alt alta çizilmiş Hoparlör A ve Hoparlör B basınç dalgaları. İki dalganın genliği ve periyodu eşittir; dikey kesikli çizgiler, Hoparlör A'nın her tepe noktasının Hoparlör B'nin çukur noktasıyla aynı anda oluştuğunu gösterir.</desc>
+
+  
+  <line x1="94" y1="26" x2="94" y2="196" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="174" y1="26" x2="174" y2="196" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="254" y1="26" x2="254" y2="196" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="334" y1="26" x2="334" y2="196" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <text x="16" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Hoparlör A</text>
+  <line x1="54" y1="74" x2="376" y2="74" stroke="#64748b" stroke-width="1.2" />
+  <path d="M 54 74 Q 74 74 94 42 T 134 74 T 174 106 T 214 74 T 254 42 T 294 74 T 334 106 T 374 74" fill="none" stroke="#2563eb" stroke-width="2.6" />
+  <circle cx="94" cy="42" r="4" fill="#2563eb" />
+  <circle cx="254" cy="42" r="4" fill="#2563eb" />
+
+  
+  <text x="16" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c2410c">Hoparlör B</text>
+  <line x1="54" y1="164" x2="376" y2="164" stroke="#64748b" stroke-width="1.2" />
+  <path d="M 54 164 Q 74 164 94 196 T 134 164 T 174 132 T 214 164 T 254 196 T 294 164 T 334 132 T 374 164" fill="none" stroke="#ea580c" stroke-width="2.6" />
+  <circle cx="94" cy="196" r="4" fill="#ea580c" />
+  <circle cx="254" cy="196" r="4" fill="#ea580c" />
+
+  
+  <text x="376" y="212" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Zaman →</text>
+</svg>

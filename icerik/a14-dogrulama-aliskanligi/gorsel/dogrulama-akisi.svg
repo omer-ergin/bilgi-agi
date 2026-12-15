@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 408" width="400" height="408">
+  <rect x="0" y="0" width="400" height="408" fill="#ffffff"/>
+  <title>Doğrulama akışı: iddia türüne göre kanıt yolu ve kapanış</title>
+  <desc>Model çıktısından ayrılan tek bir iddia türüne göre dört kanıt yolundan birine gider: olgu veya kural için birincil kaynak, kod için çalıştırma ve test, sayı veya hesap için bağımsız hesap, kuruma özgü bilgi için yerel kayıt veya sorumlu kişi. Her iddia doğru, düzeltildi ya da doğrulanmadı durumlarından biriyle kapanır. İkinci modelle karşı kontrol farklıysa alarm verir, aynıysa tek başına kanıt sayılmaz.</desc>
+
+  <!-- Üst kutu: Model çıktısı -->
+  <rect x="44" y="14" width="312" height="42" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="200" y="40" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Model çıktısından tek bir iddia</text>
+
+  <!-- Ok 1 -->
+  <line x1="200" y1="56" x2="200" y2="70" stroke="#475569" stroke-width="2"/>
+  <polygon points="194,68 206,68 200,77" fill="#475569"/>
+
+  <!-- Dört kanıt yolu çerçevesi -->
+  <rect x="12" y="78" width="376" height="140" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Olgu / kural -->
+  <rect x="22" y="88" width="172" height="54" rx="7" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="108" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Olgu / kural</text>
+  <text x="108" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Birincil kaynak</text>
+
+  <!-- Kod -->
+  <rect x="206" y="88" width="172" height="54" rx="7" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="292" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kod</text>
+  <text x="292" y="130" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Çalıştır ve test et</text>
+
+  <!-- Sayı / hesap -->
+  <rect x="22" y="154" width="172" height="54" rx="7" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="108" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Sayı / hesap</text>
+  <text x="108" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kendin hesapla</text>
+
+  <!-- Kuruma özgü -->
+  <rect x="206" y="154" width="172" height="54" rx="7" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+  <text x="292" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kuruma özgü</text>
+  <text x="292" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kayıt / sorumlu kişi</text>
+
+  <!-- Ok 2 -->
+  <line x1="200" y1="218" x2="200" y2="234" stroke="#475569" stroke-width="2"/>
+  <polygon points="194,232 206,232 200,241" fill="#475569"/>
+
+  <!-- Kapanış kutuları -->
+  <rect x="14" y="244" width="106" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="67" y="268" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#065f46">Doğru</text>
+  <text x="67" y="289" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#065f46">Kanıtlı</text>
+
+  <rect x="130" y="244" width="116" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="188" y="268" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e40af">Düzeltildi</text>
+  <text x="188" y="289" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">Yeniden sına</text>
+
+  <rect x="256" y="244" width="130" height="58" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="321" y="268" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Doğrulanmadı</text>
+  <text x="321" y="289" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#991b1b">İşaretle / sil</text>
+
+  <!-- Alt uyarı kutusu: Karşı kontrol -->
+  <rect x="14" y="322" width="372" height="70" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="200" y="348" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">Karşı kontrol (2. model)</text>
+  <text x="200" y="374" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#78350f">Farklıysa alarm · Aynıysa kanıt değil</text>
+</svg>
+

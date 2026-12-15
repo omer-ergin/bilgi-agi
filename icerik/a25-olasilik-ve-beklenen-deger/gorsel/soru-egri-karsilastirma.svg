@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 258" width="400" height="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="400" height="258" fill="#ffffff"/>
+  <title>Parça sayısına göre dört farklı olasılık eğrisi (A, B, C, D)</title>
+  <desc>Parça sayısı 0'dan 100'e çıkarken dört eğri gösterilir: A sıfırdan doğrusal yükselip n=50'de %100'e ulaşır; B sıfırdan eğrisel yükselip n=50'de yaklaşık %64'e ve n=100'de yaklaşık %87'ye çıkar; C yatay olarak %2'de sabit kalır; D %100'den eğrisel düşerek n=50'de yaklaşık %36'ya ve n=100'de yaklaşık %13'e iner.</desc>
+
+  <!-- Başlık -->
+  <text x="208" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Adet arttıkça olasılık değişimi (p = %2)</text>
+
+  <!-- Yatay kılavuz çizgileri -->
+  <line x1="58" y1="40" x2="358" y2="40" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="58" y1="120" x2="358" y2="120" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="208" y1="40" x2="208" y2="200" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- Eksenler -->
+  <line x1="58" y1="36" x2="58" y2="200" stroke="#334155" stroke-width="1.5"/>
+  <line x1="58" y1="200" x2="362" y2="200" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Y ekseni etiketleri -->
+  <text x="50" y="45" text-anchor="end" font-size="14" fill="#334155">100%</text>
+  <text x="50" y="125" text-anchor="end" font-size="14" fill="#334155">50%</text>
+  <text x="50" y="205" text-anchor="end" font-size="14" fill="#334155">0%</text>
+
+  <!-- X ekseni etiketleri -->
+  <text x="58" y="222" text-anchor="middle" font-size="14" fill="#334155">0</text>
+  <text x="208" y="222" text-anchor="middle" font-size="14" fill="#334155">50</text>
+  <text x="358" y="222" text-anchor="middle" font-size="14" fill="#334155">100</text>
+  <text x="208" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#1e293b">Parça sayısı (n)</text>
+
+  <!-- Eğri A: Doğrusal yükseliş (n=0..50 -> 0%..100%) -->
+  <line x1="58" y1="200" x2="208" y2="40" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="218" y="56" font-size="15" font-weight="700" fill="#dc2626">A</text>
+
+  <!-- Eğri B: 1 - 0,98^n -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+    points="58.0,200.0 73.0,184.6 88.0,170.7 103.0,158.2 118.0,146.8 133.0,136.6 148.0,127.3 163.0,118.9 178.0,111.3 193.0,104.5 208.0,98.3 223.0,92.7 238.0,87.6 253.0,83.0 268.0,78.9 283.0,75.2 298.0,71.8 313.0,68.7 328.0,66.0 343.0,63.5 358.0,61.2"/>
+  <text x="368" y="66" font-size="15" font-weight="700" fill="#2563eb">B</text>
+
+  <!-- Eğri D: 0,98^n -->
+  <polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8,3,2,3" stroke-linecap="round" stroke-linejoin="round"
+    points="58.0,40.0 73.0,55.4 88.0,69.3 103.0,81.8 118.0,93.2 133.0,103.4 148.0,112.7 163.0,121.1 178.0,128.7 193.0,135.5 208.0,141.7 223.0,147.3 238.0,152.4 253.0,157.0 268.0,161.1 283.0,164.8 298.0,168.2 313.0,171.3 328.0,174.0 343.0,176.5 358.0,178.8"/>
+  <text x="368" y="177" font-size="15" font-weight="700" fill="#7c3aed">D</text>
+
+  <!-- Eğri C: Yatay %2 -->
+  <line x1="58" y1="196.8" x2="358" y2="196.8" stroke="#059669" stroke-width="2.5" stroke-dasharray="3,3"/>
+  <text x="368" y="203" font-size="15" font-weight="700" fill="#059669">C</text>
+</svg>

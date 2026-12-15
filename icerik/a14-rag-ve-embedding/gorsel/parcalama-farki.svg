@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Sabit kesme ile doğal sınır ve örtüşme karşılaştırması</title>
+  <desc>Üstte sabit karakter kesimi bir uyarı cümlesini iki parçaya ayırır. Altta doğal sınır ve örtüşme aynı uyarı cümlesini her iki parçada bütün olarak korur.</desc>
+
+  
+  <text x="18" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Sabit kesme: uyarı ortadan kopar</text>
+
+  <rect x="18" y="40" width="174" height="64" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="30" y="62" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Parça 1</text>
+  <text x="30" y="86" font-family="sans-serif" font-size="14" fill="#1e293b">Odaya al, pil...</text>
+
+  <line x1="200" y1="36" x2="200" y2="110" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" />
+
+  <rect x="208" y="40" width="174" height="64" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="220" y="62" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Parça 2</text>
+  <text x="220" y="86" font-family="sans-serif" font-size="14" fill="#1e293b">...ölçmeden takma.</text>
+
+  
+  <line x1="18" y1="126" x2="382" y2="126" stroke="#e2e8f0" stroke-width="1.5" />
+
+  
+  <text x="18" y="150" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Doğal sınır + örtüşme: anlam tam kalır</text>
+
+  <rect x="18" y="162" width="318" height="34" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="30" y="184" font-family="sans-serif" font-size="14" fill="#0f172a">Parça 1: Odaya al. Ölçmeden takma.</text>
+
+  <rect x="86" y="204" width="296" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="98" y="226" font-family="sans-serif" font-size="14" fill="#0f172a">Parça 2: Ölçmeden takma. Test et.</text>
+</svg>

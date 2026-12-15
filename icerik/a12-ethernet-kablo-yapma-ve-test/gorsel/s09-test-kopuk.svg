@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 172">
+  <rect width="400" height="172" fill="#ffffff" />
+  <title>Kablo test cihazı göstergesi</title>
+  <desc>Kablo test cihazında Ana ve Uzak birimler 1'den 8'e numaralı. Ana birimde 1'den 8'e tüm daireler dolu. Uzak birimde 1, 2, 3, 4, 5, 7 ve 8 numaralı daireler dolu, 6 numaralı daire içi boş halka.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kablo test cihazı göstergesi</text>
+
+  <rect x="14" y="40" width="372" height="96" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569" text-anchor="middle">
+    <text x="96" y="62">1</text>
+    <text x="132" y="62">2</text>
+    <text x="168" y="62">3</text>
+    <text x="204" y="62">4</text>
+    <text x="240" y="62">5</text>
+    <text x="276" y="62">6</text>
+    <text x="312" y="62">7</text>
+    <text x="348" y="62">8</text>
+  </g>
+
+  <text x="26" y="91" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ana</text>
+  <g fill="#16a34a">
+    <circle cx="96" cy="86" r="8" />
+    <circle cx="132" cy="86" r="8" />
+    <circle cx="168" cy="86" r="8" />
+    <circle cx="204" cy="86" r="8" />
+    <circle cx="240" cy="86" r="8" />
+    <circle cx="276" cy="86" r="8" />
+    <circle cx="312" cy="86" r="8" />
+    <circle cx="348" cy="86" r="8" />
+  </g>
+
+  <text x="26" y="121" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Uzak</text>
+  <g fill="#16a34a">
+    <circle cx="96" cy="116" r="8" />
+    <circle cx="132" cy="116" r="8" />
+    <circle cx="168" cy="116" r="8" />
+    <circle cx="204" cy="116" r="8" />
+    <circle cx="240" cy="116" r="8" />
+    <circle cx="312" cy="116" r="8" />
+    <circle cx="348" cy="116" r="8" />
+  </g>
+  <circle cx="276" cy="116" r="8" fill="#ffffff" stroke="#334155" stroke-width="2.5" />
+
+  <text x="200" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Dolu daire: yanan ışık · Boş halka: yanmayan</text>
+</svg>

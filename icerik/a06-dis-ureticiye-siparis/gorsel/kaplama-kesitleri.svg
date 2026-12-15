@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <rect width="400" height="340" fill="#ffffff" />
+  <title>Üç yüzey kaplamasının ped kesiti</title>
+  <desc>HASL, ENIG ve OSP kaplamalarının bakır ped üzerindeki kesit karşılaştırması: HASL farklı yükseklikte tümsekli lehim, ENIG düz nikel üstünde ince altın, OSP ince kesikli organik film gösterir.</desc>
+
+  <text x="16" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827">Üç yüzey kaplamasının ped kesiti</text>
+
+  <rect x="16" y="42" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="28" y="87" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">HASL</text>
+  <rect x="88" y="96" width="130" height="14" rx="2" fill="#4d7c0f" />
+  <rect x="102" y="84" width="42" height="12" fill="#d97706" />
+  <rect x="162" y="84" width="42" height="12" fill="#d97706" />
+  <path d="M 102 84 Q 123 54 144 84 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1.2" />
+  <path d="M 162 84 Q 183 72 204 84 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1.2" />
+  <text x="232" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">Tümsekli lehim</text>
+  <text x="232" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Farklı yükseklik</text>
+
+  <rect x="16" y="134" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="28" y="179" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">ENIG</text>
+  <rect x="88" y="188" width="130" height="14" rx="2" fill="#4d7c0f" />
+  <rect x="102" y="176" width="42" height="12" fill="#d97706" />
+  <rect x="162" y="176" width="42" height="12" fill="#d97706" />
+  <rect x="102" y="170" width="42" height="6" fill="#94a3b8" />
+  <rect x="162" y="170" width="42" height="6" fill="#94a3b8" />
+  <rect x="102" y="167" width="42" height="3" fill="#eab308" />
+  <rect x="162" y="167" width="42" height="3" fill="#eab308" />
+  <text x="232" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">Düz metal katman</text>
+  <text x="232" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Nikel + ince altın</text>
+
+  <rect x="16" y="226" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="28" y="271" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">OSP</text>
+  <rect x="88" y="280" width="130" height="14" rx="2" fill="#4d7c0f" />
+  <rect x="102" y="268" width="42" height="12" fill="#d97706" />
+  <rect x="162" y="268" width="42" height="12" fill="#d97706" />
+  <line x1="100" y1="265" x2="146" y2="265" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5,3" />
+  <line x1="160" y1="265" x2="206" y2="265" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5,3" />
+  <text x="232" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">Düz organik film</text>
+  <text x="232" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Temasa hassas</text>
+
+  <rect x="20" y="314" width="14" height="10" fill="#d97706" />
+  <text x="40" y="324" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Bakır ped</text>
+  <rect x="135" y="314" width="14" height="10" fill="#4d7c0f" />
+  <text x="155" y="324" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kart gövdesi</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364" font-family="system-ui, -apple-system, sans-serif">
+  <title>Scrum sprint döngüsü ve iki geri bildirim halkası</title>
+  <desc>Üstte sıralı Ürün Birikimi, ortada en çok bir ay süren Sprint çerçevesi içinde Sprint Planlama, Günlük Scrum, Gözden Geçirme ve Retrospektif kutuları, altta Çalışan Parça kutusu yer alır. Gözden Geçirme hem Çalışan Parça çıktısına hem de Ürün Birikimini güncelleyen geri bildirim okuna bağlanır; Retrospektif yeni sprinte dönüş okunu verir.</desc>
+  <rect width="400" height="364" fill="#ffffff"/>
+
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="ok-turuncu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Ürün Birikimi -->
+  <rect x="30" y="16" width="196" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="128" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Ürün Birikimi</text>
+
+  <!-- Sprint kapsayıcısı -->
+  <rect x="16" y="84" width="352" height="202" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="281" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Sprint (en çok 1 ay)</text>
+
+  <!-- Ürün Birikimi -> Sprint Planlama -->
+  <path d="M 103 60 L 103 116" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <!-- Sprint Planlama -->
+  <rect x="30" y="120" width="146" height="54" rx="7" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <text x="103" y="152" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Sprint Planlama</text>
+
+  <!-- Planlama -> Günlük Scrum -->
+  <path d="M 176 147 L 204 147" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)"/>
+
+  <!-- Günlük Scrum -->
+  <rect x="208" y="120" width="146" height="54" rx="7" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <text x="281" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Günlük Scrum</text>
+  <text x="281" y="162" text-anchor="middle" font-size="14" fill="#475569">her gün · 15 dk</text>
+
+  <!-- Günlük Scrum -> Gözden Geçirme -->
+  <path d="M 281 174 L 281 212" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)"/>
+  <text x="271" y="200" text-anchor="end" font-size="14" fill="#475569">son gün</text>
+
+  <!-- Gözden Geçirme -->
+  <rect x="208" y="216" width="146" height="54" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="281" y="239" text-anchor="middle" font-size="14" font-weight="600" fill="#065f46">Gözden Geçirme</text>
+  <text x="281" y="258" text-anchor="middle" font-size="14" fill="#047857">ürünü incele</text>
+
+  <!-- Gözden Geçirme -> Retrospektif -->
+  <path d="M 208 243 L 180 243" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)"/>
+
+  <!-- Retrospektif -->
+  <rect x="30" y="216" width="146" height="54" rx="7" fill="#fff7ed" stroke="#d97706" stroke-width="1.6"/>
+  <text x="103" y="239" text-anchor="middle" font-size="14" font-weight="600" fill="#9a3412">Retrospektif</text>
+  <text x="103" y="258" text-anchor="middle" font-size="14" fill="#b45309">yöntemi düzelt</text>
+
+  <!-- Retrospektif -> Sprint Planlama (süreç halkası) -->
+  <path d="M 103 216 L 103 178" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#ok-turuncu)"/>
+  <text x="113" y="200" text-anchor="start" font-size="14" fill="#b45309">yeni sprint</text>
+
+  <!-- Gözden Geçirme -> Ürün Birikimi (ürün geri bildirim halkası) -->
+  <path d="M 354 243 L 384 243 L 384 38 L 230 38" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#ok-yesil)"/>
+  <text x="307" y="30" text-anchor="middle" font-size="14" fill="#047857">birikimi güncelle</text>
+
+  <!-- Gözden Geçirme -> Çalışan Parça -->
+  <path d="M 281 270 L 281 300" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#ok-yesil)"/>
+  <rect x="208" y="304" width="146" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="281" y="331" text-anchor="middle" font-size="14" font-weight="700" fill="#065f46">Çalışan Parça</text>
+</svg>
+

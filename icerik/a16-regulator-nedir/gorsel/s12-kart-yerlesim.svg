@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 274" font-family="sans-serif">
+  <title>Kart üzerindeki iki ayrı regülatör bölgesi</title>
+  <desc>Üstteki Bölge 1 kutusunda U4 entegresi ve iki yanında küçük C1 ve C2 dikdörtgen parçaları yer alıyor. Alttaki Bölge 2 kutusunda U5 entegresi, sağında üzerinde iç içe sarım çizgileri bulunan büyük kare L1 parçası ve iki küçük C3 ve C4 dikdörtgen parçası yer alıyor.</desc>
+  <rect width="380" height="274" fill="#ffffff"/>
+  <rect x="16" y="14" width="348" height="114" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="30" y="38" font-size="15" font-weight="bold" fill="#0f172a">Bölge 1</text>
+  <rect x="68" y="64" width="34" height="20" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="85" y="104" font-size="14" text-anchor="middle" fill="#334155">C1</text>
+  <rect x="148" y="54" width="56" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <g stroke="#334155" stroke-width="2.5">
+    <line x1="160" y1="54" x2="160" y2="45"/>
+    <line x1="176" y1="54" x2="176" y2="45"/>
+    <line x1="192" y1="54" x2="192" y2="45"/>
+    <line x1="160" y1="94" x2="160" y2="103"/>
+    <line x1="176" y1="94" x2="176" y2="103"/>
+    <line x1="192" y1="94" x2="192" y2="103"/>
+  </g>
+  <text x="176" y="79" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">U4</text>
+  <rect x="250" y="64" width="34" height="20" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="267" y="104" font-size="14" text-anchor="middle" fill="#334155">C2</text>
+
+  <rect x="16" y="142" width="348" height="118" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="30" y="166" font-size="15" font-weight="bold" fill="#0f172a">Bölge 2</text>
+  <rect x="44" y="194" width="32" height="20" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="60" y="234" font-size="14" text-anchor="middle" fill="#334155">C3</text>
+  <rect x="106" y="184" width="54" height="40" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <g stroke="#334155" stroke-width="2.5">
+    <line x1="118" y1="184" x2="118" y2="175"/>
+    <line x1="133" y1="184" x2="133" y2="175"/>
+    <line x1="148" y1="184" x2="148" y2="175"/>
+    <line x1="118" y1="224" x2="118" y2="233"/>
+    <line x1="133" y1="224" x2="133" y2="233"/>
+    <line x1="148" y1="224" x2="148" y2="233"/>
+  </g>
+  <text x="133" y="209" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">U5</text>
+  <rect x="190" y="174" width="60" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <g fill="none" stroke="#334155" stroke-width="1.5">
+    <circle cx="220" cy="204" r="8"/>
+    <circle cx="220" cy="204" r="14"/>
+    <circle cx="220" cy="204" r="20"/>
+    <circle cx="220" cy="204" r="26"/>
+  </g>
+  <text x="220" y="251" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">L1</text>
+  <rect x="284" y="194" width="32" height="20" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="300" y="234" font-size="14" text-anchor="middle" fill="#334155">C4</text>
+</svg>

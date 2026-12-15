@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 258" width="400" height="258" font-family="sans-serif">
+  <rect x="0" y="0" width="400" height="258" fill="#ffffff" />
+  <title>Sol kenara kâğıt yöntemiyle dokunuşta X ofseti</title>
+  <desc>Üstten görünüşte Ø 4 mm uç, sol kenar ile arasında 0,1 mm kâğıt varken plakanın solunda durur. Uç merkezi X = 0 kenarından 2,1 mm soldadır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Üstten: sol kenara kâğıtla dokunuş</text>
+
+  <rect x="200" y="58" width="175" height="120" fill="#fef3c7" stroke="#92400e" stroke-width="2" />
+  <text x="210" y="79" font-size="14" font-weight="bold" fill="#92400e">X = 0</text>
+  <text x="292" y="114" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">İş parçası</text>
+
+  <line x1="235" y1="148" x2="314" y2="148" stroke="#1e293b" stroke-width="2" />
+  <polygon points="314,143 324,148 314,153" fill="#1e293b" />
+  <text x="332" y="153" font-size="14" font-weight="bold" fill="#1e293b">+X</text>
+
+  <rect x="192" y="50" width="8" height="134" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="176" y="53" text-anchor="end" font-size="14" fill="#1d4ed8">Kâğıt 0,1 mm</text>
+  <line x1="180" y1="50" x2="191" y2="54" stroke="#2563eb" stroke-width="1.5" />
+
+  <circle cx="148" cy="118" r="44" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <circle cx="148" cy="118" r="3.5" fill="#dc2626" />
+  <text x="148" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Ø 4 mm</text>
+  <text x="148" y="142" text-anchor="middle" font-size="14" fill="#dc2626">Merkez</text>
+
+  <line x1="148" y1="122" x2="148" y2="202" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="200" y1="178" x2="200" y2="202" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  <line x1="148" y1="196" x2="200" y2="196" stroke="#dc2626" stroke-width="2" />
+  <line x1="148" y1="191" x2="148" y2="201" stroke="#dc2626" stroke-width="2" />
+  <line x1="200" y1="191" x2="200" y2="201" stroke="#dc2626" stroke-width="2" />
+
+  <text x="200" y="222" text-anchor="middle" font-size="14" fill="#1e293b">r = 2,0 + kâğıt 0,1 = 2,1 mm</text>
+  <text x="200" y="244" text-anchor="middle" font-size="15" font-weight="bold" fill="#dc2626">Merkez solda → X = −2,1 mm</text>
+</svg>

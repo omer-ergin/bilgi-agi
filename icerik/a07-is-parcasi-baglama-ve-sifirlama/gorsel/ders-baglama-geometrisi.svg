@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296" font-family="sans-serif">
+  <rect x="0" y="0" width="400" height="296" fill="#ffffff" />
+  <title>İnce plakanın mengenede kabarması ve kıskaçların yol dışı yerleşimi</title>
+  <desc>Üst bölümde iki mengene çenesi arasında sıkıştırılan ince plakanın ortadan yukarı kabardığı ve ucun derin girdiği gösterilir. Alt bölümde dikdörtgen plaka üzerinde bir cep, bir delik, aralarındaki kesikli boş geçiş çizgisi ve yolun dışında duran iki kıskaç yer alır.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Yandan: ince plaka mengenede kabarır</text>
+
+  <rect x="36" y="68" width="48" height="52" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <rect x="316" y="68" width="48" height="52" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <text x="60" y="99" text-anchor="middle" font-size="14" fill="#1e293b">Çene</text>
+  <text x="340" y="99" text-anchor="middle" font-size="14" fill="#1e293b">Çene</text>
+
+  <line x1="84" y1="88" x2="316" y2="88" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4" />
+  <path d="M 84 88 Q 200 58 316 88" fill="none" stroke="#d97706" stroke-width="6" stroke-linecap="round" />
+
+  <rect x="193" y="36" width="14" height="36" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+  <text x="200" y="114" text-anchor="middle" font-size="14" fill="#b45309">Orta kabarır (derin keser)</text>
+
+  <line x1="16" y1="138" x2="384" y2="138" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="200" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Üstten: kıskaçlar yolun dışında</text>
+
+  <rect x="65" y="178" width="270" height="82" fill="#fef3c7" stroke="#92400e" stroke-width="2" rx="3" />
+  <rect x="108" y="199" width="54" height="40" fill="none" stroke="#2563eb" stroke-width="2" />
+  <circle cx="272" cy="219" r="16" fill="none" stroke="#2563eb" stroke-width="2" />
+  <line x1="162" y1="219" x2="256" y2="219" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="209" y="210" text-anchor="middle" font-size="14" fill="#1d4ed8">Boş geçiş</text>
+
+  <rect x="34" y="206" width="48" height="26" fill="#64748b" stroke="#1e293b" stroke-width="2" rx="2" />
+  <rect x="318" y="206" width="48" height="26" fill="#64748b" stroke="#1e293b" stroke-width="2" rx="2" />
+
+  <text x="58" y="282" text-anchor="middle" font-size="14" fill="#334155">Kıskaç</text>
+  <text x="200" y="282" text-anchor="middle" font-size="14" fill="#1d4ed8">Kesim yolu</text>
+  <text x="342" y="282" text-anchor="middle" font-size="14" fill="#334155">Kıskaç</text>
+</svg>

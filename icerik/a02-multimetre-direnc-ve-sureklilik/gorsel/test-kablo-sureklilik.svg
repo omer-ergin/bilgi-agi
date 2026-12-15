@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>İki telli kabloda süreklilik ölçümü</title>
+  <desc>Kılıf içinde Tel 1 ve Tel 2 adlı iki ayrı tel bulunan, uçları açık bir kablo. Kırmızı prob sol uçta Tel 1'e, siyah prob sağ uçta Tel 2'ye değiyor. Süreklilik kipindeki multimetrede ekranda 0,6 Ω yazıyor ve sürekli bip uyarısı aktif.</desc>
+
+  
+  <rect x="14" y="14" width="218" height="192" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="28" y="38" font-size="15" font-weight="700" fill="#1e293b">İki telli kablo</text>
+
+  
+  <line x1="52" y1="90" x2="196" y2="90" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
+  <line x1="52" y1="130" x2="196" y2="130" stroke="#d97706" stroke-width="4" stroke-linecap="round" />
+
+  
+  <rect x="86" y="72" width="76" height="76" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <text x="124" y="115" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Kılıf</text>
+
+  
+  <text x="192" y="76" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">Tel 1</text>
+  <text x="56" y="156" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">Tel 2</text>
+
+  
+  <line x1="52" y1="68" x2="52" y2="90" stroke="#dc2626" stroke-width="2.5" />
+  <circle cx="52" cy="90" r="7" fill="#dc2626" />
+  <text x="58" y="62" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle">Kırmızı</text>
+
+  
+  <line x1="196" y1="130" x2="196" y2="164" stroke="#1e293b" stroke-width="2.5" />
+  <circle cx="196" cy="130" r="7" fill="#1e293b" />
+  <text x="192" y="186" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Siyah</text>
+
+  
+  <rect x="244" y="14" width="142" height="192" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="315" y="40" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Süreklilik kipi</text>
+
+  <rect x="258" y="54" width="114" height="62" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="315" y="92" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle">0,6 Ω</text>
+
+  
+  <path d="M 303 142 Q 309 148 303 154" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M 311 136 Q 320 148 311 160" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M 319 130 Q 331 148 319 166" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+  <text x="315" y="188" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Sürekli bip</text>
+</svg>

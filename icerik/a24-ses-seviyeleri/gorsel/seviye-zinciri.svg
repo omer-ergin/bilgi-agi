@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 398" width="380" height="398" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="380" height="398" fill="#ffffff"/>
+  <title>Ses sinyali seviye zinciri</title>
+  <desc>Mikrofon seviyesinden (0,8 ile 8 mV) ön yükselteç ile hat seviyesine (tüketici 0,32 V, profesyonel 1,23 V), oradan güç yükselteci ile hoparlör seviyesine (onlarca volt ve amper) geçişi gösteren dikey sinyal akış şeması.</desc>
+
+  <text x="190" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a202c">Ses Sinyali Seviye Zinciri</text>
+
+  <rect x="20" y="44" width="340" height="64" rx="8" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="36" y="70" font-size="15" font-weight="bold" fill="#1a365d">Mikrofon seviyesi</text>
+  <text x="36" y="94" font-size="14" fill="#2d3748">~0,8–8 mV (−60 ile −40 dBu)</text>
+
+  <line x1="68" y1="108" x2="68" y2="148" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="62,146 74,146 68,156" fill="#4a5568"/>
+  <rect x="94" y="118" width="244" height="28" rx="14" fill="#edf2f7" stroke="#4a5568" stroke-width="1.2"/>
+  <text x="216" y="137" text-anchor="middle" font-size="14" fill="#1a202c">Ön yükselteç (~1000×)</text>
+
+  <rect x="20" y="158" width="340" height="86" rx="8" fill="#e6fffa" stroke="#2c7a7b" stroke-width="1.5"/>
+  <text x="36" y="184" font-size="15" font-weight="bold" fill="#234e52">Hat seviyesi</text>
+  <text x="36" y="208" font-size="14" fill="#2d3748">Tüketici (−10 dBV): ≈ 0,32 V</text>
+  <text x="36" y="230" font-size="14" fill="#2d3748">Profesyonel (+4 dBu): ≈ 1,23 V</text>
+
+  <line x1="68" y1="244" x2="68" y2="284" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="62,282 74,282 68,292" fill="#4a5568"/>
+  <rect x="94" y="254" width="244" height="28" rx="14" fill="#edf2f7" stroke="#4a5568" stroke-width="1.2"/>
+  <text x="216" y="273" text-anchor="middle" font-size="14" fill="#1a202c">Güç yükselteci (güç katı)</text>
+
+  <rect x="20" y="294" width="340" height="86" rx="8" fill="#fff5f5" stroke="#c53030" stroke-width="1.5"/>
+  <text x="36" y="320" font-size="15" font-weight="bold" fill="#742a2a">Hoparlör seviyesi</text>
+  <text x="36" y="344" font-size="14" fill="#2d3748">Onlarca volt, amper düzeyinde</text>
+  <text x="36" y="366" font-size="14" fill="#2d3748">Örn. 72 W / 8 Ω → 24 V, 3 A</text>
+</svg>
+

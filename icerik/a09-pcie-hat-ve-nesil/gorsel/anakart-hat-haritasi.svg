@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 332" width="400" height="332" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Anakartta PCIe hatları ve hat paylaşımı</title>
+  <desc id="d1">İşlemciye doğrudan bağlı 16 hatlı SLOT_A ve 4 hatlı M2_CPU yuvaları ile yonga setine ortak yolla bağlı, fiziksel x16 boyda ama 4 hatlı SLOT_B yuvasını ve M2_PCH ile SATA_5-6 portları arasındaki hat paylaşımını gösteren blok şema.</desc>
+  <rect width="400" height="332" fill="#ffffff"/>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">Anakartta PCIe hatları ve paylaşım</text>
+
+  <!-- Islemci -->
+  <rect x="12" y="44" width="114" height="100" rx="8" fill="#e8f1fb" stroke="#1d5fa7" stroke-width="2"/>
+  <text x="69" y="88" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a5f">İşlemci</text>
+  <text x="69" y="109" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d5fa7">(doğrudan)</text>
+
+  <!-- Ortak yol -->
+  <line x1="69" y1="144" x2="69" y2="184" stroke="#6b7280" stroke-width="3"/>
+  <text x="78" y="169" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">ortak yol</text>
+
+  <!-- Yonga seti -->
+  <rect x="12" y="184" width="114" height="118" rx="8" fill="#fdf3e3" stroke="#b4690e" stroke-width="2"/>
+  <text x="69" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7c4508">Yonga seti</text>
+  <text x="69" y="257" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b4690e">(paylaşımlı)</text>
+
+  <!-- Baglanti cizgileri: Islemci -->
+  <line x1="126" y1="67" x2="170" y2="67" stroke="#1d5fa7" stroke-width="4"/>
+  <line x1="126" y1="124" x2="170" y2="124" stroke="#1d5fa7" stroke-width="2.5"/>
+
+  <!-- SLOT_A -->
+  <rect x="170" y="42" width="216" height="50" rx="6" fill="#f8fafc" stroke="#1d5fa7" stroke-width="1.5"/>
+  <text x="184" y="61" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">SLOT_A (x16 boy)</text>
+  <rect x="184" y="70" width="112" height="10" rx="2" fill="#1d5fa7"/>
+  <text x="306" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d5fa7">16 hat</text>
+
+  <!-- M2_CPU -->
+  <rect x="170" y="102" width="216" height="42" rx="6" fill="#f8fafc" stroke="#1d5fa7" stroke-width="1.5"/>
+  <text x="184" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">M2_CPU</text>
+  <text x="262" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d5fa7">M.2 (4 hat)</text>
+
+  <!-- Baglanti cizgileri: Yonga seti -->
+  <line x1="126" y1="194" x2="170" y2="194" stroke="#b4690e" stroke-width="2.5"/>
+
+  <!-- SLOT_B -->
+  <rect x="170" y="168" width="216" height="52" rx="6" fill="#fffbeb" stroke="#b4690e" stroke-width="1.5"/>
+  <text x="184" y="187" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">SLOT_B (x16 boy)</text>
+  <rect x="184" y="196" width="28" height="10" rx="2" fill="#b4690e"/>
+  <rect x="214" y="196" width="82" height="10" rx="2" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="3 2" stroke-width="1"/>
+  <text x="306" y="206" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b4690e">4 hat</text>
+
+  <!-- Hat paylasimi dali -->
+  <line x1="126" y1="266" x2="152" y2="266" stroke="#b4690e" stroke-width="2.5"/>
+  <circle cx="152" cy="266" r="4" fill="#b4690e"/>
+  <line x1="152" y1="266" x2="170" y2="246" stroke="#b4690e" stroke-width="2.5"/>
+  <line x1="152" y1="266" x2="170" y2="286" stroke="#9ca3af" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- M2_PCH -->
+  <rect x="170" y="230" width="216" height="32" rx="6" fill="#fffbeb" stroke="#b4690e" stroke-width="1.5"/>
+  <text x="184" y="251" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">M2_PCH (4 hat)</text>
+
+  <!-- SATA_5-6 -->
+  <rect x="170" y="270" width="216" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="184" y="291" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">SATA_5-6 (kapanır)</text>
+
+  <!-- Alt aciklama -->
+  <text x="200" y="322" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151">Koyu bölüm: bağlı hat, soluk: boş temas</text>
+</svg>
+

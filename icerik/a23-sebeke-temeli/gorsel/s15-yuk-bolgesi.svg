@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270">
+  <rect x="0" y="0" width="400" height="270" fill="#ffffff" />
+  <title>Günlük elektrik talep grafiği: Bölge A ve Bölge B</title>
+  <desc>Yatay eksende 00 ile 24 arası saatler, dikey eksende güç talebi bulunur. Gün boyu kesintisiz uzanan alt yatay şerit Bölge B, akşam saatlerindeki kısa ve en yüksek çıkıntı ise Bölge A olarak taralı ve etiketlidir.</desc>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    
+    <rect x="52" y="150" width="316" height="64" fill="#dbeafe" />
+
+    
+    <path d="M 52,146 L 91,150 L 131,142 L 170,126 L 210,114 L 250,104 L 289,72 L 314,56 L 338,78 L 368,138 L 368,150 L 52,150 Z" fill="#f3f4f6" />
+
+    
+    <path d="M 250,104 L 289,72 L 314,56 L 338,78 L 351,104 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" />
+
+    
+    <line x1="52" y1="150" x2="368" y2="150" stroke="#1d5fa7" stroke-width="1.5" stroke-dasharray="6,4" />
+
+    
+    <path d="M 52,146 L 91,150 L 131,142 L 170,126 L 210,114 L 250,104 L 289,72 L 314,56 L 338,78 L 368,138" fill="none" stroke="#1f2937" stroke-width="2.5" />
+
+    
+    <line x1="52" y1="36" x2="52" y2="214" stroke="#374151" stroke-width="2" />
+    <line x1="52" y1="214" x2="372" y2="214" stroke="#374151" stroke-width="2" />
+
+    
+    <text x="14" y="48" font-size="14" font-weight="bold" fill="#374151">Güç</text>
+    <text x="52" y="234" font-size="14" text-anchor="middle" fill="#374151">00</text>
+    <text x="131" y="234" font-size="14" text-anchor="middle" fill="#374151">06</text>
+    <text x="210" y="234" font-size="14" text-anchor="middle" fill="#374151">12</text>
+    <text x="289" y="234" font-size="14" text-anchor="middle" fill="#374151">18</text>
+    <text x="368" y="234" font-size="14" text-anchor="middle" fill="#374151">24</text>
+    <text x="210" y="258" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">Saat</text>
+
+    
+    <text x="210" y="187" font-size="15" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Bölge B</text>
+
+    
+    <text x="96" y="72" font-size="15" font-weight="bold" fill="#9a3412">Bölge A</text>
+    <line x1="160" y1="67" x2="298" y2="74" stroke="#9a3412" stroke-width="1.5" stroke-dasharray="4,3" />
+    <circle cx="308" cy="75" r="4" fill="#ea580c" />
+  </g>
+</svg>

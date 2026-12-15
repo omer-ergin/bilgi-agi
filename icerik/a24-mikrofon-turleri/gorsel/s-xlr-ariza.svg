@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 232" width="380" height="232">
+  <rect width="380" height="232" fill="#ffffff" />
+  <title>XLR kablosunda kısa devre bağlantısı</title>
+  <desc>Solda P48 açık bir mikserin 1, 2 ve 3 numaralı uçları sırasıyla 0 V, +48 V ve +48 V olarak gösterilmiş; kablo üzerinde 3 numaralı hat ile 1 numaralı hat arasında kısa devre bağlantısı bulunuyor; sağda dengeli bir dinamik mikrofon 2 ve 3 numaralı hatlar arasına bağlı.</desc>
+
+  
+  <rect x="14" y="16" width="102" height="162" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="65" y="42" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Mikser</text>
+  <text x="65" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">(P48 açık)</text>
+
+  <text x="104" y="96" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">Uç 2</text>
+  <text x="104" y="130" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">Uç 3</text>
+  <text x="104" y="164" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Uç 1</text>
+
+  
+  <line x1="116" y1="91" x2="248" y2="91" stroke="#b45309" stroke-width="2.5" />
+  <line x1="116" y1="125" x2="248" y2="125" stroke="#b45309" stroke-width="2.5" />
+  <line x1="116" y1="159" x2="248" y2="159" stroke="#475569" stroke-width="2.5" stroke-dasharray="6,4" />
+
+  <text x="156" y="83" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">+48 V</text>
+  <text x="156" y="117" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">+48 V</text>
+  <text x="156" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">0 V</text>
+
+  
+  <line x1="208" y1="125" x2="208" y2="159" stroke="#b91c1c" stroke-width="3.5" />
+  <circle cx="208" cy="125" r="4.5" fill="#b91c1c" />
+  <circle cx="208" cy="159" r="4.5" fill="#b91c1c" />
+
+  
+  <rect x="134" y="186" width="148" height="32" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="208" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">3–1 kısa devre</text>
+
+  
+  <rect x="248" y="68" width="118" height="108" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="307" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Dengeli</text>
+  <text x="307" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">dinamik</text>
+  <text x="307" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">mikrofon</text>
+</svg>

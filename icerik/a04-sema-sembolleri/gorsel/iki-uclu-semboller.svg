@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 560" font-family="sans-serif" font-size="14">
+  <title>İki uçlu temel şema sembolleri</title>
+  <desc>Dört satır ve iki sütunda sekiz sembol: IEC dikdörtgen direnç, ABD zikzak direnç, kutupsuz kondansatör, kıvrık eksi plakalı kutuplu kondansatör, katodu işaretli diyot, dışa iki oklu LED, yarım halkalı bobin ve açık kollu anahtar.</desc>
+  <rect x="0" y="0" width="380" height="560" fill="#ffffff"/>
+
+  <g stroke="#d4d8df" stroke-width="1">
+    <line x1="190" y1="8" x2="190" y2="552"/>
+    <line x1="8" y1="140" x2="372" y2="140"/>
+    <line x1="8" y1="280" x2="372" y2="280"/>
+    <line x1="8" y1="420" x2="372" y2="420"/>
+  </g>
+
+  <g stroke="#1f2937" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 1. Direnç (IEC) -->
+    <line x1="35" y1="52" x2="65" y2="52"/>
+    <rect x="65" y="41" width="60" height="22"/>
+    <line x1="125" y1="52" x2="155" y2="52"/>
+
+    <!-- 2. Direnç (ABD) -->
+    <polyline points="225,52 253,52 259,41 269,63 279,41 289,63 299,41 309,63 315,52 345,52"/>
+
+    <!-- 3. Kondansatör (kutupsuz) -->
+    <line x1="35" y1="192" x2="88" y2="192"/>
+    <line x1="88" y1="173" x2="88" y2="211"/>
+    <line x1="102" y1="173" x2="102" y2="211"/>
+    <line x1="102" y1="192" x2="155" y2="192"/>
+
+    <!-- 4. Kondansatör (kutuplu) -->
+    <line x1="225" y1="192" x2="278" y2="192"/>
+    <line x1="278" y1="173" x2="278" y2="211"/>
+    <path d="M 298 173 Q 286 192 298 211"/>
+    <line x1="292" y1="192" x2="345" y2="192"/>
+
+    <!-- 5. Diyot -->
+    <line x1="35" y1="334" x2="82" y2="334"/>
+    <polygon points="82,320 82,348 107,334"/>
+    <line x1="107" y1="320" x2="107" y2="348"/>
+    <line x1="107" y1="334" x2="155" y2="334"/>
+
+    <!-- 6. LED -->
+    <line x1="225" y1="334" x2="272" y2="334"/>
+    <polygon points="272,320 272,348 297,334"/>
+    <line x1="297" y1="320" x2="297" y2="348"/>
+    <line x1="297" y1="334" x2="345" y2="334"/>
+    <line x1="283" y1="316" x2="296" y2="300"/>
+    <line x1="295" y1="318" x2="308" y2="302"/>
+
+    <!-- 7. Bobin -->
+    <line x1="35" y1="474" x2="65" y2="474"/>
+    <path d="M 65 474 a 7.5 7.5 0 0 1 15 0 a 7.5 7.5 0 0 1 15 0 a 7.5 7.5 0 0 1 15 0 a 7.5 7.5 0 0 1 15 0"/>
+    <line x1="125" y1="474" x2="155" y2="474"/>
+
+    <!-- 8. Anahtar -->
+    <line x1="225" y1="474" x2="261" y2="474"/>
+    <circle cx="265" cy="474" r="4"/>
+    <line x1="269" y1="472" x2="304" y2="454"/>
+    <circle cx="305" cy="474" r="4"/>
+    <line x1="309" y1="474" x2="345" y2="474"/>
+  </g>
+
+  <!-- LED ok uçları -->
+  <g fill="#1f2937">
+    <polygon points="298,298 288,302 294,307"/>
+    <polygon points="310,300 300,304 306,309"/>
+  </g>
+
+  <!-- Sembol içi/yanı işaretler -->
+  <g fill="#1f2937" font-weight="bold">
+    <text x="266" y="176" text-anchor="end" font-size="16">+</text>
+    <text x="58" y="324">A</text>
+    <text x="122" y="324">K</text>
+  </g>
+
+  <!-- Etiketler -->
+  <g text-anchor="middle">
+    <g fill="#1d4ed8" font-weight="bold" font-size="15">
+      <text x="95" y="98">Direnç (IEC) · R</text>
+      <text x="285" y="98">Direnç (ABD) · R</text>
+      <text x="95" y="238">Kondansatör · C</text>
+      <text x="285" y="238">Kondansatör (+) · C</text>
+      <text x="95" y="378">Diyot · D</text>
+      <text x="285" y="378">LED · D</text>
+      <text x="95" y="518">Bobin · L</text>
+      <text x="285" y="518">Anahtar · SW</text>
+    </g>
+    <g fill="#374151" font-size="14">
+      <text x="95" y="120">içi boş dikdörtgen</text>
+      <text x="285" y="120">zikzak çizgi</text>
+      <text x="95" y="260">kutupsuz</text>
+      <text x="285" y="260">kıvrık plaka eksi</text>
+      <text x="95" y="400">çizgi katot (K)</text>
+      <text x="285" y="400">dışa iki ok</text>
+      <text x="95" y="540">yarım halkalar</text>
+      <text x="285" y="540">açık kol</text>
+    </g>
+  </g>
+</svg>

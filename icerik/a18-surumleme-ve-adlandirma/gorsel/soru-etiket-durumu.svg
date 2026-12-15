@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="400" height="220" fill="#ffffff"/>
+  <title>Yayın sonrası depo kayıt ve işaretçi durumu</title>
+  <desc>Soldan sağa c1, c2, c3 ve c4 commit kayıtlarını gösterir. c1 kaydında v2.0.0 etiketi, c2 kaydında v2.0.1 etiketi vardır. c3 kaydında etiket yoktur. main dalı c4 kaydını gösterir.</desc>
+
+  <defs>
+    <marker id="ok-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="ok-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="ok-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <!-- Baslik -->
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Depo kayıt ve işaretçi durumu</text>
+
+  <!-- Etiketler -->
+  <rect x="16" y="44" width="76" height="30" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="54" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">v2.0.0</text>
+  <line x1="54" y1="74" x2="54" y2="100" stroke="#0f766e" stroke-width="2" marker-end="url(#ok-e)"/>
+
+  <rect x="114" y="44" width="76" height="30" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="152" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">v2.0.1</text>
+  <line x1="152" y1="74" x2="152" y2="100" stroke="#0f766e" stroke-width="2" marker-end="url(#ok-e)"/>
+
+  <!-- Commit oklari -->
+  <line x1="72" y1="122" x2="130" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-g)"/>
+  <line x1="170" y1="122" x2="228" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-g)"/>
+  <line x1="268" y1="122" x2="326" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-g)"/>
+
+  <!-- Commit dugumleri -->
+  <circle cx="54" cy="122" r="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="54" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#134e4a">c1</text>
+
+  <circle cx="152" cy="122" r="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="152" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#134e4a">c2</text>
+
+  <circle cx="250" cy="122" r="18" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="250" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">c3</text>
+
+  <circle cx="348" cy="122" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="348" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">c4</text>
+
+  <!-- Dal isaretcisi -->
+  <line x1="348" y1="170" x2="348" y2="144" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-d)"/>
+  <rect x="314" y="170" width="68" height="30" rx="6" fill="#1d4ed8"/>
+  <text x="348" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">main</text>
+
+  <!-- Aciklama seridi -->
+  <rect x="18" y="178" width="14" height="14" rx="3" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="38" y="190" font-size="14" fill="#334155">Etiket</text>
+
+  <rect x="116" y="178" width="14" height="14" rx="3" fill="#1d4ed8"/>
+  <text x="136" y="190" font-size="14" fill="#334155">Dal</text>
+</svg>

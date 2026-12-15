@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 272" width="400" height="272">
+  <rect width="400" height="272" fill="#ffffff" />
+  <title>Şema bağlantılarında temel görsel ayrımlar</title>
+  <desc>Üç satırda altı kutu: üstte tele tam oturan direnç pini ile pinden bir adım kısa kalıp boş halka gösteren tel; ortada tele temas eden SDA etiketi ile boşlukta duran SDA etiketi; altta noktasız kesişip ayrı kalan iki tel ile noktalı birleşen iki tel.</desc>
+
+  
+  <rect x="12" y="12" width="182" height="76" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <line x1="28" y1="42" x2="96" y2="42" stroke="#15803d" stroke-width="2.5" />
+  <line x1="96" y1="42" x2="116" y2="42" stroke="#991b1b" stroke-width="2.5" />
+  <rect x="116" y="32" width="42" height="20" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <line x1="158" y1="42" x2="176" y2="42" stroke="#15803d" stroke-width="2.5" />
+  <text x="103" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Tel pine tam oturur</text>
+
+  <rect x="206" y="12" width="182" height="76" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <line x1="222" y1="42" x2="274" y2="42" stroke="#15803d" stroke-width="2.5" />
+  <line x1="292" y1="42" x2="312" y2="42" stroke="#991b1b" stroke-width="2.5" />
+  <circle cx="292" cy="42" r="4.5" fill="#ffffff" stroke="#dc2626" stroke-width="2" />
+  <rect x="312" y="32" width="42" height="20" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <line x1="354" y1="42" x2="372" y2="42" stroke="#15803d" stroke-width="2.5" />
+  <text x="297" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">1 adım kısa: kopuk</text>
+
+  
+  <rect x="12" y="98" width="182" height="76" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <line x1="34" y1="130" x2="112" y2="130" stroke="#15803d" stroke-width="2.5" />
+  <rect x="109" y="127" width="6" height="6" fill="#15803d" />
+  <text x="120" y="135" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">SDA</text>
+  <text x="103" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Etiket tele değer</text>
+
+  <rect x="206" y="98" width="182" height="76" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <line x1="226" y1="132" x2="294" y2="132" stroke="#15803d" stroke-width="2.5" />
+  <circle cx="294" cy="132" r="3.5" fill="#ffffff" stroke="#dc2626" stroke-width="1.8" />
+  <text x="318" y="122" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">SDA</text>
+  <text x="297" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Etiket boşta: kopuk</text>
+
+  
+  <rect x="12" y="184" width="182" height="76" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="48" y1="214" x2="158" y2="214" stroke="#15803d" stroke-width="2.5" />
+  <line x1="103" y1="194" x2="103" y2="234" stroke="#15803d" stroke-width="2.5" />
+  <text x="103" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Noktasız: ayrı net</text>
+
+  <rect x="206" y="184" width="182" height="76" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="242" y1="214" x2="352" y2="214" stroke="#15803d" stroke-width="2.5" />
+  <line x1="297" y1="194" x2="297" y2="234" stroke="#15803d" stroke-width="2.5" />
+  <circle cx="297" cy="214" r="4.5" fill="#15803d" />
+  <text x="297" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Noktalı: aynı net</text>
+</svg>

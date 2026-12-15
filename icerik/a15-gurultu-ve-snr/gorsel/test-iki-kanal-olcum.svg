@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Sabit girişte Kanal A ve Kanal B okumaları</title>
+  <desc>0 ile 60 ms aralığında iki sabit giriş grafiği. Üstteki Kanal A 100 mV etrafında 96 ile 104 mV arasında düzensiz oynuyor. Alttaki Kanal B 100 mV etrafında 85 ile 115 mV arasında her 20 ms'de bir tam salınım tamamlayarak üç kez düzenli tekrarlıyor.</desc>
+
+  
+  <line x1="164" y1="36" x2="164" y2="122" stroke="#e2e8f0" stroke-width="1.2" />
+  <line x1="264" y1="36" x2="264" y2="122" stroke="#e2e8f0" stroke-width="1.2" />
+  <line x1="364" y1="36" x2="364" y2="122" stroke="#e2e8f0" stroke-width="1.2" />
+
+  <line x1="164" y1="162" x2="164" y2="248" stroke="#e2e8f0" stroke-width="1.2" />
+  <line x1="264" y1="162" x2="264" y2="248" stroke="#e2e8f0" stroke-width="1.2" />
+  <line x1="364" y1="162" x2="364" y2="248" stroke="#e2e8f0" stroke-width="1.2" />
+
+  
+  <text x="16" y="24" font-family="sans-serif" font-size="14" fill="#334155">mV</text>
+  <text x="64" y="24" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kanal A</text>
+
+  <line x1="64" y1="36" x2="64" y2="122" stroke="#475569" stroke-width="1.5" />
+  <line x1="64" y1="122" x2="370" y2="122" stroke="#475569" stroke-width="1.5" />
+  <line x1="64" y1="78" x2="370" y2="78" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4" />
+
+  <text x="56" y="47" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">120</text>
+  <text x="56" y="83" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="56" y="119" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">80</text>
+
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="64,79 76,74 88,83 100,76 112,82 124,72 136,81 148,75 160,84 172,77 184,73 196,83 208,76 220,82 232,74 244,80 256,85 268,75 280,82 292,73 304,79 316,84 328,76 340,81 352,74 364,80" />
+
+  
+  <text x="16" y="150" font-family="sans-serif" font-size="14" fill="#334155">mV</text>
+  <text x="64" y="150" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kanal B</text>
+
+  <line x1="64" y1="162" x2="64" y2="248" stroke="#475569" stroke-width="1.5" />
+  <line x1="64" y1="248" x2="370" y2="248" stroke="#475569" stroke-width="1.5" />
+  <line x1="64" y1="204" x2="370" y2="204" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4" />
+
+  <text x="56" y="173" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">120</text>
+  <text x="56" y="209" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="56" y="245" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">80</text>
+
+  
+  <path fill="none" stroke="#b45309" stroke-width="2.2" d="M 64 204 C 81 168, 97 168, 114 204 C 131 240, 147 240, 164 204 C 181 168, 197 168, 214 204 C 231 240, 247 240, 264 204 C 281 168, 297 168, 314 204 C 331 240, 347 240, 364 204" />
+
+  
+  <text x="64" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="164" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="264" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="358" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">60 ms</text>
+</svg>

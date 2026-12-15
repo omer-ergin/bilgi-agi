@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+  <title>Stack ve heap bellek düzeni karşılaştırması</title>
+  <desc>Solda stack bölgesinde main, filtre_uygula ve medyan_bul çağrı alanları boşluksuz üst üste dizili, üstte boş alan ve overflow sınırı yer alır. Sağda heap bölgesinde dolu bloklar, boş parçalar ve free edilmemiş sızan bir blok dağınık yerleşmiştir.</desc>
+  <rect width="400" height="340" fill="#ffffff"/>
+
+  <text x="102" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">STACK</text>
+  <rect x="16" y="44" width="172" height="256" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+
+  <rect x="22" y="50" width="160" height="28" rx="4" fill="#fdecec" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="102" y="69" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Sınır (overflow)</text>
+
+  <text x="102" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Boş alan</text>
+
+  <rect x="24" y="150" width="156" height="42" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="102" y="176" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">medyan_bul()</text>
+
+  <rect x="24" y="198" width="156" height="42" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="102" y="224" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">filtre_uygula()</text>
+
+  <rect x="24" y="246" width="156" height="42" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="102" y="272" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">main()</text>
+
+  <text x="102" y="324" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Sıralı, boşluksuz</text>
+
+  <text x="298" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">HEAP</text>
+  <rect x="212" y="44" width="172" height="256" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+
+  <rect x="220" y="52" width="156" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="298" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Blok C (dolu)</text>
+
+  <rect x="220" y="100" width="156" height="40" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="298" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Boş parça</text>
+
+  <rect x="220" y="146" width="156" height="44" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="298" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Sızan (free yok)</text>
+
+  <rect x="220" y="196" width="156" height="40" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="298" y="221" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Boş parça</text>
+
+  <rect x="220" y="242" width="156" height="46" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="298" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Blok A (dolu)</text>
+
+  <text x="298" y="324" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Dağınık, parçalı</text>
+</svg>
+

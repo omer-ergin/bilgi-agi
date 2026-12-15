@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect width="400" height="296" fill="#ffffff"/>
+  <title>SRAM 6T ve DRAM 1T1C hücre karşılaştırması</title>
+  <desc>Sol kartta altı transistörlü SRAM hücresi (tazeleme gerekmez, hızlı, yoğunluk düşük, önbellek ve iç RAM), sağ kartta bir transistör ve bir kondansatörlü DRAM hücresi (yük sızar, tazeleme 64 ms veya daha kısa aralıklarla, yoğun ve ucuz, ana bellek) gösterilir.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">1 Bitlik Hücre Karşılaştırması</text>
+
+  <!-- SRAM Karti -->
+  <rect x="12" y="42" width="182" height="240" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5"/>
+  <path d="M20 42 H186 A8 8 0 0 1 194 50 V74 H12 V50 A8 8 0 0 1 20 42 Z" fill="#1d4ed8"/>
+  <text x="103" y="63" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">SRAM (6T Hücre)</text>
+
+  <rect x="24" y="84" width="158" height="90" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="74" y1="108" x2="83" y2="108" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="123" y1="108" x2="132" y2="108" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="74" y1="146" x2="83" y2="146" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="123" y1="146" x2="132" y2="146" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="54" y1="122" x2="54" y2="132" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="103" y1="122" x2="103" y2="132" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="152" y1="122" x2="152" y2="132" stroke="#64748b" stroke-width="1.5"/>
+
+  <rect x="34" y="94" width="40" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="54" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">T1</text>
+  <rect x="83" y="94" width="40" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="103" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">T2</text>
+  <rect x="132" y="94" width="40" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="152" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">T3</text>
+
+  <rect x="34" y="132" width="40" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="54" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">T4</text>
+  <rect x="83" y="132" width="40" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="103" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">T5</text>
+  <rect x="132" y="132" width="40" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="152" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">T6</text>
+
+  <text x="103" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">6 transistör / bit</text>
+  <text x="103" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af" font-weight="700">Tazeleme gerekmez</text>
+  <text x="103" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Hızlı, yoğunluk düşük</text>
+  <text x="103" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Önbellek, iç RAM</text>
+
+  <!-- DRAM Karti -->
+  <rect x="206" y="42" width="182" height="240" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="1.5"/>
+  <path d="M214 42 H380 A8 8 0 0 1 388 50 V74 H206 V50 A8 8 0 0 1 214 42 Z" fill="#0f766e"/>
+  <text x="297" y="63" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">DRAM (1T1C)</text>
+
+  <rect x="218" y="84" width="158" height="90" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="234" y="102" width="44" height="30" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="256" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#134e4a">T1</text>
+
+  <line x1="278" y1="117" x2="318" y2="117" stroke="#475569" stroke-width="2"/>
+  <line x1="318" y1="117" x2="318" y2="124" stroke="#475569" stroke-width="2"/>
+  <line x1="302" y1="124" x2="334" y2="124" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="302" y1="132" x2="334" y2="132" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="318" y1="132" x2="318" y2="142" stroke="#475569" stroke-width="2"/>
+  <line x1="308" y1="142" x2="328" y2="142" stroke="#475569" stroke-width="2"/>
+  <text x="348" y="133" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#134e4a">C</text>
+
+  <text x="297" y="164" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Yük zamanla sızar</text>
+
+  <text x="297" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">1 transistör + 1 C</text>
+  <text x="297" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="700">Tazeleme ≤ 64 ms</text>
+  <text x="297" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Yoğun, bit başı ucuz</text>
+  <text x="297" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Ana bellek (GB)</text>
+</svg>
+

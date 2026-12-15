@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#ffffff"/>
+  <title>Normal destek ve ağaç destek karşılaştırması</title>
+  <desc>Sol panelde geniş düz çıkıntının altında dikey ızgara biçimli normal destek, sağ panelde ise iki farklı yükseklikteki küçük çıkıntıya tabladan dallanarak ulaşan ağaç destek gösterilmektedir.</desc>
+
+  <!-- Panel ayırıcı -->
+  <line x1="200" y1="16" x2="200" y2="226" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- SOL PANEL: NORMAL DESTEK -->
+  <text x="100" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">Normal destek</text>
+
+  <!-- Normal destek ızgara gövdesi -->
+  <rect x="68" y="92" width="98" height="90" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <line x1="84" y1="92" x2="84" y2="182" stroke="#d97706" stroke-width="1.2"/>
+  <line x1="100" y1="92" x2="100" y2="182" stroke="#d97706" stroke-width="1.2"/>
+  <line x1="116" y1="92" x2="116" y2="182" stroke="#d97706" stroke-width="1.2"/>
+  <line x1="132" y1="92" x2="132" y2="182" stroke="#d97706" stroke-width="1.2"/>
+  <line x1="148" y1="92" x2="148" y2="182" stroke="#d97706" stroke-width="1.2"/>
+  <line x1="68" y1="114" x2="166" y2="114" stroke="#d97706" stroke-width="1"/>
+  <line x1="68" y1="136" x2="166" y2="136" stroke="#d97706" stroke-width="1"/>
+  <line x1="68" y1="158" x2="166" y2="158" stroke="#d97706" stroke-width="1"/>
+  <!-- Arayüz bandı -->
+  <rect x="68" y="88" width="98" height="5" fill="#f59e0b"/>
+
+  <!-- Sol parça (ters L, geniş düz çıkıntı) -->
+  <path d="M 30 58 L 170 58 L 170 82 L 64 82 L 64 182 L 30 182 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
+
+  <!-- Sol tabla -->
+  <line x1="20" y1="183" x2="182" y2="183" stroke="#334155" stroke-width="3.5"/>
+
+  <!-- Sol alt etiket -->
+  <text x="100" y="206" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Geniş, düz alt yüz</text>
+  <text x="100" y="224" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">ızgara ile taşınır</text>
+
+  <!-- SAĞ PANEL: AĞAÇ DESTEK -->
+  <text x="300" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">Ağaç destek</text>
+
+  <!-- Sol dal (tabladan üst sol çıkıntıya) -->
+  <path d="M 232 182 C 234 148, 240 120, 242 94 L 258 94 C 254 122, 252 150, 250 182 Z" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <!-- Sağ dal (tabladan orta sağ çıkıntıya) -->
+  <path d="M 346 182 C 344 160, 338 144, 334 128 L 350 128 C 354 144, 360 162, 362 182 Z" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+
+  <!-- Sağ parça (orta gövde + iki farklı yükseklikte çıkıntı) -->
+  <path d="M 282 54 L 316 54 L 316 102 L 362 102 L 362 122 L 316 122 L 316 182 L 282 182 L 282 88 L 234 88 L 234 68 L 282 68 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
+
+  <!-- Sağ tabla -->
+  <line x1="218" y1="183" x2="380" y2="183" stroke="#334155" stroke-width="3.5"/>
+
+  <!-- Sağ alt etiket -->
+  <text x="300" y="206" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Küçük, dağınık uçlara</text>
+  <text x="300" y="224" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">dallanarak ulaşır</text>
+</svg>
+

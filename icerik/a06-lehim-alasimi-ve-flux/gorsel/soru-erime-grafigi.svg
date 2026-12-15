@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" font-family="sans-serif">
+  <title>Bir lehim alaşımının soğuma şeridi</title>
+  <desc>Sıcaklık şeridi 183 °C'ye kadar katı, 183–190 °C arası yarı katı, 190 °C üstü sıvı olarak bölünmüş. Üstte yüksekten düşüğe soğuma yönü oku yer alıyor. İşaret noktası 186 °C hizasında, orta bölgenin içinde.</desc>
+  <rect width="380" height="212" fill="#ffffff"/>
+
+  <text x="190" y="26" font-size="15" font-weight="bold" text-anchor="middle" fill="#1e293b">Alaşım X — soğuma şeridi</text>
+
+  <!-- Lejant -->
+  <rect x="26" y="40" width="16" height="14" rx="2" fill="#94a3b8"/>
+  <text x="48" y="52" font-size="14" fill="#334155">Katı</text>
+  <rect x="104" y="40" width="16" height="14" rx="2" fill="#f59e0b"/>
+  <text x="126" y="52" font-size="14" fill="#334155">Yarı katı</text>
+  <rect x="216" y="40" width="16" height="14" rx="2" fill="#ef4444"/>
+  <text x="238" y="52" font-size="14" fill="#334155">Sıvı</text>
+
+  <!-- Soğuma yönü -->
+  <text x="275" y="80" font-size="14" text-anchor="middle" fill="#334155">Soğuma yönü</text>
+  <line x1="330" y1="90" x2="225" y2="90" stroke="#334155" stroke-width="2"/>
+  <polygon points="225,90 235,85 235,95" fill="#334155"/>
+
+  <!-- Faz şeridi: 175 C (x=24) .. 183 C (x=130) .. 190 C (x=223) .. 200 C (x=356) -->
+  <rect x="24" y="102" width="106" height="30" fill="#94a3b8"/>
+  <rect x="130" y="102" width="93" height="30" fill="#f59e0b"/>
+  <rect x="223" y="102" width="133" height="30" fill="#ef4444"/>
+  <rect x="24" y="102" width="332" height="30" fill="none" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Sınır çizgileri ve etiketler -->
+  <line x1="130" y1="132" x2="130" y2="140" stroke="#334155" stroke-width="1.5"/>
+  <text x="130" y="156" font-size="14" text-anchor="middle" fill="#334155">183 °C</text>
+  <line x1="223" y1="132" x2="223" y2="140" stroke="#334155" stroke-width="1.5"/>
+  <text x="223" y="156" font-size="14" text-anchor="middle" fill="#334155">190 °C</text>
+
+  <!-- İşaret noktası (186 C -> x=170) -->
+  <circle cx="170" cy="117" r="7" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="170" y1="126" x2="170" y2="174" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="170" y="194" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">İşaretli an: 186 °C</text>
+</svg>

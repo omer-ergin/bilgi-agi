@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 324" width="400" height="324" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Katman şemasında işaretli bileşen</title>
+  <desc id="d3">Üstte Kullanıcı kipi bölmesinde Tarayıcı ve Derleyici kutuları, ortada kesikli kip sınırı, altta Çekirdek kipi bölmesinde Çekirdek, Dosya sistemi ve üzerinde kırmızı X işareti bulunan Ses sürücüsü kutusu, en altta İşlemci, RAM, Disk ve Ses kutuları vardır.</desc>
+  <rect x="0" y="0" width="400" height="324" fill="#ffffff"/>
+
+  <!-- Kullanıcı kipi -->
+  <rect x="14" y="14" width="372" height="92" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Kullanıcı kipi</text>
+
+  <rect x="28" y="46" width="164" height="46" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="110" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Tarayıcı</text>
+
+  <rect x="208" y="46" width="164" height="46" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="290" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Derleyici</text>
+
+  <!-- Kip sınırı -->
+  <line x1="14" y1="126" x2="386" y2="126" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="136" y="114" width="128" height="24" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+  <text x="200" y="131" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Kip sınırı</text>
+
+  <!-- Çekirdek kipi -->
+  <rect x="14" y="146" width="372" height="102" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="28" y="167" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Çekirdek kipi</text>
+
+  <rect x="28" y="179" width="106" height="54" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="81" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Çekirdek</text>
+
+  <rect x="146" y="179" width="108" height="54" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="200" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Dosya</text>
+  <text x="200" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">sistemi</text>
+
+  <rect x="266" y="179" width="106" height="54" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="319" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Ses</text>
+  <text x="319" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">sürücüsü</text>
+
+  <!-- Kırmızı X rozeti -->
+  <circle cx="366" cy="182" r="14" fill="#dc2626"/>
+  <text x="366" y="187" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">X</text>
+
+  <!-- Donanım -->
+  <rect x="16" y="268" width="84" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="58" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">İşlemci</text>
+
+  <rect x="110" y="268" width="84" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="152" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">RAM</text>
+
+  <rect x="204" y="268" width="84" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="246" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Disk</text>
+
+  <rect x="298" y="268" width="86" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="341" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ses</text>
+</svg>

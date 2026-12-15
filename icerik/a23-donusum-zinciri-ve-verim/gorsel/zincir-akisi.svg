@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+  <title>Yakıttan pile enerji dönüşüm zinciri akışı</title>
+  <desc>1000 Wh yakıt girişi santralde (%33) 330 Wh çıkış ve 670 Wh ısı kaybı, adaptörde (%90) 297 Wh çıkış ve 33 Wh ısı kaybı, pilde (%80) 237,6 Wh çıkış ve 59,4 Wh ısı kaybı verir. Toplam verim %23,76 ve kalan ile kayıpların toplamı 1000 Wh olur.</desc>
+  <rect width="400" height="400" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1000 Wh yakıttan pile kalan enerji</text>
+
+  <!-- Giriş -->
+  <rect x="16" y="44" width="212" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="122" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Yakıt girişi: 1000 Wh</text>
+
+  <!-- Ok 0 -> 1 -->
+  <line x1="122" y1="78" x2="122" y2="96" stroke="#334155" stroke-width="2"/>
+  <polygon points="116,95 128,95 122,103" fill="#334155"/>
+
+  <!-- 1. Adım: Santral -->
+  <rect x="16" y="104" width="212" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="122" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Santral (%33)</text>
+  <text x="122" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Çıkış: 330 Wh</text>
+  <rect x="26" y="150" width="192" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="26" y="150" width="63" height="6" rx="3" fill="#2563eb"/>
+
+  <line x1="228" y1="133" x2="252" y2="133" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="251,127 251,139 259,133" fill="#ea580c"/>
+  <rect x="260" y="110" width="124" height="46" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="322" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Isı kaybı</text>
+  <text x="322" y="147" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">670 Wh</text>
+
+  <!-- Ok 1 -> 2 -->
+  <line x1="122" y1="162" x2="122" y2="180" stroke="#334155" stroke-width="2"/>
+  <polygon points="116,179 128,179 122,187" fill="#334155"/>
+
+  <!-- 2. Adım: Adaptör -->
+  <rect x="16" y="188" width="212" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="122" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Adaptör (%90)</text>
+  <text x="122" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Çıkış: 297 Wh</text>
+  <rect x="26" y="234" width="192" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="26" y="234" width="57" height="6" rx="3" fill="#2563eb"/>
+
+  <line x1="228" y1="217" x2="252" y2="217" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="251,211 251,223 259,217" fill="#ea580c"/>
+  <rect x="260" y="194" width="124" height="46" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="322" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Isı kaybı</text>
+  <text x="322" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">33 Wh</text>
+
+  <!-- Ok 2 -> 3 -->
+  <line x1="122" y1="246" x2="122" y2="264" stroke="#334155" stroke-width="2"/>
+  <polygon points="116,263 128,263 122,271" fill="#334155"/>
+
+  <!-- 3. Adım: Pil -->
+  <rect x="16" y="272" width="212" height="58" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="122" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Pil (%80)</text>
+  <text x="122" y="310" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Çıkış: 237,6 Wh</text>
+  <rect x="26" y="318" width="192" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="26" y="318" width="46" height="6" rx="3" fill="#15803d"/>
+
+  <line x1="228" y1="301" x2="252" y2="301" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="251,295 251,307 259,301" fill="#ea580c"/>
+  <rect x="260" y="278" width="124" height="46" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="322" y="297" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Isı kaybı</text>
+  <text x="322" y="315" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">59,4 Wh</text>
+
+  <!-- Korunum özeti -->
+  <rect x="16" y="344" width="368" height="42" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="200" y="362" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Toplam verim: %23,76</text>
+  <text x="200" y="380" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">237,6 + 762,4 = 1000 Wh</text>
+</svg>
+

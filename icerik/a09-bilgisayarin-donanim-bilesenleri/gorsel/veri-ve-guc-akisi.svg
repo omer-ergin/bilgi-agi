@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 570">
+  <title>Program açılırken ve kaydedilirken veri ve güç akışı</title>
+  <desc>Anakart çerçevesi içinde yukarıdan aşağı SSD, RAM, CPU ve önbellek, GPU kutuları yer alır. 1 numaralı ok SSD'den RAM'e yüklemeyi, 2 numaralı çift yönlü ok RAM ile CPU arasında komut ve veri akışını, 3 numaralı ok CPU'dan GPU'ya çizim ve paralel işi, 4 numaralı ok GPU'dan anakart dışındaki monitöre HDMI veya DisplayPort çıkışını gösterir. Soldaki 5 numaralı kırmızı geri ok kaydetmede RAM'den SSD'ye yazımı belirtir. En altta PSU kutusu prizdeki AC'yi DC'ye çevirip sol alttan anakarta besleme gönderir.</desc>
+  <rect x="0" y="0" width="380" height="570" fill="#ffffff"/>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5 0 10Z" fill="#0369a1"/>
+    </marker>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#b91c1c"/>
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold">Veri ve güç akışı</text>
+
+    <!-- Anakart çerçevesi -->
+    <rect x="16" y="44" width="348" height="366" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="28" y="66" font-size="14" font-weight="bold" fill="#334155">Anakart (veri ve güç dağıtımı)</text>
+
+    <!-- SSD -->
+    <rect x="142" y="80" width="194" height="54" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="239" y="103" text-anchor="middle" font-size="15" font-weight="bold">SSD</text>
+    <text x="239" y="123" text-anchor="middle" font-size="14" fill="#334155">kalıcı depolama</text>
+
+    <!-- RAM -->
+    <rect x="142" y="162" width="194" height="54" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+    <text x="239" y="185" text-anchor="middle" font-size="15" font-weight="bold">RAM</text>
+    <text x="239" y="205" text-anchor="middle" font-size="14" fill="#0c4a6e">uçucu çalışma alanı</text>
+
+    <!-- CPU ve önbellek -->
+    <rect x="142" y="244" width="194" height="54" rx="6" fill="#eef2ff" stroke="#3730a3" stroke-width="2"/>
+    <text x="239" y="267" text-anchor="middle" font-size="15" font-weight="bold">CPU ve önbellek</text>
+    <text x="239" y="287" text-anchor="middle" font-size="14" fill="#312e81">komutları yürütür</text>
+
+    <!-- GPU -->
+    <rect x="142" y="326" width="194" height="54" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="239" y="349" text-anchor="middle" font-size="15" font-weight="bold">GPU</text>
+    <text x="239" y="369" text-anchor="middle" font-size="14" fill="#78350f">görüntü, paralel hesap</text>
+
+    <!-- Monitör -->
+    <rect x="142" y="438" width="194" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="239" y="465" text-anchor="middle" font-size="15" font-weight="bold">Monitör</text>
+
+    <!-- PSU -->
+    <rect x="16" y="506" width="348" height="48" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+    <text x="190" y="535" text-anchor="middle" font-size="15" font-weight="bold" fill="#065f46">PSU: prizdeki AC → DC besleme</text>
+
+    <!-- İleri veri okları -->
+    <g stroke="#0369a1" stroke-width="2.5" fill="none">
+      <path d="M239 134V160" marker-end="url(#ok-mavi)"/>
+      <path d="M239 218V242" marker-start="url(#ok-mavi)" marker-end="url(#ok-mavi)"/>
+      <path d="M239 298V324" marker-end="url(#ok-mavi)"/>
+      <path d="M239 380V436" marker-end="url(#ok-mavi)"/>
+    </g>
+
+    <!-- Ok etiketleri -->
+    <g font-size="14" fill="#0369a1">
+      <text x="250" y="153">1. Yükle</text>
+      <text x="250" y="235">2. Komut</text>
+      <text x="250" y="317">3. Çizim</text>
+      <text x="250" y="427">4. HDMI/DP</text>
+    </g>
+
+    <!-- Kaydet geri oku -->
+    <path d="M142 189H36V107H140" fill="none" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ok-kirmizi)"/>
+    <text x="46" y="143" font-size="14" font-weight="bold" fill="#b91c1c">5. Kaydet</text>
+    <text x="46" y="161" font-size="14" fill="#b91c1c">RAM → SSD</text>
+
+    <!-- PSU DC besleme oku -->
+    <path d="M62 506V412" fill="none" stroke="#047857" stroke-width="2.5" marker-end="url(#ok-yesil)"/>
+    <text x="72" y="466" font-size="14" font-weight="bold" fill="#047857">DC güç</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" font-family="sans-serif" font-size="14">
+  <title>Üstten görülen kare tabanlı bir SMD kondansatör</title>
+  <desc>Üstten çizilmiş kare plastik taban üzerinde yuvarlak metal gövdeli bir SMD parça. Sol ve sağ kenarlardan birer metal bağlantı ucu çıkıyor; yuvarlak metal yüzeyin sol yarısı koyu renkle doldurulmuş.</desc>
+  <rect width="380" height="220" fill="#ffffff"/>
+  <rect x="98" y="92" width="24" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="258" y="92" width="24" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="118" y="38" width="144" height="144" rx="8" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="190" cy="110" r="56" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <path d="M190 54 A56 56 0 0 0 190 166 Z" fill="#1e293b"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" font-family="sans-serif" font-size="15">
+  <title>D1 ve D2 sembolleri ve uç numaraları</title>
+  <desc>Solda D1: 1 ucundan 2 ucuna doğru bakan üçgen ve 2 ucunun yanında dik çizgi, üzerinde ok yok. Sağda D2: 1 ucunun yanında dik çizgi ve sola bakan üçgen, üzerinden dışa doğru çıkan iki küçük ok var.</desc>
+  <rect x="0" y="0" width="380" height="156" fill="#ffffff"/>
+  <line x1="190" y1="12" x2="190" y2="144" stroke="#d4d8df" stroke-width="1"/>
+
+  <g stroke="#1f2937" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Sol: D1 (1 -> üçgen -> dik çizgi -> 2, ok yok) -->
+    <line x1="28" y1="78" x2="82" y2="78"/>
+    <polygon points="82,64 82,92 108,78"/>
+    <line x1="108" y1="64" x2="108" y2="92"/>
+    <line x1="108" y1="78" x2="162" y2="78"/>
+
+    <!-- Sağ: D2 (1 -> dik çizgi <- üçgen <- 2, üstte dışa iki ok) -->
+    <line x1="218" y1="78" x2="272" y2="78"/>
+    <line x1="272" y1="64" x2="272" y2="92"/>
+    <polygon points="298,64 298,92 272,78"/>
+    <line x1="298" y1="78" x2="352" y2="78"/>
+    <line x1="280" y1="58" x2="293" y2="41"/>
+    <line x1="293" y1="60" x2="306" y2="43"/>
+  </g>
+
+  <g fill="#1f2937">
+    <polygon points="295,39 285,43 291,48"/>
+    <polygon points="308,41 298,45 304,50"/>
+  </g>
+
+  <g fill="#1f2937" font-size="14" font-weight="bold">
+    <text x="32" y="66">1</text>
+    <text x="150" y="66">2</text>
+    <text x="222" y="66">1</text>
+    <text x="340" y="66">2</text>
+  </g>
+
+  <g fill="#1d4ed8" font-weight="bold" text-anchor="middle" font-size="16">
+    <text x="95" y="132">D1</text>
+    <text x="285" y="132">D2</text>
+  </g>
+</svg>

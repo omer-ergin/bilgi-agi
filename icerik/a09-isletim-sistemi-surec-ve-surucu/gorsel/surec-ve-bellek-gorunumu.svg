@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 318" width="400" height="318" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Görev yöneticisinde sistem toplamı, grup satırı ve tekil süreç satırı</title>
+  <desc id="d2">Üstte tüm sistemin yüzde 76 RAM kullanımını gösteren çubuk, altta robot_sim grubunun 680 MB toplamı ile üç alt sürecinin PID ve özel bellek satırları yer alır; 5428 numaralı hesaplama süreci 420 MB değeriyle vurgulanmıştır.</desc>
+  <rect x="0" y="0" width="400" height="318" fill="#ffffff"/>
+
+  <!-- Sistem toplamı kartı -->
+  <rect x="14" y="14" width="372" height="76" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Performans: Toplam RAM %76</text>
+  <rect x="28" y="45" width="344" height="12" rx="4" fill="#e2e8f0"/>
+  <rect x="28" y="45" width="261" height="12" rx="4" fill="#64748b"/>
+  <text x="28" y="77" font-family="sans-serif" font-size="14" fill="#475569">Tüm sistemin toplamı (tek süreç değil)</text>
+
+  <!-- Süreç tablosu -->
+  <rect x="14" y="106" width="372" height="196" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <rect x="15" y="107" width="370" height="34" rx="6" fill="#e2e8f0"/>
+  <text x="28" y="129" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Süreç</text>
+  <text x="220" y="129" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">PID</text>
+  <text x="372" y="129" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Özel bellek</text>
+
+  <!-- Grup satırı -->
+  <rect x="15" y="141" width="370" height="38" fill="#fef3c7"/>
+  <text x="28" y="165" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">▼ robot_sim (3)</text>
+  <text x="220" y="165" font-family="sans-serif" font-size="14" fill="#92400e">grup</text>
+  <text x="372" y="165" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">680 MB</text>
+
+  <!-- Alt süreç 1 -->
+  <line x1="15" y1="179" x2="385" y2="179" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="203" font-family="sans-serif" font-size="14" fill="#334155">arayüz</text>
+  <text x="220" y="203" font-family="sans-serif" font-size="14" fill="#334155">3190</text>
+  <text x="372" y="203" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">210 MB</text>
+
+  <!-- Alt süreç 2 (vurgulu) -->
+  <rect x="16" y="217" width="368" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="40" y="242" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">hesaplama</text>
+  <text x="220" y="242" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">5428</text>
+  <text x="372" y="242" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">420 MB</text>
+
+  <!-- Alt süreç 3 -->
+  <text x="40" y="282" font-family="sans-serif" font-size="14" fill="#334155">günlük</text>
+  <text x="220" y="282" font-family="sans-serif" font-size="14" fill="#334155">6012</text>
+  <text x="372" y="282" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">50 MB</text>
+</svg>

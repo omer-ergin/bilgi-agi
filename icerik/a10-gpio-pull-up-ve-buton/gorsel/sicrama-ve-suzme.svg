@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+  <rect width="400" height="270" fill="#ffffff" />
+  <title>Kontak sıçraması ve yazılımla süzme (debounce)</title>
+  <desc>Üst grafikte pull-up'lı ham pin sinyali basış anında birkaç kez HIGH ve LOW arasında sıçrayıp LOW'da oturur. Alt grafikte yazılımla süzülen durum, son sıçramadan sonra 50 ms sabit kalınca tek seferde LOW olarak kabul edilir.</desc>
+
+  
+  <text x="16" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ham pin okuması (pull-up)</text>
+
+  
+  <rect x="118" y="36" width="44" height="62" fill="#fee2e2" />
+
+  
+  <line x1="68" y1="44" x2="384" y2="44" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="68" y1="90" x2="384" y2="90" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <text x="60" y="49" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">HIGH</text>
+  <text x="60" y="95" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">LOW</text>
+
+  
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.5" points="68,44 118,44 118,90 126,90 126,44 133,44 133,90 142,90 142,44 150,44 150,90 157,90 157,44 162,44 162,90 384,90" />
+
+  
+  <text x="140" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Sıçrama</text>
+
+  
+  <line x1="162" y1="90" x2="162" y2="184" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="302" y1="138" x2="302" y2="242" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="166" y1="142" x2="298" y2="142" stroke="#854d0e" stroke-width="2" />
+  <polyline fill="none" stroke="#854d0e" stroke-width="2" points="172,137 165,142 172,147" />
+  <polyline fill="none" stroke="#854d0e" stroke-width="2" points="292,137 299,142 292,147" />
+  <text x="232" y="134" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#854d0e">50 ms sabit</text>
+
+  
+  <text x="16" y="170" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Süzülmüş durum</text>
+
+  
+  <line x1="68" y1="184" x2="384" y2="184" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="68" y1="230" x2="384" y2="230" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <text x="60" y="189" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">HIGH</text>
+  <text x="60" y="235" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">LOW</text>
+
+  
+  <polyline fill="none" stroke="#0f766e" stroke-width="2.5" points="68,184 302,184 302,230 384,230" />
+  <circle cx="302" cy="230" r="4" fill="#0f766e" />
+  <text x="344" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Kabul</text>
+
+  
+  <text x="384" y="256" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Zaman →</text>
+</svg>

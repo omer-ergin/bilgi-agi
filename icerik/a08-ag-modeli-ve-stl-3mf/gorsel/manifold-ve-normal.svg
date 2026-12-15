@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 426">
+  <title>Manifold ağ, açık kenar ve kusurlu birleşim durumları</title>
+  <desc>Üç yatay kutuda kenar ve yüzey normali durumları gösterilir. Üstte kapalı manifold ağ: ortak kenarda iki üçgen ve dışa bakan iki yeşil normal oku. Ortada açık kenar: kırmızı kenara yalnız tek üçgen bağlı, diğer yan boş. Altta manifold olmayan kenar ve ters normal: kırmızı kenarda üç üçgen birleşiyor ve bir normal oku içe dönük.</desc>
+  <rect width="380" height="426" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <!-- Kart 1: Kapalı manifold -->
+    <rect x="16" y="16" width="348" height="122" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+    <text x="32" y="42" font-size="15" font-weight="bold" fill="#166534">Kapalı manifold ağ</text>
+    <!-- İki üçgen ortak kenar (x=90, y=56..122) -->
+    <polygon points="90,56 90,122 36,104" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="90,56 90,122 144,104" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+    <line x1="90" y1="56" x2="90" y2="122" stroke="#15803d" stroke-width="3.5"/>
+    <!-- Dışa bakan iki normal oku -->
+    <line x1="66" y1="90" x2="48" y2="68" stroke="#15803d" stroke-width="2.2"/>
+    <polygon points="48,68 57,70 51,77" fill="#15803d"/>
+    <line x1="114" y1="90" x2="132" y2="68" stroke="#15803d" stroke-width="2.2"/>
+    <polygon points="132,68 129,77 123,70" fill="#15803d"/>
+    <g font-size="14">
+      <text x="170" y="72">Her kenar: 2 üçgen</text>
+      <text x="170" y="96">Normaller dışa bakar</text>
+      <text x="170" y="120">İç ve dış net ayrılır</text>
+    </g>
+
+    <!-- Kart 2: Açık kenar -->
+    <rect x="16" y="152" width="348" height="122" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+    <text x="32" y="178" font-size="15" font-weight="bold" fill="#991b1b">Açık kenar (delik)</text>
+    <polygon points="90,192 90,258 36,240" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+    <polygon points="90,192 90,258 144,240" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="90" y1="192" x2="90" y2="258" stroke="#dc2626" stroke-width="4"/>
+    <g font-size="14">
+      <text x="170" y="208">Kenarda tek üçgen</text>
+      <text x="170" y="232">Kabukta delik var</text>
+      <text x="170" y="256">Ağ manifold değil</text>
+    </g>
+
+    <!-- Kart 3: 3+ üçgen ve ters normal -->
+    <rect x="16" y="288" width="348" height="122" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+    <text x="32" y="314" font-size="15" font-weight="bold" fill="#92400e">Fazla yüz veya ters normal</text>
+    <polygon points="90,328 90,392 36,374" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <polygon points="90,328 90,392 144,374" fill="#fcd34d" stroke="#92400e" stroke-width="1.5"/>
+    <!-- 3. üçgen çıkıntısı -->
+    <polygon points="90,328 90,392 124,404" fill="#fca5a5" fill-opacity="0.75" stroke="#dc2626" stroke-width="1.5"/>
+    <line x1="90" y1="328" x2="90" y2="392" stroke="#dc2626" stroke-width="4"/>
+    <!-- İçe dönük ters normal oku -->
+    <line x1="66" y1="358" x2="82" y2="380" stroke="#dc2626" stroke-width="2.2"/>
+    <polygon points="82,380 73,376 80,371" fill="#dc2626"/>
+    <g font-size="14">
+      <text x="170" y="344">Kenarda 3+ üçgen</text>
+      <text x="170" y="368">ya da içe bakan ok</text>
+      <text x="170" y="392">Dilimleyici şaşırır</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 370" font-family="sans-serif" font-size="14">
+  <title>Üç bacaklı küçük parça, üstten ve yandan görünüş</title>
+  <desc>Üst bölümde üstten görünüş yer alır: dikdörtgen koyu gövdenin sol uzun kenarının ortasından 1, sağ uzun kenarından 2 metal bacak dışa çıkar; kısa kenarlarda bacak yoktur. Alt bölümde yandan görünüşte bacakların gövdeden çıkıp aşağı kıvrılarak kartın üst yüzündeki bakır pad'lere oturduğu görülür.</desc>
+  <rect width="380" height="370" fill="#ffffff"/>
+
+  <!-- Üstten görünüş (dikey yerleşim) -->
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Üstten görünüş</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1.2">
+    <rect x="122" y="106" width="34" height="18"/>
+    <rect x="224" y="72" width="34" height="18"/>
+    <rect x="224" y="140" width="34" height="18"/>
+  </g>
+  <rect x="156" y="54" width="68" height="122" rx="3" fill="#2f343a"/>
+
+  <line x1="24" y1="202" x2="356" y2="202" stroke="#e2e2e2" stroke-width="1"/>
+
+  <!-- Yandan görünüş -->
+  <text x="190" y="230" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Yandan görünüş</text>
+  <rect x="24" y="316" width="332" height="28" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+  <rect x="148" y="264" width="84" height="30" rx="2" fill="#2f343a"/>
+  <rect x="108" y="310" width="30" height="6" fill="#c87a24"/>
+  <rect x="242" y="310" width="30" height="6" fill="#c87a24"/>
+  <path d="M148 279 H134 V312 H114" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M232 279 H246 V312 H266" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+</svg>

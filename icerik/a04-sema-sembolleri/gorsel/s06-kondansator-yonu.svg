@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 206" font-family="sans-serif" font-size="15">
+  <title>C4 ve C5 bağlantı şeması</title>
+  <desc>İki paralel kol: Solda +5V yukarı oku ile GND üç yatay çizgisi arasında iki düz paralel plakalı C4. Sağda +5V yukarı oku ile GND arasında üst plakası kıvrık, alt plakası düz ve yanında artı işareti bulunan C5.</desc>
+  <rect x="0" y="0" width="380" height="206" fill="#ffffff"/>
+  <line x1="190" y1="12" x2="190" y2="194" stroke="#d4d8df" stroke-width="1"/>
+
+  <g stroke="#1f2937" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Sol kol: C4 -->
+    <line x1="95" y1="48" x2="95" y2="94"/>
+    <line x1="77" y1="94" x2="113" y2="94"/>
+    <line x1="77" y1="106" x2="113" y2="106"/>
+    <line x1="95" y1="106" x2="95" y2="156"/>
+    <line x1="77" y1="156" x2="113" y2="156"/>
+    <line x1="83" y1="164" x2="107" y2="164"/>
+    <line x1="89" y1="172" x2="101" y2="172"/>
+
+    <!-- Sağ kol: C5 (kıvrık plaka üstte, düz + plaka altta) -->
+    <line x1="285" y1="48" x2="285" y2="94"/>
+    <path d="M 267 88 Q 285 100 303 88"/>
+    <line x1="267" y1="108" x2="303" y2="108"/>
+    <line x1="285" y1="108" x2="285" y2="156"/>
+    <line x1="267" y1="156" x2="303" y2="156"/>
+    <line x1="273" y1="164" x2="297" y2="164"/>
+    <line x1="279" y1="172" x2="291" y2="172"/>
+  </g>
+
+  <g fill="#1f2937">
+    <polygon points="95,34 86,50 104,50"/>
+    <polygon points="285,34 276,50 294,50"/>
+  </g>
+
+  <g fill="#1f2937" font-weight="bold">
+    <text x="95" y="26" text-anchor="middle">+5V</text>
+    <text x="285" y="26" text-anchor="middle">+5V</text>
+    <text x="124" y="105">C4</text>
+    <text x="314" y="105">C5</text>
+    <text x="260" y="128" text-anchor="end" font-size="17">+</text>
+    <text x="95" y="192" text-anchor="middle" font-size="14">GND</text>
+    <text x="285" y="192" text-anchor="middle" font-size="14">GND</text>
+  </g>
+</svg>

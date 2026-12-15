@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <rect width="400" height="200" fill="#ffffff" />
+  <title>Yan yana üç bakır ped ve ortadaki pede yaslanan havya ucu</title>
+  <desc>Üstten görünümde yeşil devre kartı üzerinde yan yana sıkışık dizilmiş üç küçük bakır ped görülüyor. Yukarıdan gelen düz havya ucu ortadaki hedef pede değerken sol ve sağdaki komşu pedlerin üzerine de taşarak temas ediyor.</desc>
+
+  
+  <rect x="30" y="16" width="340" height="142" rx="10" fill="#1b5e20" stroke="#14532d" stroke-width="2" />
+
+  
+  <rect x="126" y="96" width="32" height="50" rx="4" fill="#d97706" stroke="#92400e" stroke-width="2" />
+  <rect x="184" y="96" width="32" height="50" rx="4" fill="#f59e0b" stroke="#92400e" stroke-width="2.5" />
+  <rect x="242" y="96" width="32" height="50" rx="4" fill="#d97706" stroke="#92400e" stroke-width="2" />
+
+  
+  <polygon points="154,16 246,16 260,116 140,116" fill="#94a3b8" stroke="#1e293b" stroke-width="2.5" stroke-linejoin="round" />
+  <line x1="142" y1="106" x2="258" y2="106" stroke="#475569" stroke-width="2" />
+  <text x="200" y="58" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Havya ucu</text>
+
+  
+  <line x1="200" y1="170" x2="200" y2="152" stroke="#0f172a" stroke-width="2" />
+  <polygon points="195,155 205,155 200,147" fill="#0f172a" />
+  <text x="200" y="188" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Hedef ped</text>
+</svg>

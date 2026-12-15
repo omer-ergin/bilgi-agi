@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff"/>
+  <title>Eşit yükseklik eğrisi ve sabit dB SPL karşılaştırması</title>
+  <desc>Yatay eksende bas, 2-5 kHz ve çok tiz frekanslar; dikey eksende dB SPL ses basıncı yer alır. Mavi eşit yükseklik eğrisi bas tarafta yukarı kalkar, 2-5 kHz en duyarlı bölgesinde aşağı iner ve çok tizde tekrar yükselir. Yatay kesikli çizgi aynı dB SPL düzeyindeki iki noktanın bas tarafta daha kısık, 2-5 kHz'te daha yüksek algılandığını gösterir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Eşit yükseklik eğrisi (şematik)</text>
+
+  <rect x="182" y="44" width="94" height="156" fill="#e8f5e9"/>
+  <text x="229" y="64" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1b5e20">En duyarlı</text>
+
+  <line x1="56" y1="44" x2="56" y2="200" stroke="#334155" stroke-width="1.5"/>
+  <line x1="56" y1="200" x2="380" y2="200" stroke="#334155" stroke-width="1.5"/>
+
+  <line x1="56" y1="124" x2="378" y2="124" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <path d="M 72 76 C 106 114, 146 144, 186 152 C 214 158, 232 168, 260 158 C 298 144, 336 126, 368 98" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="84" cy="90" r="4.5" fill="#1d4ed8"/>
+  <circle cx="229" cy="161" r="4.5" fill="#1d4ed8"/>
+
+  <circle cx="84" cy="124" r="4.5" fill="#d97706"/>
+  <circle cx="229" cy="124" r="4.5" fill="#d97706"/>
+
+  <text x="229" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b45309">Daha yüksek</text>
+  <text x="86" y="146" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b45309">Daha kısık</text>
+  <text x="378" y="146" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Aynı dB SPL</text>
+
+  <text x="229" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">Eşit yükseklik eğrisi</text>
+
+  <text x="22" y="122" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155" transform="rotate(-90 22 122)">dB SPL (basınç)</text>
+
+  <text x="84" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Bas</text>
+  <text x="229" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1b5e20">2–5 kHz</text>
+  <text x="352" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Çok tiz</text>
+  <text x="218" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Frekans →</text>
+</svg>
+

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+  <title>A ve B dönüştürücülerinin aktarım grafikleri</title>
+  <desc>Aynı 0 ile 3,3 V giriş gerilimi aralığında A grafiği 4 geniş basamaktan, B grafiği ise 16 ince basamaktan oluşan iki merdiven eğrisi gösterir.</desc>
+  <rect width="400" height="225" fill="#ffffff" />
+
+  <text x="116" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">A</text>
+  <text x="300" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">B</text>
+
+  
+  <line x1="56" y1="44" x2="56" y2="166" stroke="#334155" stroke-width="1.8" />
+  <line x1="56" y1="166" x2="180" y2="166" stroke="#334155" stroke-width="1.8" />
+  <path d="M 56,166 H 86 V 136 H 116 V 106 H 146 V 76 H 176 V 46" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+
+  <text x="50" y="51" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Üst</text>
+  <text x="50" y="171" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="56" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0 V</text>
+  <text x="176" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">3,3 V</text>
+
+  
+  <line x1="240" y1="44" x2="240" y2="166" stroke="#334155" stroke-width="1.8" />
+  <line x1="240" y1="166" x2="364" y2="166" stroke="#334155" stroke-width="1.8" />
+  <path d="M 240,166 H 247.5 V 158.5 H 255 V 151 H 262.5 V 143.5 H 270 V 136 H 277.5 V 128.5 H 285 V 121 H 292.5 V 113.5 H 300 V 106 H 307.5 V 98.5 H 315 V 91 H 322.5 V 83.5 H 330 V 76 H 337.5 V 68.5 H 345 V 61 H 352.5 V 53.5 H 360 V 46" fill="none" stroke="#1d4ed8" stroke-width="2.2" />
+
+  <text x="234" y="51" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Üst</text>
+  <text x="234" y="171" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="240" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0 V</text>
+  <text x="360" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">3,3 V</text>
+
+  <text x="208" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Giriş gerilimi (Vref = 3,3 V)</text>
+</svg>

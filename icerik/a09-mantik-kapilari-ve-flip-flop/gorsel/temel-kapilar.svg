@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" font-family="system-ui, -apple-system, sans-serif">
+  <title>Altı temel mantık kapısının şema sembolleri</title>
+  <desc>NOT, XOR, AND, NAND, OR ve NOR mantık kapılarının standart şema sembolleri. NOT, NAND ve NOR çıkışlarında evirmeyi gösteren küçük çember yer alır.</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+
+  <text x="200" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="#1e293b">Kapı sembolleri (çember = evirme)</text>
+
+  <!-- Satır 1 Sol: NOT -->
+  <rect x="14" y="38" width="178" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="28" y1="73" x2="52" y2="73" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="52,55 52,91 88,73" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="93" cy="73" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <line x1="98" y1="73" x2="118" y2="73" stroke="#0f172a" stroke-width="2"/>
+  <text x="154" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">NOT</text>
+
+  <!-- Satır 1 Sağ: XOR -->
+  <rect x="208" y="38" width="178" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="222" y1="64" x2="244" y2="64" stroke="#0f172a" stroke-width="2"/>
+  <line x1="222" y1="82" x2="244" y2="82" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 240,55 Q 251,73 240,91" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 247,55 Q 258,73 247,91 L 263,91 Q 281,91 291,73 Q 281,55 263,55 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <line x1="291" y1="73" x2="312" y2="73" stroke="#0f172a" stroke-width="2"/>
+  <text x="348" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">XOR</text>
+
+  <!-- Satır 2 Sol: AND -->
+  <rect x="14" y="118" width="178" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="28" y1="144" x2="50" y2="144" stroke="#0f172a" stroke-width="2"/>
+  <line x1="28" y1="162" x2="50" y2="162" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 50,135 L 72,135 A 18,18 0 0,1 72,171 L 50,171 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <line x1="90" y1="153" x2="114" y2="153" stroke="#0f172a" stroke-width="2"/>
+  <text x="154" y="158" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">AND</text>
+
+  <!-- Satır 2 Sağ: NAND -->
+  <rect x="208" y="118" width="178" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="222" y1="144" x2="244" y2="144" stroke="#0f172a" stroke-width="2"/>
+  <line x1="222" y1="162" x2="244" y2="162" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 244,135 L 266,135 A 18,18 0 0,1 266,171 L 244,171 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="289" cy="153" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <line x1="294" y1="153" x2="312" y2="153" stroke="#0f172a" stroke-width="2"/>
+  <text x="348" y="158" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">NAND</text>
+
+  <!-- Satır 3 Sol: OR -->
+  <rect x="14" y="198" width="178" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="28" y1="224" x2="55" y2="224" stroke="#0f172a" stroke-width="2"/>
+  <line x1="28" y1="242" x2="55" y2="242" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 50,215 Q 61,233 50,251 L 66,251 Q 84,251 94,233 Q 84,215 66,215 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <line x1="94" y1="233" x2="116" y2="233" stroke="#0f172a" stroke-width="2"/>
+  <text x="154" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">OR</text>
+
+  <!-- Satır 3 Sağ: NOR -->
+  <rect x="208" y="198" width="178" height="70" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="222" y1="224" x2="249" y2="224" stroke="#0f172a" stroke-width="2"/>
+  <line x1="222" y1="242" x2="249" y2="242" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 244,215 Q 255,233 244,251 L 260,251 Q 278,251 288,233 Q 278,215 260,215 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="293" cy="233" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <line x1="298" y1="233" x2="314" y2="233" stroke="#0f172a" stroke-width="2"/>
+  <text x="348" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">NOR</text>
+</svg>
+

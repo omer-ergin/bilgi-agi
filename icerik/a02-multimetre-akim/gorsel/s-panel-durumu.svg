@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+  <title>Ölçüm öncesi multimetre ön panel durumu</title>
+  <desc>Multimetrenin ekranında 0.00 V yazıyor ve döner kadran V konumuna dönük. Alt soketlerde siyah kablo COM soketine, kırmızı kablo 10 A soketine takılı; mA ve V soketleri boş.</desc>
+
+  
+  <rect x="56" y="14" width="288" height="200" rx="14" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+
+  
+  <rect x="82" y="26" width="236" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="52" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700" fill="#0f172a">0.00 V</text>
+
+  
+  <circle cx="200" cy="112" r="24" fill="#ffffff" stroke="#334155" stroke-width="2" />
+  <line x1="200" y1="112" x2="180" y2="112" stroke="#1d4ed8" stroke-width="3.5" stroke-linecap="round" />
+  <polygon points="175,112 184,107 184,117" fill="#1d4ed8" />
+  <circle cx="200" cy="112" r="4" fill="#334155" />
+
+  <text x="164" y="117" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">V</text>
+  <text x="236" y="102" text-anchor="start" font-family="sans-serif" font-size="14" fill="#475569">mA</text>
+  <text x="236" y="128" text-anchor="start" font-family="sans-serif" font-size="14" fill="#475569">A</text>
+
+  
+  <text x="104" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">10 A</text>
+  <text x="168" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">mA</text>
+  <text x="232" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">COM</text>
+  <text x="296" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">V</text>
+
+  
+  <circle cx="104" cy="186" r="12" fill="#dc2626" stroke="#7f1d1d" stroke-width="2" />
+  <circle cx="168" cy="186" r="12" fill="#ffffff" stroke="#64748b" stroke-width="2" />
+  <circle cx="232" cy="186" r="12" fill="#0f172a" stroke="#0f172a" stroke-width="2" />
+  <circle cx="296" cy="186" r="12" fill="#ffffff" stroke="#64748b" stroke-width="2" />
+
+  
+  <line x1="104" y1="198" x2="104" y2="230" stroke="#dc2626" stroke-width="4" stroke-linecap="round" />
+  <line x1="232" y1="198" x2="232" y2="230" stroke="#0f172a" stroke-width="4" stroke-linecap="round" />
+
+  <text x="104" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Kırmızı</text>
+  <text x="232" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Siyah</text>
+</svg>

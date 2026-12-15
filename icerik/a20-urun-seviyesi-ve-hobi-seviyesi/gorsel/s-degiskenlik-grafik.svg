@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Aynı ışık altında 8 sensörün ham okumaları</title>
+  <desc>400 ile 600 arasında yatay ham okuma ekseni ve 500 noktasında dikey kesikli eşik çizgisi bulunuyor. Aynı 100 lüks ışık altında ölçülen sekiz adet sensörün okumaları 425, 455, 478, 492, 515, 540, 565 ve 582 noktalarına yayılmış; dördü eşiğin solunda, dördü sağında kalıyor.</desc>
+  <rect width="400" height="220" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Aynı ışıkta (100 lüks) 8 sensör ölçümü</text>
+
+  <rect x="44" y="48" width="312" height="104" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+
+  <line x1="200" y1="48" x2="200" y2="152" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <rect x="158" y="56" width="84" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="200" y="72" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#dc2626">Eşik: 500</text>
+
+  <circle cx="83" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="130" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="166" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="188" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="223" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="262" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="301" cy="116" r="6" fill="#2563eb"/>
+  <circle cx="328" cy="116" r="6" fill="#2563eb"/>
+
+  <line x1="44" y1="152" x2="356" y2="152" stroke="#334155" stroke-width="2"/>
+  <line x1="44" y1="147" x2="44" y2="157" stroke="#334155" stroke-width="2"/>
+  <line x1="122" y1="147" x2="122" y2="157" stroke="#334155" stroke-width="2"/>
+  <line x1="200" y1="147" x2="200" y2="157" stroke="#334155" stroke-width="2"/>
+  <line x1="278" y1="147" x2="278" y2="157" stroke="#334155" stroke-width="2"/>
+  <line x1="356" y1="147" x2="356" y2="157" stroke="#334155" stroke-width="2"/>
+
+  <text x="44" y="176" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">400</text>
+  <text x="122" y="176" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">450</text>
+  <text x="200" y="176" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#dc2626">500</text>
+  <text x="278" y="176" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">550</text>
+  <text x="356" y="176" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">600</text>
+
+  <text x="200" y="202" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#475569">Ham sensör okuması (birimsiz)</text>
+</svg>

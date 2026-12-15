@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 184" width="380" height="184" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="380" height="184" fill="#ffffff" />
+  <title>Çıkış dalgası ölçümü</title>
+  <desc>Üst ve alt sınır çizgileri arasında çizilmiş bir çıkış dalgası; dalganın tepe ve dip bölümleri bu iki sınır çizgisi boyunca düz yatay hatlar hâlinde ilerler.</desc>
+
+  <text x="20" y="28" font-size="15" font-weight="bold" fill="#1a202c">Çıkış gerilimi ölçümü</text>
+  <rect x="20" y="42" width="278" height="122" rx="4" fill="#f7fafc" stroke="#cbd5e0" stroke-width="1.2" />
+  <line x1="20" y1="103" x2="298" y2="103" stroke="#a0aec0" stroke-width="1" />
+  <line x1="20" y1="67" x2="298" y2="67" stroke="#c53030" stroke-width="1.5" stroke-dasharray="6,4" />
+  <line x1="20" y1="139" x2="298" y2="139" stroke="#c53030" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="306" y="72" font-size="14" fill="#9b2c2c">+Sınır</text>
+  <text x="306" y="108" font-size="14" fill="#4a5568">0 V</text>
+  <text x="306" y="144" font-size="14" fill="#9b2c2c">−Sınır</text>
+
+  <polyline fill="none" stroke="#1a365d" stroke-width="2.6" stroke-linejoin="round" points="30,103 36.1,84.2 42.2,67 81.8,67 87.9,84.2 94,103 100.1,121.8 106.2,139 145.8,139 151.9,121.8 158,103 164.1,84.2 170.2,67 209.8,67 215.9,84.2 222,103 228.1,121.8 234.2,139 273.8,139 279.9,121.8 286,103" />
+</svg>

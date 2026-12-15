@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 244" width="380" height="244">
+  <rect width="380" height="244" fill="#ffffff" />
+  <title>Lehim pedli kompakt devre kartı</title>
+  <desc>Üst kenarında zikzak anten izi, ortasında MCU yongası, yanında ayrı Flash yongası ve kristal osilatör, alt yan kenarlarında ise lehim pedleri bulunan küçük devre kartı. Kartta USB girişi, düğme ve pin başlığı bulunmuyor.</desc>
+
+  <rect x="108" y="22" width="164" height="200" rx="6" fill="#e6f4ea" stroke="#15803d" stroke-width="2" />
+
+  <polyline points="126,64 126,40 148,40 148,64 170,64 170,40 192,40 192,64 214,64 214,40 236,40 236,64 254,64" fill="none" stroke="#b45309" stroke-width="3" />
+
+  <rect x="128" y="88" width="64" height="58" rx="4" fill="#334155" />
+  <text x="160" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">MCU</text>
+
+  <rect x="206" y="90" width="46" height="24" rx="3" fill="#475569" />
+  <rect x="206" y="126" width="46" height="18" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1.5" />
+
+  <g fill="#d97706">
+    <rect x="102" y="156" width="8" height="10" rx="2" />
+    <rect x="102" y="174" width="8" height="10" rx="2" />
+    <rect x="102" y="192" width="8" height="10" rx="2" />
+    <rect x="270" y="156" width="8" height="10" rx="2" />
+    <rect x="270" y="174" width="8" height="10" rx="2" />
+    <rect x="270" y="192" width="8" height="10" rx="2" />
+  </g>
+
+  <line x1="254" y1="52" x2="284" y2="52" stroke="#64748b" stroke-width="1.5" />
+  <text x="290" y="57" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Anten izi</text>
+
+  <line x1="252" y1="102" x2="284" y2="102" stroke="#64748b" stroke-width="1.5" />
+  <text x="290" y="107" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Flash</text>
+
+  <line x1="252" y1="135" x2="284" y2="135" stroke="#64748b" stroke-width="1.5" />
+  <text x="290" y="140" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Kristal</text>
+
+  <line x1="88" y1="179" x2="102" y2="179" stroke="#64748b" stroke-width="1.5" />
+  <text x="14" y="184" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Lehim pedi</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 268" font-family="sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Üç haneli, dört haneli ve R harfli SMD direnç kodlarının okunuşu</title>
+  <desc>Üstte 470 kodlu üç haneli SMD direnç: 47 × 10⁰ = 47 Ω. Ortada 4701 kodlu dört haneli SMD direnç: 470 × 10¹ = 4,7 kΩ. Altta 4R7 kodlu SMD direnç: R harfi virgül yerine geçer, sonuç 4,7 Ω.</desc>
+  <rect width="380" height="268" fill="#ffffff"/>
+
+  <!-- 470 -->
+  <rect x="18" y="24" width="18" height="48" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <rect x="36" y="24" width="84" height="48" fill="#222222"/>
+  <rect x="120" y="24" width="18" height="48" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <text x="78" y="55" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">470</text>
+  <text x="156" y="42" fill="#555555">3 haneli kod</text>
+  <text x="156" y="66" font-size="16" font-weight="bold">47 × 10⁰ = 47 Ω</text>
+
+  <line x1="18" y1="90" x2="362" y2="90" stroke="#e0e0e0" stroke-width="1.5"/>
+
+  <!-- 4701 -->
+  <rect x="18" y="108" width="18" height="48" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <rect x="36" y="108" width="84" height="48" fill="#222222"/>
+  <rect x="120" y="108" width="18" height="48" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <text x="78" y="139" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">4701</text>
+  <text x="156" y="126" fill="#555555">4 haneli kod</text>
+  <text x="156" y="150" font-size="16" font-weight="bold">470 × 10¹ = 4,7 kΩ</text>
+
+  <line x1="18" y1="174" x2="362" y2="174" stroke="#e0e0e0" stroke-width="1.5"/>
+
+  <!-- 4R7 -->
+  <rect x="18" y="192" width="18" height="48" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <rect x="36" y="192" width="84" height="48" fill="#222222"/>
+  <rect x="120" y="192" width="18" height="48" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <text x="78" y="223" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">4R7</text>
+  <text x="156" y="210" fill="#555555">R ondalık virgül</text>
+  <text x="156" y="234" font-size="16" font-weight="bold">4R7 → 4,7 Ω</text>
+</svg>

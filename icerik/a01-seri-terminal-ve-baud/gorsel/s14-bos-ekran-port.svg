@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#ffffff" />
+  <title>PlatformIO terminal ekranı</title>
+  <desc>Komut satırında pio device monitor -p COM3 -b 115200 komutu, altında COM3 115200 bağlantı bilgisi ve Quit: Ctrl+C satırı yer alıyor; sonrasında çıktı bulunmuyor.</desc>
+
+  <rect x="12" y="12" width="376" height="186" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+  <rect x="13" y="13" width="374" height="32" rx="7" fill="#1e293b" />
+  <text x="26" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">Terminal — PlatformIO</text>
+
+  <text x="26" y="72" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#38bdf8">pio device monitor -p COM3 -b 115200</text>
+  <text x="26" y="100" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#94a3b8">--- Terminal on COM3 | 115200</text>
+  <text x="26" y="126" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#94a3b8">--- Quit: Ctrl+C</text>
+  <text x="26" y="160" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#f8fafc">_</text>
+</svg>

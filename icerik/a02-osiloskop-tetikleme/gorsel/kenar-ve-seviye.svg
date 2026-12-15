@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 274" width="400" height="274">
+  <rect x="0" y="0" width="400" height="274" fill="#ffffff" />
+  <title>Kenar tetiği ve tetik seviyesi</title>
+  <desc>Osiloskop ızgarasında periyodik bir sinüs dalgası, yatay kesik çizgiyle tetik seviyesi ve üst kenarda T tetik anı işareti. T işaretinin altında dalganın seviyeyi yukarı geçtiği yükselen kenar dolu daireyle, bir sonraki aşağı geçiş olan düşen kenar boş daireyle işaretlidir.</desc>
+
+  
+  <rect x="44" y="44" width="256" height="160" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="76" y1="44" x2="76" y2="204" />
+    <line x1="108" y1="44" x2="108" y2="204" />
+    <line x1="140" y1="44" x2="140" y2="204" />
+    <line x1="172" y1="44" x2="172" y2="204" />
+    <line x1="204" y1="44" x2="204" y2="204" />
+    <line x1="236" y1="44" x2="236" y2="204" />
+    <line x1="268" y1="44" x2="268" y2="204" />
+  </g>
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="44" y1="84" x2="300" y2="84" />
+    <line x1="44" y1="124" x2="300" y2="124" />
+    <line x1="44" y1="164" x2="300" y2="164" />
+  </g>
+
+  
+  <polygon points="34,158 43,164 34,170" fill="#334155" />
+  <text x="12" y="169" font-family="sans-serif" font-size="14" fill="#334155">0V</text>
+
+  
+  <text x="172" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">T (tetik anı)</text>
+  <polygon points="165,33 179,33 172,43" fill="#c2410c" />
+  <line x1="172" y1="44" x2="172" y2="204" stroke="#fdba74" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <line x1="44" y1="124" x2="300" y2="124" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,4" />
+  <polygon points="302,124 314,117 314,131" fill="#dc2626" />
+  <text x="320" y="129" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Seviye</text>
+
+  
+  
+  <path d="M 44 124
+           C 56 101, 64 84, 76 84
+           C 88 84, 96 101, 108 124
+           C 120 147, 128 164, 140 164
+           C 152 164, 160 147, 172 124
+           C 184 101, 192 84, 204 84
+           C 216 84, 224 101, 236 124
+           C 248 147, 256 164, 268 164
+           C 280 164, 288 147, 300 124" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+
+  
+  <circle cx="172" cy="124" r="6" fill="#c2410c" stroke="#ffffff" stroke-width="1.5" />
+  <circle cx="236" cy="124" r="6" fill="#ffffff" stroke="#c2410c" stroke-width="2.5" />
+
+  
+  <rect x="44" y="210" width="256" height="26" rx="4" fill="#1e293b" />
+  <text x="172" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f8fafc">CH1 1V/d   NORM · TRIG</text>
+
+  
+  <circle cx="48" cy="254" r="6" fill="#c2410c" />
+  <text x="62" y="259" font-family="sans-serif" font-size="14" fill="#0f172a">Yükselen kenar (T)</text>
+  <circle cx="232" cy="254" r="6" fill="#ffffff" stroke="#c2410c" stroke-width="2.5" />
+  <text x="246" y="259" font-family="sans-serif" font-size="14" fill="#0f172a">Düşen kenar</text>
+</svg>

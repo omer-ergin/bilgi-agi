@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380">
+  <title>Komut satırında boşlukla parçalama ve tırnak kullanımı</title>
+  <desc>Üst bölümde python analiz.py --test komutu üç parçaya ayrılır: python program adı, analiz.py dosya argümanı ve --test bayrak argümanı. Alt bölümde tırnaksız cd Kart Testi komutunun Kart ve Testi olarak iki ayrı parçaya bölünüp PowerShell ve Bash'te hata verdiği, çift tırnaklı cd "Kart Testi" yazımının ise tek argüman olarak geçerli olduğu gösterilir.</desc>
+  <rect width="380" height="380" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Üst bölüm -->
+    <text x="18" y="34" font-size="15" font-weight="bold">Satır boşluklara göre parçalara ayrılır</text>
+
+    <rect x="18" y="50" width="96" height="36" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="66" y="73" font-family="monospace" font-size="15" text-anchor="middle">python</text>
+    <text x="66" y="108" fill="#1d4ed8" font-weight="bold" text-anchor="middle">Program</text>
+
+    <rect x="128" y="50" width="118" height="36" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="187" y="73" font-family="monospace" font-size="15" text-anchor="middle">analiz.py</text>
+    <text x="187" y="108" fill="#15803d" font-weight="bold" text-anchor="middle">1. argüman</text>
+    <text x="187" y="126" fill="#15803d" text-anchor="middle">(dosya)</text>
+
+    <rect x="260" y="50" width="102" height="36" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="311" y="73" font-family="monospace" font-size="15" text-anchor="middle">--test</text>
+    <text x="311" y="108" fill="#b45309" font-weight="bold" text-anchor="middle">2. argüman</text>
+    <text x="311" y="126" fill="#b45309" text-anchor="middle">(bayrak)</text>
+
+    <line x1="18" y1="148" x2="362" y2="148" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Alt bölüm -->
+    <text x="18" y="178" font-size="15" font-weight="bold">Boşluklu adda tırnak farkı</text>
+
+    <!-- Tırnaksız -->
+    <rect x="18" y="194" width="52" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="44" y="216" font-family="monospace" font-size="15" text-anchor="middle">cd</text>
+
+    <rect x="82" y="194" width="76" height="34" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="120" y="216" font-family="monospace" font-size="15" text-anchor="middle">Kart</text>
+
+    <rect x="170" y="194" width="84" height="34" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="212" y="216" font-family="monospace" font-size="15" text-anchor="middle">Testi</text>
+
+    <text x="268" y="216" fill="#b91c1c" font-weight="bold">2 parça!</text>
+    <text x="18" y="252" fill="#991b1b">PowerShell ve Bash iki parça görüp hata verir.</text>
+
+    <!-- Tırnaklı -->
+    <rect x="18" y="278" width="52" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="44" y="300" font-family="monospace" font-size="15" text-anchor="middle">cd</text>
+
+    <rect x="82" y="278" width="156" height="34" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="160" y="300" font-family="monospace" font-size="15" text-anchor="middle">"Kart Testi"</text>
+
+    <text x="252" y="300" fill="#15803d" font-weight="bold">Tek parça</text>
+    <text x="18" y="336" fill="#166534">Tırnak boşluğu korur; her terminalde çalışır.</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400" height="456">
+  <title>Aynı sinyalin multimetre, lojik analizör ve osiloskop ekranlarındaki görünümü</title>
+  <desc>Hızlı bir 0–5 V darbe dizisinin üç farklı aletten okunuşu. Multimetre DC gerilim kademesinde yalnızca ortalama 2,05 V tek sayısını gösterir. Lojik analizör 0 ve 1 dizisini temiz kareler olarak çizer ve ikinci darbedeki yavaş yükselmeyi gizler. Osiloskop ise gerilimi zamana göre çizerek birinci darbenin 5 V'a keskin çıkışını, ikinci darbenin ise eşik çizgisini geçmesine rağmen yavaş yükselip düşük tepede kalışını gösterir.</desc>
+  <rect width="400" height="456" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Aynı sinyal, üç farklı ekran</text>
+  <text x="200" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Hızlı 0–5 V darbe (2. darbe yavaş yükseliyor)</text>
+
+  <!-- Panel 1: Multimetre -->
+  <rect x="14" y="62" width="372" height="92" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="28" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">1. Multimetre (DC gerilim)</text>
+  <rect x="28" y="98" width="124" height="42" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="90" y="126" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#14532d">2,05 V</text>
+  <text x="168" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Tek sayı (ortalama)</text>
+  <text x="168" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Zaman ve şekil yok</text>
+
+  <!-- Panel 2: Lojik analizör -->
+  <rect x="14" y="166" width="372" height="118" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="28" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">2. Lojik analizör</text>
+  <polyline points="34,244 84,244 84,206 160,206 160,244 224,244 224,206 300,206 300,244 364,244" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="58" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="122" y="229" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
+  <text x="192" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="262" y="229" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
+  <text x="332" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="28" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Yalnız 0 ve 1; kusurlu kenar gizli</text>
+
+  <!-- Panel 3: Osiloskop -->
+  <rect x="14" y="296" width="372" height="148" rx="10" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="28" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e40af">3. Osiloskop (gerilim–zaman)</text>
+
+  <!-- Axes -->
+  <line x1="64" y1="334" x2="64" y2="408" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="64" y1="408" x2="368" y2="408" stroke="#64748b" stroke-width="1.2"/>
+  <text x="56" y="344" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">5 V</text>
+  <text x="56" y="412" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0 V</text>
+
+  <!-- Threshold -->
+  <line x1="64" y1="380" x2="368" y2="380" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="366" y="374" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#dc2626">Eşik</text>
+
+  <!-- Waveform -->
+  <path d="M 66 408 L 92 408 L 94 340 L 164 340 L 166 408 L 226 408 C 242 396 256 362 298 358 L 300 408 L 362 408" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+
+  <text x="28" y="432" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d4ed8">Yavaş yükselme ve düşük tepe görünür</text>
+</svg>

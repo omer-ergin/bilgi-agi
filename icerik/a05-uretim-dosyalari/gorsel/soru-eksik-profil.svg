@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif" font-size="14">
+  <title>Gerber görüntüleyici ön izlemesi</title>
+  <desc>Üstte dört sembol açıklaması bulunur: turuncu daire bakır ped, kesikli siyah çizgi kart profili, mavi daire drill deliği, yeşil halka baskı yazısı. Altta açık gri izleme alanında iki satır üç sütun hâlinde altı turuncu bakır ped, bunları bağlayan bakır izler, her pedin tam merkezinde mavi drill deliği işareti ve yeşil baskı yazısıyla J2 ve D1 etiketleri görünür. Kartın dış kenarını çevreleyen kesikli siyah profil çizgisi yoktur.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+
+  <!-- Açıklama kutusu -->
+  <rect x="14" y="14" width="352" height="62" rx="6" fill="#f7f7f7" stroke="#cccccc" stroke-width="1"/>
+  <circle cx="32" cy="31" r="7" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <text x="46" y="36" fill="#222222">Bakır ped</text>
+  <line x1="186" y1="31" x2="214" y2="31" stroke="#111111" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="222" y="36" fill="#222222">Profil (kesim)</text>
+
+  <circle cx="32" cy="57" r="5.5" fill="#1b66c9"/>
+  <circle cx="32" cy="57" r="1.5" fill="#ffffff"/>
+  <text x="46" y="62" fill="#222222">Drill deliği</text>
+  <circle cx="200" cy="57" r="7" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+  <text x="222" y="62" fill="#222222">Baskı yazısı</text>
+
+  <!-- Boş izleme alanı (profil çizgisi yok) -->
+  <rect x="24" y="94" width="332" height="188" fill="#f9f9fb" stroke="#e4e4ec" stroke-width="1"/>
+
+  <!-- Baskı çerçeveleri ve etiketler -->
+  <rect x="96" y="132" width="128" height="106" fill="none" stroke="#2d8a4e" stroke-width="1.6"/>
+  <text x="96" y="124" fill="#2d8a4e" font-weight="bold">J2</text>
+  <rect x="242" y="142" width="44" height="86" fill="none" stroke="#2d8a4e" stroke-width="1.6"/>
+  <text x="294" y="190" fill="#2d8a4e" font-weight="bold">D1</text>
+
+  <!-- Bakır izler -->
+  <line x1="126" y1="160" x2="194" y2="160" stroke="#d97724" stroke-width="4"/>
+  <line x1="194" y1="210" x2="264" y2="210" stroke="#d97724" stroke-width="4"/>
+
+  <!-- Bakır pedler -->
+  <circle cx="126" cy="160" r="12" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="194" cy="160" r="12" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="264" cy="160" r="12" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+
+  <circle cx="126" cy="210" r="12" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="194" cy="210" r="12" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="264" cy="210" r="12" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+
+  <!-- Ped merkezlerinde hizalı drill delikleri -->
+  <circle cx="126" cy="160" r="5" fill="#1b66c9"/>
+  <circle cx="126" cy="160" r="1.4" fill="#ffffff"/>
+  <circle cx="194" cy="160" r="5" fill="#1b66c9"/>
+  <circle cx="194" cy="160" r="1.4" fill="#ffffff"/>
+  <circle cx="264" cy="160" r="5" fill="#1b66c9"/>
+  <circle cx="264" cy="160" r="1.4" fill="#ffffff"/>
+
+  <circle cx="126" cy="210" r="5" fill="#1b66c9"/>
+  <circle cx="126" cy="210" r="1.4" fill="#ffffff"/>
+  <circle cx="194" cy="210" r="5" fill="#1b66c9"/>
+  <circle cx="194" cy="210" r="1.4" fill="#ffffff"/>
+  <circle cx="264" cy="210" r="5" fill="#1b66c9"/>
+  <circle cx="264" cy="210" r="1.4" fill="#ffffff"/>
+</svg>

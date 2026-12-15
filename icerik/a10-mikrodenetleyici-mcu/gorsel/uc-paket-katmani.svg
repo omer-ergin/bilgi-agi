@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 412" width="380" height="412">
+  <rect width="380" height="412" fill="#ffffff" />
+  <title>Çıplak çip, modül ve geliştirme kartı karşılaştırması</title>
+  <desc>Üç donanım katmanının görsel karşılaştırması: çıplak çip yalnızca MCU yongasıdır; modül çipe harici Flash, kristal, anten izi ve lehim pedi ekler; geliştirme kartı modüle USB girişi, USB-UART köprüsü, BOOT/EN düğmeleri ve pin başlıkları ekler.</desc>
+
+  
+  <rect x="14" y="14" width="352" height="102" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <g stroke="#64748b" stroke-width="2">
+    <line x1="74" y1="32" x2="74" y2="40" />
+    <line x1="90" y1="32" x2="90" y2="40" />
+    <line x1="106" y1="32" x2="106" y2="40" />
+    <line x1="74" y1="90" x2="74" y2="98" />
+    <line x1="90" y1="90" x2="90" y2="98" />
+    <line x1="106" y1="90" x2="106" y2="98" />
+    <line x1="56" y1="50" x2="64" y2="50" />
+    <line x1="56" y1="65" x2="64" y2="65" />
+    <line x1="56" y1="80" x2="64" y2="80" />
+    <line x1="116" y1="50" x2="124" y2="50" />
+    <line x1="116" y1="65" x2="124" y2="65" />
+    <line x1="116" y1="80" x2="124" y2="80" />
+  </g>
+  <rect x="64" y="40" width="52" height="50" rx="4" fill="#334155" />
+  <text x="90" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">MCU</text>
+
+  <text x="166" y="42" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1. Çıplak çip</text>
+  <text x="166" y="66" font-family="Arial, sans-serif" font-size="14" fill="#334155">Yalnız MCU yongası</text>
+  <text x="166" y="88" font-family="Arial, sans-serif" font-size="14" fill="#334155">Dış devre kartta kurulur</text>
+
+  
+  <rect x="14" y="130" width="352" height="114" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="34" y="144" width="114" height="86" rx="5" fill="#e6f4ea" stroke="#15803d" stroke-width="1.8" />
+  <polyline points="46,162 46,152 60,152 60,162 74,162 74,152 88,152 88,162 102,162 102,152 116,152 116,162 134,162" fill="none" stroke="#b45309" stroke-width="2.5" />
+  <rect x="46" y="172" width="48" height="36" rx="3" fill="#334155" />
+  <text x="70" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">MCU</text>
+  <rect x="102" y="172" width="34" height="16" rx="2" fill="#475569" />
+  <rect x="102" y="194" width="34" height="14" rx="2" fill="#94a3b8" stroke="#475569" />
+  <g fill="#d97706">
+    <rect x="30" y="182" width="5" height="8" />
+    <rect x="30" y="196" width="5" height="8" />
+    <rect x="30" y="210" width="5" height="8" />
+    <rect x="147" y="182" width="5" height="8" />
+    <rect x="147" y="196" width="5" height="8" />
+    <rect x="147" y="210" width="5" height="8" />
+  </g>
+
+  <text x="166" y="158" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">2. Modül</text>
+  <text x="166" y="182" font-family="Arial, sans-serif" font-size="14" fill="#334155">Çip + harici Flash*</text>
+  <text x="166" y="204" font-family="Arial, sans-serif" font-size="14" fill="#334155">Kristal ve anten izi</text>
+  <text x="166" y="226" font-family="Arial, sans-serif" font-size="14" fill="#334155">Lehim pedli küçük kart</text>
+
+  
+  <rect x="14" y="258" width="352" height="118" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="28" y="270" width="122" height="94" rx="5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8" />
+  <rect x="34" y="274" width="108" height="8" rx="2" fill="#1e293b" />
+  <rect x="34" y="352" width="108" height="8" rx="2" fill="#1e293b" />
+  <g fill="#facc15">
+    <circle cx="42" cy="278" r="2.2" /><circle cx="54" cy="278" r="2.2" /><circle cx="66" cy="278" r="2.2" />
+    <circle cx="78" cy="278" r="2.2" /><circle cx="90" cy="278" r="2.2" /><circle cx="102" cy="278" r="2.2" />
+    <circle cx="114" cy="278" r="2.2" /><circle cx="126" cy="278" r="2.2" /><circle cx="136" cy="278" r="2.2" />
+    <circle cx="42" cy="356" r="2.2" /><circle cx="54" cy="356" r="2.2" /><circle cx="66" cy="356" r="2.2" />
+    <circle cx="78" cy="356" r="2.2" /><circle cx="90" cy="356" r="2.2" /><circle cx="102" cy="356" r="2.2" />
+    <circle cx="114" cy="356" r="2.2" /><circle cx="126" cy="356" r="2.2" /><circle cx="136" cy="356" r="2.2" />
+  </g>
+  <rect x="36" y="288" width="54" height="58" rx="3" fill="#e6f4ea" stroke="#15803d" stroke-width="1.5" />
+  <polyline points="42,294 42,304 48,304 48,314 42,314 42,324 48,324 48,338" fill="none" stroke="#b45309" stroke-width="2" />
+  <rect x="56" y="298" width="26" height="36" rx="2" fill="#334155" />
+  <rect x="98" y="294" width="20" height="20" rx="2" fill="#475569" />
+  <rect x="100" y="322" width="14" height="10" rx="2" fill="#ffffff" stroke="#475569" />
+  <rect x="100" y="336" width="14" height="10" rx="2" fill="#ffffff" stroke="#475569" />
+  <rect x="132" y="304" width="22" height="26" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" />
+
+  <text x="166" y="286" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">3. Geliştirme kartı</text>
+  <text x="166" y="310" font-family="Arial, sans-serif" font-size="14" fill="#334155">Modül + USB girişi</text>
+  <text x="166" y="332" font-family="Arial, sans-serif" font-size="14" fill="#334155">USB-UART ve BOOT/EN</text>
+  <text x="166" y="354" font-family="Arial, sans-serif" font-size="14" fill="#334155">İki yanda pin başlığı</text>
+
+  <text x="190" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">*Çoğu MCU'da Flash çipin içindedir.</text>
+</svg>

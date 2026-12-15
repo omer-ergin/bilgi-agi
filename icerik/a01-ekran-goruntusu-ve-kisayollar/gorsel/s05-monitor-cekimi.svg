@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" font-family="sans-serif" font-size="14">
+  <title>Gönderilen hata görseli</title>
+  <desc>Masa üzerindeki dizüstü bilgisayarın açılı görünümü: ekranın kalın koyu çerçevesi ve altta klavye gövdesi kareye girmiş, ekranın üst orta kısmında parlak beyaz ışık yansıması, satırlarda bulanıklık ve eğik dalgalı çizgiler bulunuyor.</desc>
+  <defs>
+    <radialGradient id="tavan-yansima">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ekran-bulanik">
+      <feGaussianBlur stdDeviation="1.7"/>
+    </filter>
+    <clipPath id="dizustu-ekran">
+      <polygon points="74,48 318,30 304,174 60,186"/>
+    </clipPath>
+  </defs>
+  <rect width="380" height="280" fill="#ffffff"/>
+
+  <!-- Masa çizgisi -->
+  <line x1="0" y1="226" x2="380" y2="206" stroke="#9ca3af" stroke-width="2"/>
+
+  <!-- Dizüstü ekran kapağı ve çerçeve -->
+  <polygon points="60,34 334,14 316,184 46,198" fill="#1f2937"/>
+  <polygon points="74,48 318,30 304,174 60,186" fill="#d1d5db"/>
+
+  <!-- Klavye gövdesi -->
+  <polygon points="46,198 316,184 364,252 14,268" fill="#9ca3af" stroke="#4b5563" stroke-width="1.5"/>
+  <polygon points="84,206 296,196 320,232 68,242" fill="#6b7280"/>
+  <polygon points="164,244 228,241 236,256 158,259" fill="#d1d5db"/>
+
+  <!-- Ekran içi: eğik, bulanık satırlar, harelenme ve parlama -->
+  <g clip-path="url(#dizustu-ekran)">
+    <g filter="url(#ekran-bulanik)" stroke-width="5.5" stroke-linecap="round">
+      <line x1="86" y1="68" x2="254" y2="56" stroke="#b91c1c"/>
+      <line x1="84" y1="90" x2="288" y2="76" stroke="#4b5563"/>
+      <line x1="82" y1="112" x2="232" y2="101" stroke="#4b5563"/>
+      <line x1="80" y1="136" x2="270" y2="122" stroke="#b91c1c"/>
+      <line x1="78" y1="158" x2="220" y2="148" stroke="#4b5563"/>
+    </g>
+    <g fill="none" stroke="#6b7280" stroke-width="1.4" opacity="0.6">
+      <path d="M56,64 Q130,50 200,66 T326,56"/>
+      <path d="M54,104 Q130,90 200,106 T324,96"/>
+      <path d="M52,144 Q130,130 200,146 T322,136"/>
+    </g>
+    <ellipse cx="184" cy="96" rx="92" ry="48" fill="url(#tavan-yansima)"/>
+  </g>
+</svg>

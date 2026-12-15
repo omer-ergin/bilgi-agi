@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 314" width="400" height="314" role="img" aria-labelledby="t2 d2">
+  <rect x="0" y="0" width="400" height="314" fill="#ffffff"/>
+  <title id="t2">Üç sistemde seri port adları ve erişim</title>
+  <desc id="d2">USB ile bağlanan geliştirme kartının Windows ortamında COM numarası, macOS ortamında /dev/cu.* ve Linux ortamında köprü çipine göre /dev/ttyUSB0 veya doğrudan USB CDC ACM ile /dev/ttyACM0 adını almasını ve Debian ailesinde dialout grubu gereksinimini özetleyen şema.</desc>
+
+  <text x="16" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">USB kart üç sistemde nasıl görünür?</text>
+
+  <!-- Windows -->
+  <rect x="14" y="46" width="372" height="70" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.4"/>
+  <text x="28" y="72" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Windows</text>
+  <text x="116" y="72" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d4ed8">COM3, COM5 ...</text>
+  <text x="28" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">CDC ACM hazır; köprü çipinde ek sürücü</text>
+
+  <!-- macOS -->
+  <rect x="14" y="128" width="372" height="70" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.4"/>
+  <text x="28" y="154" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#0f172a">macOS</text>
+  <text x="116" y="154" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d4ed8">/dev/cu.*</text>
+  <text x="28" y="182" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">Giden bağlantıda tty.* yerine cu.* seçilir</text>
+
+  <!-- Linux -->
+  <rect x="14" y="210" width="372" height="90" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="28" y="236" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#166534">Linux</text>
+  <text x="96" y="236" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#0f172a">Köprü çipi →</text>
+  <text x="194" y="236" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#166534">/dev/ttyUSB0</text>
+  <text x="96" y="260" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#0f172a">CDC ACM →</text>
+  <text x="194" y="260" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#166534">/dev/ttyACM0</text>
+  <text x="28" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#166534">Debian ailesinde erişim: dialout grubu</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 440" font-family="sans-serif" font-size="14">
+  <title>FDM yazıcıda filamentin dört durağı ve ısıl sınır</title>
+  <desc>Sağ üstteki makaradan gelen katı filament, extruder dişlilerinden geçip aşağı itilir. Hotend'in üst bölümündeki kanatlı soğutucu blok ve fan filamenti katı tutar; alttaki ısıtıcı blok onu eritir. Erimiş plastik konik nozzle ağzından çıkıp baskı tablasında katman katman yığılır. Altta X–Y çizim ve Z katman adımı okları gösterilir.</desc>
+  <rect x="0" y="0" width="380" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Isıl bölge arka bantları -->
+  <rect x="18" y="136" width="108" height="72" rx="6" fill="#e8f2fc" stroke="#6aa0d8" stroke-width="1.2"/>
+  <rect x="18" y="216" width="108" height="82" rx="6" fill="#fdece6" stroke="#d8734f" stroke-width="1.2"/>
+
+  <!-- Makara -->
+  <circle cx="310" cy="46" r="28" fill="none" stroke="#333333" stroke-width="2.5"/>
+  <circle cx="310" cy="46" r="8" fill="#333333"/>
+  <text x="310" y="92" text-anchor="middle" fill="#222222">Makara</text>
+
+  <!-- Filament yolu (katı: turuncu-kahve, eriyik: parlak turuncu) -->
+  <path d="M282 40 C205 16 86 24 72 86" fill="none" stroke="#c7681a" stroke-width="3.5"/>
+  <line x1="72" y1="86" x2="72" y2="228" stroke="#c7681a" stroke-width="3.5"/>
+  <line x1="72" y1="228" x2="72" y2="314" stroke="#e85d1a" stroke-width="4"/>
+
+  <!-- 1. Extruder dişlileri -->
+  <circle cx="55" cy="96" r="14" fill="#9aa3ad" stroke="#222222" stroke-width="1.8"/>
+  <circle cx="89" cy="96" r="14" fill="#9aa3ad" stroke="#222222" stroke-width="1.8"/>
+  <circle cx="55" cy="96" r="4" fill="#222222"/>
+  <circle cx="89" cy="96" r="4" fill="#222222"/>
+  <text x="140" y="91" fill="#111111" font-weight="bold">1. Extruder</text>
+  <text x="140" y="109" fill="#333333">Katı filamenti ileri iter</text>
+
+  <!-- 2a. Hotend soğutucu blok -->
+  <rect x="44" y="144" width="56" height="54" fill="#cfd6de" stroke="#222222" stroke-width="1.6"/>
+  <line x1="44" y1="155" x2="100" y2="155" stroke="#222222" stroke-width="1.2"/>
+  <line x1="44" y1="166" x2="100" y2="166" stroke="#222222" stroke-width="1.2"/>
+  <line x1="44" y1="177" x2="100" y2="177" stroke="#222222" stroke-width="1.2"/>
+  <line x1="44" y1="188" x2="100" y2="188" stroke="#222222" stroke-width="1.2"/>
+  <text x="140" y="160" fill="#111111" font-weight="bold">2. Hotend (üst: soğuk)</text>
+  <text x="140" y="178" fill="#1f4f82">Soğutucu blok + fan</text>
+  <text x="140" y="196" fill="#1f4f82">Filament katı kalır</text>
+
+  <!-- İnce boğaz (heatbreak) -->
+  <rect x="65" y="198" width="14" height="24" fill="#777777" stroke="#222222" stroke-width="1.2"/>
+
+  <!-- 2b. Hotend ısıtıcı blok -->
+  <rect x="38" y="222" width="68" height="38" fill="#333333" stroke="#111111" stroke-width="1.6"/>
+  <text x="140" y="236" fill="#111111" font-weight="bold">Hotend (alt: sıcak)</text>
+  <text x="140" y="254" fill="#a83214">Isıtıcı blok: filament erir</text>
+
+  <!-- 3. Nozzle -->
+  <polygon points="56,260 88,260 77,288 67,288" fill="#b88b3a" stroke="#222222" stroke-width="1.6"/>
+  <text x="140" y="282" fill="#111111" font-weight="bold">3. Nozzle</text>
+  <text x="140" y="300" fill="#333333">Dar ağızdan serer (0,4 mm)</text>
+
+  <!-- Yığılan katmanlar -->
+  <rect x="30" y="314" width="116" height="9" fill="#e85d1a" stroke="#ffffff" stroke-width="1"/>
+  <rect x="30" y="323" width="116" height="9" fill="#e85d1a" stroke="#ffffff" stroke-width="1"/>
+  <rect x="30" y="332" width="116" height="9" fill="#e85d1a" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- 4. Baskı tablası -->
+  <rect x="18" y="341" width="344" height="16" fill="#7d8792" stroke="#222222" stroke-width="1.6"/>
+  <text x="170" y="332" fill="#111111" font-weight="bold">4. Baskı tablası</text>
+
+  <!-- Eksen açıklamaları -->
+  <line x1="22" y1="386" x2="78" y2="386" stroke="#222222" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="90" y="391" fill="#222222">X–Y: kafa tek katmanı çizer</text>
+
+  <line x1="50" y1="426" x2="50" y2="402" stroke="#222222" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="90" y="420" fill="#222222">Z: her katmanda bir adım aralanır</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 468" font-family="sans-serif" font-size="14">
+  <title>Akış şemasında koşul ve döngü farkı</title>
+  <desc>Üst bölümde bir koşul eşkenar dörtgeni akışı Evet ve Hayır kollarına ayırır, iki işlem kutusu aşağıda tekrar birleşir. Alt bölümde bir döngü eşkenar dörtgeninin Evet kolu tekrarlanan adıma iner ve oradan karar kutusuna geri döner; Hayır kolu sonraki adıma geçer.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="468" fill="#ffffff"/>
+
+  <!-- Ust panel: Kosul -->
+  <rect x="12" y="12" width="356" height="214" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="190" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Koşul: akış ileriye dallanır</text>
+
+  <polygon points="190,54 264,88 190,122 116,88" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="190" y="93" text-anchor="middle" fill="#0f172a">Koşul?</text>
+
+  <rect x="26" y="144" width="108" height="38" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="80" y="168" text-anchor="middle" fill="#0f172a">İşlem A</text>
+
+  <rect x="246" y="144" width="108" height="38" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="300" y="168" text-anchor="middle" fill="#0f172a">İşlem B</text>
+
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <path d="M116,88 H80 V142" marker-end="url(#ok)"/>
+    <path d="M264,88 H300 V142" marker-end="url(#ok)"/>
+    <path d="M80,182 V200 H300 V182"/>
+    <line x1="190" y1="200" x2="190" y2="218" marker-end="url(#ok)"/>
+  </g>
+  <text x="90" y="80" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="290" y="80" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+
+  <!-- Alt panel: Dongu -->
+  <rect x="12" y="240" width="356" height="216" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="190" y="264" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Döngü: ok karara geri döner</text>
+
+  <polygon points="140,282 212,316 140,350 68,316" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="321" text-anchor="middle" fill="#0f172a">Koşul?</text>
+
+  <rect x="56" y="384" width="168" height="38" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="140" y="408" text-anchor="middle" fill="#0f172a">Tekrarlanan adım</text>
+
+  <rect x="256" y="292" width="100" height="48" rx="4" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="306" y="313" text-anchor="middle" fill="#0f172a">Sonraki</text>
+  <text x="306" y="331" text-anchor="middle" fill="#0f172a">adım</text>
+
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <line x1="140" y1="350" x2="140" y2="382" marker-end="url(#ok)"/>
+    <line x1="212" y1="316" x2="254" y2="316" marker-end="url(#ok)"/>
+  </g>
+  <path d="M140,422 V442 H32 V316 H66" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <text x="166" y="372" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="234" y="306" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+</svg>

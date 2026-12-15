@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 396" width="400" height="396">
+  <rect width="400" height="396" fill="#ffffff"/>
+  <title>İletişim kanalı haritası: eşzamanlılık ve kalıcı iz</title>
+  <desc>İki sütunlu şema. Sol sütun eşzamansız kanalları gösterir: üstte geçici akışta anlık mesaj, altta kalıcı yazılı kayıt çerçevesi içinde sorun kaydı ve e-posta bulunur. Sağ sütun eşzamanlı kanalı gösterir: yüz yüze veya telefon acil engel ve uzayan tartışma içindir ancak iz bırakmaz. Yüz yüze veya telefon kutusundan çıkan ok, alınan sözlü kararın sol alttaki kalıcı yazılı kayda aktarılması gerektiğini gösterir.</desc>
+
+  <!-- Başlık -->
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Kanal seçimi: zaman ve kalıcı iz</text>
+
+  <!-- Sütun başlıkları -->
+  <text x="105" y="58" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0369a1">Eşzamansız</text>
+  <text x="105" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">işi bölmez</text>
+
+  <text x="301" y="58" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309">Eşzamanlı</text>
+  <text x="301" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">anında konuşma</text>
+
+  <!-- Sütun ayırıcı -->
+  <line x1="205" y1="46" x2="205" y2="380" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- Sol üst: Anlık mesaj -->
+  <rect x="14" y="92" width="182" height="90" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="105" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">Anlık mesaj</text>
+  <text x="105" y="142" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">Kısa ekip sorusu</text>
+  <text x="105" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">Akışta kaybolur</text>
+
+  <!-- Sağ üst: Yüz yüze / telefon -->
+  <rect x="216" y="92" width="170" height="108" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="301" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#78350f">Yüz yüze / tel.</text>
+  <text x="301" y="142" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">Acil engel,</text>
+  <text x="301" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">uzayan tartışma</text>
+  <text x="301" y="185" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#b45309">İz bırakmaz</text>
+
+  <!-- Sol alt: Kalıcı yazılı kayıt kapsayıcısı -->
+  <rect x="14" y="198" width="182" height="182" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="105" y="222" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Kalıcı yazılı kayıt</text>
+
+  <!-- Sorun kaydı -->
+  <rect x="24" y="234" width="162" height="62" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="105" y="259" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#065f46">Sorun kaydı</text>
+  <text x="105" y="281" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">İzlenecek hata, iş</text>
+
+  <!-- E-posta -->
+  <rect x="24" y="306" width="162" height="62" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="105" y="331" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e40af">E-posta</text>
+  <text x="105" y="353" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">Kurum dışı, resmî</text>
+
+  <!-- Aktarım oku: Yüz yüze / tel -> Kalıcı yazılı kayıt -->
+  <path d="M 301 200 L 301 286 L 204 286" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="198,286 209,280 209,292" fill="#0f766e"/>
+
+  <!-- Aktarım etiketi -->
+  <rect x="218" y="302" width="168" height="62" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="302" y="328" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Sözlü kararı</text>
+  <text x="302" y="349" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#115e59">yazılı kayda geçir</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Güç ve mikrodenetleyici bloğunda ERC denetimi</title>
+  <desc>J2 konnektörünün 1. pini 12V etiketiyle U3 regülatörünün girişine gider ve bu hatta bayrak yoktur. J2'nin 2. pini, U3'ün alt pini ve U4'ün alt pini GND sembollerine bağlıdır; J2 altındaki GND hattında PWR_FLAG vardır. U3'ün sol altındaki 4. pinde mavi X bulunur. U3 çıkışında ve U4 üstünde 5V etiketleri yer alır. U4 sağındaki tele UART_TX etiketi temas eder.</desc>
+
+  
+  <text x="32" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">J2</text>
+  <rect x="14" y="62" width="36" height="80" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <text x="32" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">1</text>
+  <text x="32" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">2</text>
+
+  
+  <line x1="50" y1="84" x2="132" y2="84" stroke="#15803d" stroke-width="2.5" />
+  <text x="90" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">12V</text>
+
+  
+  <line x1="50" y1="120" x2="76" y2="120" stroke="#15803d" stroke-width="2.5" />
+  <line x1="76" y1="120" x2="76" y2="242" stroke="#15803d" stroke-width="2" />
+  <circle cx="76" cy="184" r="3.5" fill="#15803d" />
+  <line x1="76" y1="184" x2="102" y2="184" stroke="#15803d" stroke-width="2" />
+  <line x1="102" y1="184" x2="102" y2="198" stroke="#15803d" stroke-width="2" />
+  <polygon points="90,198 114,198 102,210" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="102" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+  <rect x="30" y="242" width="88" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8" />
+  <text x="74" y="261" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">PWR_FLAG</text>
+
+  
+  <text x="163" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">U3</text>
+  <rect x="132" y="64" width="62" height="102" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <text x="163" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5V</text>
+
+  
+  <line x1="116" y1="144" x2="132" y2="144" stroke="#991b1b" stroke-width="2.2" />
+  <line x1="110" y1="138" x2="122" y2="150" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="122" y1="138" x2="110" y2="150" stroke="#2563eb" stroke-width="2.5" />
+  <text x="144" y="149" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">4</text>
+
+  
+  <line x1="163" y1="166" x2="163" y2="198" stroke="#15803d" stroke-width="2" />
+  <polygon points="151,198 175,198 163,210" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="163" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+
+  
+  <line x1="194" y1="84" x2="218" y2="84" stroke="#15803d" stroke-width="2.5" />
+  <rect x="215" y="81" width="6" height="6" fill="#15803d" />
+  <text x="224" y="89" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">5V</text>
+
+  
+  <rect x="256" y="76" width="54" height="94" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <text x="283" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">U4</text>
+
+  
+  <line x1="283" y1="76" x2="283" y2="48" stroke="#15803d" stroke-width="2.5" />
+  <rect x="280" y="45" width="6" height="6" fill="#15803d" />
+  <text x="283" y="38" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">5V</text>
+
+  
+  <line x1="283" y1="170" x2="283" y2="198" stroke="#15803d" stroke-width="2" />
+  <polygon points="271,198 295,198 283,210" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="283" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+
+  
+  <line x1="310" y1="118" x2="324" y2="118" stroke="#15803d" stroke-width="2.5" />
+  <rect x="321" y="115" width="6" height="6" fill="#15803d" />
+  <text x="330" y="123" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">UART_TX</text>
+</svg>

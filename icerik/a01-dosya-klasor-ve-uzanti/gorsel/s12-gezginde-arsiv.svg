@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" font-family="sans-serif" font-size="15">
+  <title>Dosya Gezgini penceresinde açık konum</title>
+  <desc>Dosya Gezgini penceresinin adres çubuğunda D:\staj\surucu_paketi.zip\ornek yolu yazılıdır. Altındaki listede kart_ayari.csv (2 KB) ve surucu.hex (38 KB) dosyaları görünür.</desc>
+  <rect width="380" height="212" fill="#ffffff"/>
+  <rect x="12" y="12" width="356" height="188" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="13" y="13" width="354" height="54" rx="7" fill="#f1f5f9"/>
+  <path d="M12 67 H368" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="24" y="22" width="332" height="34" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="34" y="44" fill="#1e293b" font-size="14">D:\staj\surucu_paketi.zip\ornek</text>
+  <text x="30" y="92" fill="#475569" font-size="14" font-weight="bold">Ad</text>
+  <text x="292" y="92" fill="#475569" font-size="14" font-weight="bold">Boyut</text>
+  <path d="M24 102 H356" stroke="#e2e8f0" stroke-width="1.2"/>
+  <!-- Satır 1 -->
+  <path d="M30 116 H42 L48 122 V138 H30 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+  <path d="M34 126 H44 M34 131 H44" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="60" y="133" fill="#1e293b">kart_ayari.csv</text>
+  <text x="292" y="133" fill="#475569" font-size="14">2 KB</text>
+  <!-- Satır 2 -->
+  <path d="M30 156 H42 L48 162 V178 H30 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+  <path d="M34 166 H44 M34 171 H44" stroke="#b45309" stroke-width="1.4"/>
+  <text x="60" y="173" fill="#1e293b">surucu.hex</text>
+  <text x="292" y="173" fill="#475569" font-size="14">38 KB</text>
+</svg>

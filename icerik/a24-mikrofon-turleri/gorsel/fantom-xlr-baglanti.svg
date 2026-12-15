@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 262" width="380" height="262">
+  <rect width="380" height="262" fill="#ffffff" />
+  <title>XLR bağlantısında P48 fantom besleme</title>
+  <desc>P48 açık bir mikserin 1 numaralı ortak ucuna göre 2 ve 3 numaralı uçlara eşit +48 V verdiğini, sağlam dengeli kapsül uçlarında gerilim farkının sıfıra yakın kaldığını gösteren şema.</desc>
+
+  
+  <rect x="14" y="18" width="106" height="164" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="67" y="44" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Mikser</text>
+  <text x="67" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">(P48 açık)</text>
+
+  
+  <text x="108" y="99" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">Uç 2</text>
+  <text x="108" y="135" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">Uç 3</text>
+  <text x="108" y="171" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Uç 1</text>
+
+  
+  <line x1="120" y1="94" x2="250" y2="94" stroke="#b45309" stroke-width="2.5" />
+  <line x1="120" y1="130" x2="250" y2="130" stroke="#b45309" stroke-width="2.5" />
+  <line x1="120" y1="166" x2="250" y2="166" stroke="#475569" stroke-width="2.5" stroke-dasharray="6,4" />
+
+  <text x="185" y="86" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">+48 V</text>
+  <text x="185" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">+48 V</text>
+  <text x="185" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">0 V (toprak)</text>
+
+  
+  <rect x="250" y="68" width="116" height="114" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="308" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Dengeli</text>
+  <text x="308" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">kapsül</text>
+  <text x="308" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">2–3 farkı</text>
+  <text x="308" y="162" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#15803d">≈ 0 V</text>
+
+  
+  <rect x="14" y="198" width="352" height="46" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="190" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Denge bozulursa 48 V doğrudan uca biner</text>
+</svg>

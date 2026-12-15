@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 168" width="400" height="168">
+  <rect width="400" height="168" fill="#ffffff" />
+  <title>PWM_AYAR register haritası</title>
+  <desc>Sekiz bitlik PWM_AYAR register şeması. Bit 7 ve bit 6 SAAT alanını (ikilik 10), bit 5 ile bit 2 arası dört bit GOREV alanını (ikilik 1011), bit 1 ve bit 0 CIKIS alanını (ikilik 01) oluşturuyor.</desc>
+
+  <text x="16" y="26" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">PWM_AYAR register'ı (8 bit)</text>
+
+  
+  <g font-family="sans-serif" font-size="14" fill="#64748b" text-anchor="middle">
+    <text x="39" y="52">7</text>
+    <text x="85" y="52">6</text>
+    <text x="131" y="52">5</text>
+    <text x="177" y="52">4</text>
+    <text x="223" y="52">3</text>
+    <text x="269" y="52">2</text>
+    <text x="315" y="52">1</text>
+    <text x="361" y="52">0</text>
+  </g>
+
+  
+  <rect x="16" y="62" width="92" height="46" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <rect x="108" y="62" width="184" height="46" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <rect x="292" y="62" width="92" height="46" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+
+  <text x="62" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e40af" text-anchor="middle">SAAT</text>
+  <text x="200" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#92400e" text-anchor="middle">GOREV</text>
+  <text x="338" y="90" font-family="sans-serif" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">CIKIS</text>
+
+  
+  <g stroke-width="1.2">
+    <rect x="16" y="108" width="46" height="32" fill="#eff6ff" stroke="#93c5fd" />
+    <rect x="62" y="108" width="46" height="32" fill="#eff6ff" stroke="#93c5fd" />
+    <rect x="108" y="108" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="154" y="108" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="200" y="108" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="246" y="108" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="292" y="108" width="46" height="32" fill="#f0fdf4" stroke="#86efac" />
+    <rect x="338" y="108" width="46" height="32" fill="#f0fdf4" stroke="#86efac" />
+  </g>
+  <g font-family="monospace" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">
+    <text x="39" y="130">1</text>
+    <text x="85" y="130">0</text>
+    <text x="131" y="130">1</text>
+    <text x="177" y="130">0</text>
+    <text x="223" y="130">1</text>
+    <text x="269" y="130">1</text>
+    <text x="315" y="130">0</text>
+    <text x="361" y="130">1</text>
+  </g>
+</svg>

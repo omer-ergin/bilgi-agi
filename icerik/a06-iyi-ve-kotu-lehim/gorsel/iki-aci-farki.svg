@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296">
+  <title>Üstten görünüm ile eğik kesit görünümünün farkı</title>
+  <desc>Aynı A ve B bağlantılarının üstte üstten görünümü, altta eğik kesit görünümü yer alır. Üstten görünümde iki bağlantı arasındaki kart boşluğu açık ve ikisi benzer dairesel şekildedir. Eğik kesitte A bağlantısının içbükey filetoya sahip olduğu, B bağlantısının ise bacağı örten dışbükey fazla lehim yığını taşıdığı görülür.</desc>
+  <rect width="400" height="296" fill="#ffffff"/>
+  <!-- Üst panel: Üstten görünüm -->
+  <text x="200" y="26" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Üstten görünüm (aralık açık)</text>
+  <rect x="28" y="38" width="344" height="76" rx="6" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+  <!-- Pin A üstten -->
+  <circle cx="116" cy="76" r="24" fill="#d97706" stroke="#78350f" stroke-width="2"/>
+  <circle cx="116" cy="76" r="21" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.8"/>
+  <circle cx="116" cy="76" r="7" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="64" y="81" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">A</text>
+  <!-- Boşluk etiketi -->
+  <text x="200" y="81" font-family="sans-serif" font-size="14" fill="#166534" text-anchor="middle">aralık açık</text>
+  <!-- Pin B üstten -->
+  <circle cx="284" cy="76" r="24" fill="#d97706" stroke="#78350f" stroke-width="2"/>
+  <circle cx="284" cy="76" r="23" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.8"/>
+  <text x="336" y="81" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">B</text>
+
+  <line x1="20" y1="130" x2="380" y2="130" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Alt panel: Eğik / kesit görünüm -->
+  <text x="200" y="152" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Eğik kesit (profil ortaya çıkar)</text>
+  <g stroke-width="2" stroke-linejoin="round">
+    <rect x="28" y="226" width="344" height="18" fill="#dcfce7" stroke="#334155"/>
+    <!-- Pin A kesit -->
+    <rect x="66" y="218" width="38" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="128" y="218" width="38" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="105" y="168" width="22" height="86" fill="#f8fafc" stroke="#334155"/>
+    <path d="M68 218 Q100 216 105 182 V218 Z M164 218 Q132 216 127 182 V218 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+    <!-- Pin B kesit (fazla lehim) -->
+    <rect x="234" y="218" width="38" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="296" y="218" width="38" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="273" y="218" width="22" height="36" fill="#f8fafc" stroke="#334155"/>
+    <path d="M234 218 C222 160 346 160 334 218 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="116" y="276">A: içbükey fileto</text>
+    <text x="284" y="276">B: bacağı örten yığın</text>
+  </g>
+</svg>

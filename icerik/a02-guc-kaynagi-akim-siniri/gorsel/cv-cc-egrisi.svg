@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <title>CV ve CC çalışma bölgesi grafiği</title>
+  <desc>10,0 V ve 0,50 A sınırına ayarlı güç kaynağında yatay çizgi sabit gerilim (CV), dikey çizgi sabit akım (CC) bölgesini gösterir. 25 ohm yük CV bölgesinde 0,40 A ve 10,0 V, 8 ohm yük CC bölgesinde 0,50 A ve 4,0 V noktasındadır.</desc>
+  <rect width="400" height="280" fill="#ffffff" />
+
+  <text x="20" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Gerilim (V)</text>
+  <text x="200" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Akım (A)</text>
+
+  <line x1="68" y1="220" x2="340" y2="220" stroke="#334155" stroke-width="2" />
+  <line x1="68" y1="220" x2="68" y2="42" stroke="#334155" stroke-width="2" />
+
+  <line x1="252" y1="70" x2="252" y2="220" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="68" y1="160" x2="298" y2="160" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <line x1="68" y1="70" x2="298" y2="70" stroke="#16a34a" stroke-width="4" />
+  <line x1="298" y1="70" x2="298" y2="220" stroke="#ea580c" stroke-width="4" />
+
+  <circle cx="298" cy="70" r="5" fill="#1e293b" />
+  <circle cx="252" cy="70" r="6" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+  <circle cx="298" cy="160" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="2" />
+
+  <text x="148" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">CV: 10,0 V</text>
+  <text x="304" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Geçiş (20 Ω)</text>
+
+  <text x="210" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">25 Ω</text>
+  <text x="344" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">CC</text>
+  <text x="344" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#c2410c">0,50 A</text>
+  <text x="334" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">8 Ω</text>
+
+  <text x="58" y="75" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">10 V</text>
+  <text x="58" y="165" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">4 V</text>
+  <text x="58" y="225" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <text x="252" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0,40</text>
+  <text x="298" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0,50</text>
+</svg>

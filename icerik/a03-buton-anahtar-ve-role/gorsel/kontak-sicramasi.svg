@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 252" width="400" height="252">
+  <rect width="400" height="252" fill="#ffffff" />
+  <title>İdeal geçiş ile kontak sıçraması karşılaştırması</title>
+  <desc>Üst grafikte tek basamaklı ideal kapanış sinyali, alt grafikte ise birkaç milisaniye boyunca birden çok açılıp kapanma gösteren gerçek kontak sıçraması.</desc>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    
+    <rect x="14" y="14" width="372" height="96" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="36" font-size="14" font-weight="700" fill="#0f172a">İdeal geçiş (tek darbe)</text>
+
+    <text x="30" y="59" font-size="14" fill="#475569">1</text>
+    <text x="30" y="97" font-size="14" fill="#475569">0</text>
+    <line x1="48" y1="54" x2="370" y2="54" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+    <line x1="48" y1="92" x2="370" y2="92" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+
+    <polyline points="48,92 130,92 130,54 370,54" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+
+    
+    <rect x="14" y="122" width="372" height="116" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="144" font-size="14" font-weight="700" fill="#0f172a">Gerçek kontak (sıçrama / bounce)</text>
+
+    <rect x="130" y="156" width="110" height="50" fill="#fee2e2" />
+
+    <text x="30" y="167" font-size="14" fill="#475569">1</text>
+    <text x="30" y="205" font-size="14" fill="#475569">0</text>
+    <line x1="48" y1="162" x2="370" y2="162" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+    <line x1="48" y1="200" x2="370" y2="200" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+
+    <polyline points="48,200 130,200 130,162 146,162 146,200 160,200 160,162 178,162 178,200 194,200 194,162 216,162 216,200 240,200 240,162 370,162" fill="none" stroke="#dc2626" stroke-width="2.5" />
+
+    <text x="185" y="226" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">Birkaç ms</text>
+    <text x="370" y="226" text-anchor="end" font-size="14" fill="#475569">Zaman →</text>
+  </g>
+</svg>

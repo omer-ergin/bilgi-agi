@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 276" font-family="sans-serif" font-size="14">
+  <title>Yerel ağ içi doğrudan iletişim ve ağ geçidi üzerinden dış ağ çıkışı</title>
+  <desc>Üstte 10.20.4.0/24 yerel ağı içinde Test kartı (10.20.4.35) ve Atölye PC (10.20.4.88) yer alır. Aynı ağdaki bu iki cihaz doğrudan haberleşir. Farklı ağlara giden paketler önce 10.20.4.1 adresindeki ağ geçidine, oradan dış ağlara ve internete iletilir.</desc>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1d5fa7"/>
+    </marker>
+    <marker id="ok-turuncu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="380" height="276" fill="#ffffff"/>
+  <text x="190" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Yerel ağ (LAN): 10.20.4.0/24</text>
+  <rect x="16" y="34" width="348" height="114" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="28" y="48" width="136" height="54" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="96" y="71" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Test kartı</text>
+  <text x="96" y="92" text-anchor="middle" font-size="14" fill="#334155">10.20.4.35</text>
+  <rect x="216" y="48" width="136" height="54" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="284" y="71" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Atölye PC</text>
+  <text x="284" y="92" text-anchor="middle" font-size="14" fill="#334155">10.20.4.88</text>
+  <path d="M164 75 L212 75" stroke="#1d5fa7" stroke-width="2.5" fill="none" marker-end="url(#ok-mavi)"/>
+  <text x="252" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d5fa7">Aynı ağ: doğrudan</text>
+  <path d="M96 102 L96 192" stroke="#b45309" stroke-width="2.5" fill="none" marker-end="url(#ok-turuncu)"/>
+  <text x="112" y="178" text-anchor="start" font-size="14" font-weight="bold" fill="#b45309">Farklı ağ → ağ geçidine</text>
+  <rect x="28" y="196" width="144" height="54" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+  <text x="100" y="219" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Ağ geçidi</text>
+  <text x="100" y="240" text-anchor="middle" font-size="14" fill="#334155">10.20.4.1</text>
+  <path d="M172 223 L216 223" stroke="#b45309" stroke-width="2.5" fill="none" marker-end="url(#ok-turuncu)"/>
+  <rect x="220" y="196" width="144" height="54" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="292" y="219" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Dış ağlar</text>
+  <text x="292" y="240" text-anchor="middle" font-size="14" fill="#334155">ve İnternet</text>
+</svg>

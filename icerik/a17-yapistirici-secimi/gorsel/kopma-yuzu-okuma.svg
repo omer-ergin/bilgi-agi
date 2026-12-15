@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Kopma yüzüne göre bağın değerlendirilmesi</title>
+  <desc>Üstte arayüzden kopmada yapıştırıcı katmanı yalnız alt parçada kalmış, üst parça temiz. Altta yapıştırıcının içinden kopmada iki parçada da yırtılmış yapıştırıcı artığı görünüyor.</desc>
+
+  <rect x="12" y="12" width="376" height="106" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="26" y="34" font-size="15" font-weight="700" fill="#991b1b">Arayüzden kopma (tutunmama)</text>
+  <rect x="28" y="48" width="144" height="18" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <rect x="44" y="76" width="112" height="10" rx="2" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" />
+  <rect x="28" y="86" width="144" height="18" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <text x="192" y="68" font-size="14" fill="#1e293b">Üst yüz tertemiz</text>
+  <text x="192" y="90" font-size="14" font-weight="600" fill="#991b1b">Üst parça tutunmamış</text>
+
+  <rect x="12" y="132" width="376" height="106" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <text x="26" y="154" font-size="15" font-weight="700" fill="#166534">Yapıştırıcının içinden kopma</text>
+  <rect x="28" y="168" width="144" height="18" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <polygon points="44,186 156,186 156,191 140,194 124,190 108,194 92,191 76,194 60,190 44,193" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" />
+  <polygon points="44,206 156,206 156,200 140,202 124,199 108,202 92,199 76,203 60,199 44,201" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" />
+  <rect x="28" y="206" width="144" height="18" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <text x="192" y="188" font-size="14" fill="#1e293b">İki yüzde de artık var</text>
+  <text x="192" y="210" font-size="14" font-weight="600" fill="#166534">İki parça da tutunmuş</text>
+</svg>

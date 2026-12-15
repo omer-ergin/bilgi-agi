@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 232">
+  <rect width="380" height="232" fill="#ffffff"/>
+  <title>4000 token'lık bağlam penceresinde anlık oturum görünümü</title>
+  <desc>Üstte 4000 token sınırı yazılı dikdörtgen pencere çerçevesi var. Soldan sağa bitişik dört renkli blok diziliyor: sabit kural 600, geçmiş 2600, soru 500 ve yanıt 800 token. Bloklar çerçevenin sağ kenarına yaslı olduğu için en soldaki 600 token'lık kural bloğunun sol tarafı pencere başı çizgisinin dışında, küçük bir sağ şeridi çerçevenin içinde görünüyor.</desc>
+
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="220" y="26" text-anchor="middle" font-size="15" font-weight="bold">Pencere sınırı: 4000 token</text>
+
+    <!-- Bloklar: 4000 = 288px, 1000 = 72px; sağ kenar x=364 -->
+    <!-- Kural 600 = 43.2px: 40.0..83.2 -->
+    <rect x="40" y="52" width="43.2" height="40" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+    <!-- Geçmiş 2600 = 187.2px: 83.2..270.4 -->
+    <rect x="83.2" y="52" width="187.2" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+    <!-- Soru 500 = 36.0px: 270.4..306.4 -->
+    <rect x="270.4" y="52" width="36" height="40" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+    <!-- Yanıt 800 = 57.6px: 306.4..364.0 -->
+    <rect x="306.4" y="52" width="57.6" height="40" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+
+    <!-- Blok içi sayılar -->
+    <text x="58" y="77" text-anchor="middle" font-weight="bold" fill="#92400e">600</text>
+    <text x="177" y="77" text-anchor="middle" fill="#0f172a">Geçmiş: 2600</text>
+    <text x="288" y="77" text-anchor="middle" fill="#0369a1">500</text>
+    <text x="335" y="77" text-anchor="middle" fill="#15803d">800</text>
+
+    <!-- 4000 token pencere çerçevesi -->
+    <rect x="76" y="42" width="288" height="60" rx="4" fill="none" stroke="#334155" stroke-width="2.5"/>
+    <line x1="76" y1="102" x2="76" y2="120" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="76" y="138" text-anchor="middle" fill="#334155">Pencere başı</text>
+    <text x="364" y="138" text-anchor="end" fill="#334155">En yeni</text>
+
+    <!-- Renk anahtarı -->
+    <rect x="16" y="156" width="348" height="60" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+
+    <rect x="28" y="168" width="14" height="14" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+    <text x="50" y="180">Sabit kural: 600</text>
+
+    <rect x="196" y="168" width="14" height="14" rx="2" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+    <text x="218" y="180">Geçmiş: 2600</text>
+
+    <rect x="28" y="192" width="14" height="14" rx="2" fill="#bae6fd" stroke="#0369a1" stroke-width="1"/>
+    <text x="50" y="204">Yeni soru: 500</text>
+
+    <rect x="196" y="192" width="14" height="14" rx="2" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <text x="218" y="204">Yanıt payı: 800</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#ffffff"/>
+  <title>0x41 baytı, "65" metni ve C dizisi karşılaştırması</title>
+  <desc>Üç satırda bayt dizilimi: ilk satırda 0x41 tek bayttır (sayı 65, ASCII A); ikinci satırda 65 metni 0x36 ve 0x35 olarak iki bayttır; üçüncü satırda C dilinde OK dizisi 0x4F, 0x4B ve sonda 0x00 null karakteriyle üç bayttır.</desc>
+
+  <text x="16" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Tek bayt (sayı 65 veya ASCII 'A')</text>
+  <rect x="16" y="42" width="120" height="38" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="76" y="66" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#0c4a6e">0x41 ('A')</text>
+  <text x="150" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">→ 1 bayt, değer: 65</text>
+
+  <text x="16" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">"65" metni (iki ASCII rakam karakteri)</text>
+  <rect x="16" y="124" width="104" height="38" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="68" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#78350f">0x36 ('6')</text>
+  <rect x="128" y="124" width="104" height="38" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="180" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#78350f">0x35 ('5')</text>
+  <text x="244" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">→ 2 bayt (54, 53)</text>
+
+  <text x="16" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">C'de "OK" dizisi (sonda null karakter)</text>
+  <rect x="16" y="206" width="84" height="38" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="58" y="230" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#1e293b">0x4F 'O'</text>
+  <rect x="108" y="206" width="84" height="38" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="150" y="230" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#1e293b">0x4B 'K'</text>
+  <rect x="200" y="206" width="96" height="38" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="248" y="230" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#991b1b">0x00 \0</text>
+  <text x="308" y="230" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">→ 3 bayt</text>
+</svg>
+

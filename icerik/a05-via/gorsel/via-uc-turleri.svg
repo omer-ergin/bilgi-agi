@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-labelledby="title desc">
+  <title id="title">Uç konumuna göre via türleri</title>
+  <desc id="desc">Dört bakır katmanlı kartta üç via kesiti. Through-hole via 1. katmandan 4. katmana boydan boya geçer; 2. katmanda açıklık nedeniyle temas yoktur, 3. katmanda temas vardır. Kör via 1. katmandan 2. katmana iner, 3. ve 4. katmanlar kesintisiz kalır. Gömülü via 2. ile 3. katman arasında kalır, 1. ve 4. katmanlara ulaşmaz.</desc>
+  <rect width="360" height="640" fill="#ffffff"/>
+  <text x="16" y="30" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="700">Uç konumuna göre via türleri</text>
+
+  <g font-family="sans-serif">
+    <rect x="12" y="44" width="336" height="164" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="68" fill="#0f172a" font-size="15" font-weight="700">Through-hole via (1 – 4)</text>
+    <rect x="42" y="84" width="196" height="106" fill="#e2e8f0" stroke="#64748b"/>
+    <path d="M42 84H126M154 84H238M42 119H106M174 119H238M42 154H126M154 154H238M42 190H126M154 190H238" fill="none" stroke="#b45309" stroke-width="5"/>
+    <rect x="126" y="84" width="28" height="106" fill="#ffffff"/>
+    <path d="M126 84V190M154 84V190" fill="none" stroke="#b45309" stroke-width="5"/>
+    <rect x="108" y="113" width="15" height="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1" stroke-dasharray="3 2"/>
+    <rect x="157" y="113" width="15" height="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1" stroke-dasharray="3 2"/>
+    <g fill="#334155" font-size="14">
+      <text x="24" y="89">1</text>
+      <text x="24" y="124">2</text>
+      <text x="24" y="159">3</text>
+      <text x="24" y="195">4</text>
+    </g>
+    <text x="248" y="124" fill="#b91c1c" font-size="14" font-weight="600">Açıklık</text>
+    <text x="248" y="159" fill="#15803d" font-size="14" font-weight="600">Temas</text>
+  </g>
+
+  <g font-family="sans-serif">
+    <rect x="12" y="220" width="336" height="164" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="244" fill="#0f172a" font-size="15" font-weight="700">Kör via / blind via (1 – 2)</text>
+    <rect x="42" y="260" width="196" height="106" fill="#e2e8f0" stroke="#64748b"/>
+    <path d="M42 260H126M154 260H238M42 295H126M154 295H238M42 330H238M42 366H238" fill="none" stroke="#b45309" stroke-width="5"/>
+    <rect x="126" y="260" width="28" height="35" fill="#ffffff"/>
+    <path d="M126 260V295H154V260" fill="none" stroke="#b45309" stroke-width="5"/>
+    <g fill="#334155" font-size="14">
+      <text x="24" y="265">1</text>
+      <text x="24" y="300">2</text>
+      <text x="24" y="335">3</text>
+      <text x="24" y="371">4</text>
+    </g>
+    <text x="248" y="284" fill="#0f172a" font-size="14">Dış → iç</text>
+    <text x="248" y="352" fill="#475569" font-size="14">Serbest alan</text>
+  </g>
+
+  <g font-family="sans-serif">
+    <rect x="12" y="396" width="336" height="164" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="420" fill="#0f172a" font-size="15" font-weight="700">Gömülü via / buried via (2 – 3)</text>
+    <rect x="42" y="436" width="196" height="106" fill="#e2e8f0" stroke="#64748b"/>
+    <path d="M42 436H238M42 471H126M154 471H238M42 506H126M154 506H238M42 542H238" fill="none" stroke="#b45309" stroke-width="5"/>
+    <rect x="126" y="471" width="28" height="35" fill="#ffffff"/>
+    <path d="M126 471V506M154 471V506" fill="none" stroke="#b45309" stroke-width="5"/>
+    <g fill="#334155" font-size="14">
+      <text x="24" y="441">1</text>
+      <text x="24" y="476">2</text>
+      <text x="24" y="511">3</text>
+      <text x="24" y="547">4</text>
+    </g>
+    <text x="248" y="494" fill="#0f172a" font-size="14">İç → iç</text>
+    <text x="248" y="524" fill="#475569" font-size="14">Dışa çıkmaz</text>
+  </g>
+
+  <g font-family="sans-serif" font-size="14" fill="#1e293b">
+    <path d="M16 588H42" stroke="#b45309" stroke-width="5"/>
+    <text x="50" y="593">Bakır</text>
+    <rect x="108" y="581" width="22" height="14" fill="#e2e8f0" stroke="#64748b"/>
+    <text x="138" y="593">Yalıtkan</text>
+    <rect x="214" y="581" width="22" height="14" fill="#fee2e2" stroke="#dc2626" stroke-width="1" stroke-dasharray="3 2"/>
+    <text x="244" y="593">Açıklık</text>
+    <text x="16" y="622" fill="#475569">Kesitler ölçeksizdir.</text>
+  </g>
+</svg>

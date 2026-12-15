@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310" role="img">
+  <title>Hall etkisi ve MEMS ivmeölçer çalışma ilkeleri</title>
+  <desc>Üstte içinden sağa doğru akım geçen ince şeridi sayfa düzlemine içe dik (⊗) kesen manyetik alanın yükleri üst ve alt kenarlara iterek Hall gerilimi oluşturması; altta sağa ivmelenen MEMS gövdesinde esnek kirişlere bağlı kütlenin sola saparak sabit plakalarla arasındaki kapasiteyi değiştirmesi gösteriliyor.</desc>
+  <rect width="400" height="310" fill="#ffffff" />
+
+  
+  <rect x="12" y="12" width="376" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="34" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Hall etkisi: manyetik alan → gerilim</text>
+
+  
+  <text x="82" y="57" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7c3aed">B: ⊗ (içe dik)</text>
+
+  
+  <text x="26" y="99" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">I</text>
+  <line x1="38" y1="94" x2="72" y2="94" stroke="#0369a1" stroke-width="2.5" />
+  <polygon points="78,94 68,89 68,99" fill="#0369a1" />
+
+  
+  <rect x="82" y="66" width="152" height="56" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="108" y="80" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">−</text>
+  <text x="158" y="80" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">−</text>
+  <text x="208" y="80" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">−</text>
+
+  <text x="108" y="99" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7c3aed">⊗</text>
+  <text x="158" y="99" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7c3aed">⊗</text>
+  <text x="208" y="99" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7c3aed">⊗</text>
+
+  <text x="108" y="117" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">+</text>
+  <text x="158" y="117" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">+</text>
+  <text x="208" y="117" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">+</text>
+
+  
+  <line x1="238" y1="94" x2="266" y2="94" stroke="#0369a1" stroke-width="2.5" />
+  <polygon points="272,94 262,89 262,99" fill="#0369a1" />
+
+  
+  <polyline points="212,66 212,54 288,54" fill="none" stroke="#b91c1c" stroke-width="1.8" />
+  <polyline points="212,122 212,136 288,136" fill="none" stroke="#b91c1c" stroke-width="1.8" />
+  <circle cx="288" cy="54" r="3" fill="#b91c1c" />
+  <circle cx="288" cy="136" r="3" fill="#b91c1c" />
+  <line x1="288" y1="60" x2="288" y2="130" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3" />
+  <text x="298" y="99" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">V_Hall</text>
+
+  
+  <rect x="12" y="162" width="376" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="184" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">MEMS ivmeölçer: ivme → kapasite</text>
+
+  
+  <text x="54" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">ivme</text>
+  <line x1="28" y1="236" x2="76" y2="236" stroke="#15803d" stroke-width="2.5" />
+  <polygon points="84,236 74,231 74,241" fill="#15803d" />
+
+  
+  <rect x="148" y="196" width="60" height="6" fill="#475569" />
+  <path d="M 160 202 Q 158 210 150 218" fill="none" stroke="#475569" stroke-width="2" />
+  <path d="M 196 202 Q 194 210 182 218" fill="none" stroke="#475569" stroke-width="2" />
+
+  
+  <rect x="114" y="216" width="8" height="46" fill="#475569" />
+
+  
+  <rect x="134" y="218" width="64" height="42" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <text x="166" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">kütle</text>
+
+  
+  <rect x="234" y="216" width="8" height="46" fill="#475569" />
+  <text x="252" y="244" font-family="sans-serif" font-size="14" fill="#334155">sabit plaka</text>
+
+  
+  <text x="200" y="286" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Aralıklar değişir → kapasite değişir</text>
+</svg>

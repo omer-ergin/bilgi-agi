@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 304" width="400" height="304" font-family="sans-serif" font-size="14">
+  <title>Adres çubuğu ve son uzantı kontrolü</title>
+  <desc>Üç indirme adresi karşılaştırması. Birinci adres indir.kart-uretici.example alan adından ivme-2.1.zip dosyasını veriyor ve uygun olarak işaretli. İkinci adres kart-uretici.hizli-al.example alan adını kullanıyor; ana alan adı farklı olduğu için sahte kaynak olarak işaretli. Üçüncü adres indir.kart-uretici.example alan adından kilavuz.pdf.exe dosyasını veriyor; son uzantı .exe olduğu için uyarı olarak işaretli.</desc>
+  <rect width="400" height="304" fill="#ffffff"/>
+  <text x="16" y="26" font-size="15" font-weight="bold" fill="#1a1a1a">Adres çubuğu ve son uzantı kontrolü</text>
+
+  <rect x="14" y="38" width="372" height="76" rx="8" fill="#eff8f2" stroke="#1b6e3c" stroke-width="1.5"/>
+  <text x="26" y="60" font-weight="bold" fill="#1b6e3c">Uygun: üretici alt alanı + .zip</text>
+  <text x="26" y="82" fill="#222222">https://indir.<tspan font-weight="bold" fill="#1b6e3c">kart-uretici.example</tspan></text>
+  <text x="26" y="100" fill="#222222">/paket/ivme-2.1<tspan font-weight="bold" fill="#1b6e3c">.zip</tspan></text>
+
+  <rect x="14" y="126" width="372" height="76" rx="8" fill="#fdf2ee" stroke="#b5401a" stroke-width="1.5"/>
+  <text x="26" y="148" font-weight="bold" fill="#b5401a">Sahte kaynak: ana alan adı başka</text>
+  <text x="26" y="170" fill="#222222">https://kart-uretici.<tspan font-weight="bold" fill="#b5401a">hizli-al.example</tspan></text>
+  <text x="26" y="188" fill="#222222">/paket/ivme-2.1.zip</text>
+
+  <rect x="14" y="214" width="372" height="76" rx="8" fill="#fdf2ee" stroke="#b5401a" stroke-width="1.5"/>
+  <text x="26" y="236" font-weight="bold" fill="#b5401a">Dur: belge yerine .exe geliyor</text>
+  <text x="26" y="258" fill="#222222">https://indir.kart-uretici.example</text>
+  <text x="26" y="276" fill="#222222">/dosya/kilavuz.pdf<tspan font-weight="bold" fill="#b5401a">.exe</tspan></text>
+</svg>

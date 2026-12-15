@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236">
+  <title>X ve Y bağlantılarının kesit çizimi</title>
+  <desc>X ve Y olarak etiketli iki kurşunsuz bağlantının kesitleri; ikisinde de yüzeyin mat olduğu not edilmiş. X'te lehim bacağın iki yanında düzgün ve içbükey biçimde bakır pad kenarına incelerek iniyor. Y'de ise lehim yüzeyi yumrulu ve gözenekli, kenarları bakır pad'in dış ucuna yayılmadan geride kalmış.</desc>
+  <rect width="400" height="236" fill="#ffffff"/>
+  <line x1="200" y1="16" x2="200" y2="192" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g font-family="sans-serif" fill="#0f172a" text-anchor="middle">
+    <text x="102" y="28" font-size="16" font-weight="bold">X</text>
+    <text x="102" y="47" font-size="14" fill="#334155">mat yüzey</text>
+    <text x="298" y="28" font-size="16" font-weight="bold">Y</text>
+    <text x="298" y="47" font-size="14" fill="#334155">mat yüzey</text>
+  </g>
+  <g stroke-width="2" stroke-linejoin="round">
+    <!-- X -->
+    <rect x="20" y="142" width="164" height="20" fill="#dcfce7" stroke="#334155"/>
+    <rect x="34" y="134" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="116" y="134" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="89" y="64" width="26" height="114" fill="#f8fafc" stroke="#334155"/>
+    <path d="M36 134 Q82 132 89 82 V134 Z M168 134 Q122 132 115 82 V134 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+    <!-- Y -->
+    <rect x="216" y="142" width="164" height="20" fill="#dcfce7" stroke="#334155"/>
+    <rect x="230" y="134" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="312" y="134" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="285" y="64" width="26" height="114" fill="#f8fafc" stroke="#334155"/>
+    <path d="M250 134 Q248 120 260 118 Q256 102 272 100 Q268 86 285 84 V134 Z M346 134 Q348 120 336 118 Q340 102 324 100 Q328 86 311 84 V134 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+    <g fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5">
+      <circle cx="272" cy="116" r="3.2"/><circle cx="278" cy="99" r="2.6"/><circle cx="262" cy="126" r="2.2"/>
+      <circle cx="324" cy="115" r="3.2"/><circle cx="318" cy="99" r="2.6"/><circle cx="334" cy="126" r="2.2"/>
+    </g>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <rect x="18" y="208" width="16" height="12" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text x="40" y="219">lehim</text>
+    <rect x="102" y="210" width="16" height="8" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+    <text x="124" y="219">pad</text>
+    <rect x="178" y="206" width="10" height="16" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <text x="194" y="219">bacak</text>
+    <rect x="262" y="208" width="16" height="12" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+    <text x="284" y="219">kart</text>
+  </g>
+</svg>

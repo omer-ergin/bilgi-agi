@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" font-family="sans-serif" font-size="14">
+  <title>EPA tezgâhında bileklik ve ESD matının ortak topraklama noktasına bağlanışı</title>
+  <desc>Üst solda çıplak cilde temas eden ESD bilekliği, içinde 1 MΩ direnç bulunan kendi kablosuyla sağ alttaki ortak topraklama noktasına bağlanır. Orta solda üzerinde hassas kart duran ESD matı kendi kablosuyla aynı ortak noktaya bağlanır. Ortak nokta tesisat toprağına iner; böylece kişi, mat ve kart aynı potansiyelde kalır.</desc>
+  <rect width="400" height="350" fill="#ffffff"/>
+
+  <!-- Bileklik kutusu -->
+  <rect x="18" y="22" width="184" height="62" rx="10" fill="#eef5fc" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="110" y="47" text-anchor="middle" font-weight="bold" font-size="15" fill="#1a1a1a">ESD bilekliği</text>
+  <text x="110" y="69" text-anchor="middle" font-size="14" fill="#333333">çıplak cilde değer</text>
+
+  <!-- Bileklik kablosu ve 1 MΩ direnç -->
+  <polyline points="202,53 324,53 324,102" fill="none" stroke="#333333" stroke-width="2"/>
+  <rect x="306" y="102" width="36" height="44" rx="4" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+  <line x1="324" y1="146" x2="324" y2="214" stroke="#333333" stroke-width="2"/>
+  <text x="296" y="121" text-anchor="end" font-weight="bold" font-size="14" fill="#1f5fa8">1 MΩ direnç</text>
+  <text x="296" y="140" text-anchor="end" font-size="14" fill="#444444">kendi kablosu</text>
+
+  <!-- Hassas kart ve ESD matı -->
+  <rect x="52" y="156" width="116" height="34" rx="4" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="110" y="178" text-anchor="middle" font-size="14" fill="#1a1a1a">Hassas kart</text>
+
+  <rect x="18" y="190" width="184" height="38" rx="4" fill="#e6e6e6" stroke="#333333" stroke-width="2"/>
+  <text x="110" y="214" text-anchor="middle" font-weight="bold" font-size="15" fill="#1a1a1a">ESD matı</text>
+
+  <!-- Mat kablosu -->
+  <polyline points="202,209 258,209 258,230 308,230" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="202" y="248" font-size="14" fill="#444444">Mat kablosu</text>
+
+  <!-- Ortak topraklama noktası -->
+  <circle cx="324" cy="230" r="16" fill="#1f5fa8"/>
+  <text x="298" y="274" text-anchor="end" font-weight="bold" font-size="14" fill="#1f5fa8">Ortak topraklama noktası</text>
+
+  <!-- Tesisat toprağı -->
+  <line x1="324" y1="246" x2="324" y2="280" stroke="#333333" stroke-width="2"/>
+  <line x1="306" y1="280" x2="342" y2="280" stroke="#333333" stroke-width="2"/>
+  <line x1="312" y1="287" x2="336" y2="287" stroke="#333333" stroke-width="2"/>
+  <line x1="318" y1="294" x2="330" y2="294" stroke="#333333" stroke-width="2"/>
+  <text x="298" y="294" text-anchor="end" font-size="14" fill="#333333">Tesisat toprağı</text>
+
+  <!-- Alt özet şeridi -->
+  <rect x="18" y="308" width="364" height="28" rx="6" fill="#f3f6fa" stroke="#c5d6ea" stroke-width="1.5"/>
+  <text x="200" y="327" text-anchor="middle" font-size="14" fill="#1a1a1a">Üçü aynı noktada: arada yük farkı yok</text>
+</svg>

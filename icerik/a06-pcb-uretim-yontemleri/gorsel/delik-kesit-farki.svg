@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 276" role="img" aria-labelledby="t2 d2">
+  <rect x="0" y="0" width="380" height="276" fill="#ffffff"/>
+  <title id="t2">Atölye deliği ile fabrikada üretilen kaplamalı deliğin (PTH) kesit karşılaştırması</title>
+  <desc id="d2">Soldaki atölye deliğinde üst ve alt bakır katmanlar arasında çıplak yalıtkan FR-4 duvar vardır, elektriksel bağlantı oluşmaz. Sağdaki fabrika PTH deliğinde delik duvarı bakırla kaplıdır ve üst ile alt bakırı birbirine bağlar.</desc>
+
+  <!-- Sol kutu: Atölye deliği -->
+  <rect x="14" y="14" width="170" height="218" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="99" y="40" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1e293b">Atölye deliği</text>
+
+  <!-- Sol kesit -->
+  <rect x="30" y="68" width="54" height="12" fill="#d97706"/>
+  <rect x="114" y="68" width="54" height="12" fill="#d97706"/>
+  <rect x="30" y="80" width="54" height="68" fill="#c7dfb0" stroke="#65a30d" stroke-width="1"/>
+  <rect x="114" y="80" width="54" height="68" fill="#c7dfb0" stroke="#65a30d" stroke-width="1"/>
+  <rect x="30" y="148" width="54" height="12" fill="#d97706"/>
+  <rect x="114" y="148" width="54" height="12" fill="#d97706"/>
+  <!-- Kopuk yol göstergesi -->
+  <line x1="99" y1="86" x2="99" y2="106" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="91" y1="112" x2="107" y2="120" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="91" y1="120" x2="107" y2="112" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="99" y1="126" x2="99" y2="142" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+
+  <text x="99" y="192" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#b91c1c">FR-4 duvar yalıtkan</text>
+  <text x="99" y="214" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#475569">İki yüz bağlanmaz</text>
+
+  <!-- Sağ kutu: Fabrika PTH -->
+  <rect x="196" y="14" width="170" height="218" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="281" y="40" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1e293b">Fabrika (PTH)</text>
+
+  <!-- Sağ kesit -->
+  <rect x="212" y="80" width="54" height="68" fill="#c7dfb0" stroke="#65a30d" stroke-width="1"/>
+  <rect x="296" y="80" width="54" height="68" fill="#c7dfb0" stroke="#65a30d" stroke-width="1"/>
+  <!-- Üst ve alt bakır + duvar kaplaması -->
+  <rect x="212" y="68" width="60" height="12" fill="#d97706"/>
+  <rect x="290" y="68" width="60" height="12" fill="#d97706"/>
+  <rect x="266" y="68" width="6" height="92" fill="#d97706"/>
+  <rect x="290" y="68" width="6" height="92" fill="#d97706"/>
+  <rect x="212" y="148" width="60" height="12" fill="#d97706"/>
+  <rect x="290" y="148" width="60" height="12" fill="#d97706"/>
+
+  <text x="281" y="192" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#15803d">Duvar bakır kaplı</text>
+  <text x="281" y="214" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#475569">Üst ve alt yüz bağlı</text>
+
+  <!-- Açıklama şeridi -->
+  <rect x="74" y="246" width="16" height="14" rx="2" fill="#d97706"/>
+  <text x="98" y="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#334155">Bakır</text>
+  <rect x="172" y="246" width="16" height="14" rx="2" fill="#c7dfb0" stroke="#65a30d" stroke-width="1"/>
+  <text x="196" y="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#334155">FR-4 (yalıtkan)</text>
+</svg>

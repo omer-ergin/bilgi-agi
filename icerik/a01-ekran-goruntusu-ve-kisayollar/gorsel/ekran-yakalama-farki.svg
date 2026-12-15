@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 558" font-family="sans-serif" font-size="14">
+  <title>Üç ekran paylaşım biçiminin karşılaştırması</title>
+  <desc>Üstte telefonla çekilmiş eğik ve parlamalı monitör; ortada ilgisiz sekmeleri ve kullanıcı adını gösteren, hata kutusu küçük kalmış tam ekran görüntüsü; altta yalnızca hata penceresini net ve okunur biçimde gösteren kırpılmış ekran görüntüsü.</desc>
+  <defs>
+    <radialGradient id="isik-parlama">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hafif-bulanik">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+    <clipPath id="egik-ekran">
+      <polygon points="56,74 324,86 324,146 56,154"/>
+    </clipPath>
+  </defs>
+  <rect width="380" height="558" fill="#ffffff"/>
+
+  <!-- 1. Telefon kamerası -->
+  <rect x="16" y="14" width="348" height="158" rx="8" fill="#fafafa" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="38" font-size="15" font-weight="bold" fill="#1f2937">1. Telefon kamerası</text>
+  <text x="30" y="57" font-size="14" fill="#6b7280">Parlama ve eğik açı yazıyı bozar</text>
+  <polygon points="44,66 336,80 336,154 44,162" fill="#262626"/>
+  <polygon points="56,74 324,86 324,146 56,154" fill="#e5e7eb"/>
+  <g clip-path="url(#egik-ekran)">
+    <g filter="url(#hafif-bulanik)" stroke-width="5" stroke-linecap="round">
+      <line x1="70" y1="90" x2="256" y2="98" stroke="#b91c1c"/>
+      <line x1="70" y1="108" x2="296" y2="114" stroke="#6b7280"/>
+      <line x1="70" y1="126" x2="236" y2="130" stroke="#6b7280"/>
+      <line x1="70" y1="142" x2="268" y2="142" stroke="#b91c1c"/>
+    </g>
+    <g fill="none" stroke="#6b7280" stroke-width="1.2" opacity="0.55">
+      <path d="M50,82 Q120,72 190,90 T330,96"/>
+      <path d="M50,112 Q120,102 190,118 T330,122"/>
+      <path d="M50,140 Q120,130 190,144 T330,146"/>
+    </g>
+    <ellipse cx="238" cy="112" rx="82" ry="34" fill="url(#isik-parlama)"/>
+  </g>
+
+  <!-- 2. Tam ekran yakalama -->
+  <rect x="16" y="186" width="348" height="176" rx="8" fill="#fafafa" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="210" font-size="15" font-weight="bold" fill="#1f2937">2. Tam ekran yakalama</text>
+  <text x="30" y="229" font-size="14" fill="#6b7280">Kutu küçük kalır, fazla bilgi görünür</text>
+  <rect x="30" y="240" width="320" height="108" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+  <rect x="30" y="240" width="320" height="30" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+  <rect x="34" y="244" width="100" height="22" fill="#ffffff" stroke="#9ca3af"/>
+  <rect x="138" y="244" width="100" height="22" fill="#ffffff" stroke="#9ca3af"/>
+  <rect x="242" y="244" width="104" height="22" fill="#ffffff" stroke="#9ca3af"/>
+  <text x="84" y="260" font-size="14" text-anchor="middle" fill="#4b5563">E-posta</text>
+  <text x="188" y="260" font-size="14" text-anchor="middle" fill="#4b5563">Mesajlar</text>
+  <text x="294" y="260" font-size="14" text-anchor="middle" fill="#4b5563">Alışveriş</text>
+  <rect x="150" y="278" width="80" height="34" fill="#fff5f5" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="158" y1="290" x2="222" y2="290" stroke="#b91c1c" stroke-width="2.5"/>
+  <line x1="158" y1="300" x2="210" y2="300" stroke="#6b7280" stroke-width="2"/>
+  <rect x="30" y="320" width="320" height="28" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+  <text x="42" y="339" font-size="14" fill="#4b5563">kullanici.adi</text>
+  <text x="338" y="339" font-size="14" text-anchor="end" fill="#4b5563">15:40</text>
+
+  <!-- 3. Kırpılmış pencere -->
+  <rect x="16" y="376" width="348" height="168" rx="8" fill="#f2fbf7" stroke="#1f6f50" stroke-width="1.5"/>
+  <text x="30" y="400" font-size="15" font-weight="bold" fill="#14533b">3. Kırpılmış pencere</text>
+  <text x="30" y="419" font-size="14" fill="#1f6f50">Net, okunur, gizli bilgi dışarıda</text>
+  <rect x="30" y="430" width="320" height="100" fill="#ffffff" stroke="#1f6f50" stroke-width="1.5"/>
+  <rect x="30" y="430" width="320" height="28" fill="#e6f4ee" stroke="#1f6f50" stroke-width="1"/>
+  <text x="42" y="449" font-size="14" font-weight="bold" fill="#14533b">Bağlantı Hatası</text>
+  <text x="42" y="478" font-family="monospace" font-size="14" fill="#b91c1c">ValueError: COM4 busy</text>
+  <text x="42" y="498" font-family="monospace" font-size="14" fill="#374151">olcum_test.py:42</text>
+  <text x="42" y="517" font-size="14" fill="#4b5563">Durum: başka işlem açık</text>
+</svg>

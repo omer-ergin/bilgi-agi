@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect x="0" y="0" width="380" height="230" fill="#ffffff" />
+  <title>Toner transfer sonrası plaka görünümü</title>
+  <desc>Bakır plaka üzerinde siyah toner maskesi: üç ped ve iki L biçimli kesintisiz iz görünüyor, izler arasında taşma yok; alt kısımdaki DRV-4 yazısı sağdan sola ters çevrilmiş harflerle duruyor.</desc>
+
+  <rect x="20" y="18" width="340" height="194" rx="8" fill="#e5a566" stroke="#8c5319" stroke-width="2" />
+
+  
+  <polyline points="72,62 220,62 220,164 308,164" fill="none" stroke="#18181b" stroke-width="10" stroke-linejoin="round" />
+  <polyline points="72,108 174,108 174,176" fill="none" stroke="#18181b" stroke-width="9" stroke-linejoin="round" />
+  <line x1="258" y1="62" x2="308" y2="62" stroke="#18181b" stroke-width="10" />
+
+  <circle cx="72" cy="62" r="13" fill="#18181b" />
+  <circle cx="72" cy="62" r="4.5" fill="#e5a566" />
+  <circle cx="72" cy="108" r="13" fill="#18181b" />
+  <circle cx="72" cy="108" r="4.5" fill="#e5a566" />
+  <circle cx="308" cy="62" r="13" fill="#18181b" />
+  <circle cx="308" cy="62" r="4.5" fill="#e5a566" />
+  <circle cx="258" cy="62" r="12" fill="#18181b" />
+  <circle cx="258" cy="62" r="4" fill="#e5a566" />
+  <circle cx="308" cy="164" r="13" fill="#18181b" />
+  <circle cx="308" cy="164" r="4.5" fill="#e5a566" />
+  <circle cx="174" cy="176" r="12" fill="#18181b" />
+  <circle cx="174" cy="176" r="4" fill="#e5a566" />
+
+  
+  <g transform="translate(102, 182) scale(-1, 1)">
+    <text x="0" y="0" text-anchor="middle" font-family="monospace, sans-serif" font-size="18" font-weight="700" fill="#18181b">DRV-4</text>
+  </g>
+</svg>

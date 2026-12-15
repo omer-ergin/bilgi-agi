@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 356">
+  <rect width="380" height="356" fill="#ffffff"/>
+  <title>8000 token'lık bağlam penceresinde dolu ve yeni oturum karşılaştırması</title>
+  <desc>Üstte 8000 token sınırını gösteren çerçevede toplam 8600 token'lık dolu oturum yer alıyor: soldan sağa kural 500, geçmiş 6800, soru 400 ve yanıt 900 token. Çubuk sağa hizalandığı için en soldaki 600 token, yani kuralın tamamı ve geçmişin başı pencere sınırından dışarı taşıyor. Altta yeni oturum toplam 2500 token kaplıyor: kural 500, ilgili parça ve soru 1100, yanıt 900 token; sağda 5500 token boş alan kalıyor.</desc>
+
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Üst bölüm: Dolu oturum -->
+    <text x="16" y="26" font-size="15" font-weight="bold">Dolu oturum: 8600 token</text>
+    <text x="364" y="26" text-anchor="end" font-weight="bold" fill="#b91c1c">Sınır: 8000</text>
+
+    <!-- Pencere dışı hafif vurgu -->
+    <rect x="54" y="50" width="22" height="36" fill="#fee2e2"/>
+
+    <!-- Çubuk parçaları (8000 = 288px, 1000 = 36px; sağ kenar x=364) -->
+    <!-- Kural 500 = 18px: 54.4..72.4 -->
+    <rect x="54.4" y="50" width="18" height="36" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+    <!-- Geçmiş 6800 = 244.8px: 72.4..317.2 -->
+    <rect x="72.4" y="50" width="244.8" height="36" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+    <!-- Soru 400 = 14.4px: 317.2..331.6 -->
+    <rect x="317.2" y="50" width="14.4" height="36" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+    <!-- Yanıt 900 = 32.4px: 331.6..364.0 -->
+    <rect x="331.6" y="50" width="32.4" height="36" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+
+    <text x="196" y="73" text-anchor="middle" fill="#0f172a">Geçmiş: 6800</text>
+
+    <!-- 8000 token pencere çerçevesi -->
+    <rect x="76" y="42" width="288" height="52" rx="4" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+
+    <!-- Taşma açıklaması -->
+    <line x1="64" y1="88" x2="64" y2="104" stroke="#b91c1c" stroke-width="2"/>
+    <text x="16" y="120" font-weight="bold" fill="#b91c1c">Taşan 600 token: kural dışarıda kalır</text>
+    <text x="16" y="140" fill="#475569">500 + 6800 + 400 + 900 = 8600 token</text>
+
+    <!-- Alt bölüm: Yeni oturum -->
+    <text x="16" y="176" font-size="15" font-weight="bold">Yeni oturum: 2500 token</text>
+    <text x="364" y="176" text-anchor="end" font-weight="bold" fill="#15803d">Sınır: 8000</text>
+
+    <!-- Pencere çerçevesi -->
+    <rect x="76" y="192" width="288" height="52" rx="4" fill="#f8fafc" stroke="#15803d" stroke-width="2.5"/>
+
+    <!-- Çubuk parçaları (sol kenar x=76) -->
+    <!-- Kural 500 = 18px: 76..94 -->
+    <rect x="76" y="200" width="18" height="36" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+    <!-- İlgili parça + soru 1100 = 39.6px: 94..133.6 -->
+    <rect x="94" y="200" width="39.6" height="36" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+    <!-- Yanıt 900 = 32.4px: 133.6..166.0 -->
+    <rect x="133.6" y="200" width="32.4" height="36" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+
+    <text x="265" y="223" text-anchor="middle" font-weight="bold" fill="#15803d">Boş yer: 5500 token</text>
+    <text x="16" y="264" fill="#475569">500 + 1100 + 900 = 2500 token</text>
+
+    <!-- Renk anahtarı -->
+    <rect x="16" y="282" width="348" height="58" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+
+    <rect x="28" y="294" width="14" height="14" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+    <text x="50" y="306">Sabit kural</text>
+
+    <rect x="196" y="294" width="14" height="14" rx="2" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+    <text x="218" y="306">Eski geçmiş</text>
+
+    <rect x="28" y="318" width="14" height="14" rx="2" fill="#bae6fd" stroke="#0369a1" stroke-width="1"/>
+    <text x="50" y="330">Soru / parça</text>
+
+    <rect x="196" y="318" width="14" height="14" rx="2" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+    <text x="218" y="330">Beklenen yanıt</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 416">
+  <title>Frekans ve görev oranının bağımsızlığı</title>
+  <desc>Aynı 0–4 ms zaman ekseninde üç kare dalga alt alta. A ve B dalgalarının periyodu 2 ms (500 Hz), görev oranları sırasıyla %25 ve %75. C dalgasının periyodu 1 ms (1 kHz) ve görev oranı yine %25.</desc>
+  <rect x="0" y="0" width="380" height="416" fill="#ffffff"/>
+
+  <!-- Shared vertical time grid at 0, 1, 2, 3, 4 ms -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="46" y1="42" x2="46" y2="376"/>
+    <line x1="120" y1="42" x2="120" y2="376"/>
+    <line x1="194" y1="42" x2="194" y2="376"/>
+    <line x1="268" y1="42" x2="268" y2="376"/>
+    <line x1="342" y1="42" x2="342" y2="376"/>
+  </g>
+
+  <!-- Row A: T = 2 ms (500 Hz), D = 25% -->
+  <text x="18" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">A: T = 2 ms (500 Hz)</text>
+  <text x="362" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#075985" text-anchor="end">Görev: %25</text>
+  <g fill="#e0f2fe">
+    <rect x="46" y="60" width="37" height="50"/>
+    <rect x="194" y="60" width="37" height="50"/>
+  </g>
+  <path d="M46 110V60h37v50h111V60h37v50h111" fill="none" stroke="#075985" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Row B: T = 2 ms (500 Hz), D = 75% -->
+  <text x="18" y="154" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">B: T = 2 ms (500 Hz)</text>
+  <text x="362" y="154" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="end">Görev: %75</text>
+  <g fill="#ccfbf1">
+    <rect x="46" y="188" width="111" height="50"/>
+    <rect x="194" y="188" width="111" height="50"/>
+  </g>
+  <path d="M46 238v-50h111v50h37v-50h111v50h37" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Row C: T = 1 ms (1 kHz), D = 25% -->
+  <text x="18" y="282" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">C: T = 1 ms (1 kHz)</text>
+  <text x="362" y="282" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="end">Görev: %25</text>
+  <g fill="#fef3c7">
+    <rect x="46" y="316" width="18.5" height="50"/>
+    <rect x="120" y="316" width="18.5" height="50"/>
+    <rect x="194" y="316" width="18.5" height="50"/>
+    <rect x="268" y="316" width="18.5" height="50"/>
+  </g>
+  <path d="M46 366v-50h18.5v50H120v-50h18.5v50H194v-50h18.5v50H268v-50h18.5v50H342" fill="none" stroke="#b45309" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Shared bottom axis -->
+  <path d="M46 376h314m-7-4 7 4-7 4" fill="none" stroke="#334155" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="46" y="399">0</text>
+    <text x="120" y="399">1</text>
+    <text x="194" y="399">2</text>
+    <text x="268" y="399">3</text>
+    <text x="342" y="399">4 ms</text>
+  </g>
+</svg>

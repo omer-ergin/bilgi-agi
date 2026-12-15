@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 264" font-family="sans-serif" font-size="14">
+  <title>AOI kamerasının görüş sınırı: dış bağlantı ve gizli bağlantı</title>
+  <desc>İki yan yana panel. Sol panelde AOI kamerası dışa bakan uçlu bir parçanın iki yanındaki lehim kavislerini doğrudan görür. Sağ panelde ise geniş bir entegre kılıfı kamera ışığını engeller; kılıfın tam altındaki yuvarlak lehim bağlantıları kameraya gizli kalır ve röntgen muayenesi gerekir.</desc>
+  <rect width="380" height="264" fill="#ffffff"/>
+
+  <!-- Sol panel: AOI görür -->
+  <rect x="12" y="14" width="172" height="236" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="98" y="38" text-anchor="middle" fill="#166534" font-weight="bold" font-size="15">AOI görür</text>
+
+  <!-- Kamera ve ışınlar -->
+  <polygon points="98,74 44,158 152,158" fill="#bbf7d0" opacity="0.55"/>
+  <rect x="82" y="58" width="32" height="13" rx="3" fill="#334155"/>
+  <circle cx="98" cy="72" r="4.5" fill="#0f172a"/>
+  <line x1="94" y1="76" x2="54" y2="152" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="102" y1="76" x2="142" y2="152" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Dış uçlu parça -->
+  <rect x="28" y="164" width="140" height="14" rx="2" fill="#2d6a4f"/>
+  <rect x="44" y="158" width="32" height="6" fill="#d97706"/>
+  <rect x="120" y="158" width="32" height="6" fill="#d97706"/>
+  <rect x="56" y="138" width="10" height="19" rx="1" fill="#94a3b8"/>
+  <rect x="130" y="138" width="10" height="19" rx="1" fill="#94a3b8"/>
+  <rect x="65" y="138" width="66" height="19" rx="2" fill="#1d4ed8"/>
+  <path d="M44 158 L57 158 L57 142 Q52 152 44 158 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+  <path d="M152 158 L139 158 L139 142 Q144 152 152 158 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+
+  <text x="98" y="206" text-anchor="middle" fill="#0f172a">Dış lehim kavisi</text>
+  <text x="98" y="226" text-anchor="middle" fill="#166534">kamera açısında</text>
+
+  <!-- Sağ panel: AOI göremez -->
+  <rect x="196" y="14" width="172" height="236" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="282" y="38" text-anchor="middle" fill="#991b1b" font-weight="bold" font-size="15">AOI göremez</text>
+
+  <!-- Kamera ve kesilen ışınlar -->
+  <rect x="266" y="58" width="32" height="13" rx="3" fill="#334155"/>
+  <circle cx="282" cy="72" r="4.5" fill="#0f172a"/>
+  <line x1="276" y1="76" x2="254" y2="128" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="288" y1="76" x2="310" y2="128" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M249 124 l10 8 M259 124 l-10 8" stroke="#dc2626" stroke-width="2"/>
+  <path d="M305 124 l10 8 M315 124 l-10 8" stroke="#dc2626" stroke-width="2"/>
+
+  <!-- Kılıf altı bağlantılı parça -->
+  <rect x="212" y="164" width="140" height="14" rx="2" fill="#2d6a4f"/>
+  <rect x="242" y="158" width="16" height="6" fill="#d97706"/>
+  <rect x="274" y="158" width="16" height="6" fill="#d97706"/>
+  <rect x="306" y="158" width="16" height="6" fill="#d97706"/>
+  <circle cx="250" cy="153" r="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="282" cy="153" r="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="314" cy="153" r="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+  <rect x="232" y="132" width="100" height="17" rx="2" fill="#1e293b"/>
+
+  <text x="282" y="206" text-anchor="middle" fill="#0f172a">Kılıf altı gizli:</text>
+  <text x="282" y="226" text-anchor="middle" fill="#991b1b">röntgen gerekir</text>
+</svg>

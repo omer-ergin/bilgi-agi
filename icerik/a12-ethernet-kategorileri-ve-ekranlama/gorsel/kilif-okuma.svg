@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="206" viewBox="0 0 400 206">
+  <rect x="0" y="0" width="400" height="206" fill="#ffffff" />
+  <title>Ethernet kablo kılıfı üzerindeki dört temel bilginin okunması</title>
+  <desc>Bir kablo kılıfı üzerinde basılı CAT6A F/UTP SOLID PURE COPPER yazısının sırasıyla kategori, ekran kodu, iletken yapısı ve iletken malzemesi olarak ayrıştırılması.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kablo kılıfındaki dört temel bilgi</text>
+
+  
+  <text x="54" y="64" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Kategori</text>
+  <line x1="54" y1="71" x2="54" y2="94" stroke="#1d4ed8" stroke-width="2" />
+
+  <text x="204" y="64" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#047857">İletken yapısı</text>
+  <line x1="204" y1="71" x2="204" y2="94" stroke="#047857" stroke-width="2" />
+
+  
+  <rect x="14" y="94" width="372" height="42" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <rect x="18" y="98" width="364" height="8" rx="3" fill="#f1f5f9" />
+
+  
+  <text x="54" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#1d4ed8">CAT6A</text>
+  <text x="128" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#b45309">F/UTP</text>
+  <text x="204" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#047857">SOLID</text>
+  <text x="312" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#6d28d9">PURE COPPER</text>
+
+  
+  <line x1="128" y1="136" x2="128" y2="162" stroke="#b45309" stroke-width="2" />
+  <text x="128" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Ekran kodu</text>
+
+  <line x1="312" y1="136" x2="312" y2="162" stroke="#6d28d9" stroke-width="2" />
+  <text x="312" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#6d28d9">İletken malzemesi</text>
+</svg>

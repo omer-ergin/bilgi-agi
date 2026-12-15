@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350">
+  <rect width="400" height="350" fill="#ffffff" />
+  <title>RAG hazırlık ve sorgu akışı</title>
+  <desc>Üstte hazırlık hattı: belgeler parçalanır, gömme modelinden geçer ve vektör deposuna yazılır. Altta sorgu hattı: soru aynı gömme modelinden geçip depoda aranır, bulunan etiketli parçalarla isteme girerek dil modelinden kaynaklı yanıt üretir.</desc>
+  <defs>
+    <marker id="ok-gri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <marker id="ok-yesil2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  
+  <rect x="16" y="12" width="368" height="104" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="30" y="34" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">1. Hazırlık (belge değişince)</text>
+
+  <rect x="30" y="50" width="102" height="48" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+  <text x="81" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Belgeleri</text>
+  <text x="81" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">parçala</text>
+
+  <line x1="132" y1="74" x2="146" y2="74" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+  <rect x="149" y="50" width="102" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="200" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Gömme</text>
+  <text x="200" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">modeli</text>
+
+  <line x1="251" y1="74" x2="265" y2="74" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+  <rect x="268" y="50" width="102" height="48" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="319" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Vektör</text>
+  <text x="319" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">deposu</text>
+
+  
+  <rect x="16" y="148" width="368" height="190" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="30" y="170" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">2. Sorgu anı (model eğitilmez)</text>
+
+  
+  <line x1="319" y1="98" x2="319" y2="182" stroke="#16a34a" stroke-width="2" marker-end="url(#ok-yesil2)" />
+  <text x="308" y="137" text-anchor="end" font-family="sans-serif" font-size="14" fill="#15803d">en yakın parçalar</text>
+
+  
+  <rect x="30" y="186" width="102" height="48" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+  <text x="81" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Kullanıcı</text>
+  <text x="81" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">sorusu</text>
+
+  <line x1="132" y1="210" x2="146" y2="210" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+  <rect x="149" y="186" width="102" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="200" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Aynı model</text>
+  <text x="200" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">(gömme)</text>
+
+  <line x1="251" y1="210" x2="265" y2="210" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+  <rect x="268" y="186" width="102" height="48" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+  <text x="319" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Vektör</text>
+  <text x="319" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">arama</text>
+
+  
+  <line x1="319" y1="234" x2="319" y2="266" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+  
+  <rect x="210" y="270" width="160" height="50" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+  <text x="290" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">İstem</text>
+  <text x="290" y="310" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">soru + etiketli parça</text>
+
+  <line x1="210" y1="295" x2="188" y2="295" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+  <rect x="30" y="270" width="154" height="50" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="107" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Dil modeli</text>
+  <text x="107" y="310" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">kaynaklı yanıt</text>
+</svg>

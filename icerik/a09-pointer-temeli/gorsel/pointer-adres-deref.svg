@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 185">
+  <rect width="380" height="185" fill="#ffffff" />
+  <title>Pointer, adres alma ve dereference ilişkisi</title>
+  <desc>Solda 0x2000 adresindeki pil_mv kutusunda 4350, sağda 0x2008 adresindeki p kutusunda 0x2000 bulunur. p kutusundan pil_mv kutusuna *p etiketli bir ok gider.</desc>
+
+  <text x="85" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1e293b">pil_mv (int)</text>
+  <text x="85" y="54" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">0x2000</text>
+  <rect x="25" y="64" width="120" height="54" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="85" y="98" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700" fill="#1e293b">4350</text>
+
+  <text x="295" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#1e293b">p (int *)</text>
+  <text x="295" y="54" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">0x2008</text>
+  <rect x="235" y="64" width="120" height="54" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2" />
+  <text x="295" y="97" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#1e293b">0x2000</text>
+
+  <line x1="235" y1="91" x2="155" y2="91" stroke="#2563eb" stroke-width="2.5" />
+  <polygon points="147,91 157,86 157,96" fill="#2563eb" />
+  <text x="191" y="81" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#2563eb">*p</text>
+
+  <text x="25" y="146" font-family="monospace" font-size="14" fill="#1e293b">&amp;pil_mv  →  0x2000 (adres)</text>
+  <text x="25" y="168" font-family="monospace" font-size="14" fill="#1e293b">*p       →  4350 (değer)</text>
+</svg>

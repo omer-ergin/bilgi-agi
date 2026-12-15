@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 318" width="400" height="318">
+  <rect x="0" y="0" width="400" height="318" fill="#ffffff"/>
+  <title>Eğitim kesim tarihi ve anlık bağlam ilişkisi</title>
+  <desc>Zaman çizgisini ikiye bölen eğitim kesim tarihi. Kesim öncesindeki olaylar eğitim verisinde bulunabilir ancak doğruluk yine de garanti değildir. Kesim sonrasındaki olaylar eğitimde yoktur ve sıcaklık ayarı yeni bilgi eklemez. Güncel bilgi ancak belgeyi isteme ekleyerek veya arama aracıyla anlık bağlama getirerek verilir; eğitim değişmez ve kaynak açılıp doğrulanır.</desc>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Eğitim kesim tarihi ve anlık bağlam</text>
+
+  <line x1="20" y1="54" x2="372" y2="54" stroke="#64748b" stroke-width="2"/>
+  <polygon points="372,49 382,54 372,59" fill="#64748b"/>
+  <line x1="200" y1="44" x2="200" y2="64" stroke="#d97706" stroke-width="3"/>
+
+  <rect x="112" y="68" width="176" height="24" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="200" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Eğitim kesim tarihi</text>
+
+  <rect x="16" y="104" width="176" height="106" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="30" y="128" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Kesim öncesi</text>
+  <text x="30" y="152" font-family="sans-serif" font-size="14" fill="#1e293b">Eğitimde olabilir;</text>
+  <text x="30" y="172" font-family="sans-serif" font-size="14" fill="#1e293b">doğruluk yine de</text>
+  <text x="30" y="192" font-family="sans-serif" font-size="14" fill="#1e293b">garanti değildir.</text>
+
+  <rect x="208" y="104" width="176" height="106" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="222" y="128" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Kesim sonrası</text>
+  <text x="222" y="152" font-family="sans-serif" font-size="14" fill="#1e293b">Eğitimde yoktur.</text>
+  <text x="222" y="172" font-family="sans-serif" font-size="14" fill="#1e293b">Sıcaklık ayarı</text>
+  <text x="222" y="192" font-family="sans-serif" font-size="14" fill="#1e293b">yeni bilgi eklemez.</text>
+
+  <rect x="16" y="224" width="368" height="78" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="30" y="247" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065f46">Güncel bilgi yolu: anlık bağlam</text>
+  <text x="30" y="269" font-family="sans-serif" font-size="14" fill="#1e293b">Belgeyi isteme ekle veya arama ile getir.</text>
+  <text x="30" y="290" font-family="sans-serif" font-size="14" fill="#1e293b">Eğitim değişmez; kaynağı açıp doğrula.</text>
+</svg>

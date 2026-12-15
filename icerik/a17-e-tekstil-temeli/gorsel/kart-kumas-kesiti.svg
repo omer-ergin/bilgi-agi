@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif">
+  <title>Sert kart ile yumuşak kumaşın bağlantı kesiti</title>
+  <desc>Üstte sert bir devre kartı metal çıtçıt konnektörle kumaşa bağlı. Kumaşın hemen altında, kart bölgesinde yalıtkan yapışkanlı tela bulunuyor. İletken iplik çıtçıtın alt yarısından kumaş boyunca sağa uzanıyor.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+
+  <!-- Sert kart -->
+  <rect x="34" y="24" width="136" height="36" rx="5" fill="#1e293b"/>
+  <text x="102" y="47" font-size="14" fill="#ffffff" text-anchor="middle">Sert kart</text>
+
+  <!-- Sökülme oku -->
+  <line x1="202" y1="54" x2="202" y2="26" stroke="#0f766e" stroke-width="2.5"/>
+  <polygon points="202,19 196,29 208,29" fill="#0f766e"/>
+  <text x="218" y="44" font-size="14" fill="#0f766e">Yıkamada sökülür</text>
+
+  <!-- Çıtçıt konnektör (iki yarı) -->
+  <rect x="84" y="60" width="36" height="12" rx="2" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+  <rect x="95" y="72" width="14" height="8" fill="#475569"/>
+  <rect x="80" y="80" width="44" height="12" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+  <line x1="130" y1="76" x2="210" y2="76" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="218" y="81" font-size="14" fill="#334155">Çıtçıt konnektör</text>
+
+  <!-- Kumaş katmanı -->
+  <rect x="20" y="96" width="360" height="24" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- İletken iplik -->
+  <line x1="124" y1="108" x2="366" y2="108" stroke="#b91c1c" stroke-width="3" stroke-dasharray="10,4"/>
+  <line x1="244" y1="134" x2="244" y2="112" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="244" y="150" font-size="14" fill="#b91c1c" text-anchor="middle">İletken iplik</text>
+
+  <!-- Kumaş etiketi -->
+  <line x1="348" y1="134" x2="348" y2="120" stroke="#475569" stroke-width="1.5"/>
+  <text x="348" y="150" font-size="14" fill="#334155" text-anchor="middle">Kumaş</text>
+
+  <!-- Yapışkanlı tela -->
+  <rect x="28" y="122" width="150" height="32" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="103" y="143" font-size="14" fill="#92400e" text-anchor="middle">Yapışkanlı tela</text>
+
+  <!-- Alt açıklama -->
+  <rect x="20" y="174" width="360" height="48" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="200" y="194" font-size="14" fill="#1e293b" text-anchor="middle">Tela elektrik iletmez; altlığı sertleştirir.</text>
+  <text x="200" y="213" font-size="14" fill="#475569" text-anchor="middle">Bükülme yükü dikiş noktasında toplanmaz.</text>
+</svg>

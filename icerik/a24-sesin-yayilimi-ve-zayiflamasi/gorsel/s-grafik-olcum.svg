@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 246">
+  <title>Uzaklığa göre ölçülen ses basınç düzeyi grafiği</title>
+  <desc>Yatay eksende 1, 2, 4, 8 ve 16 metre uzaklıklar, dikey eksende 70 ile 95 dB SPL arası değerler yer alır. Ölçülen noktalar sırasıyla 1 m'de 90, 2 m'de 84, 4 m'de 78, 8 m'de 76 ve 16 m'de 75 dB SPL'dir.</desc>
+  <rect width="400" height="246" fill="#ffffff" />
+
+  
+  <line x1="56" y1="44" x2="378" y2="44" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="74" x2="378" y2="74" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="104" x2="378" y2="104" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="134" x2="378" y2="134" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="164" x2="378" y2="164" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="56" y1="36" x2="56" y2="194" stroke="#334155" stroke-width="1.8" />
+  <line x1="56" y1="194" x2="380" y2="194" stroke="#334155" stroke-width="1.8" />
+
+  
+  <text x="14" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">dB SPL</text>
+  <text x="220" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Uzaklık (m)</text>
+
+  
+  <text x="48" y="49" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">95</text>
+  <text x="48" y="79" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">90</text>
+  <text x="48" y="109" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">85</text>
+  <text x="48" y="139" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">80</text>
+  <text x="48" y="169" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">75</text>
+  <text x="48" y="199" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">70</text>
+
+  
+  <text x="76" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">1</text>
+  <text x="148" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+  <text x="220" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="292" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">8</text>
+  <text x="364" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">16</text>
+
+  
+  <polyline points="76,74 148,110 220,146 292,158 364,164" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+
+  <circle cx="76" cy="74" r="4.5" fill="#1d4ed8" />
+  <circle cx="148" cy="110" r="4.5" fill="#1d4ed8" />
+  <circle cx="220" cy="146" r="4.5" fill="#1d4ed8" />
+  <circle cx="292" cy="158" r="4.5" fill="#1d4ed8" />
+  <circle cx="364" cy="164" r="4.5" fill="#1d4ed8" />
+
+  
+  <text x="76" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">90</text>
+  <text x="148" y="97" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">84</text>
+  <text x="220" y="133" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">78</text>
+  <text x="292" y="145" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">76</text>
+  <text x="364" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">75</text>
+</svg>

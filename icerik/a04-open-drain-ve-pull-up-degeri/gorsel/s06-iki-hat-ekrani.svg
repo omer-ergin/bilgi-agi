@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240">
+  <rect width="380" height="240" fill="#ffffff" />
+  <title>İki devrenin aynı zaman ölçeğindeki SCL kayıtları</title>
+  <desc>Aynı zaman ve gerilim ölçeğinde alt alta iki saat sinyali kaydı. Kayıt A'da düşüşler ve yükselişler diktir; Kayıt B'de düşüşler dik, yükselişler ise belirgin biçimde yuvarlak ve yavaştır.</desc>
+
+  
+  <text x="20" y="22" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Kayıt A</text>
+  <rect x="20" y="28" width="340" height="82" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <line x1="20" y1="69" x2="360" y2="69" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="105" y1="28" x2="105" y2="110" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="190" y1="28" x2="190" y2="110" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="275" y1="28" x2="275" y2="110" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 24,42 L 62,42 L 64,98 L 116,98 Q 120,46 128,42 L 176,42 L 178,98 L 230,98 Q 234,46 242,42 L 290,42 L 292,98 L 344,98 Q 348,46 356,42" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+
+  
+  <text x="20" y="132" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Kayıt B</text>
+  <rect x="20" y="138" width="340" height="82" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <line x1="20" y1="179" x2="360" y2="179" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="105" y1="138" x2="105" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="190" y1="138" x2="190" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="275" y1="138" x2="275" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 24,152 L 62,152 L 64,208 L 116,208 C 130,178 150,158 176,154 L 178,208 L 230,208 C 244,178 264,158 290,154 L 292,208 L 344,208 C 349,195 354,183 358,175" fill="none" stroke="#c2410c" stroke-width="2.5" />
+</svg>

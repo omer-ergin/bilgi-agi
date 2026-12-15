@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="400" height="220" fill="#ffffff"/>
+  <title>Git deposunda sürüm etiketi ve geliştirme dalı farkı</title>
+  <desc>Soldan sağa c1 ile c5 arasındaki beş commit kaydını, c2 kaydına sabitlenmiş v1.0.0 etiketini, c4 kaydına sabitlenmiş v1.1.0 etiketini ve c5 kaydına ilerlemiş main dalını gösterir.</desc>
+
+  <defs>
+    <marker id="ok-gri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="ok-etiket" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="ok-dal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <!-- Baslik -->
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Etiket sabit kalır, dal ilerler</text>
+
+  <!-- Etiketler (ustte) -->
+  <rect x="84" y="44" width="76" height="30" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="122" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">v1.0.0</text>
+  <line x1="122" y1="74" x2="122" y2="100" stroke="#0f766e" stroke-width="2" marker-end="url(#ok-etiket)"/>
+
+  <rect x="240" y="44" width="76" height="30" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="278" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">v1.1.0</text>
+  <line x1="278" y1="74" x2="278" y2="100" stroke="#0f766e" stroke-width="2" marker-end="url(#ok-etiket)"/>
+
+  <!-- Commit oklari -->
+  <line x1="62" y1="122" x2="100" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-gri)"/>
+  <line x1="140" y1="122" x2="178" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-gri)"/>
+  <line x1="218" y1="122" x2="256" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-gri)"/>
+  <line x1="296" y1="122" x2="334" y2="122" stroke="#64748b" stroke-width="2" marker-end="url(#ok-gri)"/>
+
+  <!-- Commit dugumleri -->
+  <circle cx="44" cy="122" r="18" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="44" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">c1</text>
+
+  <circle cx="122" cy="122" r="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="122" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#134e4a">c2</text>
+
+  <circle cx="200" cy="122" r="18" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="200" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">c3</text>
+
+  <circle cx="278" cy="122" r="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="278" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#134e4a">c4</text>
+
+  <circle cx="356" cy="122" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="356" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">c5</text>
+
+  <!-- Dal isaretcisi (altta) -->
+  <line x1="356" y1="170" x2="356" y2="144" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-dal)"/>
+  <rect x="324" y="170" width="64" height="30" rx="6" fill="#1d4ed8"/>
+  <text x="356" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">main</text>
+
+  <!-- Aciklama seridi -->
+  <rect x="18" y="178" width="14" height="14" rx="3" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="38" y="190" font-size="14" fill="#334155">Etiket (sabit)</text>
+
+  <rect x="164" y="178" width="14" height="14" rx="3" fill="#1d4ed8"/>
+  <text x="184" y="190" font-size="14" fill="#334155">Dal (ilerler)</text>
+</svg>

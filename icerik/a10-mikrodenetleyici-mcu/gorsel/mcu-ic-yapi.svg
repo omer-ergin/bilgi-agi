@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect width="380" height="280" fill="#ffffff" />
+  <title>Mikrodenetleyici iç blok şeması</title>
+  <desc>Tek bir mikrodenetleyici çipi içinde yer alan işlemci çekirdeği, Flash, RAM ve çevre birimleri blokları ile çevre birimlerinden dış dünyaya uzanan pinler.</desc>
+
+  <rect x="16" y="16" width="348" height="218" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="190" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Tek çip: Mikrodenetleyici (MCU)</text>
+
+  <line x1="182" y1="94" x2="198" y2="94" stroke="#64748b" stroke-width="2" />
+  <line x1="182" y1="184" x2="198" y2="184" stroke="#64748b" stroke-width="2" />
+  <line x1="106" y1="130" x2="106" y2="148" stroke="#64748b" stroke-width="2" />
+  <line x1="274" y1="130" x2="274" y2="148" stroke="#64748b" stroke-width="2" />
+
+  <rect x="30" y="58" width="152" height="72" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" />
+  <text x="106" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Çekirdek</text>
+  <text x="106" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e40af">Komut çalıştırır</text>
+
+  <rect x="198" y="58" width="152" height="72" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" />
+  <text x="274" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065f46">Flash</text>
+  <text x="274" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#047857">Firmware (kalıcı)</text>
+
+  <rect x="30" y="148" width="152" height="72" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" />
+  <text x="106" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400e">RAM</text>
+  <text x="106" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#b45309">Değişken (geçici)</text>
+
+  <rect x="198" y="148" width="152" height="72" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" />
+  <text x="274" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#5b21b6">Çevre birimleri</text>
+  <text x="274" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6d28d9">GPIO, ADC, timer</text>
+
+  <line x1="234" y1="220" x2="234" y2="248" stroke="#475569" stroke-width="3" />
+  <line x1="254" y1="220" x2="254" y2="248" stroke="#475569" stroke-width="3" />
+  <line x1="274" y1="220" x2="274" y2="248" stroke="#475569" stroke-width="3" />
+  <line x1="294" y1="220" x2="294" y2="248" stroke="#475569" stroke-width="3" />
+  <line x1="314" y1="220" x2="314" y2="248" stroke="#475569" stroke-width="3" />
+
+  <text x="274" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">Dış dünya pinleri</text>
+</svg>

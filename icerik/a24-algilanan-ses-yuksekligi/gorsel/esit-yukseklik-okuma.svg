@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245">
+  <rect width="400" height="245" fill="#ffffff" />
+  <title>Eşit yükseklik grafiğinde K, L ve M tonları</title>
+  <desc>Yatay eksende bas, orta ve çok tiz frekanslar; dikey eksende dB SPL yer alır. Mavi eşit yükseklik eğrisi bas tarafta yukarıda, orta frekansta en alçakta ve çok tizde tekrar yukarıdadır. K noktası bas frekansta mavi eğri üzerindedir. L noktası orta frekansta aynı mavi eğri üzerinde ve K'den daha düşük dB SPL'dedir. M noktası orta frekansta, yatay kesikli çizgi üzerinde K ile aynı dB SPL değerindedir ve mavi eğrinin üstünde yer alır.</desc>
+
+  <line x1="56" y1="36" x2="56" y2="194" stroke="#334155" stroke-width="1.5" />
+  <line x1="56" y1="194" x2="378" y2="194" stroke="#334155" stroke-width="1.5" />
+
+  <line x1="56" y1="94" x2="376" y2="94" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4" />
+
+  <path d="M 72 70 Q 82 84, 90 94 C 122 126, 165 152, 224 162 C 266 168, 320 136, 368 96" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+
+  <circle cx="90" cy="94" r="5" fill="#dc2626" />
+  <circle cx="224" cy="162" r="5" fill="#dc2626" />
+  <circle cx="224" cy="94" r="5" fill="#dc2626" />
+
+  <text x="74" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#dc2626">K</text>
+  <text x="224" y="184" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#dc2626">L</text>
+  <text x="224" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#dc2626">M</text>
+
+  <text x="157" y="84" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Aynı dB SPL</text>
+  <text x="372" y="164" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">Eşit yükseklik eğrisi</text>
+
+  <text x="22" y="116" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155" transform="rotate(-90 22 116)">dB SPL (basınç)</text>
+
+  <text x="90" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Bas</text>
+  <text x="224" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Orta</text>
+  <text x="352" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Çok tiz</text>
+  <text x="216" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Frekans →</text>
+</svg>

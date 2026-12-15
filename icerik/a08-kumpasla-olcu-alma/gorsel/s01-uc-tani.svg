@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260">
+  <title>Okla işaretli kumpas ucu</title>
+  <desc>Yandan çizilmiş yarı açık dijital kumpas, üzerinde yazı yok. Kırmızı ok, gövdenin ön üst kısmındaki dışa bakan iki küçük sivri ucu gösteriyor.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="2" stroke-linejoin="round" fill="#cbd5e1">
+    <!-- ana cetvel -->
+    <rect x="22" y="130" width="276" height="24"/>
+    <!-- sabit dış çene -->
+    <polygon points="22,154 60,154 60,230 46,238 22,214"/>
+    <!-- sabit üst küçük çene -->
+    <polygon points="56,130 56,76 60,76 70,118 70,130"/>
+    <!-- arka çubuk -->
+    <rect x="298" y="139" width="58" height="6" fill="#94a3b8"/>
+    <!-- sürgü -->
+    <rect x="118" y="116" width="130" height="52" rx="6" fill="#e2e8f0"/>
+    <!-- hareketli dış çene -->
+    <polygon points="118,168 156,168 156,214 132,238 118,230"/>
+    <!-- hareketli üst küçük çene -->
+    <polygon points="102,122 110,76 114,76 114,122 118,122 118,130 102,130"/>
+  </g>
+  <!-- boş ekran ve düğme -->
+  <rect x="128" y="126" width="76" height="32" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="226" cy="142" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- kırmızı işaret oku (üst küçük çenelere yönelmiş) -->
+  <path d="M85 18 V58" stroke="#dc2626" stroke-width="4"/>
+  <polygon points="85,70 75,52 95,52" fill="#dc2626"/>
+</svg>

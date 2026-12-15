@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Sıklık ve tek seferlik bedel haritası</title>
+  <desc>Yatay eksende yaşanma sıklığı (seyrekten sıka), dikey eksende tek seferlik bedel (düşükten yükseğe) bulunur. Dört bölme sorunların öncelik durumunu gösterir: sol üst kritik risk, sağ üst öncelikli sorun, sol alt emek harcama, sağ alt basit çözüm.</desc>
+  <rect width="400" height="300" fill="#ffffff"/>
+
+  <!-- Dört bölme -->
+  <rect x="52" y="20" width="160" height="106" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="220" y="20" width="160" height="106" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="52" y="134" width="160" height="106" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="220" y="134" width="160" height="106" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+
+  <!-- Sol üst metin -->
+  <text x="132" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#9a3412">Kritik risk</text>
+  <text x="132" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#431407">Seyrek, yüksek</text>
+  <text x="132" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#431407">bedel: incele</text>
+
+  <!-- Sağ üst metin -->
+  <text x="300" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#065f46">Öncelikli sorun</text>
+  <text x="300" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#064e3b">Sık, yüksek</text>
+  <text x="300" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#064e3b">bedel: çöz</text>
+
+  <!-- Sol alt metin -->
+  <text x="132" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#334155">Emek harcama</text>
+  <text x="132" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Seyrek, düşük</text>
+  <text x="132" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">bedel: geç</text>
+
+  <!-- Sağ alt metin -->
+  <text x="300" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e40af">Basit çözüm</text>
+  <text x="300" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e3a8a">Sık, düşük</text>
+  <text x="300" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e3a8a">bedel: abartma</text>
+
+  <!-- Eksen çizgileri ve ok uçları -->
+  <line x1="44" y1="248" x2="382" y2="248" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="388,248 378,243 378,253" fill="#1e293b"/>
+
+  <line x1="44" y1="248" x2="44" y2="22" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="44,16 39,26 49,26" fill="#1e293b"/>
+
+  <!-- Eksen etiketleri -->
+  <text x="56" y="268" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Seyrek</text>
+  <text x="376" y="268" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sık</text>
+  <text x="216" y="286" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Yaşanma sıklığı</text>
+
+  <text x="24" y="134" text-anchor="middle" transform="rotate(-90 24 134)" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Tek seferlik bedel</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+  <title>Yaşam süresi bitmiş belleğe erişimin iki yolu</title>
+  <desc>İki yatay panelde ölü belleğe erişim gösterilir. Üst panelde fonksiyondan dönen yerel dizi adresi artık başka çağrıların ezebileceği eski stack alanını gösterir. Alt panelde free sonrası NULL yapılmayan adres serbest bırakılmış heap bloğunu gösterir.</desc>
+  <rect width="400" height="284" fill="#ffffff" />
+
+  <rect x="14" y="14" width="372" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="38" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">1. Ömrü biten yerel dizi</text>
+
+  <rect x="28" y="54" width="124" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="90" y="80" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">dönen adres</text>
+  <text x="90" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">(metin)</text>
+
+  <line x1="154" y1="85" x2="196" y2="85" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="5,3" />
+  <polygon points="196,79 206,85 196,91" fill="#c0392b" />
+
+  <rect x="208" y="54" width="164" height="62" rx="6" fill="#fdecec" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="290" y="80" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Eski stack alanı</text>
+  <text x="290" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Başka çağrı ezer</text>
+
+  <rect x="14" y="150" width="372" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="174" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">2. free() sonrası eski adres</text>
+
+  <rect x="28" y="190" width="124" height="62" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="90" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">eski p adresi</text>
+  <text x="90" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">(NULL değil)</text>
+
+  <line x1="154" y1="221" x2="196" y2="221" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="5,3" />
+  <polygon points="196,215 206,221 196,227" fill="#c0392b" />
+
+  <rect x="208" y="190" width="164" height="62" rx="6" fill="#fdecec" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="290" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Serbest heap</text>
+  <text x="290" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Yeni blok alabilir</text>
+</svg>

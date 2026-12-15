@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 572">
+  <title>Sensör çıkışlarının üç elektrik biçimi</title>
+  <desc>Üç kart halinde üç sensör çıkış biçimi: Üstte analog çıkışta gerilim 0 V ile 3,3 V arasında sürekli eğri olarak değişir ve analog girişe gider. Ortada dijital anahtarda gerilim yalnız iki düz seviyede durur, eşik aşılınca 3,3 V seviyesinden 0 V seviyesine dik düşer ve dijital girişe gider. Altta dijital arayüzde saat darbeleriyle eşzamanlı ilerleyen seri veri bitleri bir sayı oluşturur ve haberleşme birimine gider.</desc>
+  <rect width="380" height="572" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <!-- 1. Analog -->
+    <rect x="12" y="12" width="356" height="172" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="26" y="38" font-size="15" font-weight="bold">1. Analog çıkış → Analog giriş</text>
+    <path d="M72 52V132H352" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
+    <text x="64" y="64" font-size="14" text-anchor="end" fill="#475569">3,3 V</text>
+    <text x="64" y="132" font-size="14" text-anchor="end" fill="#475569">0 V</text>
+    <path d="M76 118C124 114 148 76 202 64S286 78 346 96" stroke="#0369a1" stroke-width="3" fill="none"/>
+    <text x="26" y="164" font-size="14" fill="#334155">Gerilim büyüklükle sürekli değişir.</text>
+
+    <!-- 2. Dijital anahtar -->
+    <rect x="12" y="196" width="356" height="172" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="26" y="222" font-size="15" font-weight="bold">2. Dijital anahtar → Dijital giriş</text>
+    <path d="M72 236V316H352" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
+    <text x="64" y="250" font-size="14" text-anchor="end" fill="#475569">3,3 V</text>
+    <text x="64" y="316" font-size="14" text-anchor="end" fill="#475569">0 V</text>
+    <path d="M76 246H146V310H274V246H346" stroke="#0369a1" stroke-width="3" fill="none"/>
+    <text x="110" y="272" font-size="14" text-anchor="middle" fill="#475569">pasif</text>
+    <text x="210" y="294" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="bold">eşik aşıldı</text>
+    <text x="26" y="348" font-size="14" fill="#334155">Yalnız iki seviye; etkin seviye belgededir.</text>
+
+    <!-- 3. Dijital arayüz -->
+    <rect x="12" y="380" width="356" height="180" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="26" y="406" font-size="15" font-weight="bold">3. Dijital arayüz (I2C / SPI)</text>
+    <text x="26" y="446" font-size="14" fill="#475569">Saat</text>
+    <path d="M76 448H92V428H108V448H124V428H140V448H156V428H172V448H188V428H204V448H220V428H236V448H252V428H268V448H284V428H300V448H316V428H332V448H348" stroke="#475569" stroke-width="2" fill="none"/>
+    <text x="26" y="488" font-size="14" fill="#475569">Veri</text>
+    <path d="M76 492H92V468H124V492H156V468H220V492H252V468H284V492H348" stroke="#0369a1" stroke-width="3" fill="none"/>
+    <text x="108" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">1</text>
+    <text x="140" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">0</text>
+    <text x="172" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">1</text>
+    <text x="204" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">1</text>
+    <text x="236" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">0</text>
+    <text x="268" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">1</text>
+    <text x="300" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">0</text>
+    <text x="332" y="514" font-size="14" text-anchor="middle" font-weight="bold" fill="#0369a1">0</text>
+    <text x="26" y="542" font-size="14" fill="#334155">Sayı, saatli bit dizisiyle haberleşmeden gelir.</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#ffffff" />
+  <title>Görüntüleyicide delik hizası kontrolü</title>
+  <desc>Üç şeritte ped ve delik hizası karşılaştırılıyor: üstte tüm delikler ped ortasında, ortada tüm delikler eşit miktarda sağa kaymış, altta yalnız sağdaki parçanın deliği sola kaymış.</desc>
+
+  <text x="16" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827">Görüntüleyicide delik hizası kontrolü</text>
+
+  <rect x="16" y="42" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <rect x="28" y="54" width="150" height="56" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" />
+  <circle cx="56" cy="82" r="11" fill="#d97706" />
+  <circle cx="103" cy="82" r="11" fill="#d97706" />
+  <circle cx="150" cy="82" r="11" fill="#d97706" />
+  <circle cx="56" cy="82" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.6" />
+  <circle cx="103" cy="82" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.6" />
+  <circle cx="150" cy="82" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.6" />
+  <text x="192" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">Hizalı paket</text>
+  <text x="192" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Delikler ped ortasında</text>
+
+  <rect x="16" y="134" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <rect x="28" y="146" width="150" height="56" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" />
+  <circle cx="56" cy="174" r="11" fill="#d97706" />
+  <circle cx="103" cy="174" r="11" fill="#d97706" />
+  <circle cx="150" cy="174" r="11" fill="#d97706" />
+  <circle cx="66" cy="174" r="5" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8" />
+  <circle cx="113" cy="174" r="5" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8" />
+  <circle cx="160" cy="174" r="5" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8" />
+  <text x="192" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Tüm delikler kayık</text>
+  <text x="192" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Olası: orijin farkı</text>
+
+  <rect x="16" y="226" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <rect x="28" y="238" width="150" height="56" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" />
+  <circle cx="56" cy="266" r="11" fill="#d97706" />
+  <circle cx="103" cy="266" r="11" fill="#d97706" />
+  <circle cx="150" cy="266" r="11" fill="#d97706" />
+  <circle cx="56" cy="266" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.6" />
+  <circle cx="103" cy="266" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.6" />
+  <circle cx="138" cy="266" r="5" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8" />
+  <text x="192" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Tek parça kayık</text>
+  <text x="192" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Olası: eski delik dosyası</text>
+</svg>

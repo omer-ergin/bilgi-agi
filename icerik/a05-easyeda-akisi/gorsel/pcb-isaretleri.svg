@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <title>PCB ekranında uçan hat, DRC hata işareti ve ikinci çerçeve oyuğu</title>
+  <desc>İki yan yana panel. Sol panelde koyu PCB üzerinde iki ped arasında ince mavi uçan hat çizgisi ve birbirine çok yakın iki kırmızı bakır yol arasında sarı X DRC hata işareti gösteriliyor. Sağ panelde mor dış çerçeve içine çizilmiş ikinci mor çerçevenin kart içinde oyuk oluşturduğu gösteriliyor.</desc>
+  <rect x="0" y="0" width="400" height="264" fill="#ffffff" />
+
+  
+  <rect x="14" y="14" width="180" height="236" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="104" y="37" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Uçan hat ve DRC</text>
+
+  <rect x="26" y="48" width="156" height="148" rx="4" fill="#1e293b" />
+
+  
+  <line x1="56" y1="80" x2="152" y2="80" stroke="#38bdf8" stroke-width="1.8" />
+  <circle cx="56" cy="80" r="8" fill="#f59e0b" stroke="#fef3c7" stroke-width="1.5" />
+  <circle cx="152" cy="80" r="8" fill="#f59e0b" stroke="#fef3c7" stroke-width="1.5" />
+  <text x="104" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#bae6fd">Uçan hat</text>
+
+  
+  <line x1="42" y1="142" x2="166" y2="142" stroke="#ef4444" stroke-width="5" stroke-linecap="round" />
+  <line x1="42" y1="154" x2="166" y2="154" stroke="#ef4444" stroke-width="5" stroke-linecap="round" />
+  <line x1="97" y1="141" x2="111" y2="155" stroke="#fde047" stroke-width="3" stroke-linecap="round" />
+  <line x1="111" y1="141" x2="97" y2="155" stroke="#fde047" stroke-width="3" stroke-linecap="round" />
+  <text x="104" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fef08a">DRC hatası (X)</text>
+
+  <text x="104" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">İnce çizgi: eksik yol</text>
+  <text x="104" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">X: kural ihlali</text>
+
+  
+  <rect x="206" y="14" width="180" height="236" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="296" y="37" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">İkinci çerçeve</text>
+
+  <rect x="218" y="48" width="156" height="148" rx="4" fill="#1e293b" />
+  
+  <rect x="234" y="64" width="124" height="116" fill="#0f172a" stroke="#c084fc" stroke-width="3" />
+  
+  <rect x="260" y="90" width="72" height="64" fill="#334155" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="6,4" />
+  <line x1="260" y1="90" x2="332" y2="154" stroke="#64748b" stroke-width="1.2" />
+  <line x1="332" y1="90" x2="260" y2="154" stroke="#64748b" stroke-width="1.2" />
+  <rect x="272" y="110" width="48" height="24" rx="3" fill="#1e293b" />
+  <text x="296" y="127" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Oyuk</text>
+
+  <text x="296" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Dış çerçeve kalır,</text>
+  <text x="296" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">ikincisi oyuk olur</text>
+</svg>

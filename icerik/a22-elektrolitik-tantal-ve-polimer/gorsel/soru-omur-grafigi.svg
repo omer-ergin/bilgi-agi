@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286">
+  <rect x="0" y="0" width="400" height="286" fill="#ffffff" />
+  <title>A ve B kondansatörlerinin gövde sıcaklığına göre beklenen ömür eğrileri</title>
+  <desc>Yatay eksende 105 °C, 85 °C ve 65 °C gövde sıcaklığı, dikey eksende 1k, 10k ve 100k saat ömür ölçeği bulunur. İki eğri de 105 °C'de 1000 saat noktasından başlar. A eğrisi 85 °C'de 10 000 saate ve 65 °C'de 100 000 saate çıkar. B eğrisi 85 °C'de 4000 saate ve 65 °C'de 16 000 saate çıkar.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Gövde sıcaklığına göre beklenen ömür</text>
+
+  
+  <line x1="76" y1="50" x2="108" y2="50" stroke="#16a34a" stroke-width="3" />
+  <text x="116" y="55" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">Eğri A</text>
+  <line x1="76" y1="74" x2="108" y2="74" stroke="#2563eb" stroke-width="3" stroke-dasharray="6,4" />
+  <text x="116" y="79" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Eğri B</text>
+
+  
+  <line x1="68" y1="106" x2="376" y2="106" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="68" y1="158" x2="376" y2="158" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="68" y1="210" x2="376" y2="210" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="68" y1="88" x2="68" y2="234" stroke="#334155" stroke-width="1.5" />
+  <line x1="68" y1="234" x2="376" y2="234" stroke="#334155" stroke-width="1.5" />
+
+  
+  <text x="60" y="111" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">100k</text>
+  <text x="60" y="163" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">10k</text>
+  <text x="60" y="215" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1k</text>
+
+  
+  <text x="96" y="253" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">105 °C</text>
+  <text x="214" y="253" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">85 °C</text>
+  <text x="332" y="253" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">65 °C</text>
+
+  
+  <polyline points="96,210 214,158 332,106" fill="none" stroke="#16a34a" stroke-width="3" />
+  <circle cx="96" cy="210" r="4.5" fill="#16a34a" />
+  <circle cx="214" cy="158" r="4.5" fill="#16a34a" />
+  <circle cx="332" cy="106" r="4.5" fill="#16a34a" />
+
+  
+  <polyline points="96,210 214,179 332,147" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="6,4" />
+  <circle cx="96" cy="210" r="4.5" fill="#2563eb" />
+  <circle cx="214" cy="179" r="4.5" fill="#2563eb" />
+  <circle cx="332" cy="147" r="4.5" fill="#2563eb" />
+
+  
+  <text x="104" y="227" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">1000 h</text>
+  <text x="214" y="145" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#15803d">10 000 h</text>
+  <text x="332" y="94" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#15803d">100 000 h</text>
+  <text x="214" y="199" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">4000 h</text>
+  <text x="332" y="167" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">16 000 h</text>
+
+  <text x="200" y="275" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Gövde sıcaklığı (etiket: 1000 h / 105 °C)</text>
+</svg>

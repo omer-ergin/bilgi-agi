@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 278">
+  <rect width="380" height="278" fill="#ffffff"/>
+  <title>Git anlık görüntü mantığı</title>
+  <desc>Üç commit (C1, C2, C3) boyunca iki dosyanın saklanması: C1'de pwm.c sürüm 1 ve README sürüm 1 yeni kaydedilir. C2'de pwm.c sürüm 2 yeni kaydedilirken değişmeyen README kesikli kutuyla C1'deki sürüme bağlanır. C3'te README sürüm 2 yeni kaydedilirken değişmeyen pwm.c kesikli kutuyla C2'deki sürüme bağlanır.</desc>
+  <defs>
+    <marker id="ok-sol" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#475569"/>
+    </marker>
+    <marker id="ok-zaman" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="24" y="30" font-size="15" font-weight="700">Değişmeyen dosya kopyalanmaz</text>
+
+    <text x="72" y="60" font-size="15" font-weight="700" text-anchor="middle">C1</text>
+    <line x1="94" y1="55" x2="164" y2="55" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ok-zaman)"/>
+    <text x="190" y="60" font-size="15" font-weight="700" text-anchor="middle">C2</text>
+    <line x1="212" y1="55" x2="282" y2="55" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ok-zaman)"/>
+    <text x="308" y="60" font-size="15" font-weight="700" text-anchor="middle">C3</text>
+
+    <!-- Satır 1: pwm.c -->
+    <rect x="24" y="76" width="96" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="72" y="97" font-size="14" font-weight="700" text-anchor="middle">pwm.c</text>
+    <text x="72" y="116" font-size="14" fill="#1e3a8a" text-anchor="middle">sürüm 1</text>
+
+    <rect x="142" y="76" width="96" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="190" y="97" font-size="14" font-weight="700" text-anchor="middle">pwm.c</text>
+    <text x="190" y="116" font-size="14" fill="#1e3a8a" text-anchor="middle">sürüm 2</text>
+
+    <rect x="260" y="76" width="96" height="50" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="308" y="97" font-size="14" fill="#334155" text-anchor="middle">pwm.c</text>
+    <text x="308" y="116" font-size="14" fill="#475569" text-anchor="middle">bağlantı</text>
+    <line x1="260" y1="101" x2="241" y2="101" stroke="#475569" stroke-width="2" marker-end="url(#ok-sol)"/>
+
+    <!-- Satır 2: README -->
+    <rect x="24" y="144" width="96" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="72" y="165" font-size="14" font-weight="700" text-anchor="middle">README</text>
+    <text x="72" y="184" font-size="14" fill="#14532d" text-anchor="middle">sürüm 1</text>
+
+    <rect x="142" y="144" width="96" height="50" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="190" y="165" font-size="14" fill="#334155" text-anchor="middle">README</text>
+    <text x="190" y="184" font-size="14" fill="#475569" text-anchor="middle">bağlantı</text>
+    <line x1="142" y1="169" x2="123" y2="169" stroke="#475569" stroke-width="2" marker-end="url(#ok-sol)"/>
+
+    <rect x="260" y="144" width="96" height="50" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="308" y="165" font-size="14" font-weight="700" text-anchor="middle">README</text>
+    <text x="308" y="184" font-size="14" fill="#14532d" text-anchor="middle">sürüm 2</text>
+
+    <!-- Açıklama -->
+    <rect x="24" y="216" width="22" height="16" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="56" y="229" font-size="14" fill="#1e293b">Dolu kutu: yeni sürüm kaydedildi</text>
+
+    <rect x="24" y="244" width="22" height="16" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="56" y="257" font-size="14" fill="#1e293b">Kesikli + ok: önceki sürüme bağlı</text>
+  </g>
+</svg>

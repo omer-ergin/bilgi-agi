@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 212" width="400" height="212">
+  <rect width="400" height="212" fill="#ffffff" />
+  <title>Santral enerji akış şeması</title>
+  <desc>Soldaki giriş kutusundan çıkan 800 MW ısı iki kola ayrılıyor. Üst koldan 248 MW elektrik elde ediliyor. Alt koldan 552 MW soru işaretli bir kutudan geçerek soğutma suyu veya hava çıkışına aktarılıyor.</desc>
+  <defs>
+    <marker id="ok-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#1e293b">
+    <rect x="16" y="78" width="96" height="52" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+    <text x="64" y="100" font-size="14" font-weight="700" text-anchor="middle">800 MW</text>
+    <text x="64" y="119" font-size="14" text-anchor="middle">ısı</text>
+
+    <line x1="112" y1="104" x2="132" y2="104" stroke="#334155" stroke-width="2" />
+
+    
+    <polyline points="132,104 132,46 246,46" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-s)" />
+
+    <rect x="248" y="22" width="136" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+    <text x="316" y="42" font-size="14" font-weight="700" text-anchor="middle">248 MW</text>
+    <text x="316" y="60" font-size="14" text-anchor="middle">elektrik</text>
+
+    
+    <polyline points="132,104 132,162 162,162" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-s)" />
+    <text x="142" y="128" font-size="14" font-weight="600" fill="#475569">552 MW</text>
+
+    <rect x="164" y="138" width="54" height="48" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+    <text x="191" y="168" font-size="18" font-weight="700" text-anchor="middle" fill="#0369a1">?</text>
+
+    <line x1="218" y1="162" x2="246" y2="162" stroke="#334155" stroke-width="2" marker-end="url(#ok-s)" />
+
+    <rect x="248" y="138" width="136" height="48" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+    <text x="316" y="158" font-size="14" text-anchor="middle">Soğutma suyu</text>
+    <text x="316" y="176" font-size="14" text-anchor="middle">veya hava</text>
+  </g>
+</svg>

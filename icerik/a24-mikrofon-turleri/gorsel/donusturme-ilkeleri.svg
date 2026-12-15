@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 390" width="380" height="390">
+  <rect width="380" height="390" fill="#ffffff" />
+  <title>Dinamik, şeritli ve kondenser mikrofon dönüştürme ilkeleri</title>
+  <desc>Üç mikrofon türünün iç yapısını ve besleme ihtiyacını alt alta gösteren şema: üstte bobin ve mıknatıslı beslemesiz dinamik mikrofon, ortada iki yanı açık ince şeritli beslemesiz mikrofon, altta hafif diyafram ve sabit arka plakalı besleme gerektiren kondenser mikrofon.</desc>
+
+  
+  <rect x="12" y="14" width="356" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  
+  <path d="M26 56 Q32 70 26 84" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <path d="M35 50 Q43 70 35 90" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  
+  <path d="M52 40 Q60 70 52 100" fill="none" stroke="#1e293b" stroke-width="3" />
+  
+  <rect x="58" y="56" width="26" height="28" rx="3" fill="#fffbeb" stroke="#b45309" stroke-width="2" />
+  <line x1="65" y1="56" x2="65" y2="84" stroke="#b45309" stroke-width="1.5" />
+  <line x1="72" y1="56" x2="72" y2="84" stroke="#b45309" stroke-width="1.5" />
+  <line x1="79" y1="56" x2="79" y2="84" stroke="#b45309" stroke-width="1.5" />
+  
+  <rect x="90" y="42" width="44" height="56" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <text x="112" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">N</text>
+  <text x="112" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">S</text>
+  
+  <text x="154" y="42" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Dinamik</text>
+  <text x="154" y="64" font-family="sans-serif" font-size="14" fill="#334155">Bobin + mıknatıs</text>
+  <text x="154" y="85" font-family="sans-serif" font-size="14" fill="#334155">Kendi gerilimini üretir</text>
+  <text x="154" y="106" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Besleme gerekmez</text>
+
+  
+  <rect x="12" y="138" width="356" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  
+  <rect x="54" y="150" width="52" height="22" rx="3" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" />
+  <text x="80" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">N</text>
+  <rect x="54" y="216" width="52" height="22" rx="3" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="80" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">S</text>
+  
+  <polyline points="80,172 76,180 84,188 76,196 84,204 80,216" fill="none" stroke="#1e293b" stroke-width="2.5" />
+  
+  <line x1="24" y1="194" x2="60" y2="194" stroke="#1d4ed8" stroke-width="2" />
+  <polygon points="62,194 54,189 54,199" fill="#1d4ed8" />
+  <line x1="136" y1="194" x2="100" y2="194" stroke="#1d4ed8" stroke-width="2" />
+  <polygon points="98,194 106,189 106,199" fill="#1d4ed8" />
+  
+  <text x="154" y="166" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Şeritli (ribbon)</text>
+  <text x="154" y="188" font-family="sans-serif" font-size="14" fill="#334155">İki yanı açık ince şerit</text>
+  <text x="154" y="209" font-family="sans-serif" font-size="14" fill="#334155">Ön ve arkadan ses alır</text>
+  <text x="154" y="230" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Narin, çoğu beslemesiz</text>
+
+  
+  <rect x="12" y="262" width="356" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  
+  <path d="M26 304 Q32 318 26 332" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <path d="M35 298 Q43 318 35 338" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  
+  <line x1="56" y1="286" x2="56" y2="350" stroke="#1d4ed8" stroke-width="2.5" />
+  
+  <line x1="63" y1="318" x2="87" y2="318" stroke="#64748b" stroke-width="1.5" />
+  <polygon points="61,318 67,314 67,322" fill="#64748b" />
+  <polygon points="89,318 83,314 83,322" fill="#64748b" />
+  
+  <rect x="92" y="286" width="12" height="64" rx="2" fill="#475569" />
+  
+  <line x1="104" y1="306" x2="132" y2="306" stroke="#b45309" stroke-width="2" />
+  <line x1="104" y1="330" x2="132" y2="330" stroke="#475569" stroke-width="2" />
+  <text x="122" y="300" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">+</text>
+  
+  <text x="154" y="290" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Kondenser</text>
+  <text x="154" y="312" font-family="sans-serif" font-size="14" fill="#334155">Hafif zar + sabit plaka</text>
+  <text x="154" y="333" font-family="sans-serif" font-size="14" fill="#334155">Aralık değişimi → sinyal</text>
+  <text x="154" y="354" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Dış besleme gerekir</text>
+</svg>

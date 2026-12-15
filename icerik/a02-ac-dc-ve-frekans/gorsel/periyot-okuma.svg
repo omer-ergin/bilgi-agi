@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 436">
+  <title>Kare ve sinüs dalgada periyot ölçümü</title>
+  <desc>Üstte kare dalgada ilk yükselen kenardan ilk düşen kenara yüksek süre, ikinci yükselen kenara periyot işaretli. Altta sinüs dalgasında yukarı sıfır geçişinden sonraki aşağı geçişe yarım tur (T/2), bir sonraki yukarı geçişe tam periyot (T) işaretli.</desc>
+  <rect x="0" y="0" width="380" height="436" fill="#ffffff"/>
+
+  <!-- Divider -->
+  <line x1="18" y1="212" x2="362" y2="212" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Panel 1: Square wave -->
+  <text x="18" y="24" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kare dalga: ardışık yükselen kenarlar</text>
+  <path d="M44 40v84h318m-7-5 7 5-7 5" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M44 114h32V56h72v58h128V56h72v58h10" fill="none" stroke="#075985" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Edge markers -->
+  <circle cx="76" cy="85" r="4.5" fill="#075985"/>
+  <circle cx="148" cy="85" r="4.5" fill="#b45309"/>
+  <circle cx="276" cy="85" r="4.5" fill="#075985"/>
+
+  <!-- Dashed guides -->
+  <g fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="76" y1="114" x2="76" y2="188"/>
+    <line x1="148" y1="114" x2="148" y2="156"/>
+    <line x1="276" y1="114" x2="276" y2="188"/>
+  </g>
+
+  <!-- Dimension arrows Panel 1 -->
+  <g fill="none" stroke-width="2">
+    <path d="M76 146h72m-65-4-7 4 7 4m58-8 7 4-7 4" stroke="#b45309"/>
+    <path d="M76 178h200m-193-4-7 4 7 4m186-8 7 4-7 4" stroke="#075985"/>
+  </g>
+  <text x="158" y="151" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Yüksek süre</text>
+  <text x="176" y="199" font-family="sans-serif" font-size="14" font-weight="bold" fill="#075985" text-anchor="middle">Periyot (T)</text>
+
+  <!-- Panel 2: Sine wave -->
+  <text x="18" y="236" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sinüs: aynı yönde iki sıfır geçişi</text>
+  <line x1="44" y1="252" x2="44" y2="332" stroke="#334155" stroke-width="2"/>
+  <line x1="44" y1="292" x2="360" y2="292" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="36" y="297" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0</text>
+
+  <path d="M64 292Q110 220 156 292T248 292T340 292" fill="none" stroke="#075985" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Crossing dots and direction arrows -->
+  <circle cx="64" cy="292" r="4.5" fill="#075985"/>
+  <circle cx="156" cy="292" r="4.5" fill="#b91c1c"/>
+  <circle cx="248" cy="292" r="4.5" fill="#075985"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold">
+    <text x="54" y="280" fill="#075985" text-anchor="middle">↑</text>
+    <text x="168" y="280" fill="#b91c1c" text-anchor="middle">↓</text>
+    <text x="260" y="280" fill="#075985" text-anchor="middle">↑</text>
+  </g>
+
+  <!-- Dashed guides Panel 2 -->
+  <g fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="64" y1="298" x2="64" y2="404"/>
+    <line x1="156" y1="298" x2="156" y2="362"/>
+    <line x1="248" y1="298" x2="248" y2="404"/>
+  </g>
+
+  <!-- Dimension arrows Panel 2 -->
+  <g fill="none" stroke-width="2">
+    <path d="M64 352h92m-85-4-7 4 7 4m78-8 7 4-7 4" stroke="#b91c1c"/>
+    <path d="M64 396h184m-177-4-7 4 7 4m170-8 7 4-7 4" stroke="#075985"/>
+  </g>
+  <text x="110" y="373" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c" text-anchor="middle">T/2 yarım</text>
+  <text x="156" y="418" font-family="sans-serif" font-size="14" font-weight="bold" fill="#075985" text-anchor="middle">Tam periyot (T)</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 348" width="400" height="348" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect x="0" y="0" width="400" height="348" fill="#ffffff"/>
+  <title>Deterministik kod ile dil modeli arasındaki iş bölümü akışı</title>
+  <desc>İki şeritli akış şeması. Sol şerit Deterministik kod: 1. Ölçümü oku, 2. Birim çevir ve hesapla, 3. Eşik kontrolü (> 0,15 mA). Sağ şerit Dil modeli: sayı üretmez, serbest metni yorumlar; 4. Kalan notları sınıfla, özetle. 3. adımdan 4. adıma ok geçer. Aşağıdaki Son rapor kutusuna sol şeritten Sayılar, sağ şeritten Yorum okları gelir.</desc>
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b6cb0"/>
+    </marker>
+    <marker id="ok-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="172" height="222" rx="10" fill="#eef5ff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="100" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Deterministik kod</text>
+
+  <rect x="26" y="52" width="148" height="42" rx="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.2"/>
+  <text x="100" y="78" text-anchor="middle" font-size="14" fill="#0f172a">1. Ölçümü oku</text>
+
+  <line x1="100" y1="94" x2="100" y2="106" stroke="#2b6cb0" stroke-width="1.8" marker-end="url(#ok-mavi)"/>
+
+  <rect x="26" y="110" width="148" height="48" rx="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.2"/>
+  <text x="100" y="130" text-anchor="middle" font-size="14" fill="#0f172a">2. Birim çevir</text>
+  <text x="100" y="149" text-anchor="middle" font-size="14" fill="#0f172a">ve hesapla</text>
+
+  <line x1="100" y1="158" x2="100" y2="170" stroke="#2b6cb0" stroke-width="1.8" marker-end="url(#ok-mavi)"/>
+
+  <rect x="26" y="174" width="148" height="48" rx="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.2"/>
+  <text x="100" y="194" text-anchor="middle" font-size="14" fill="#0f172a">3. Eşik kontrolü</text>
+  <text x="100" y="213" text-anchor="middle" font-size="14" fill="#1e3a8a">(&gt; 0,15 mA)</text>
+
+  <line x1="200" y1="14" x2="200" y2="236" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <rect x="214" y="14" width="172" height="222" rx="10" fill="#fff8eb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="300" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Dil modeli</text>
+
+  <text x="300" y="96" text-anchor="middle" font-size="14" fill="#92400e">Sayı üretmez;</text>
+  <text x="300" y="115" text-anchor="middle" font-size="14" fill="#92400e">serbest metni</text>
+  <text x="300" y="134" text-anchor="middle" font-size="14" fill="#92400e">yorumlar</text>
+
+  <rect x="226" y="174" width="148" height="48" rx="7" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+  <text x="300" y="194" text-anchor="middle" font-size="14" fill="#0f172a">4. Kalan notları</text>
+  <text x="300" y="213" text-anchor="middle" font-size="14" fill="#0f172a">sınıfla, özetle</text>
+
+  <line x1="174" y1="198" x2="222" y2="198" stroke="#334155" stroke-width="1.8" marker-end="url(#ok-koyu)"/>
+
+  <line x1="100" y1="222" x2="100" y2="274" stroke="#2b6cb0" stroke-width="1.8" marker-end="url(#ok-mavi)"/>
+  <text x="110" y="262" text-anchor="start" font-size="14" font-weight="600" fill="#1e3a8a">Sayılar</text>
+
+  <line x1="300" y1="222" x2="300" y2="274" stroke="#b45309" stroke-width="1.8" marker-end="url(#ok-amber)"/>
+  <text x="290" y="262" text-anchor="end" font-size="14" font-weight="600" fill="#92400e">Yorum</text>
+
+  <rect x="14" y="278" width="372" height="56" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="200" y="302" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Son rapor</text>
+  <text x="200" y="322" text-anchor="middle" font-size="14" fill="#334155">Sayılar koddan · Yorum modelden</text>
+</svg>
+

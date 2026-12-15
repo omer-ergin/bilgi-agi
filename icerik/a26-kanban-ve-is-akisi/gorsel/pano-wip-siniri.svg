@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff"/>
+  <title>Süren iş sınırı ve çekme düzeni</title>
+  <desc>Dört sütunlu Kanban panosu: Bekliyor (Sınırsız) sütununda 3 kart, Tasarım (Sınır: 2) sütununda 2 kart ve 2/2 dolu etiketi, Ölçüm (Sınır: 2) sütununda 1 kart ve 1/2 açık etiketi, Bitti (Sınırsız) sütununda 2 kart bulunuyor.</desc>
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Süren iş sınırı (WIP) ile çekme</text>
+
+  <!-- Bekliyor -->
+  <rect x="12" y="38" width="88" height="186" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="12" y="38" width="88" height="46" rx="6" fill="#e2e8f0"/>
+  <text x="56" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Bekliyor</text>
+  <text x="56" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sınırsız</text>
+  <rect x="18" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="56" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-06</text>
+  <rect x="18" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="56" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-07</text>
+  <rect x="18" y="154" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="56" y="171" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-08</text>
+
+  <!-- Tasarım (dolu) -->
+  <rect x="108" y="38" width="88" height="186" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="108" y="38" width="88" height="46" rx="6" fill="#fed7aa"/>
+  <text x="152" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#7c2d12">Tasarım</text>
+  <text x="152" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9a3412">Sınır: 2</text>
+  <rect x="114" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.2"/>
+  <text x="152" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-04</text>
+  <rect x="114" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.2"/>
+  <text x="152" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-05</text>
+  <text x="152" y="208" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c2410c">2/2 dolu</text>
+
+  <!-- Ölçüm (açık) -->
+  <rect x="204" y="38" width="88" height="186" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="204" y="38" width="88" height="46" rx="6" fill="#bbf7d0"/>
+  <text x="248" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Ölçüm</text>
+  <text x="248" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">Sınır: 2</text>
+  <rect x="210" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="248" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-03</text>
+  <rect x="210" y="124" width="76" height="24" rx="4" fill="none" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="248" y="208" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">1/2 açık</text>
+
+  <!-- Bitti -->
+  <rect x="300" y="38" width="88" height="186" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="300" y="38" width="88" height="46" rx="6" fill="#e2e8f0"/>
+  <text x="344" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Bitti</text>
+  <text x="344" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sınırsız</text>
+  <rect x="306" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="344" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-01</text>
+  <rect x="306" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="344" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">K-02</text>
+
+  <text x="200" y="248" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Tasarım dolu; Ölçüm yeni kart çekebilir</text>
+</svg>
+

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Komut gönderimi sonrası seri monitör</title>
+  <desc>COM5, Both NL &amp; CR ve 115200 baud ayarlı seri monitör; mesaj kutusunda VALF AC, çıktı alanında SISTEM HAZIR ve gecersiz: VALF AC satırları görünüyor.</desc>
+
+  <rect x="12" y="12" width="376" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="26" y="37" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Serial Monitor</text>
+  <rect x="296" y="19" width="78" height="26" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2" />
+  <text x="335" y="37" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0369a1">COM5</text>
+
+  <rect x="26" y="52" width="348" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="38" y="71" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#0f172a">VALF AC</text>
+
+  <rect x="26" y="90" width="174" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="36" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Both NL &amp; CR ▾</text>
+
+  <rect x="212" y="90" width="162" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="224" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">115200 baud ▾</text>
+
+  <rect x="26" y="130" width="348" height="94" rx="6" fill="#0f172a" />
+  <text x="40" y="160" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#4ade80">SISTEM HAZIR</text>
+  <text x="40" y="190" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#f87171">gecersiz: VALF AC</text>
+</svg>

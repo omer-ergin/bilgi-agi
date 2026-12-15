@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 448" width="400" height="448">
+  <title>HTTP yoklama ile WebSocket akışının karşılaştırması</title>
+  <desc>Üst bölümde HTTP yoklamasında istemcinin art arda GET isteği atıp 200 OK yanıtı aldığı gösterilir. Alt bölümde WebSocket bağlantısının Upgrade ve 101 yanıtıyla açıldığı, ardından sunucunun sormadan iki sıcaklık mesajı yolladığı ve istemcinin hız komutu gönderdiği görülür.</desc>
+  <rect width="400" height="448" fill="#ffffff" />
+
+  
+  <text x="16" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d4d72">HTTP Yoklama (her ölçüm için yeni istek)</text>
+
+  <rect x="16" y="40" width="84" height="28" rx="5" fill="#e8f0f8" stroke="#2b5b84" stroke-width="1.2" />
+  <text x="58" y="59" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4d72">İstemci</text>
+
+  <rect x="300" y="40" width="84" height="28" rx="5" fill="#e8f0f8" stroke="#2b5b84" stroke-width="1.2" />
+  <text x="342" y="59" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4d72">Sunucu</text>
+
+  <line x1="58" y1="68" x2="58" y2="196" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="342" y1="68" x2="342" y2="196" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  
+  <text x="200" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">GET /sicaklik</text>
+  <line x1="64" y1="97" x2="330" y2="97" stroke="#2b5b84" stroke-width="2" />
+  <polygon points="328,92 338,97 328,102" fill="#2b5b84" />
+
+  
+  <text x="200" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">200 OK (210 °C)</text>
+  <line x1="336" y1="129" x2="70" y2="129" stroke="#246b45" stroke-width="2" />
+  <polygon points="72,124 62,129 72,134" fill="#246b45" />
+
+  
+  <text x="200" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">GET /sicaklik</text>
+  <line x1="64" y1="161" x2="330" y2="161" stroke="#2b5b84" stroke-width="2" />
+  <polygon points="328,156 338,161 328,166" fill="#2b5b84" />
+
+  
+  <text x="200" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#6b7280">200 OK (değişmedi)</text>
+  <line x1="336" y1="193" x2="70" y2="193" stroke="#6b7280" stroke-width="2" />
+  <polygon points="72,188 62,193 72,198" fill="#6b7280" />
+
+  
+  <line x1="16" y1="212" x2="384" y2="212" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <text x="16" y="236" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1b5436">WebSocket (tek açık, iki yönlü kanal)</text>
+
+  <rect x="16" y="248" width="84" height="28" rx="5" fill="#e6f5ec" stroke="#246b45" stroke-width="1.2" />
+  <text x="58" y="267" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5436">İstemci</text>
+
+  <rect x="300" y="248" width="84" height="28" rx="5" fill="#e6f5ec" stroke="#246b45" stroke-width="1.2" />
+  <text x="342" y="267" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5436">Sunucu</text>
+
+  <line x1="58" y1="276" x2="58" y2="432" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="342" y1="276" x2="342" y2="432" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  
+  <text x="200" y="296" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">HTTP Upgrade isteği</text>
+  <line x1="64" y1="303" x2="330" y2="303" stroke="#2b5b84" stroke-width="2" />
+  <polygon points="328,298 338,303 328,308" fill="#2b5b84" />
+
+  <text x="200" y="325" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">101 Switching Protocols</text>
+  <line x1="336" y1="332" x2="70" y2="332" stroke="#246b45" stroke-width="2" />
+  <polygon points="72,327 62,332 72,337" fill="#246b45" />
+
+  
+  <rect x="64" y="341" width="272" height="22" rx="4" fill="#e6f5ec" />
+  <text x="200" y="357" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5436">Bağlantı açık kalır</text>
+
+  
+  <text x="200" y="381" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">211 °C (sormadan)</text>
+  <line x1="336" y1="388" x2="70" y2="388" stroke="#246b45" stroke-width="2" />
+  <polygon points="72,383 62,388 72,393" fill="#246b45" />
+
+  <text x="200" y="408" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">214 °C (sormadan)</text>
+  <line x1="336" y1="415" x2="70" y2="415" stroke="#246b45" stroke-width="2" />
+  <polygon points="72,410 62,415 72,420" fill="#246b45" />
+
+  <text x="200" y="434" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">komut: hız %80</text>
+  <line x1="64" y1="440" x2="330" y2="440" stroke="#b45309" stroke-width="2" />
+  <polygon points="328,435 338,440 328,445" fill="#b45309" />
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" font-family="system-ui, -apple-system, sans-serif">
+  <title>Boyuna ses dalgasında sıkışma, seyrelme ve basınç değişimi</title>
+  <desc>Üst bölümde hoparlörün önündeki sık ve seyrek hava katmanları ile bir taneciğin yerinde ileri geri salınımı, alt bölümde buna hizalı basınç eğrisi ve ardışık iki sıkışma merkezi arasındaki dalga boyu λ gösterilir.</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+
+  <!-- İlerleme yönü -->
+  <text x="210" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="#1e293b">Dalga ilerleme yönü →</text>
+
+  <!-- Hoparlör simgesi -->
+  <rect x="16" y="60" width="10" height="24" rx="2" fill="#475569"/>
+  <polygon points="26,60 42,46 42,98 26,84" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Hava katmanları (dikey çizgiler) -->
+  <g stroke="#64748b" stroke-width="1.6" stroke-linecap="round">
+    <line x1="60" y1="48" x2="60" y2="96"/>
+    <line x1="72" y1="48" x2="72" y2="96"/>
+    <line x1="82" y1="48" x2="82" y2="96"/>
+    <!-- Sıkışma 1 (x=104) -->
+    <line x1="92" y1="48" x2="92" y2="96" stroke="#1d4ed8"/>
+    <line x1="96" y1="48" x2="96" y2="96" stroke="#1d4ed8"/>
+    <line x1="100" y1="48" x2="100" y2="96" stroke="#1d4ed8"/>
+    <line x1="104" y1="48" x2="104" y2="96" stroke="#1d4ed8"/>
+    <line x1="108" y1="48" x2="108" y2="96" stroke="#1d4ed8"/>
+    <line x1="112" y1="48" x2="112" y2="96" stroke="#1d4ed8"/>
+    <line x1="116" y1="48" x2="116" y2="96" stroke="#1d4ed8"/>
+    <line x1="124" y1="48" x2="124" y2="96"/>
+    <line x1="134" y1="48" x2="134" y2="96"/>
+    <line x1="148" y1="48" x2="148" y2="96"/>
+    <!-- Seyrelme 1 (x=184) -->
+    <line x1="168" y1="48" x2="168" y2="96" stroke="#94a3b8"/>
+    <line x1="184" y1="48" x2="184" y2="96" stroke="#94a3b8"/>
+    <line x1="200" y1="48" x2="200" y2="96" stroke="#94a3b8"/>
+    <line x1="220" y1="48" x2="220" y2="96"/>
+    <line x1="234" y1="48" x2="234" y2="96"/>
+    <line x1="244" y1="48" x2="244" y2="96"/>
+    <!-- Sıkışma 2 (x=264) -->
+    <line x1="252" y1="48" x2="252" y2="96" stroke="#1d4ed8"/>
+    <line x1="256" y1="48" x2="256" y2="96" stroke="#1d4ed8"/>
+    <line x1="260" y1="48" x2="260" y2="96" stroke="#1d4ed8"/>
+    <line x1="264" y1="48" x2="264" y2="96" stroke="#1d4ed8"/>
+    <line x1="268" y1="48" x2="268" y2="96" stroke="#1d4ed8"/>
+    <line x1="272" y1="48" x2="272" y2="96" stroke="#1d4ed8"/>
+    <line x1="276" y1="48" x2="276" y2="96" stroke="#1d4ed8"/>
+    <line x1="284" y1="48" x2="284" y2="96"/>
+    <line x1="294" y1="48" x2="294" y2="96"/>
+    <line x1="308" y1="48" x2="308" y2="96"/>
+    <!-- Seyrelme 2 (x=344) -->
+    <line x1="328" y1="48" x2="328" y2="96" stroke="#94a3b8"/>
+    <line x1="344" y1="48" x2="344" y2="96" stroke="#94a3b8"/>
+    <line x1="360" y1="48" x2="360" y2="96" stroke="#94a3b8"/>
+  </g>
+
+  <!-- Yerinde salınan tanecik -->
+  <circle cx="184" cy="72" r="5" fill="#dc2626"/>
+  <line x1="168" y1="72" x2="200" y2="72" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="168,72 174,68 174,76" fill="#dc2626"/>
+  <polygon points="200,72 194,68 194,76" fill="#dc2626"/>
+  <text x="184" y="116" text-anchor="middle" font-size="14" fill="#b91c1c">Tanecik yerinde salınır</text>
+
+  <!-- Hizalama çizgileri -->
+  <line x1="104" y1="100" x2="104" y2="166" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="264" y1="100" x2="264" y2="166" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Dalga boyu ölçüsü -->
+  <text x="184" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">λ (dalga boyu)</text>
+  <line x1="106" y1="154" x2="262" y2="154" stroke="#1d4ed8" stroke-width="2"/>
+  <polygon points="104,154 112,150 112,158" fill="#1d4ed8"/>
+  <polygon points="264,154 256,150 256,158" fill="#1d4ed8"/>
+
+  <!-- Basınç ekseni -->
+  <line x1="46" y1="160" x2="46" y2="244" stroke="#475569" stroke-width="1.5"/>
+  <line x1="46" y1="202" x2="378" y2="202" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="28" y="172" text-anchor="middle" font-size="15" font-weight="600" fill="#334155">+</text>
+  <text x="28" y="207" text-anchor="middle" font-size="14" fill="#334155">0</text>
+  <text x="28" y="242" text-anchor="middle" font-size="15" font-weight="600" fill="#334155">−</text>
+
+  <!-- Basınç eğrisi (tepe: 104, 264; çukur: 184, 344) -->
+  <path d="M 64 202 C 78 182, 90 166, 104 166 C 133 166, 155 238, 184 238 C 213 238, 235 166, 264 166 C 293 166, 315 238, 344 238 C 358 238, 368 222, 376 206" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+
+  <!-- Alt etiketler -->
+  <text x="104" y="264" text-anchor="middle" font-size="14" fill="#1e293b">Sıkışma</text>
+  <text x="184" y="264" text-anchor="middle" font-size="14" fill="#475569">Seyrelme</text>
+  <text x="264" y="264" text-anchor="middle" font-size="14" fill="#1e293b">Sıkışma</text>
+</svg>
+

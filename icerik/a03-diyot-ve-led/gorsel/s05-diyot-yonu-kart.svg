@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 130" font-family="sans-serif" font-size="15">
+  <title>P1 ve P2 arasındaki silindirik diyot</title>
+  <desc>Yatay duran koyu gri silindirik bir diyot, solda P1 ve sağda P2 etiketli iki bağlantı noktası arasına bağlanmıştır. Gövdenin P1 ucuna yakın tarafında açık gri bir şerit vardır.</desc>
+  <rect width="380" height="130" fill="#ffffff"/>
+
+  <!-- Bağlantı noktaları -->
+  <circle cx="52" cy="58" r="12" fill="#f8fafc" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="328" cy="58" r="12" fill="#f8fafc" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="52" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">P1</text>
+  <text x="328" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">P2</text>
+
+  <!-- Bacaklar ve gövde (şerit P1 tarafında, solda) -->
+  <line x1="64" y1="58" x2="122" y2="58" stroke="#64748b" stroke-width="3"/>
+  <rect x="122" y="38" width="136" height="40" rx="7" fill="#334155"/>
+  <rect x="136" y="38" width="16" height="40" fill="#e2e8f0"/>
+  <line x1="258" y1="58" x2="316" y2="58" stroke="#64748b" stroke-width="3"/>
+</svg>

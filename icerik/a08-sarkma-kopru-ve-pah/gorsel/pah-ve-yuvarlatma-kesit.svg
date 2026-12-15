@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" font-family="sans-serif" font-size="14">
+  <title>Tablaya bakan alt kenarda yuvarlatma ile 45 derece pah karşılaştırması</title>
+  <desc>Yandan kesit. Solda tablaya bakan yuvarlatma: yay tabanla neredeyse yatay başladığından ilk katmanlar çok taşar ve sarkar. Sağda 45 derece pah: kenar tabladan itibaren sabit 45 derece eğimle yükselir ve her katman alttakine oturur.</desc>
+  <rect width="380" height="290" fill="#ffffff"/>
+
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Tablaya bakan alt kenar kesiti</text>
+
+  <!-- Sol: Yuvarlatma -->
+  <text x="100" y="56" text-anchor="middle" font-weight="bold" fill="#b91c1c">Yuvarlatma (fillet)</text>
+  <path d="M 44 82 L 168 82 L 168 214 L 108 214 A 64 64 0 0 1 44 150 Z" fill="#e2e8f0" stroke="#1f2937" stroke-width="2"/>
+  <!-- İlk katmanlar aşırı taşma vurgusu -->
+  <line x1="76" y1="204" x2="168" y2="204" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="61" y1="192" x2="168" y2="192" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="51" y1="180" x2="168" y2="180" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="46" y1="168" x2="168" y2="168" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Taban çizgisi -->
+  <line x1="20" y1="214" x2="180" y2="214" stroke="#1f2937" stroke-width="3"/>
+  <text x="100" y="242" text-anchor="middle" fill="#b91c1c">İlk katmanlar</text>
+  <text x="100" y="262" text-anchor="middle" fill="#b91c1c">yataya yakın (sarkar)</text>
+
+  <!-- Orta ayırıcı -->
+  <line x1="190" y1="48" x2="190" y2="270" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Sağ: 45 derece pah -->
+  <text x="284" y="56" text-anchor="middle" font-weight="bold" fill="#0f766e">45° pah (chamfer)</text>
+  <path d="M 224 82 L 348 82 L 348 214 L 288 214 L 224 150 Z" fill="#e2e8f0" stroke="#1f2937" stroke-width="2"/>
+  <!-- Eşit katman adımları -->
+  <line x1="278" y1="204" x2="348" y2="204" stroke="#0f766e" stroke-width="2"/>
+  <line x1="266" y1="192" x2="348" y2="192" stroke="#0f766e" stroke-width="2"/>
+  <line x1="254" y1="180" x2="348" y2="180" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="242" y1="168" x2="348" y2="168" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="224" y="202" fill="#0f766e" font-weight="bold">45°</text>
+  <!-- Taban çizgisi -->
+  <line x1="202" y1="214" x2="362" y2="214" stroke="#1f2937" stroke-width="3"/>
+  <text x="284" y="242" text-anchor="middle" fill="#0f766e">Her katman sabit</text>
+  <text x="284" y="262" text-anchor="middle" fill="#0f766e">45° eğimle tırmanır</text>
+</svg>

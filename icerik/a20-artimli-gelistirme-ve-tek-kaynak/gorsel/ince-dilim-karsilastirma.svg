@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 468" font-family="sans-serif" font-size="14">
+  <title>Sonda toplu bütünleştirme ve uçtan uca ince dilim karşılaştırması</title>
+  <desc>Üst bölümde Sensör (225), İşleme ve Ekran (22,5 °C) kutuları birbirine bağlanmadan durur; alttaki tek birleştirme kutusunda birim farkı geç ortaya çıkar. Alt bölümde 1. günde Sensör, İşleme ve Ekran birbirine oklarla bağlıdır; sonraki adımda Eşik alarmı ve Kayıt listesi eklenirken bütün çalışmaya devam eder.</desc>
+  <defs>
+    <marker id="ok-gri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#166534"/>
+    </marker>
+  </defs>
+  <rect width="380" height="468" fill="#ffffff"/>
+
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Sonda toplu bütünleştirme</text>
+
+  <rect x="18" y="46" width="106" height="52" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="71" y="68" text-anchor="middle" font-weight="bold" fill="#1f2937">Sensör</text>
+  <text x="71" y="88" text-anchor="middle" fill="#475569">225</text>
+
+  <rect x="137" y="46" width="106" height="52" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="190" y="68" text-anchor="middle" font-weight="bold" fill="#1f2937">İşleme</text>
+  <text x="190" y="88" text-anchor="middle" fill="#475569">ayrı kod</text>
+
+  <rect x="256" y="46" width="106" height="52" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="309" y="68" text-anchor="middle" font-weight="bold" fill="#1f2937">Ekran</text>
+  <text x="309" y="88" text-anchor="middle" fill="#475569">22,5 °C</text>
+
+  <line x1="71" y1="98" x2="120" y2="134" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ok-gri)"/>
+  <line x1="190" y1="98" x2="190" y2="134" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ok-gri)"/>
+  <line x1="309" y1="98" x2="260" y2="134" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ok-gri)"/>
+
+  <rect x="30" y="138" width="320" height="56" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="190" y="162" text-anchor="middle" font-weight="bold" fill="#991b1b">Teslimde ilk birleştirme</text>
+  <text x="190" y="182" text-anchor="middle" fill="#991b1b">225 ≠ 22,5 °C → geç çıkan hata</text>
+
+  <line x1="18" y1="214" x2="362" y2="214" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <text x="190" y="244" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Uçtan uca ince dilim ve artımlı ek</text>
+  <text x="190" y="268" text-anchor="middle" fill="#1f4e79">1. gün: baştan sona dar akış</text>
+
+  <rect x="18" y="280" width="94" height="48" rx="6" fill="#eff6ff" stroke="#1f4e79" stroke-width="2"/>
+  <text x="65" y="309" text-anchor="middle" font-weight="bold" fill="#1e3a5f">Sensör</text>
+
+  <line x1="112" y1="304" x2="139" y2="304" stroke="#1f4e79" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <rect x="143" y="280" width="94" height="48" rx="6" fill="#eff6ff" stroke="#1f4e79" stroke-width="2"/>
+  <text x="190" y="309" text-anchor="middle" font-weight="bold" fill="#1e3a5f">İşleme</text>
+
+  <line x1="237" y1="304" x2="264" y2="304" stroke="#1f4e79" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <rect x="268" y="280" width="94" height="48" rx="6" fill="#eff6ff" stroke="#1f4e79" stroke-width="2"/>
+  <text x="315" y="309" text-anchor="middle" font-weight="bold" fill="#1e3a5f">Ekran</text>
+
+  <text x="190" y="350" text-anchor="middle" fill="#166534">Ek yeri ilk günden sınanır</text>
+  <line x1="190" y1="358" x2="190" y2="381" stroke="#166534" stroke-width="2" marker-end="url(#ok-yesil)"/>
+
+  <rect x="18" y="386" width="156" height="56" rx="6" fill="#f0fdf4" stroke="#166534" stroke-width="1.8"/>
+  <text x="96" y="410" text-anchor="middle" font-weight="bold" fill="#14532d">+ Eşik alarmı</text>
+  <text x="96" y="430" text-anchor="middle" fill="#166534">bütün çalışır</text>
+
+  <line x1="174" y1="414" x2="202" y2="414" stroke="#166534" stroke-width="2" marker-end="url(#ok-yesil)"/>
+
+  <rect x="206" y="386" width="156" height="56" rx="6" fill="#f0fdf4" stroke="#166534" stroke-width="1.8"/>
+  <text x="284" y="410" text-anchor="middle" font-weight="bold" fill="#14532d">+ Kayıt listesi</text>
+  <text x="284" y="430" text-anchor="middle" fill="#166534">bütün çalışır</text>
+</svg>

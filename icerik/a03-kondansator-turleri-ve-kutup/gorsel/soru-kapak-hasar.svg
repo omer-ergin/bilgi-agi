@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="14">
+  <title>Karttan sökülen silindirik kondansatör, yandan</title>
+  <desc>Yandan çizilmiş koyu mavi silindirik bir bacaklı kondansatör. Üst metal kapağı düz durmak yerine dışa doğru kubbe gibi kabarmış ve tepesinin ortasında ikiye ayrılıp açılmış.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+  <rect x="136" y="84" width="108" height="120" rx="10" fill="#1d3557" stroke="#0f172a" stroke-width="2"/>
+  <path d="M136 88 Q190 14 244 88 Z" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M175 46 L205 46 L190 72 Z" fill="#ffffff"/>
+  <polyline points="176,47 190,72 204,47" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="168" y1="204" x2="168" y2="238" stroke="#0f172a" stroke-width="3"/>
+  <line x1="212" y1="204" x2="212" y2="238" stroke="#0f172a" stroke-width="3"/>
+</svg>

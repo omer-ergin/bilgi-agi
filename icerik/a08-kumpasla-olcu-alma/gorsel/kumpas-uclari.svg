@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290">
+  <title>Kumpasın üç ölçme ucu</title>
+  <desc>Dijital kumpas yandan görünüşü. Alttaki büyük dış ölçme çeneleri 48,03 mm'lik bir parçayı dıştan kavrıyor. Üstteki küçük iç ölçme çeneleri dışa bakan dik ölçme yüzleriyle delik ve kanal ölçer. Ana cetvelin sağ arka ucundan uzanan ince derinlik çubuğu cep derinliğini ölçer. Sürgü üzerinde ekran ve ZERO düğmesi yer alır.</desc>
+  <rect width="380" height="290" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="2" stroke-linejoin="round" fill="#cbd5e1">
+    <!-- ana cetvel -->
+    <rect x="22" y="124" width="282" height="24"/>
+    <!-- sabit dış ölçme çenesi (ölçme yüzü x=60) -->
+    <polygon points="22,148 60,148 60,224 46,232 22,208"/>
+    <!-- sabit iç ölçme çenesi (dış ölçme yüzü x=56) -->
+    <polygon points="56,124 56,68 60,68 70,112 70,124"/>
+    <!-- derinlik çubuğu (54 px uzanmış) -->
+    <rect x="304" y="133" width="54" height="6" fill="#94a3b8"/>
+    <!-- sürgü gövdesi -->
+    <rect x="114" y="110" width="132" height="52" rx="6" fill="#e2e8f0"/>
+    <!-- hareketli dış ölçme çenesi (ölçme yüzü x=114, açıklık=54) -->
+    <polygon points="114,162 152,162 152,208 128,232 114,224"/>
+    <!-- hareketli iç ölçme çenesi (dış ölçme yüzü x=110, açıklık=54) -->
+    <polygon points="98,116 106,68 110,68 110,116 114,116 114,124 98,124"/>
+  </g>
+  <!-- ölçülen parça -->
+  <rect x="60" y="170" width="54" height="46" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- ekran ve ZERO düğmesi -->
+  <rect x="124" y="120" width="80" height="32" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="226" cy="136" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="226" cy="136" r="4" fill="#0284c7"/>
+  <!-- işaret çizgileri -->
+  <g stroke="#475569" stroke-width="1.5" fill="none">
+    <path d="M74 42 L58 66"/>
+    <path d="M226 124 L226 74"/>
+    <path d="M332 142 L316 188"/>
+    <path d="M50 234 L62 254"/>
+  </g>
+  <!-- etiketler (en küçük 14 px) -->
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="18" y="34" font-weight="600">iç ölçme çenesi</text>
+    <text x="176" y="64" font-weight="600">ZERO düğmesi</text>
+    <text x="164" y="142" font-size="16" font-weight="700" text-anchor="middle">48,03</text>
+    <text x="256" y="114">ana cetvel</text>
+    <text x="87" y="198" text-anchor="middle">parça</text>
+    <text x="242" y="208" font-weight="600">derinlik çubuğu</text>
+    <text x="18" y="274" font-weight="600">dış ölçme çenesi</text>
+  </g>
+</svg>

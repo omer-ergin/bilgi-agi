@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Küçük bir hava sızıntısının yalıtıma etkisi</title>
+  <desc>40 dB geçiş kaybı olan ağır duvar enerjinin 10 000'de birini geçirirken, alanın yüzde 0,1'i kadar açık kablo geçidi enerjinin tamamını geçirerek toplam geçişin baskın yolu olur.</desc>
+  <defs>
+    <marker id="ok-gelen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <marker id="ok-az" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="ok-cok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Küçük bir açıklık neden baskın olur?</text>
+
+  <text x="18" y="64" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Ses kaynağı</text>
+  <line x1="28" y1="100" x2="148" y2="100" stroke="#2563eb" stroke-width="4.5" marker-end="url(#ok-gelen)" />
+  <text x="18" y="138" font-family="sans-serif" font-size="14" fill="#334155">Aynı ses basıncı</text>
+  <line x1="28" y1="176" x2="148" y2="176" stroke="#2563eb" stroke-width="4.5" marker-end="url(#ok-gelen)" />
+
+  <rect x="160" y="48" width="32" height="118" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="160" y="166" width="32" height="20" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4,2" />
+  <rect x="160" y="186" width="32" height="36" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+
+  <text x="208" y="68" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Duvar (40 dB)</text>
+  <text x="208" y="88" font-family="sans-serif" font-size="14" fill="#334155">1 / 10 000 geçer</text>
+  <line x1="204" y1="102" x2="288" y2="102" stroke="#16a34a" stroke-width="1.8" marker-end="url(#ok-az)" />
+  <text x="208" y="124" font-family="sans-serif" font-size="14" fill="#475569">Alan %99,9</text>
+
+  <text x="208" y="160" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Açıklık (0 dB)</text>
+  <line x1="198" y1="176" x2="366" y2="176" stroke="#dc2626" stroke-width="5.5" marker-end="url(#ok-cok)" />
+  <text x="208" y="202" font-family="sans-serif" font-size="14" fill="#334155">Tamamı geçer</text>
+  <text x="208" y="222" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Alan %0,1 → 10× pay</text>
+</svg>

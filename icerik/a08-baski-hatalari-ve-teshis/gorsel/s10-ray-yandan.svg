@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Yandan parça görünümü</title>
+  <desc>Tabla üzerindeki uzun ve alçak bir rayın yandan görünümü. Parçanın yalnızca orta bölümü tablaya temas ediyor; sol ve sağ uçlar yukarı doğru kıvrılarak tabla ile taban arasında kama biçiminde boşluklar bırakıyor.</desc>
+
+  <rect x="30" y="176" width="340" height="12" rx="3" fill="#475569" />
+  <text x="342" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Tabla</text>
+
+  <path d="M 54 150 Q 112 174 162 176 L 54 176 Z" fill="#fee2e2" />
+  <path d="M 346 150 Q 288 174 238 176 L 346 176 Z" fill="#fee2e2" />
+
+  <path d="M 54 150 Q 112 174 162 176 L 238 176 Q 288 174 346 150 L 346 116 Q 290 130 200 130 Q 110 130 54 116 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
+  <rect x="108" y="88" width="28" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <rect x="264" y="88" width="28" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+
+  <line x1="68" y1="138" x2="332" y2="138" stroke="#93c5fd" stroke-width="1" />
+  <line x1="100" y1="154" x2="300" y2="154" stroke="#93c5fd" stroke-width="1" />
+</svg>

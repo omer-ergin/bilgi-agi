@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290">
+  <title>Datasheet sayfası ile model çıktısı karşılaştırması</title>
+  <desc>Üstte PMIC-204_RevD.pdf penceresi yer alır; üst çubukta PDF: 17 / 32, gövdede Tablo 5 altında VOUT_CFG | 0x14 | Rst: 0x20 ve STAT_REG | 0x15 | Rst: 0x00 satırları, sağ altta Basılı: s. 14 yazılıdır. Altta Model çıktısı kutusunda VOUT_CFG | 0x14 | Rst: 0x20 | s.14 ve STAT_REG | 0x15 | Rst: 0x00 | s.17 satırları bulunur.</desc>
+  <rect width="400" height="290" fill="#ffffff" />
+
+  <rect x="16" y="14" width="368" height="156" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <path d="M24,14 H376 A8,8 0 0 1 384,22 V50 H16 V22 A8,8 0 0 1 24,14 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+
+  <text x="28" y="37" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">PMIC-204_RevD.pdf</text>
+
+  <rect x="244" y="19" width="130" height="26" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="309" y="37" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">PDF: 17 / 32</text>
+
+  <text x="28" y="74" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Tablo 5 — Register Özeti</text>
+  <text x="28" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">VOUT_CFG | 0x14 | Rst: 0x20</text>
+  <text x="28" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">STAT_REG | 0x15 | Rst: 0x00</text>
+
+  <rect x="244" y="134" width="130" height="26" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+  <text x="309" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Basılı: s. 14</text>
+
+  <rect x="16" y="184" width="368" height="92" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+  <text x="28" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Model çıktısı</text>
+  <line x1="28" y1="216" x2="372" y2="216" stroke="#cbd5e1" stroke-width="1" />
+  <text x="28" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">VOUT_CFG | 0x14 | Rst: 0x20 | s.14</text>
+  <text x="28" y="264" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">STAT_REG | 0x15 | Rst: 0x00 | s.17</text>
+</svg>

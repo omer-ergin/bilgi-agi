@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Kosinüs benzerliği yöne bakar</title>
+  <desc>Orijinden çıkan dört vektör: Soru vektörü ile aynı yöndeki kısa A ve uzun A' vektörleri arasında dar açı bulunur; ilgisiz B vektörü ise geniş bir açıyla ayrılır.</desc>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+    </marker>
+  </defs>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kosinüs benzerliği yöne bakar</text>
+
+  
+  <line x1="48" y1="220" x2="378" y2="220" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="48" y1="220" x2="48" y2="42" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <path d="M 99 188 A 60 60 0 0 0 58 161" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3" />
+  <text x="86" y="138" font-family="sans-serif" font-size="14" fill="#b91c1c">geniş açı</text>
+
+  
+  <path d="M 138 191 A 95 95 0 0 0 128 170" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="234" y="148" font-family="sans-serif" font-size="14" fill="#15803d">dar açı</text>
+
+  
+  <line x1="48" y1="220" x2="334" y2="127" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ok-yesil)" />
+  
+  <line x1="48" y1="220" x2="195" y2="172" stroke="#15803d" stroke-width="3.5" marker-end="url(#ok-yesil)" />
+
+  
+  <line x1="48" y1="220" x2="244" y2="97" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#ok-mavi)" />
+
+  
+  <line x1="48" y1="220" x2="77" y2="62" stroke="#b91c1c" stroke-width="3" marker-end="url(#ok-kirmizi)" />
+
+  
+  <text x="252" y="96" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Soru</text>
+  <text x="195" y="198" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">A (kısa)</text>
+  <text x="378" y="118" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">A' (uzun)</text>
+  <text x="88" y="66" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">B (ilgisiz)</text>
+
+  
+  <text x="200" y="246" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">A ve A' aynı yönde: benzerlikleri eşit</text>
+</svg>

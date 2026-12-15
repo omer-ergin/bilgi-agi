@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 185" width="400" height="185">
+  <title>Kablosuz bağlantı şeması</title>
+  <desc>Soldan sağa üç kutu yer alır: Teknisyen tableti, Ölçüm kutusu ve Bina ağı. Bir ok Teknisyen tabletinden Ölçüm kutusuna, ikinci bir ok ise Ölçüm kutusundan Bina ağına doğru gider. Alt not ok yönünün ağa katılandan ağı açana doğru olduğunu belirtir.</desc>
+  <rect x="0" y="0" width="400" height="185" fill="#ffffff"/>
+
+  <defs>
+    <marker id="ok2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Saha düzeneği bağlantıları</text>
+
+  <rect x="18" y="56" width="100" height="58" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+  <text x="68" y="81" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Teknisyen</text>
+  <text x="68" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">tableti</text>
+
+  <line x1="122" y1="85" x2="144" y2="85" stroke="#334155" stroke-width="2" marker-end="url(#ok2)"/>
+
+  <rect x="150" y="56" width="100" height="58" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2.2"/>
+  <text x="200" y="81" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Ölçüm</text>
+  <text x="200" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">kutusu</text>
+
+  <line x1="254" y1="85" x2="276" y2="85" stroke="#334155" stroke-width="2" marker-end="url(#ok2)"/>
+
+  <rect x="282" y="56" width="100" height="58" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+  <text x="332" y="81" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Bina</text>
+  <text x="332" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">ağı</text>
+
+  <text x="200" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Ok yönü: ağa katılan → ağı açan</text>
+</svg>

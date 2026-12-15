@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 426" font-family="sans-serif" font-size="14">
+  <title>Üç cihaz ve bir NAT yönlendiricisinden oluşan atölye ağı şeması</title>
+  <desc>Maske 255.255.255.0 olarak belirtilen yerel ağ kutusunda üç cihaz bulunur. Cihaz A: IP 172.16.8.12, Geçit 172.16.8.1. Cihaz B: IP 172.16.8.45, Geçit boş. Cihaz C: IP 172.16.9.20, Geçit 172.16.8.1. Yerel ağ kutusunun altında LAN adresi 172.16.8.1 ve genel adresi 203.0.113.25 olan NAT yönlendiricisi, onun altında ise Dış sunucu (İnternet) yer alır.</desc>
+  <rect width="380" height="426" fill="#ffffff"/>
+  <text x="190" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Atölye ağı (Maske: 255.255.255.0)</text>
+  <rect x="14" y="34" width="352" height="208" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="26" y="48" width="156" height="78" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="104" y="72" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Cihaz A</text>
+  <text x="104" y="94" text-anchor="middle" font-size="14" fill="#334155">172.16.8.12</text>
+  <text x="104" y="114" text-anchor="middle" font-size="14" fill="#475569">Geçit: 172.16.8.1</text>
+  <rect x="198" y="48" width="156" height="78" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="276" y="72" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Cihaz B</text>
+  <text x="276" y="94" text-anchor="middle" font-size="14" fill="#334155">172.16.8.45</text>
+  <text x="276" y="114" text-anchor="middle" font-size="14" fill="#475569">Geçit: (boş)</text>
+  <rect x="112" y="146" width="156" height="78" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="190" y="170" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Cihaz C</text>
+  <text x="190" y="192" text-anchor="middle" font-size="14" fill="#334155">172.16.9.20</text>
+  <text x="190" y="212" text-anchor="middle" font-size="14" fill="#475569">Geçit: 172.16.8.1</text>
+  <line x1="190" y1="242" x2="190" y2="270" stroke="#475569" stroke-width="2.5"/>
+  <rect x="66" y="270" width="248" height="74" rx="8" fill="#eff6ff" stroke="#1d5fa7" stroke-width="2"/>
+  <text x="190" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Yönlendirici (NAT)</text>
+  <text x="190" y="315" text-anchor="middle" font-size="14" fill="#334155">LAN: 172.16.8.1</text>
+  <text x="190" y="335" text-anchor="middle" font-size="14" fill="#334155">Genel: 203.0.113.25</text>
+  <line x1="190" y1="344" x2="190" y2="370" stroke="#475569" stroke-width="2.5"/>
+  <rect x="92" y="370" width="196" height="42" rx="6" fill="#f1f5f9" stroke="#1e293b" stroke-width="2"/>
+  <text x="190" y="396" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Dış sunucu (İnternet)</text>
+</svg>

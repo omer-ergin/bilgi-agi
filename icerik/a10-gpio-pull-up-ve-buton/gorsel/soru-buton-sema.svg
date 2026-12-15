@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <rect width="400" height="200" fill="#ffffff" />
+  <title>Buton bağlantı şeması</title>
+  <desc>Bir ESP32 modülünde GPIO35 pini, bir basmalı buton üzerinden doğrudan GND hattına bağlanmış; hatta başka bileşen bulunmuyor.</desc>
+
+  
+  <rect x="24" y="32" width="124" height="136" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2" />
+  <text x="86" y="64" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">ESP32</text>
+  <text x="138" y="105" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">GPIO35</text>
+
+  
+  <line x1="148" y1="100" x2="224" y2="100" stroke="#334155" stroke-width="2.5" />
+  <circle cx="224" cy="100" r="3.5" fill="#334155" />
+  <circle cx="272" cy="100" r="3.5" fill="#334155" />
+  <line x1="224" y1="88" x2="272" y2="88" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="248" y1="88" x2="248" y2="74" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="238" y1="74" x2="258" y2="74" stroke="#0f172a" stroke-width="2.5" />
+  <text x="248" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Buton</text>
+
+  
+  <line x1="272" y1="100" x2="328" y2="100" stroke="#334155" stroke-width="2.5" />
+  <line x1="328" y1="100" x2="328" y2="136" stroke="#334155" stroke-width="2.5" />
+  <line x1="312" y1="136" x2="344" y2="136" stroke="#334155" stroke-width="2.5" />
+  <line x1="318" y1="142" x2="338" y2="142" stroke="#334155" stroke-width="2.5" />
+  <line x1="323" y1="148" x2="333" y2="148" stroke="#334155" stroke-width="2.5" />
+  <text x="328" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">GND</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 306" width="400" height="306" role="img" aria-labelledby="t4 d4">
+  <title id="t4">cizim_studio uygulamasının süreç ve bellek ekranı</title>
+  <desc id="d4">Üstte Toplam RAM yüzde 84 ve 13,4 GB / 16 GB çubuğu bulunur. Altta cizim_studio grubu 940 MB toplam değerle açık görünür; üç alt satır pencere PID 2044 180 MB, motor PID 2088 610 MB ve aktarım PID 2115 150 MB olarak listelenmiştir.</desc>
+  <rect x="0" y="0" width="400" height="306" fill="#ffffff"/>
+
+  <!-- Toplam RAM kartı -->
+  <rect x="14" y="14" width="372" height="62" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Toplam RAM: %84 (13,4 / 16 GB)</text>
+  <rect x="28" y="48" width="344" height="12" rx="4" fill="#e2e8f0"/>
+  <rect x="28" y="48" width="289" height="12" rx="4" fill="#64748b"/>
+
+  <!-- Tablo -->
+  <rect x="14" y="92" width="372" height="198" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <rect x="15" y="93" width="370" height="34" rx="6" fill="#e2e8f0"/>
+  <text x="28" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Süreç</text>
+  <text x="218" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">PID</text>
+  <text x="372" y="115" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Özel bellek</text>
+
+  <!-- Grup satırı -->
+  <rect x="15" y="127" width="370" height="38" fill="#f1f5f9"/>
+  <text x="28" y="151" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">▼ cizim_studio (3)</text>
+  <text x="218" y="151" font-family="sans-serif" font-size="14" fill="#475569">grup</text>
+  <text x="372" y="151" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">940 MB</text>
+
+  <!-- Alt süreç 1 -->
+  <line x1="15" y1="165" x2="385" y2="165" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="189" font-family="sans-serif" font-size="14" fill="#334155">pencere</text>
+  <text x="218" y="189" font-family="sans-serif" font-size="14" fill="#334155">2044</text>
+  <text x="372" y="189" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">180 MB</text>
+
+  <!-- Alt süreç 2 -->
+  <line x1="15" y1="205" x2="385" y2="205" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="229" font-family="sans-serif" font-size="14" fill="#334155">motor</text>
+  <text x="218" y="229" font-family="sans-serif" font-size="14" fill="#334155">2088</text>
+  <text x="372" y="229" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">610 MB</text>
+
+  <!-- Alt süreç 3 -->
+  <line x1="15" y1="245" x2="385" y2="245" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="269" font-family="sans-serif" font-size="14" fill="#334155">aktarım</text>
+  <text x="218" y="269" font-family="sans-serif" font-size="14" fill="#334155">2115</text>
+  <text x="372" y="269" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">150 MB</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <rect width="400" height="230" fill="#ffffff" />
+  <title>Sabit girişte tepe-tepe ve RMS gürültü karşılaştırması</title>
+  <desc>Sabit girişte bir ortalama etrafında oynayan okumalar. En yüksek tepe ile en düşük çukur arasındaki tepe-tepe aralığı, ortalama etrafındaki mavi RMS bandından belirgin biçimde daha geniştir.</desc>
+
+  <text x="18" y="26" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sabit girişte gürültü ölçüsü</text>
+
+  
+  <rect x="40" y="104" width="208" height="40" fill="#dbeafe" />
+
+  
+  <line x1="40" y1="46" x2="40" y2="202" stroke="#475569" stroke-width="1.5" />
+  <line x1="40" y1="202" x2="250" y2="202" stroke="#475569" stroke-width="1.5" />
+
+  
+  <line x1="40" y1="124" x2="250" y2="124" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4" />
+
+  
+  <line x1="130" y1="60" x2="314" y2="60" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="202" y1="188" x2="314" y2="188" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3" />
+
+  
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="46,130 60,114 74,136 88,108 102,126 116,142 130,60 144,132 158,112 172,138 186,106 202,188 216,118 230,134 244,116" />
+
+  
+  <circle cx="130" cy="60" r="3.5" fill="#dc2626" />
+  <circle cx="202" cy="188" r="3.5" fill="#dc2626" />
+
+  
+  <line x1="258" y1="104" x2="258" y2="144" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="253" y1="104" x2="263" y2="104" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="253" y1="144" x2="263" y2="144" stroke="#1d4ed8" stroke-width="2" />
+  <text x="268" y="129" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">RMS</text>
+
+  
+  <line x1="316" y1="60" x2="316" y2="188" stroke="#dc2626" stroke-width="2" />
+  <line x1="311" y1="60" x2="321" y2="60" stroke="#dc2626" stroke-width="2" />
+  <line x1="311" y1="188" x2="321" y2="188" stroke="#dc2626" stroke-width="2" />
+  <text x="326" y="118" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Tepe-</text>
+  <text x="326" y="136" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">tepe</text>
+
+  
+  <text x="14" y="58" font-family="sans-serif" font-size="14" fill="#334155">mV</text>
+  <text x="145" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Okuma sırası</text>
+</svg>

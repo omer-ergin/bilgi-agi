@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 274">
+  <title>Büyük gövdede parça numarası ve küçük SMD gövdede kısa marking kodu</title>
+  <desc>Üst kutuda 14 bacaklı büyük bir entegrede iki satır yazı görülüyor: üst satırda 74HC00N parça numarası, alt satırda 2418E tarih ve parti kodu olarak ayrılmış. Alt kutuda 5 bacaklı çok küçük bir yüzey montajlı gövdede yalnız A7W kısa kodu yazıyor ve bacak sayısıyla birlikte aranması gerektiği belirtiliyor.</desc>
+  <rect width="380" height="274" fill="#ffffff"/>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#0369a1"/>
+    </marker>
+    <marker id="ok-gri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Üst kutu: Büyük gövde -->
+    <rect x="12" y="12" width="356" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="34" font-weight="bold">Büyük gövde: satırları ayır</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="33" y="48" width="9" height="12"/><rect x="52" y="48" width="9" height="12"/>
+      <rect x="71" y="48" width="9" height="12"/><rect x="90" y="48" width="9" height="12"/>
+      <rect x="109" y="48" width="9" height="12"/><rect x="128" y="48" width="9" height="12"/>
+      <rect x="147" y="48" width="9" height="12"/>
+      <rect x="33" y="108" width="9" height="12"/><rect x="52" y="108" width="9" height="12"/>
+      <rect x="71" y="108" width="9" height="12"/><rect x="90" y="108" width="9" height="12"/>
+      <rect x="109" y="108" width="9" height="12"/><rect x="128" y="108" width="9" height="12"/>
+      <rect x="147" y="108" width="9" height="12"/>
+    </g>
+    <rect x="24" y="60" width="144" height="48" rx="3" fill="#334155"/>
+    <path d="M24 76A8 8 0 0 1 24 92Z" fill="#f8fafc"/>
+    <text x="100" y="81" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">74HC00N</text>
+    <text x="100" y="100" font-size="14" fill="#cbd5e1" text-anchor="middle">2418E</text>
+    <line x1="174" y1="75" x2="198" y2="75" stroke="#0369a1" stroke-width="2" marker-end="url(#ok-mavi)"/>
+    <line x1="174" y1="96" x2="198" y2="96" stroke="#64748b" stroke-width="2" marker-end="url(#ok-gri)"/>
+    <text x="206" y="80" fill="#0369a1" font-weight="bold">Parça numarası</text>
+    <text x="206" y="101" fill="#475569">Tarih / parti kodu</text>
+
+    <!-- Alt kutu: Küçük SMD -->
+    <rect x="12" y="144" width="356" height="118" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="26" y="166" font-weight="bold">Küçük SMD: kısa kod (marking)</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="64" y="176" width="12" height="16"/>
+      <rect x="118" y="176" width="12" height="16"/>
+      <rect x="64" y="232" width="12" height="16"/>
+      <rect x="91" y="232" width="12" height="16"/>
+      <rect x="118" y="232" width="12" height="16"/>
+    </g>
+    <rect x="54" y="192" width="86" height="40" rx="3" fill="#334155"/>
+    <text x="97" y="218" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">A7W</text>
+    <text x="166" y="200" font-weight="bold">Tek başına yetmez.</text>
+    <text x="166" y="222" fill="#475569">Kodu bacak sayısı ve</text>
+    <text x="166" y="242" fill="#475569">kılıfla birlikte ara.</text>
+  </g>
+</svg>

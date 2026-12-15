@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>10 V besleme ve 200 Ω yükte kesim, yarı açık ve doyum güç karşılaştırması</title>
+  <desc>Üç sütunlu karşılaştırma: Kesimde Vce = 10 V, Ic = 0 mA, güç 0 mW. Yarı açık durumda Vce = 5 V, Ic = 25 mA, güç 125 mW. Doyumda Vce en çok 0,3 V, Ic yaklaşık 50 mA, güç en çok 15 mW.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">10 V besleme, 200 Ω yükte transistör gücü</text>
+
+  
+  <rect x="12" y="42" width="118" height="224" rx="8" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5" />
+  <text x="71" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#495057">Kesim</text>
+  <text x="71" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#212529">Vce = 10 V</text>
+  <text x="71" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#212529">Ic = 0 mA</text>
+  <line x1="26" y1="124" x2="116" y2="124" stroke="#dee2e6" stroke-width="1" />
+  <line x1="26" y1="248" x2="116" y2="248" stroke="#adb5bd" stroke-width="1.5" />
+  <rect x="47" y="246" width="48" height="2" fill="#868e96" />
+  <text x="71" y="234" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#495057">0 mW</text>
+
+  
+  <rect x="141" y="42" width="118" height="224" rx="8" fill="#fff5f5" stroke="#ffa8a8" stroke-width="1.5" />
+  <text x="200" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c92a2a">Yarı açık</text>
+  <text x="200" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#212529">Vce = 5 V</text>
+  <text x="200" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#212529">Ic = 25 mA</text>
+  <line x1="155" y1="124" x2="245" y2="124" stroke="#ffc9c9" stroke-width="1" />
+  <line x1="155" y1="248" x2="245" y2="248" stroke="#adb5bd" stroke-width="1.5" />
+  <rect x="176" y="168" width="48" height="80" rx="3" fill="#e03131" />
+  <text x="200" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c92a2a">125 mW</text>
+
+  
+  <rect x="270" y="42" width="118" height="224" rx="8" fill="#ebfbee" stroke="#8ce99a" stroke-width="1.5" />
+  <text x="329" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2b8a3e">Doyum</text>
+  <text x="329" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#212529">Vce ≤ 0,3 V</text>
+  <text x="329" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#212529">Ic ≈ 50 mA</text>
+  <line x1="284" y1="124" x2="374" y2="124" stroke="#b2f2bb" stroke-width="1" />
+  <line x1="284" y1="248" x2="374" y2="248" stroke="#adb5bd" stroke-width="1.5" />
+  <rect x="305" y="238" width="48" height="10" rx="2" fill="#2f9e44" />
+  <text x="329" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2b8a3e">≤ 15 mW</text>
+</svg>

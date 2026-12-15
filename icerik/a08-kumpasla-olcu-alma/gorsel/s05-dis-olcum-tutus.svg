@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250">
+  <title>Dış çenelerle tutulan metal blok</title>
+  <desc>Üstten görünüş. Dikdörtgen bir blok kumpasın dış ölçme çeneleri arasında duruyor; kumpas gövdesi bloğun yan kenarlarına dik değil açılı konumda, çeneler bloğun karşılıklı iki köşesine temas ediyor. Ekranda sayı yok.</desc>
+  <rect width="380" height="250" fill="#ffffff"/>
+  <!-- dikdörtgen blok: x=76..156 (w=80), y=132..182 (h=50), merkez=(116,157) -->
+  <rect x="76" y="132" width="80" height="50" fill="#fde68a" stroke="#0f172a" stroke-width="2"/>
+  <!-- kumpas: -18° döndürülmüş, çene iç yüzleri blok köşelerine tam değiyor -->
+  <!-- yarım açıklık = 40*cos(18°) + 25*sin(18°) = 38.04 + 7.73 = 45.77 -->
+  <g transform="translate(116 157) rotate(-18)">
+    <g stroke="#0f172a" stroke-width="2" stroke-linejoin="round" fill="#cbd5e1">
+      <!-- ana cetvel -->
+      <rect x="-82" y="-76" width="276" height="24"/>
+      <!-- sabit dış çene (ölçme yüzü x = -45.8) -->
+      <polygon points="-82,-52 -45.8,-52 -45.8,44 -60,54 -82,34"/>
+      <!-- sabit üst çene -->
+      <polygon points="-50,-76 -50,-118 -46,-118 -38,-84 -38,-76"/>
+      <!-- sürgü -->
+      <rect x="45.8" y="-90" width="120" height="52" rx="6" fill="#e2e8f0"/>
+      <!-- hareketli dış çene (ölçme yüzü x = +45.8) -->
+      <polygon points="45.8,-38 82,-38 82,34 60,54 45.8,44"/>
+      <!-- hareketli üst çene -->
+      <polygon points="36,-82 42,-118 46,-118 46,-76 36,-76"/>
+      <!-- arka çubuk -->
+      <rect x="194" y="-67" width="42" height="6" fill="#94a3b8"/>
+    </g>
+    <rect x="56" y="-80" width="74" height="32" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="148" cy="-64" r="9" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  </g>
+</svg>

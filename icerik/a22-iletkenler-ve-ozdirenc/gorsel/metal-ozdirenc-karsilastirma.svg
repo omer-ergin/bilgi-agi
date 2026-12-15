@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+  <title>Dört metalin 20 °C özdirenç karşılaştırması</title>
+  <desc>20 °C sıcaklıkta dört metalin özdirenç çubuk grafiği (× 10⁻⁸ Ω·m): gümüş 1,59, bakır 1,68, altın 2,44, alüminyum 2,82.</desc>
+  <rect width="400" height="225" fill="#ffffff"/>
+  <text x="20" y="28" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">20 °C'de özdirenç (× 10⁻⁸ Ω·m)</text>
+  <text x="20" y="49" font-family="sans-serif" font-size="14" fill="#475569">Küçük değer = daha iyi iletken</text>
+
+  <text x="20" y="86" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Gümüş</text>
+  <rect x="115" y="69" width="111" height="24" rx="3" fill="#64748b"/>
+  <text x="234" y="86" font-family="sans-serif" font-size="14" fill="#0f172a">1,59</text>
+
+  <text x="20" y="124" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Bakır</text>
+  <rect x="115" y="107" width="118" height="24" rx="3" fill="#c2410c"/>
+  <text x="241" y="124" font-family="sans-serif" font-size="14" fill="#0f172a">1,68</text>
+
+  <text x="20" y="162" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Altın</text>
+  <rect x="115" y="145" width="171" height="24" rx="3" fill="#ca8a04"/>
+  <text x="294" y="162" font-family="sans-serif" font-size="14" fill="#0f172a">2,44</text>
+
+  <text x="20" y="200" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Alüminyum</text>
+  <rect x="115" y="183" width="197" height="24" rx="3" fill="#2563eb"/>
+  <text x="320" y="200" font-family="sans-serif" font-size="14" fill="#0f172a">2,82</text>
+</svg>
+

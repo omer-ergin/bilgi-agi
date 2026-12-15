@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330">
+  <rect x="0" y="0" width="400" height="330" fill="#ffffff"/>
+  <title>İkili aramada aralığın üç turda daralması</title>
+  <desc>Artan sıralı [14, 23, 31, 45, 52, 68, 79] listesinde 52 aranıyor. Tur 1'de sıra 3'teki 45 incelenir ve 0-3 arası elenir. Tur 2'de sıra 5'teki 68 incelenir ve 5-6 arası elenir. Tur 3'te kalan tek eleman sıra 4'teki 52 ile eşleşir.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Hedef: 52 — her turda yarısı elenir</text>
+
+  <text x="44" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">0</text>
+  <text x="96" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">1</text>
+  <text x="148" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">2</text>
+  <text x="200" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">3</text>
+  <text x="252" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">4</text>
+  <text x="304" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">5</text>
+  <text x="356" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">6</text>
+
+  <!-- Tur 1 -->
+  <text x="20" y="78" font-family="sans-serif" font-size="14" fill="#334155">Tur 1: alt=0, ust=6, orta=3 (45 &lt; 52)</text>
+  <rect x="20" y="88" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="72" y="88" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="124" y="88" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="176" y="88" width="48" height="40" rx="5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="228" y="88" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="280" y="88" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="332" y="88" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="44" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">14</text>
+  <text x="96" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">23</text>
+  <text x="148" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">31</text>
+  <text x="200" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">45</text>
+  <text x="252" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">52</text>
+  <text x="304" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">68</text>
+  <text x="356" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">79</text>
+
+  <!-- Tur 2 -->
+  <text x="20" y="156" font-family="sans-serif" font-size="14" fill="#334155">Tur 2: alt=4, ust=6, orta=5 (68 &gt; 52)</text>
+  <rect x="20" y="166" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="72" y="166" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="124" y="166" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="176" y="166" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="228" y="166" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="280" y="166" width="48" height="40" rx="5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="332" y="166" width="48" height="40" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="44" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">14</text>
+  <text x="96" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">23</text>
+  <text x="148" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">31</text>
+  <text x="200" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">45</text>
+  <text x="252" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">52</text>
+  <text x="304" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">68</text>
+  <text x="356" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">79</text>
+
+  <!-- Tur 3 -->
+  <text x="20" y="234" font-family="sans-serif" font-size="14" fill="#334155">Tur 3: alt=4, ust=4, orta=4 (bulundu)</text>
+  <rect x="20" y="244" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="72" y="244" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="124" y="244" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="176" y="244" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="228" y="244" width="48" height="40" rx="5" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <rect x="280" y="244" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="332" y="244" width="48" height="40" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="44" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">14</text>
+  <text x="96" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">23</text>
+  <text x="148" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">31</text>
+  <text x="200" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">45</text>
+  <text x="252" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">52</text>
+  <text x="304" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">68</text>
+  <text x="356" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">79</text>
+
+  <!-- Gosterge -->
+  <rect x="20" y="302" width="14" height="14" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="40" y="314" font-family="sans-serif" font-size="14" fill="#334155">orta</text>
+  <rect x="92" y="302" width="14" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="112" y="314" font-family="sans-serif" font-size="14" fill="#334155">elendi</text>
+  <rect x="176" y="302" width="14" height="14" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="196" y="314" font-family="sans-serif" font-size="14" fill="#334155">bulundu</text>
+</svg>
+

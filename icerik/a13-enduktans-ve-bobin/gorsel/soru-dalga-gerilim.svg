@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" width="400" height="226">
+  <title>Dört bölgeli akım-zaman grafiği</title>
+  <desc>Bir bobinden geçen akımın 0 ile 12 ms arasındaki değişimi. 1. bölgede 0-4 ms arası akım 0 A'dan 2 A'ya doğrusal yükselir. 2. bölgede 4-8 ms arası 2 A'da sabit kalır. 3. bölgede 8-9 ms arası 2 A'dan 0 A'ya doğrusal düşer. 4. bölgede 9-12 ms arası 0 A'da sabit kalır.</desc>
+  <rect x="0" y="0" width="400" height="226" fill="#ffffff" />
+
+  
+  <text x="18" y="24" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Akım (A)</text>
+
+  
+  <line x1="56" y1="62" x2="366" y2="62" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="117" x2="366" y2="117" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="156" y1="42" x2="156" y2="172" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="256" y1="42" x2="256" y2="172" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="281" y1="42" x2="281" y2="172" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="356" y1="42" x2="356" y2="172" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  
+  <line x1="56" y1="38" x2="56" y2="172" stroke="#334155" stroke-width="1.8" />
+  <line x1="56" y1="172" x2="376" y2="172" stroke="#334155" stroke-width="1.8" />
+
+  
+  <text x="46" y="67" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">2</text>
+  <text x="46" y="122" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">1</text>
+  <text x="46" y="177" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">0</text>
+
+  
+  <text x="56" y="193" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">0</text>
+  <text x="156" y="193" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">4</text>
+  <text x="256" y="193" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">8</text>
+  <text x="281" y="193" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">9</text>
+  <text x="356" y="193" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">12</text>
+  <text x="380" y="214" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">Zaman (ms)</text>
+
+  
+  <text x="106" y="48" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+  <text x="206" y="48" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+  <text x="269" y="48" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="319" y="48" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+
+  
+  <polyline points="56,172 156,62 256,62 281,172 356,172" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" />
+</svg>

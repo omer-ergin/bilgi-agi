@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 274" width="400" height="274">
+  <rect x="0" y="0" width="400" height="274" fill="#ffffff" />
+  <title>SWOT çapraz eşleştirme ve dört eylem türü</title>
+  <desc>İç kutular olan güçlü yön ve zayıf yönün, dış kutular olan fırsat ve tehditle kesişiminden doğan dört eylem türü: fırsatı yakala, etkiyi azalt, açığı kapat ve önlem al.</desc>
+
+  <text x="55" y="37" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#424242">Eşleşme</text>
+
+  <rect x="106" y="14" width="136" height="36" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" />
+  <text x="174" y="37" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0d47a1">Fırsat</text>
+
+  <rect x="250" y="14" width="136" height="36" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.5" />
+  <text x="318" y="37" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b71c1c">Tehdit</text>
+
+  <rect x="14" y="60" width="82" height="94" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" />
+  <text x="55" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5e20">Güçlü</text>
+  <text x="55" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5e20">yön</text>
+
+  <rect x="14" y="164" width="82" height="94" rx="6" fill="#fff3e0" stroke="#e65100" stroke-width="1.5" />
+  <text x="55" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#bf360c">Zayıf</text>
+  <text x="55" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#bf360c">yön</text>
+
+  <rect x="106" y="60" width="136" height="94" rx="8" fill="#f1f8e9" stroke="#2e7d32" stroke-width="2" />
+  <text x="174" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5e20">Fırsatı yakala</text>
+  <text x="174" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Gücü fırsata</text>
+  <text x="174" y="134" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">yönelt</text>
+
+  <rect x="250" y="60" width="136" height="94" rx="8" fill="#f5f5f5" stroke="#757575" stroke-width="1.5" />
+  <text x="318" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#212121">Etkiyi azalt</text>
+  <text x="318" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Güçle tehdidi</text>
+  <text x="318" y="134" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">dengele</text>
+
+  <rect x="106" y="164" width="136" height="94" rx="8" fill="#f5f5f5" stroke="#757575" stroke-width="1.5" />
+  <text x="174" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#212121">Açığı kapat</text>
+  <text x="174" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Fırsat için</text>
+  <text x="174" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">eksik gider</text>
+
+  <rect x="250" y="164" width="136" height="94" rx="8" fill="#fbe9e7" stroke="#c62828" stroke-width="2" />
+  <text x="318" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b71c1c">Önlem al</text>
+  <text x="318" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Kırılganlığı</text>
+  <text x="318" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">önceden kes</text>
+</svg>

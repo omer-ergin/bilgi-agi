@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286">
+  <rect x="0" y="0" width="400" height="286" fill="#ffffff" />
+  <title>Boşluğun elektronlara ters yönde hareketi</title>
+  <desc>İki adımda sabit kafes bağları gösterilir. Üstte üçüncü bağdaki elektron sağdaki boşluğa atlar; altta boşluk bir adım sola kaymış görünür.</desc>
+
+  <text x="20" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Elektron atladıkça boşluk ters yöne kayar</text>
+
+  
+  <rect x="14" y="48" width="372" height="92" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+  <text x="28" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">1. An</text>
+
+  <g fill="#ffffff" stroke="#94a3b8" stroke-width="1.5">
+    <circle cx="76" cy="106" r="18" />
+    <circle cx="158" cy="106" r="18" />
+    <circle cx="240" cy="106" r="18" />
+    <circle cx="322" cy="106" r="18" />
+  </g>
+  <g fill="#1d4ed8">
+    <circle cx="76" cy="106" r="7" />
+    <circle cx="158" cy="106" r="7" />
+    <circle cx="240" cy="106" r="7" />
+  </g>
+  <circle cx="322" cy="106" r="8" fill="#ffffff" stroke="#c2410c" stroke-width="2.2" stroke-dasharray="3,2" />
+
+  
+  <path d="M 248 87 Q 281 69 313 86" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" />
+  <polygon points="317,88 308,80 307,89" fill="#1d4ed8" />
+  <text x="281" y="67" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">elektron →</text>
+
+  
+  <rect x="14" y="152" width="372" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+  <text x="28" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">2. An</text>
+
+  <g fill="#ffffff" stroke="#94a3b8" stroke-width="1.5">
+    <circle cx="76" cy="204" r="18" />
+    <circle cx="158" cy="204" r="18" />
+    <circle cx="240" cy="204" r="18" />
+    <circle cx="322" cy="204" r="18" />
+  </g>
+  <g fill="#1d4ed8">
+    <circle cx="76" cy="204" r="7" />
+    <circle cx="158" cy="204" r="7" />
+    <circle cx="322" cy="204" r="7" />
+  </g>
+  <circle cx="240" cy="204" r="8" fill="#ffffff" stroke="#c2410c" stroke-width="2.2" stroke-dasharray="3,2" />
+
+  
+  <line x1="316" y1="234" x2="249" y2="234" stroke="#c2410c" stroke-width="2" stroke-linecap="round" />
+  <polygon points="244,234 253,229 253,239" fill="#c2410c" />
+
+  <text x="28" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Atomlar sabit kalır</text>
+  <text x="295" y="256" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c2410c">← boşluk sola kayar</text>
+</svg>

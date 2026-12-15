@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 284">
+  <title>Dört noktanın GND'ye göre potansiyel seviyeleri</title>
+  <desc>Dikey bir eksende dört noktanın GND'ye göre potansiyel seviyeleri gösterilmiş: A (GND) 0 V, B 2 V, C 6 V ve D 9 V. Sağda B ile C seviyeleri arasında soru işareti bulunuyor.</desc>
+  <rect width="360" height="284" fill="#ffffff"/>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="180" y="28" text-anchor="middle" font-size="15" font-weight="bold">Noktaların GND'ye göre seviyeleri</text>
+
+    <!-- Dikey eksen -->
+    <line x1="130" y1="54" x2="130" y2="258" stroke="#334155" stroke-width="2.5"/>
+
+    <!-- Yatay kılavuzlar -->
+    <g stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="130" y1="68" x2="210" y2="68"/>
+      <line x1="130" y1="128" x2="262" y2="128"/>
+      <line x1="130" y1="208" x2="262" y2="208"/>
+      <line x1="130" y1="248" x2="210" y2="248"/>
+    </g>
+
+    <!-- Düğüm noktaları -->
+    <circle cx="130" cy="68" r="6" fill="#0369a1"/>
+    <circle cx="130" cy="128" r="6" fill="#0369a1"/>
+    <circle cx="130" cy="208" r="6" fill="#0369a1"/>
+    <circle cx="130" cy="248" r="6" fill="#334155"/>
+
+    <!-- Sol etiketler -->
+    <text x="114" y="73" text-anchor="end" font-size="15" font-weight="bold">D</text>
+    <text x="114" y="133" text-anchor="end" font-size="15" font-weight="bold">C</text>
+    <text x="114" y="213" text-anchor="end" font-size="15" font-weight="bold">B</text>
+    <text x="114" y="253" text-anchor="end" font-size="15" font-weight="bold">A (GND)</text>
+
+    <!-- Sağ seviye değerleri -->
+    <text x="150" y="73" font-size="15">9 V</text>
+    <text x="150" y="133" font-size="15">6 V</text>
+    <text x="150" y="213" font-size="15">2 V</text>
+    <text x="150" y="253" font-size="15">0 V</text>
+
+    <!-- B-C aralığı işareti -->
+    <path d="M254 128 H266 V208 H254" fill="none" stroke="#b45309" stroke-width="2.2"/>
+    <text x="282" y="174" font-size="18" font-weight="bold" fill="#b45309">?</text>
+  </g>
+</svg>

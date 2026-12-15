@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <rect width="400" height="316" fill="#ffffff" />
+  <title>50 Hz sinüs dalgasının 500 Hz ve 100 Hz ile örneklenmesi</title>
+  <desc>Üst grafikte 20 ms periyotlu 50 Hz sinüs dalgası 500 Hz (2 ms aralık) ile örnekleniyor; periyot başına 10 örnek düştüğü için birleştirilen noktalar dalganın biçimini koruyor. Alt grafikte aynı dalga 100 Hz (10 ms aralık) ile örnekleniyor; periyot başına 2 örnek keskin kırıklı bir çizgi oluşturuyor.</desc>
+
+  
+  <text x="16" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">500 Hz — periyot başına 10 örnek</text>
+
+  
+  <line x1="26" y1="82" x2="346" y2="82" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <polyline points="26,82 34,71.5 42,62 50,54.5 58,49.7 66,48 74,49.7 82,54.5 90,62 98,71.5 106,82 114,92.5 122,102 130,109.5 138,114.3 146,116 154,114.3 162,109.5 170,102 178,92.5 186,82 194,71.5 202,62 210,54.5 218,49.7 226,48 234,49.7 242,54.5 250,62 258,71.5 266,82 274,92.5 282,102 290,109.5 298,114.3 306,116 314,114.3 322,109.5 330,102 338,92.5 346,82" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
+
+  
+  <polyline points="26,82 42,62 58,49.7 74,49.7 90,62 106,82 122,102 138,114.3 154,114.3 170,102 186,82 202,62 218,49.7 234,49.7 250,62 266,82 282,102 298,114.3 314,114.3 330,102 346,82" fill="none" stroke="#0284c7" stroke-width="2" />
+  <circle cx="26" cy="82" r="3.5" fill="#0284c7" />
+  <circle cx="42" cy="62" r="3.5" fill="#0284c7" />
+  <circle cx="58" cy="49.7" r="3.5" fill="#0284c7" />
+  <circle cx="74" cy="49.7" r="3.5" fill="#0284c7" />
+  <circle cx="90" cy="62" r="3.5" fill="#0284c7" />
+  <circle cx="106" cy="82" r="3.5" fill="#0284c7" />
+  <circle cx="122" cy="102" r="3.5" fill="#0284c7" />
+  <circle cx="138" cy="114.3" r="3.5" fill="#0284c7" />
+  <circle cx="154" cy="114.3" r="3.5" fill="#0284c7" />
+  <circle cx="170" cy="102" r="3.5" fill="#0284c7" />
+  <circle cx="186" cy="82" r="3.5" fill="#0284c7" />
+  <circle cx="202" cy="62" r="3.5" fill="#0284c7" />
+  <circle cx="218" cy="49.7" r="3.5" fill="#0284c7" />
+  <circle cx="234" cy="49.7" r="3.5" fill="#0284c7" />
+  <circle cx="250" cy="62" r="3.5" fill="#0284c7" />
+  <circle cx="266" cy="82" r="3.5" fill="#0284c7" />
+  <circle cx="282" cy="102" r="3.5" fill="#0284c7" />
+  <circle cx="298" cy="114.3" r="3.5" fill="#0284c7" />
+  <circle cx="314" cy="114.3" r="3.5" fill="#0284c7" />
+  <circle cx="330" cy="102" r="3.5" fill="#0284c7" />
+  <circle cx="346" cy="82" r="3.5" fill="#0284c7" />
+
+  <text x="26" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="106" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="186" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="266" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">30</text>
+  <text x="346" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="384" y="140" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">ms</text>
+
+  
+  <line x1="16" y1="158" x2="384" y2="158" stroke="#e2e8f0" stroke-width="1.5" />
+
+  
+  <text x="16" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">100 Hz — periyot başına 2 örnek</text>
+
+  
+  <line x1="26" y1="240" x2="346" y2="240" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <polyline points="26,240 34,229.5 42,220 50,212.5 58,207.7 66,206 74,207.7 82,212.5 90,220 98,229.5 106,240 114,250.5 122,260 130,267.5 138,272.3 146,274 154,272.3 162,267.5 170,260 178,250.5 186,240 194,229.5 202,220 210,212.5 218,207.7 226,206 234,207.7 242,212.5 250,220 258,229.5 266,240 274,250.5 282,260 290,267.5 298,272.3 306,274 314,272.3 322,267.5 330,260 338,250.5 346,240" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
+
+  
+  <polyline points="66,206 146,274 226,206 306,274" fill="none" stroke="#dc2626" stroke-width="2.5" />
+  <circle cx="66" cy="206" r="5" fill="#dc2626" />
+  <circle cx="146" cy="274" r="5" fill="#dc2626" />
+  <circle cx="226" cy="206" r="5" fill="#dc2626" />
+  <circle cx="306" cy="274" r="5" fill="#dc2626" />
+
+  <text x="26" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="106" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="186" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="266" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">30</text>
+  <text x="346" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="384" y="298" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">ms</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>İlk katman görünüşü</title>
+  <desc>Üstte levha üzerindeki yuvarlatılmış dikdörtgen tabanın üstten görünüşü, altta büyütülmüş kesiti yer alır. Çizgiler yuvarlak kesitli ve birbirinden ayrıdır; aralarından levha yüzeyi görünmektedir.</desc>
+
+  
+  <rect x="18" y="16" width="364" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="34" y="38" font-family="sans-serif" font-size="14" font-weight="600" fill="#334155">Üstten görünüş</text>
+
+  <rect x="86" y="48" width="228" height="62" rx="22" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+  <rect x="92" y="54" width="216" height="50" rx="18" fill="none" stroke="#0f766e" stroke-width="3.5" />
+  <line x1="108" y1="64" x2="292" y2="64" stroke="#0f766e" stroke-width="4" stroke-linecap="round" />
+  <line x1="102" y1="74" x2="298" y2="74" stroke="#0f766e" stroke-width="4" stroke-linecap="round" />
+  <line x1="102" y1="84" x2="298" y2="84" stroke="#0f766e" stroke-width="4" stroke-linecap="round" />
+  <line x1="108" y1="94" x2="292" y2="94" stroke="#0f766e" stroke-width="4" stroke-linecap="round" />
+
+  
+  <rect x="18" y="134" width="364" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="34" y="156" font-family="sans-serif" font-size="14" font-weight="600" fill="#334155">Büyütülmüş kesit</text>
+
+  <rect x="44" y="212" width="312" height="16" fill="#94a3b8" />
+  <circle cx="80" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="114" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="148" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="182" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="216" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="250" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="284" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+  <circle cx="318" cy="203" r="9" fill="#0f766e" stroke="#115e59" stroke-width="1.5" />
+</svg>

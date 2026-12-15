@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff"/>
+  <title>Kirchhoff akım yasası düğüm dengesi</title>
+  <desc>Merkezdeki düğüme soldan 120 mA ve üstten 40 mA akım girer; sağdan 95 mA ve alttan 65 mA akım çıkar. Altta giren akımların toplamının çıkan akımların toplamına eşitliği gösterilir.</desc>
+
+  <!-- Giren kollar (mavi) -->
+  <line x1="55" y1="108" x2="194" y2="108" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="142,108 128,101 128,115" fill="#1d4ed8"/>
+  <text x="115" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">120 mA</text>
+
+  <line x1="200" y1="22" x2="200" y2="102" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="200,74 193,60 207,60" fill="#1d4ed8"/>
+  <text x="218" y="54" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">40 mA</text>
+
+  <!-- Çıkan kollar (turuncu) -->
+  <line x1="206" y1="108" x2="345" y2="108" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="286,108 272,101 272,115" fill="#c2410c"/>
+  <text x="285" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#c2410c">95 mA</text>
+
+  <line x1="200" y1="114" x2="200" y2="190" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="200,164 193,150 207,150" fill="#c2410c"/>
+  <text x="218" y="164" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="700" fill="#c2410c">I4 = 65 mA</text>
+
+  <!-- Düğüm noktası -->
+  <circle cx="200" cy="108" r="7" fill="#1e293b"/>
+  <text x="180" y="134" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Düğüm</text>
+
+  <!-- Özet dengesi -->
+  <rect x="24" y="202" width="352" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="200" y="224" text-anchor="middle" font-family="sans-serif" font-size="14">
+    <tspan fill="#1d4ed8" font-weight="700">120 + 40</tspan>
+    <tspan fill="#1e293b" font-weight="700"> = </tspan>
+    <tspan fill="#c2410c" font-weight="700">95 + 65</tspan>
+    <tspan fill="#475569">  (Giren = Çıkan)</tspan>
+  </text>
+</svg>
+

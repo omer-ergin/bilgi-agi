@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <title>Commit şeması: tek hat üzerinde yerel main ve origin/main konumları</title>
+  <desc>C1'den C2'ye ve C2'den C3'e tek düz hat uzanır. Yerel main C2'yi gösterir. Hem origin/main hem de origin (sunucu) C3'te bulunur.</desc>
+  <rect width="400" height="200" fill="#ffffff" />
+  <defs>
+    <marker id="arr-s16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+    <marker id="arr-blue16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arr-amber16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+    </marker>
+  </defs>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Deponun şu anki commit durumu</text>
+
+  <line x1="74" y1="108" x2="142" y2="108" stroke="#475569" stroke-width="2" marker-end="url(#arr-s16)" />
+  <line x1="178" y1="108" x2="264" y2="108" stroke="#475569" stroke-width="2" marker-end="url(#arr-s16)" />
+
+  <circle cx="58" cy="108" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="58" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C1</text>
+
+  <circle cx="162" cy="108" r="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="162" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">C2</text>
+
+  <circle cx="284" cy="108" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <text x="284" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">C3</text>
+
+  <text x="284" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">origin (sunucu)</text>
+  <line x1="284" y1="62" x2="284" y2="88" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue16)" />
+
+  <line x1="162" y1="154" x2="162" y2="128" stroke="#15803d" stroke-width="2" marker-end="url(#arr-green)" />
+  <text x="162" y="174" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">yerel main</text>
+
+  <line x1="284" y1="154" x2="284" y2="128" stroke="#b45309" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arr-amber16)" />
+  <text x="284" y="174" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">origin/main</text>
+</svg>

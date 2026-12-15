@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292">
+  <rect width="400" height="292" fill="#ffffff" />
+  <title>Dört pasta baskı görünümü: doğru, kaymış, köprü ve eksik</title>
+  <desc>İki komşu ped üzerinde dört pasta baskısı: doğru baskıda pasta ped sınırları içinde; kaymış baskıda iki pasta bloğu da sağa taşmış; köprüde iki pedin pastası ortada birleşmiş; eksik baskıda sağ pedin büyük bölümü boş.</desc>
+
+  
+  <rect x="10" y="10" width="184" height="122" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="102" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Doğru baskı</text>
+  <rect x="28" y="48" width="148" height="68" rx="4" fill="#2d7a46" />
+  <rect x="60" y="59" width="30" height="46" fill="#d97706" />
+  <rect x="114" y="59" width="30" height="46" fill="#d97706" />
+  <rect x="62" y="61" width="26" height="42" fill="#7b8794" />
+  <rect x="116" y="61" width="26" height="42" fill="#7b8794" />
+
+  
+  <rect x="206" y="10" width="184" height="122" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="298" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kaymış baskı</text>
+  <rect x="224" y="48" width="148" height="68" rx="4" fill="#2d7a46" />
+  <rect x="256" y="59" width="30" height="46" fill="#d97706" />
+  <rect x="310" y="59" width="30" height="46" fill="#d97706" />
+  <rect x="270" y="61" width="26" height="42" fill="#7b8794" />
+  <rect x="324" y="61" width="26" height="42" fill="#7b8794" />
+
+  
+  <rect x="10" y="142" width="184" height="122" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="102" y="166" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Köprü</text>
+  <rect x="28" y="180" width="148" height="68" rx="4" fill="#2d7a46" />
+  <rect x="60" y="191" width="30" height="46" fill="#d97706" />
+  <rect x="114" y="191" width="30" height="46" fill="#d97706" />
+  <path d="M 62 193 L 88 193 Q 102 199 116 193 L 142 193 L 142 235 L 116 235 Q 102 229 88 235 L 62 235 Z" fill="#7b8794" />
+
+  
+  <rect x="206" y="142" width="184" height="122" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="298" y="166" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Eksik baskı</text>
+  <rect x="224" y="180" width="148" height="68" rx="4" fill="#2d7a46" />
+  <rect x="256" y="191" width="30" height="46" fill="#d97706" />
+  <rect x="310" y="191" width="30" height="46" fill="#d97706" />
+  <rect x="258" y="193" width="26" height="42" fill="#7b8794" />
+  <rect x="312" y="193" width="26" height="15" fill="#7b8794" />
+
+  
+  <rect x="62" y="272" width="14" height="14" rx="2" fill="#d97706" />
+  <text x="82" y="284" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Ped</text>
+  <rect x="150" y="272" width="14" height="14" rx="2" fill="#7b8794" />
+  <text x="170" y="284" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Pasta</text>
+  <rect x="248" y="272" width="14" height="14" rx="2" fill="#2d7a46" />
+  <text x="268" y="284" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Maske</text>
+</svg>

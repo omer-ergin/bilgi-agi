@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <title>Depo sınırı ve ortam değişkeni önceliği</title>
+  <desc>Üstte iki ayrı kutu bulunur: solda paylaşılan Git deposu içinde bildirim_aktar.py, boş .env.example ve .gitignore yer alır; sağda yalnız yerel makinede duran ve .gitignore ile dışlanan .env dosyası vardır. Ortada çalışma anı kaynakları gösterilir: solda birinci öncelikli süreç ortamı (tanımlıysa ezilmez), sağda .env dosyasından gelen okla ikinci sırada eksik adları ekleyen load_dotenv() yer alır. Altta iki kaynaktan gelen oklar os.environ ve Python programı kutusunda birleşir; zorunlu ayar eksikse program açılışta durur.</desc>
+  <rect width="400" height="340" fill="#ffffff"/>
+
+  <!-- Üst sol: Git deposu -->
+  <rect x="14" y="14" width="178" height="122" rx="8" fill="#eef4fb" stroke="#35689c" stroke-width="1.5"/>
+  <text x="103" y="38" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d3d5e">Depo (paylaşılır)</text>
+  <text x="28" y="66" font-family="sans-serif" font-size="14" fill="#1f2933">bildirim_aktar.py</text>
+  <text x="28" y="90" font-family="sans-serif" font-size="14" fill="#1f2933">.env.example (boş)</text>
+  <text x="28" y="114" font-family="sans-serif" font-size="14" fill="#1f2933">.gitignore</text>
+
+  <!-- Üst sağ: Yerel dosya -->
+  <rect x="208" y="14" width="178" height="122" rx="8" fill="#fff6e8" stroke="#b86510" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="297" y="38" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7a4106">Yerel dosya</text>
+  <text x="222" y="66" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2933">.env (gizli değer)</text>
+  <text x="222" y="90" font-family="sans-serif" font-size="14" fill="#4a5568">depoya girmez</text>
+  <text x="222" y="114" font-family="sans-serif" font-size="14" fill="#4a5568">.gitignore dışlar</text>
+
+  <!-- Ok: Yerel dosya -> load_dotenv() -->
+  <line x1="297" y1="136" x2="297" y2="156" stroke="#b86510" stroke-width="1.8"/>
+  <polygon points="292,155 302,155 297,164" fill="#b86510"/>
+
+  <!-- Orta sol: Süreç ortamı (1. öncelik) -->
+  <rect x="14" y="164" width="178" height="64" rx="8" fill="#e8f6ee" stroke="#2b7a4b" stroke-width="1.5"/>
+  <text x="103" y="189" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a4f30">Süreç ortamı (1.)</text>
+  <text x="103" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2933">tanımlıysa ezilmez</text>
+
+  <!-- Orta sağ: load_dotenv() (2. öncelik) -->
+  <rect x="208" y="164" width="178" height="64" rx="8" fill="#fff6e8" stroke="#b86510" stroke-width="1.5"/>
+  <text x="297" y="189" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7a4106">load_dotenv() (2.)</text>
+  <text x="297" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2933">eksik adları ekler</text>
+
+  <!-- Oklar: Orta -> os.environ -->
+  <line x1="103" y1="228" x2="145" y2="253" stroke="#2b7a4b" stroke-width="1.8"/>
+  <polygon points="140,256 149,249 152,259" fill="#2b7a4b"/>
+  <line x1="297" y1="228" x2="255" y2="253" stroke="#b86510" stroke-width="1.8"/>
+  <polygon points="260,256 251,249 248,259" fill="#b86510"/>
+
+  <!-- Alt: os.environ -> Python programı -->
+  <rect x="36" y="260" width="328" height="64" rx="8" fill="#f3f0fa" stroke="#5d439c" stroke-width="1.5"/>
+  <text x="200" y="286" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#3b266e">os.environ → Python programı</text>
+  <text x="200" y="308" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2933">Zorunlu ayar eksikse açılışta durur</text>
+</svg>
+

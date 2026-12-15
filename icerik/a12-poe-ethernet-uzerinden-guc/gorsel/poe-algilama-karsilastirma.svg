@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="314" viewBox="0 0 400 314">
+  <rect x="0" y="0" width="400" height="314" fill="#ffffff" />
+  <title>Standart PoE ve pasif PoE çalışma farkı</title>
+  <desc>Üstte standart 802.3 PoE'nin 2,7–10,1 V ile yoklama yapıp 19–26,5 kΩ imza direncini ölçmesi, aralıkta ise yaklaşık 48 V açması ve imza yoksa yalnız veri göndermesi; altta pasif PoE enjektörünün yoklama yapmadan sürekli 24 V veya 48 V basması ve PoE'siz girişte hasar oluşturabilmesi gösteriliyor.</desc>
+
+  <rect x="12" y="12" width="376" height="172" rx="8" fill="#f2f8fa" stroke="#1d6f8a" stroke-width="1.5" />
+  <text x="24" y="36" font-family="sans-serif" font-size="15" font-weight="700" fill="#124e66">Standart PoE (802.3af / at / bt)</text>
+
+  <rect x="24" y="48" width="154" height="48" rx="6" fill="#ffffff" stroke="#1d6f8a" stroke-width="1.5" />
+  <text x="101" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#0f172a">PSE yoklama verir</text>
+  <text x="101" y="86" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">2,7–10,1 V</text>
+
+  <line x1="178" y1="72" x2="194" y2="72" stroke="#1d6f8a" stroke-width="2" />
+  <polygon points="194,67 202,72 194,77" fill="#1d6f8a" />
+
+  <rect x="202" y="48" width="174" height="48" rx="6" fill="#ffffff" stroke="#1d6f8a" stroke-width="1.5" />
+  <text x="289" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#0f172a">İmza direnci ölçümü</text>
+  <text x="289" y="86" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">19–26,5 kΩ aralığı</text>
+
+  <line x1="289" y1="96" x2="289" y2="108" stroke="#1d6f8a" stroke-width="2" />
+  <line x1="107" y1="108" x2="291" y2="108" stroke="#1d6f8a" stroke-width="2" />
+  <line x1="107" y1="108" x2="107" y2="114" stroke="#1f7a4c" stroke-width="2" />
+  <polygon points="102,113 107,120 112,113" fill="#1f7a4c" />
+  <line x1="291" y1="108" x2="291" y2="114" stroke="#64748b" stroke-width="2" />
+  <polygon points="286,113 291,120 296,113" fill="#64748b" />
+
+  <rect x="24" y="120" width="166" height="52" rx="6" fill="#e7f5ee" stroke="#1f7a4c" stroke-width="1.5" />
+  <text x="107" y="141" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">Aralıkta (PD)</text>
+  <text x="107" y="161" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">~48 V güç açılır</text>
+
+  <rect x="206" y="120" width="170" height="52" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="291" y="141" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">İmza yok (ör. PC)</text>
+  <text x="291" y="161" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Yalnız veri gider</text>
+
+  <rect x="12" y="196" width="376" height="106" rx="8" fill="#fdf3f2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="24" y="220" font-family="sans-serif" font-size="15" font-weight="700" fill="#991b1b">Pasif PoE (etikette 802.3 yok)</text>
+
+  <rect x="24" y="234" width="154" height="54" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="101" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#0f172a">Pasif enjektör</text>
+  <text x="101" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Yoklama yapmaz</text>
+
+  <line x1="178" y1="261" x2="194" y2="261" stroke="#b91c1c" stroke-width="2" />
+  <polygon points="194,256 202,261 194,266" fill="#b91c1c" />
+
+  <rect x="202" y="234" width="174" height="54" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="289" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#991b1b">Sürekli 24 V / 48 V</text>
+  <text x="289" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">PoE'siz giriş bozulur</text>
+</svg>

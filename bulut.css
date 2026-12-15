@@ -243,8 +243,6 @@ body.sayfa-acik .alt { visibility: hidden; }
 .ders blockquote.guvenlik { padding: 14px 18px; color: #ffe7b0; border: 1px solid rgba(255, 201, 74, 0.45); border-left: 4px solid var(--altin); background: rgba(255, 201, 74, 0.08); }
 .ders blockquote.guvenlik strong { color: var(--altin); letter-spacing: 0.04em; }
 .ders blockquote > :last-child { margin-bottom: 0; }
-.gorev-baslik { margin: 48px 0 18px; padding-top: 24px; border-top: 1px solid var(--cizgi); font: 500 11px/1 var(--mono-yuz); color: var(--soluk); letter-spacing: 0.16em; text-transform: uppercase; }
-.gorev h2 { font-size: 19px; }
 
 /* Test */
 .test-ust { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; font: 500 12px var(--mono-yuz); color: var(--soluk); letter-spacing: 0.06em; white-space: nowrap; }

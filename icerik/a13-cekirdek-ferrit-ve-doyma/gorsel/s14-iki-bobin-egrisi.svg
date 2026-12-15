@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 265" width="380" height="265">
+  <rect x="0" y="0" width="380" height="265" fill="#ffffff" />
+  <title>K ve M bobinlerinin endüktans-akım eğrileri</title>
+  <desc>0 ile 5 A akım ve 0 ile 20 µH endüktans eksenlerinde iki eğri. Düz çizgili K bobini 0 A'de 20 µH'den başlar; 2,5 A'de yaklaşık 17 µH, 4,5 A'de yaklaşık 14 µH ve 5,0 A'de 13 µH değerindedir. Kesikli çizgili M bobini 3,0 A'e kadar 20 µH'de düz kalır; 3,5 A'de 18 µH, 4,0 A'de 11 µH, 4,5 A'de 5 µH ve 5,0 A'de 3 µH değerine iner.</desc>
+
+  
+  <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">L (µH)</text>
+  <line x1="128" y1="21" x2="154" y2="21" stroke="#0f766e" stroke-width="3" />
+  <text x="160" y="26" font-family="sans-serif" font-size="14" fill="#1e293b">K bobini</text>
+  <line x1="242" y1="21" x2="268" y2="21" stroke="#6d28d9" stroke-width="3" stroke-dasharray="7 5" />
+  <text x="274" y="26" font-family="sans-serif" font-size="14" fill="#1e293b">M bobini</text>
+
+  
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="93" y1="44" x2="93" y2="204" />
+    <line x1="151" y1="44" x2="151" y2="204" />
+    <line x1="209" y1="44" x2="209" y2="204" />
+    <line x1="267" y1="44" x2="267" y2="204" />
+    <line x1="325" y1="44" x2="325" y2="204" />
+  </g>
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="122" y1="44" x2="122" y2="204" />
+    <line x1="180" y1="44" x2="180" y2="204" />
+    <line x1="238" y1="44" x2="238" y2="204" />
+    <line x1="296" y1="44" x2="296" y2="204" />
+    <line x1="354" y1="44" x2="354" y2="204" />
+    <line x1="64" y1="44" x2="354" y2="44" />
+    <line x1="64" y1="84" x2="354" y2="84" />
+    <line x1="64" y1="124" x2="354" y2="124" />
+    <line x1="64" y1="164" x2="354" y2="164" />
+  </g>
+
+  
+  <line x1="64" y1="44" x2="64" y2="204" stroke="#334155" stroke-width="1.5" />
+  <line x1="64" y1="204" x2="354" y2="204" stroke="#334155" stroke-width="1.5" />
+
+  
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">
+    <text x="56" y="49">20</text>
+    <text x="56" y="89">15</text>
+    <text x="56" y="129">10</text>
+    <text x="56" y="169">5</text>
+    <text x="56" y="209">0</text>
+  </g>
+
+  
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="64" y="224">0</text>
+    <text x="122" y="224">1</text>
+    <text x="180" y="224">2</text>
+    <text x="238" y="224">3</text>
+    <text x="296" y="224">4</text>
+    <text x="354" y="224">5</text>
+    <text x="209" y="248" font-weight="bold" fill="#1e293b">Akım (A)</text>
+  </g>
+
+  
+  <polyline fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="64,44 122,52 180,64 209,69.6 238,76 296,88 325,93.6 354,100" />
+
+  
+  <polyline fill="none" stroke="#6d28d9" stroke-width="3" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round" points="64,44 209,44 238,44 267,60 281.5,84 296,116 310.5,144 325,164 354,180" />
+</svg>

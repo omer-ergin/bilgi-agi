@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 396" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Dört aşamanın yanıtladığı sorular ve kanıt sınırları</title>
+  <desc id="d1">Kavram kanıtı, prototip, MVP ve ürün aşamalarının her birinin yanıtladığı temel soruyu ve tek başına kanıtlamadığı sınırı gösteren dikey şema.</desc>
+  <rect x="0" y="0" width="380" height="396" fill="#ffffff"/>
+
+  <text x="190" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">Her aşama yalnız kendi sorusunu kanıtlar</text>
+
+  <!-- 1. Kavram kanıtı -->
+  <rect x="16" y="44" width="348" height="72" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="32" y="67" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">1. Kavram kanıtı (PoC)</text>
+  <text x="32" y="87" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1f2937">Soru: Teknik olarak mümkün mü?</text>
+  <text x="32" y="106" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">Kanıtlamaz: Kullanıcı isteğini</text>
+
+  <line x1="190" y1="116" x2="190" y2="128" stroke="#9ca3af" stroke-width="2"/>
+  <polygon points="184,125 196,125 190,132" fill="#9ca3af"/>
+
+  <!-- 2. Prototip -->
+  <rect x="16" y="132" width="348" height="72" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="32" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14532d">2. Prototip (Görünüş / İşlevsel)</text>
+  <text x="32" y="175" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1f2937">Soru: Nasıl görünür ve çalışır?</text>
+  <text x="32" y="194" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">Kanıtlamaz: Çok adette güveni</text>
+
+  <line x1="190" y1="204" x2="190" y2="216" stroke="#9ca3af" stroke-width="2"/>
+  <polygon points="184,213 196,213 190,220" fill="#9ca3af"/>
+
+  <!-- 3. MVP -->
+  <rect x="16" y="220" width="348" height="72" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="32" y="243" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#713f12">3. MVP (Pilot ile sahada)</text>
+  <text x="32" y="263" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1f2937">Soru: Kullanıcı ister ve kullanır mı?</text>
+  <text x="32" y="282" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">Kanıtlamaz: Seri üretime hazır mı?</text>
+
+  <line x1="190" y1="292" x2="190" y2="304" stroke="#9ca3af" stroke-width="2"/>
+  <polygon points="184,301 196,301 190,308" fill="#9ca3af"/>
+
+  <!-- 4. Ürün -->
+  <rect x="16" y="308" width="348" height="72" rx="10" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="32" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#4c1d95">4. Ürün (Product)</text>
+  <text x="32" y="351" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1f2937">Soru: Çok adette güvenle sürer mi?</text>
+  <text x="32" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">Kapsam: Üretim, bakım, tüm kullanıcılar</text>
+</svg>

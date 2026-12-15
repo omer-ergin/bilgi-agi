@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 350">
+  <title>NPN BJT anahtarında yük yolu ve kontrol yolu</title>
+  <desc>Kalın mavi yük yolu +12 V beslemeden ısıtıcıya, oradan BJT'nin kolektör (C) ve emitör (E) uçlarından ortak GND'ye gider. Kesikli turuncu kontrol yolu 3,3 V pinden R_B direnciyle baz (B) ucuna gelir ve emitörden aynı ortak GND'ye döner.</desc>
+  <rect width="380" height="350" fill="#ffffff"/>
+
+  <g fill="none" stroke="#0369a1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280 30V46M280 84V134L248 152M248 176L280 194V226"/>
+  </g>
+  <path d="M275 191L261 190L267 179Z" fill="#0369a1"/>
+  <rect x="230" y="46" width="100" height="38" rx="4" fill="#f0f9ff" stroke="#0369a1" stroke-width="2.5"/>
+
+  <g fill="none" stroke="#c2410c" stroke-width="2.8" stroke-dasharray="7 4" stroke-linecap="round">
+    <path d="M100 164H140M194 164H248"/>
+  </g>
+  <rect x="16" y="146" width="84" height="36" rx="4" fill="#fff7ed" stroke="#c2410c" stroke-width="2.2"/>
+  <rect x="140" y="154" width="54" height="20" fill="#ffffff" stroke="#c2410c" stroke-width="2.4"/>
+
+  <g fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round">
+    <path d="M248 140V188"/>
+    <path d="M262 226H298M268 233H292M275 240H285" stroke-width="2.6"/>
+  </g>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="280" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#0369a1">+12 V</text>
+    <text x="280" y="70" text-anchor="middle" font-size="15">Isıtıcı</text>
+    <text x="58" y="169" text-anchor="middle" font-size="14" font-weight="bold" fill="#9a3412">Pin 3,3 V</text>
+    <text x="167" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#9a3412">R_B</text>
+    <text x="290" y="136" font-size="15" font-weight="bold">C</text>
+    <text x="290" y="200" font-size="15" font-weight="bold">E</text>
+    <text x="228" y="154" font-size="15" font-weight="bold">B</text>
+    <text x="280" y="258" text-anchor="middle" font-size="14" font-weight="bold">Ortak GND</text>
+  </g>
+
+  <rect x="16" y="274" width="348" height="62" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M28 296H56" fill="none" stroke="#0369a1" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M28 322H56" fill="none" stroke="#c2410c" stroke-width="2.8" stroke-dasharray="6 3" stroke-linecap="round"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="64" y="301">Yük: +12 V → Isıtıcı → C → E → GND</text>
+    <text x="64" y="327">Kontrol: Pin → R_B → B → E → GND</text>
+  </g>
+</svg>

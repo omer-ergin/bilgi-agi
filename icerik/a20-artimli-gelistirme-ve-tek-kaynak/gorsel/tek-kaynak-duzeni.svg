@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 472" font-family="sans-serif" font-size="14">
+  <title>Tek doğruluk kaynağı ve elle tutulan kopyalar karşılaştırması</title>
+  <desc>Üst bölümde kanallar.csv kaynağındaki DEPO_2, A6, 6 °C satırından betikle iki dosya üretilir; cihaz_ayari.json ve montaj_notu.md ikisi de A6 ve 6 °C taşır. Alt bölümde bağlantısız üç kopya vardır: Tablo ve Yazılım A6 ve 6 °C gösterirken Kılavuz A5 ve 4 °C değerinde eski kalmıştır.</desc>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+  </defs>
+  <rect width="380" height="472" fill="#ffffff"/>
+
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Tek kaynak ve türetilmiş dosyalar</text>
+
+  <rect x="95" y="46" width="190" height="56" rx="6" fill="#eff6ff" stroke="#1f4e79" stroke-width="2.5"/>
+  <text x="190" y="70" text-anchor="middle" font-weight="bold" fill="#1e3a5f">kanallar.csv</text>
+  <text x="190" y="90" text-anchor="middle" fill="#1f4e79">DEPO_2, A6, 6 °C</text>
+
+  <text x="190" y="122" text-anchor="middle" fill="#475569">Esas kayıt (yalnız burası değişir)</text>
+
+  <line x1="150" y1="130" x2="104" y2="176" stroke="#1f4e79" stroke-width="2" marker-end="url(#ok-mavi)"/>
+  <line x1="230" y1="130" x2="276" y2="176" stroke="#1f4e79" stroke-width="2" marker-end="url(#ok-mavi)"/>
+  <text x="190" y="162" text-anchor="middle" fill="#1f4e79">betik</text>
+
+  <rect x="18" y="182" width="162" height="56" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="99" y="206" text-anchor="middle" font-weight="bold" fill="#1f2937">cihaz_ayari.json</text>
+  <text x="99" y="226" text-anchor="middle" fill="#334155">A6 · 6 °C</text>
+
+  <rect x="200" y="182" width="162" height="56" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="281" y="206" text-anchor="middle" font-weight="bold" fill="#1f2937">montaj_notu.md</text>
+  <text x="281" y="226" text-anchor="middle" fill="#334155">A6 · 6 °C</text>
+
+  <line x1="18" y1="260" x2="362" y2="260" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <text x="190" y="290" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Elle güncellenen ayrı kopyalar</text>
+
+  <rect x="18" y="308" width="106" height="58" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="71" y="332" text-anchor="middle" font-weight="bold" fill="#1f2937">Tablo</text>
+  <text x="71" y="352" text-anchor="middle" fill="#334155">A6 · 6 °C</text>
+
+  <rect x="137" y="308" width="106" height="58" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="190" y="332" text-anchor="middle" font-weight="bold" fill="#1f2937">Yazılım</text>
+  <text x="190" y="352" text-anchor="middle" fill="#334155">A6 · 6 °C</text>
+
+  <rect x="256" y="308" width="106" height="58" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <text x="309" y="332" text-anchor="middle" font-weight="bold" fill="#991b1b">Kılavuz</text>
+  <text x="309" y="352" text-anchor="middle" font-weight="bold" fill="#991b1b">A5 · 4 °C</text>
+
+  <text x="309" y="388" text-anchor="middle" font-weight="bold" fill="#b91c1c">ESKİ KALDI</text>
+
+  <text x="190" y="426" text-anchor="middle" fill="#334155">Bağlantı yok: her kopya elle değişir.</text>
+  <text x="190" y="448" text-anchor="middle" fill="#334155">Biri unutulunca bilgi çatallanır.</text>
+</svg>

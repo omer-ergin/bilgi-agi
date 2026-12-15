@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>ESP32 ailesinde sabit USB ve ortak PHY yapısı</title>
+  <desc>Üst panelde C3, C6 ve H2 çiplerindeki sabit işlevli USB Serial/JTAG biriminin doğrudan USB portuna bağlandığı, alt panelde ise ESP32-S3 çipindeki USB OTG ve Serial/JTAG birimlerinin tek fiziksel katmanı (PHY) paylaştığı ve aynı anda yalnız birinin çalıştığı gösterilir.</desc>
+
+  <rect x="14" y="14" width="372" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="38" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">C3, C6, H2: Sabit USB birimi</text>
+
+  <rect x="26" y="50" width="164" height="34" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="108" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0c4a6e">USB Serial/JTAG</text>
+
+  <line x1="190" y1="67" x2="274" y2="67" stroke="#475569" stroke-width="2" />
+  <polygon points="274,62 282,67 274,72" fill="#475569" />
+
+  <rect x="282" y="50" width="92" height="34" rx="5" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="328" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1e293b">USB portu</text>
+
+  <text x="26" y="108" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Konsol, yükleme, JTAG (değiştirilemez)</text>
+
+  <rect x="14" y="134" width="372" height="162" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="158" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">ESP32-S3: İki birim, tek PHY</text>
+
+  <rect x="26" y="170" width="124" height="36" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+  <text x="88" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#14532d">USB OTG</text>
+
+  <rect x="26" y="218" width="124" height="36" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="88" y="241" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0c4a6e">Serial/JTAG</text>
+
+  <line x1="150" y1="188" x2="184" y2="200" stroke="#16a34a" stroke-width="2.5" />
+  <line x1="150" y1="236" x2="184" y2="224" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" />
+
+  <rect x="184" y="182" width="72" height="60" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="220" y="207" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#92400e">Tek</text>
+  <text x="220" y="227" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#92400e">PHY</text>
+
+  <line x1="256" y1="212" x2="274" y2="212" stroke="#475569" stroke-width="2" />
+  <polygon points="274,207 282,212 274,217" fill="#475569" />
+
+  <rect x="282" y="195" width="92" height="34" rx="5" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="328" y="217" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1e293b">USB portu</text>
+
+  <text x="26" y="282" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Aynı anda yalnız biri etkin olur</text>
+</svg>

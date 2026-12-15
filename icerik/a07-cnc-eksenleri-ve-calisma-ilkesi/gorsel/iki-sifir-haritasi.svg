@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 302">
+  <rect width="400" height="302" fill="#ffffff" />
+  <title>Makine sıfırı, iş sıfırı, iş ofseti ve konum ekranı ilişkisi</title>
+  <desc>Üstten görünüşte operatör tablanın ön (alt) kenarında duruyor. Tablanın sol arka köşesinde makine sıfırı, içindeki parçanın sol ön köşesinde iş sıfırı ve aralarında iş ofseti oku yer alıyor. Parça üstündeki tek bir uç konumu için alttaki ekranda Makine satırında X 130,0, Y -55,0, Z -32,0; İş satırında X 45,0, Y 25,0, Z 4,0 görünüyor.</desc>
+
+  
+  <rect x="24" y="14" width="352" height="162" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+  <text x="362" y="36" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Tabla (üstten)</text>
+
+  
+  <rect x="168" y="78" width="176" height="74" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+
+  
+  <line x1="48" y1="42" x2="156" y2="142" stroke="#475569" stroke-width="2" stroke-dasharray="5,4" />
+  <polygon points="163,148 152,145 159,137" fill="#475569" />
+  <text x="38" y="114" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">İş ofseti</text>
+
+  
+  <circle cx="42" cy="36" r="6" fill="#dc2626" />
+  <line x1="32" y1="36" x2="52" y2="36" stroke="#dc2626" stroke-width="1.5" />
+  <line x1="42" y1="26" x2="42" y2="46" stroke="#dc2626" stroke-width="1.5" />
+  <text x="58" y="41" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Makine sıfırı</text>
+
+  
+  <circle cx="168" cy="152" r="6" fill="#1d4ed8" />
+  <text x="156" y="157" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">İş sıfırı</text>
+
+  
+  <circle cx="236" cy="116" r="7" fill="#ea580c" stroke="#9a3412" stroke-width="1.5" />
+  <circle cx="236" cy="116" r="2.5" fill="#ffffff" />
+  <text x="250" y="121" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Uç</text>
+
+  
+  <text x="200" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Operatör (ön)</text>
+
+  
+  <rect x="24" y="210" width="352" height="78" rx="8" fill="#0f172a" />
+  <text y="240" font-family="monospace" font-size="14" fill="#fca5a5">
+    <tspan x="38">Makine</tspan>
+    <tspan x="108">X 130,0</tspan>
+    <tspan x="194">Y -55,0</tspan>
+    <tspan x="282">Z -32,0</tspan>
+  </text>
+  <text y="270" font-family="monospace" font-size="14" fill="#93c5fd">
+    <tspan x="38">İş</tspan>
+    <tspan x="108">X 45,0</tspan>
+    <tspan x="194">Y 25,0</tspan>
+    <tspan x="282">Z 4,0</tspan>
+  </text>
+</svg>

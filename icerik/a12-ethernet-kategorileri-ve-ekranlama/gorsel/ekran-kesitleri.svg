@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="252" viewBox="0 0 400 252">
+  <rect x="0" y="0" width="400" height="252" fill="#ffffff" />
+  <title>U/UTP, F/UTP ve S/FTP Ethernet kablo kesitleri</title>
+  <desc>Solda ekransız U/UTP, ortada dış folyo ekranlı F/UTP, sağda dış örgülü ve her çifti ayrı folyolu S/FTP kablolarının kesit görünümü.</desc>
+
+  
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">X/YTP: sol dış ekran, sağ çift ekranı</text>
+
+  <text x="42" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">U: yok</text>
+  <line x1="112" y1="43" x2="138" y2="43" stroke="#d97706" stroke-width="4" />
+  <text x="145" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">F: folyo</text>
+  <line x1="230" y1="43" x2="258" y2="43" stroke="#1e293b" stroke-width="4" stroke-dasharray="5 3" />
+  <text x="265" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">S: örgü</text>
+
+  
+  <circle cx="70" cy="124" r="44" fill="#f1f5f9" stroke="#475569" stroke-width="4" />
+  
+  <circle cx="51" cy="108" r="6" fill="#f97316" />
+  <circle cx="62" cy="108" r="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1" />
+  <circle cx="78" cy="108" r="6" fill="#22c55e" />
+  <circle cx="89" cy="108" r="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="1" />
+  <circle cx="51" cy="138" r="6" fill="#3b82f6" />
+  <circle cx="62" cy="138" r="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" />
+  <circle cx="78" cy="138" r="6" fill="#92400e" />
+  <circle cx="89" cy="138" r="6" fill="#fde68a" stroke="#92400e" stroke-width="1" />
+
+  <text x="70" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">U/UTP</text>
+  <text x="70" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Ekransız</text>
+
+  
+  <circle cx="200" cy="124" r="46" fill="#f1f5f9" stroke="#475569" stroke-width="4" />
+  <circle cx="200" cy="124" r="38" fill="#fef3c7" stroke="#d97706" stroke-width="3" />
+  
+  <circle cx="182" cy="108" r="5.5" fill="#f97316" />
+  <circle cx="192" cy="108" r="5.5" fill="#fed7aa" stroke="#ea580c" stroke-width="1" />
+  <circle cx="208" cy="108" r="5.5" fill="#22c55e" />
+  <circle cx="218" cy="108" r="5.5" fill="#bbf7d0" stroke="#16a34a" stroke-width="1" />
+  <circle cx="182" cy="136" r="5.5" fill="#3b82f6" />
+  <circle cx="192" cy="136" r="5.5" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" />
+  <circle cx="208" cy="136" r="5.5" fill="#92400e" />
+  <circle cx="218" cy="136" r="5.5" fill="#fde68a" stroke="#92400e" stroke-width="1" />
+  <circle cx="200" cy="151" r="3" fill="#64748b" />
+
+  <text x="200" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">F/UTP</text>
+  <text x="200" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Dış folyo</text>
+
+  
+  <circle cx="330" cy="124" r="48" fill="#f1f5f9" stroke="#475569" stroke-width="4" />
+  <circle cx="330" cy="124" r="40" fill="#e2e8f0" stroke="#1e293b" stroke-width="4" stroke-dasharray="5 3" />
+  
+  <circle cx="315" cy="109" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <circle cx="310.5" cy="109" r="4.2" fill="#f97316" />
+  <circle cx="319.5" cy="109" r="4.2" fill="#fed7aa" stroke="#ea580c" stroke-width="1" />
+
+  <circle cx="345" cy="109" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <circle cx="340.5" cy="109" r="4.2" fill="#22c55e" />
+  <circle cx="349.5" cy="109" r="4.2" fill="#bbf7d0" stroke="#16a34a" stroke-width="1" />
+
+  <circle cx="315" cy="139" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <circle cx="310.5" cy="139" r="4.2" fill="#3b82f6" />
+  <circle cx="319.5" cy="139" r="4.2" fill="#bfdbfe" stroke="#2563eb" stroke-width="1" />
+
+  <circle cx="345" cy="139" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <circle cx="340.5" cy="139" r="4.2" fill="#92400e" />
+  <circle cx="349.5" cy="139" r="4.2" fill="#fde68a" stroke="#92400e" stroke-width="1" />
+
+  <text x="330" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">S/FTP</text>
+  <text x="330" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Örgü + çift</text>
+  <text x="330" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">folyosu</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270" width="380" height="270">
+  <rect width="380" height="270" fill="#ffffff" />
+  <title>Yüklü gerilim bölücü şeması</title>
+  <desc>18 V giriş ucundan 6 kΩ değerinde R1 ve 6 kΩ değerinde R2 seri olarak GND'ye iner. İki direnç arasındaki Vçıkış düğümünden sağa ayrılan kolda 3 kΩ değerinde Ryük direnci GND'ye bağlıdır.</desc>
+
+  <text x="144" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">18 V</text>
+  <circle cx="144" cy="40" r="3.5" fill="#1d4ed8" />
+  <line x1="144" y1="40" x2="144" y2="60" stroke="#1e293b" stroke-width="2" />
+
+  <rect x="130" y="60" width="28" height="52" fill="#f8fafc" stroke="#1e293b" stroke-width="2" rx="2" />
+  <text x="120" y="91" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0f172a">R1 = 6 kΩ</text>
+
+  <line x1="144" y1="112" x2="144" y2="156" stroke="#1e293b" stroke-width="2" />
+  <circle cx="144" cy="134" r="3.5" fill="#1e293b" />
+  <polyline points="144,134 252,134 252,156" fill="none" stroke="#c2410c" stroke-width="2" />
+  <text x="200" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">Vçıkış = ?</text>
+
+  <rect x="130" y="156" width="28" height="52" fill="#f8fafc" stroke="#1e293b" stroke-width="2" rx="2" />
+  <text x="120" y="187" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0f172a">R2 = 6 kΩ</text>
+
+  <rect x="238" y="156" width="28" height="52" fill="#fff7ed" stroke="#c2410c" stroke-width="2" rx="2" />
+  <text x="276" y="187" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#c2410c">Ryük = 3 kΩ</text>
+
+  <line x1="144" y1="208" x2="144" y2="232" stroke="#1e293b" stroke-width="2" />
+  <polyline points="252,208 252,224 144,224" fill="none" stroke="#c2410c" stroke-width="2" />
+  <circle cx="144" cy="224" r="3.5" fill="#1e293b" />
+
+  <line x1="130" y1="232" x2="158" y2="232" stroke="#1e293b" stroke-width="2" />
+  <line x1="134" y1="237" x2="154" y2="237" stroke="#1e293b" stroke-width="2" />
+  <line x1="139" y1="242" x2="149" y2="242" stroke="#1e293b" stroke-width="2" />
+  <text x="144" y="258" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">GND</text>
+</svg>

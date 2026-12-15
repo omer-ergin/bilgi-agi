@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270" font-family="sans-serif" font-size="14">
+  <title>Tablaya oturan bir parçada üç numaralı geometri</title>
+  <desc>Yandan kesit. Parça düz tabanıyla tablaya oturuyor. 1: tablaya değen sol alt köşede dikeyle 45 derece açı yapan düz eğik kenar. 2: iki dikey duvar arasında 12 mm genişliğinde düz yatay tavanlı açıklık. 3: sağ duvardan dışarı 12 mm uzanan, sağ ucu boşta düz yatay çıkıntı.</desc>
+  <rect width="380" height="270" fill="#ffffff"/>
+
+  <!-- Tabla -->
+  <line x1="16" y1="226" x2="364" y2="226" stroke="#1f2937" stroke-width="3"/>
+  <text x="16" y="248" fill="#475569">tabla</text>
+
+  <!-- Parça gövdesi: sol alt 45° düz kesim, ortada 12 mm açıklık, sağda 12 mm tek uçlu çıkıntı -->
+  <path d="M 88 226 L 52 190 L 52 74 L 224 74 L 224 114 L 304 114 L 304 136 L 224 136 L 224 226 L 180 226 L 180 114 L 100 114 L 100 226 Z" fill="#e2e8f0" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Ölçü etiketleri -->
+  <text x="68" y="196" fill="#475569">45°</text>
+  <line x1="104" y1="210" x2="176" y2="210" stroke="#475569" stroke-width="1.5"/>
+  <text x="140" y="202" text-anchor="middle" fill="#1f2937">12 mm</text>
+
+  <line x1="228" y1="98" x2="300" y2="98" stroke="#475569" stroke-width="1.5"/>
+  <text x="264" y="90" text-anchor="middle" fill="#1f2937">12 mm</text>
+
+  <!-- Bölge 1 -->
+  <circle cx="32" cy="208" r="14" fill="#1f2937"/>
+  <text x="32" y="213" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+  <line x1="46" y1="208" x2="68" y2="208" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Bölge 2 -->
+  <circle cx="140" cy="160" r="14" fill="#1f2937"/>
+  <text x="140" y="165" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+  <line x1="140" y1="146" x2="140" y2="116" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Bölge 3 -->
+  <circle cx="264" cy="184" r="14" fill="#1f2937"/>
+  <text x="264" y="189" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+  <line x1="264" y1="170" x2="264" y2="138" stroke="#1f2937" stroke-width="2"/>
+</svg>

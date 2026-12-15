@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 490" font-family="sans-serif" font-size="14">
+  <title>Sarkmada katman oturma payı: dikeyden 45 derece ve 65 derece</title>
+  <desc>Yandan kesit karşılaştırması. Üstte dikeyden 45 derece eğik duvar: 0,2 mm yüksekliğinde ve 0,4 mm genişliğinde her çizgi 0,2 mm yana kayar, yani yarısı alttaki çizgiye oturur. Altta dikeyden 65 derece eğik duvar: kayma yaklaşık 0,43 mm olur ve 0,4 mm çizgi genişliğini aşar; çizginin altı boşta kalır ve plastik aşağı sarkar.</desc>
+  <rect width="380" height="490" fill="#ffffff"/>
+
+  <!-- Üst panel: 45 derece -->
+  <text x="16" y="32" font-size="15" font-weight="bold" fill="#0f766e">Dikeyden 45° (yarısı alttakine oturur)</text>
+  <text x="16" y="54" fill="#334155">Katman 0,2 mm, çizgi 0,4 mm → kayma 0,2 mm</text>
+
+  <line x1="16" y1="206" x2="364" y2="206" stroke="#1f2937" stroke-width="3"/>
+  <text x="16" y="226" fill="#475569">tabla</text>
+
+  <!-- 45 derece katman çizgileri (h=28, w=56, kayma=28) -->
+  <rect x="44" y="178" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+  <rect x="72" y="150" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+  <rect x="100" y="122" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+  <rect x="128" y="94" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Oturma payı vurgusu (128..156 üst katmanla 3. katman arası) -->
+  <line x1="128" y1="84" x2="156" y2="84" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="128" y1="79" x2="128" y2="89" stroke="#0f766e" stroke-width="2"/>
+  <line x1="156" y1="79" x2="156" y2="89" stroke="#0f766e" stroke-width="2"/>
+  <text x="192" y="88" fill="#0f766e" font-weight="bold">oturan: 0,2 mm</text>
+
+  <!-- Dikey referans ve 45 derece açısı -->
+  <line x1="184" y1="122" x2="184" y2="206" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="184" y1="122" x2="100" y2="206" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M 156 150 A 40 40 0 0 0 184 162" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="194" y="160" fill="#0f766e" font-weight="bold">45°</text>
+  <text x="194" y="196" fill="#64748b">dikey eksen</text>
+
+  <!-- Ayırıcı -->
+  <line x1="16" y1="244" x2="364" y2="244" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Alt panel: 65 derece -->
+  <text x="16" y="274" font-size="15" font-weight="bold" fill="#b91c1c">Dikeyden 65° (çizgi boşluğa serilir)</text>
+  <text x="16" y="296" fill="#334155">Kayma ≈ 0,43 mm &gt; çizgi genişliği 0,4 mm</text>
+
+  <line x1="16" y1="446" x2="364" y2="446" stroke="#1f2937" stroke-width="3"/>
+  <text x="16" y="466" fill="#475569">tabla</text>
+
+  <!-- 65 derece katman çizgileri (h=28, w=56, kayma=60 > 56) -->
+  <rect x="28" y="418" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+  <rect x="88" y="390" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+  <rect x="148" y="362" width="56" height="28" rx="4" fill="#d97706" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Sarkma göstergesi -->
+  <path d="M 152 390 Q 176 404 200 390" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+  <path d="M 92 418 Q 116 430 140 418" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+
+  <!-- Dikey referans ve 65 derece açısı -->
+  <line x1="204" y1="390" x2="204" y2="446" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="204" y1="390" x2="84" y2="446" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M 173 404 A 34 34 0 0 0 204 424" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <text x="216" y="376" fill="#b91c1c" font-weight="bold">altı boş,</text>
+  <text x="216" y="396" fill="#b91c1c" font-weight="bold">plastik sarkar</text>
+  <text x="216" y="432" fill="#b91c1c" font-weight="bold">65°</text>
+</svg>

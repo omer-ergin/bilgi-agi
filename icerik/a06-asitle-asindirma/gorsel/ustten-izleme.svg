@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284" width="400" height="284">
+  <rect width="400" height="284" fill="#ffffff" />
+  <title>Üstten kontrolde iki durum</title>
+  <desc>Üstteki plakada iki koyu maskeli iz arasında turuncu bir bakır şerit kalmış; alttaki plakada izler arasındaki zemin tamamen açık.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f2937">Üstten kontrol: ne zaman çıkarılır?</text>
+
+  <rect x="18" y="46" width="364" height="106" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" />
+  <text x="34" y="70" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Geri daldır: dar aralıkta bakır var</text>
+  <rect x="38" y="82" width="324" height="56" rx="3" fill="#e8dfc8" stroke="#9ca3af" stroke-width="1.5" />
+  <rect x="58" y="92" width="284" height="12" fill="#2c3e50" />
+  <rect x="58" y="116" width="284" height="12" fill="#2c3e50" />
+  <rect x="154" y="104" width="84" height="12" fill="#d97736" />
+
+  <rect x="18" y="164" width="364" height="106" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1" />
+  <text x="34" y="188" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Hemen çıkar: tüm açık bakır gitti</text>
+  <rect x="38" y="200" width="324" height="56" rx="3" fill="#e8dfc8" stroke="#9ca3af" stroke-width="1.5" />
+  <rect x="58" y="210" width="284" height="12" fill="#2c3e50" />
+  <rect x="58" y="234" width="284" height="12" fill="#2c3e50" />
+</svg>

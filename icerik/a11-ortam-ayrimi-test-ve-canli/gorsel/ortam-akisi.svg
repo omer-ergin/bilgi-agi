@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 482">
+  <title>Ortamlar arasında dağıtım akışı ve geri alma</title>
+  <desc>Yukarıdan aşağı üç ortam kutusu: Geliştirme ortamı (development), Test ortamı (staging) ve Canlı ortam (production). Üstteki not gerçeklik ve hata bedelinin aşağı indikçe arttığını belirtir. Dağıtım (deploy) okları yalnızca yukarıdan aşağıya ilerler. Canlı ortamın altından çıkan kesik ok, arıza durumunda önceki sağlam sürüme geri alma (rollback) yapıldığını ve yeni düzeltmenin yeniden geliştirme ortamında başladığını gösterir.</desc>
+  <rect width="380" height="482" fill="#ffffff"/>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#0369a1"/>
+    </marker>
+    <marker id="ok-turuncu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#9a3412"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="190" y="25" text-anchor="middle" font-size="14" fill="#475569">Gerçeklik ve hata bedeli aşağı indikçe artar</text>
+
+    <rect x="22" y="42" width="336" height="80" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <text x="38" y="66" font-size="15" font-weight="bold">Geliştirme ortamı (development)</text>
+    <text x="38" y="88" font-size="14" fill="#334155">Kendi bilgisayarın, deneme kartı</text>
+    <text x="38" y="108" font-size="14" fill="#334155">Yapay veri · etki yalnız yerelde</text>
+
+    <path d="M190 122 V162" fill="none" stroke="#0369a1" stroke-width="2.5" marker-end="url(#ok-mavi)"/>
+    <text x="202" y="147" font-size="14" font-weight="bold" fill="#0369a1">dağıtım (deploy)</text>
+
+    <rect x="22" y="168" width="336" height="80" rx="8" fill="#f0f9ff" stroke="#0369a1" stroke-width="2"/>
+    <text x="38" y="192" font-size="15" font-weight="bold">Test ortamı (staging)</text>
+    <text x="38" y="214" font-size="14" fill="#334155">Canlıya benzer sunucu, lab cihazı</text>
+    <text x="38" y="234" font-size="14" fill="#334155">Yapay / maskelenmiş veri</text>
+
+    <path d="M190 248 V288" fill="none" stroke="#0369a1" stroke-width="2.5" marker-end="url(#ok-mavi)"/>
+    <text x="202" y="273" font-size="14" font-weight="bold" fill="#0369a1">dağıtım (deploy)</text>
+
+    <rect x="22" y="294" width="336" height="80" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+    <text x="38" y="318" font-size="15" font-weight="bold">Canlı ortam (production)</text>
+    <text x="38" y="340" font-size="14" fill="#334155">Gerçek kullanıcı, sahadaki cihaz</text>
+    <text x="38" y="360" font-size="14" fill="#334155">Gerçek veri · hata hemen hissedilir</text>
+
+    <path d="M190 374 V402 H46" fill="none" stroke="#9a3412" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ok-turuncu)"/>
+    <text x="38" y="426" font-size="14" font-weight="bold" fill="#9a3412">Geri alma (rollback)</text>
+    <text x="38" y="447" font-size="14" fill="#334155">Arızada önceki sağlam sürüme dönülür;</text>
+    <text x="38" y="467" font-size="14" fill="#334155">düzeltme yeniden geliştirmede başlar.</text>
+  </g>
+</svg>

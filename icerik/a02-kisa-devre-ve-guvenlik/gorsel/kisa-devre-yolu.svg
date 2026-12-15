@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 328" width="400" height="328">
+  <title>Normal çalışma yolu ile kısa devre yolunun karşılaştırması</title>
+  <desc>Üst panelde 5 V kaynak, sigorta ve 25 Ω yükten oluşan normal devrede 0,2 A akım ve 1 W güç gösterilir. Alt panelde sigortadan sonra eklenen 0,25 Ω kısa devre köprüsü yükü atlar; ideal kaynakta akım 20 A ve güç 100 W olarak gösterilir.</desc>
+  <rect width="400" height="328" fill="#ffffff" />
+
+  <rect x="12" y="12" width="376" height="146" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="34" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Normal çalışma: akım yükten geçer</text>
+
+  <polyline points="52,64 52,54 114,54" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <polyline points="190,54 337,54 337,64" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <polyline points="337,108 337,120 52,120 52,108" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <polygon points="248,49 258,54 248,59" fill="#1d4ed8" />
+
+  <circle cx="52" cy="86" r="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="52" y="91" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5 V</text>
+
+  <rect x="114" y="42" width="76" height="24" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+  <text x="152" y="59" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Sigorta</text>
+
+  <rect x="302" y="64" width="70" height="44" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="337" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Yük</text>
+  <text x="337" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">25 Ω</text>
+
+  <text x="108" y="114" font-family="sans-serif" font-size="14" fill="#475569">GND</text>
+  <text x="200" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">I = 0,2 A  |  P = 1 W</text>
+
+  <rect x="12" y="170" width="376" height="146" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="26" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Kısa devre (short): yük atlanır</text>
+
+  <polyline points="214,212 337,212 337,222" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <polyline points="337,266 337,278 214,278" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  <polyline points="52,222 52,212 114,212" fill="none" stroke="#dc2626" stroke-width="3" />
+  <polyline points="190,212 214,212 214,278 52,278 52,266" fill="none" stroke="#dc2626" stroke-width="3" />
+  <circle cx="214" cy="212" r="4" fill="#dc2626" />
+  <circle cx="214" cy="278" r="4" fill="#dc2626" />
+  <polygon points="208,242 214,254 220,242" fill="#dc2626" />
+
+  <circle cx="52" cy="244" r="22" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
+  <text x="52" y="249" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5 V</text>
+
+  <rect x="114" y="200" width="76" height="24" rx="4" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="152" y="217" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Sigorta</text>
+
+  <text x="226" y="240" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Short</text>
+  <text x="226" y="258" font-family="sans-serif" font-size="14" fill="#b91c1c">0,25 Ω</text>
+
+  <rect x="302" y="222" width="70" height="44" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <text x="337" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Yük</text>
+  <text x="337" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">25 Ω</text>
+
+  <text x="108" y="272" font-family="sans-serif" font-size="14" fill="#475569">GND</text>
+  <text x="200" y="304" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">I = 20 A  |  P = 100 W (ideal)</text>
+</svg>

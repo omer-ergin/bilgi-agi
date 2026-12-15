@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210">
+  <rect width="400" height="210" fill="#ffffff" />
+  <title>Seri hattan yakalanan baytlar ve terminal çıktısı</title>
+  <desc>Üst sırada 6 ham bayt kutusu: 41, E7, FD, 6B, 0D, 0A. Alt sırada UTF-8 ayarlı terminal penceresinde A, iki adet soru işaretli eşkenar dörtgen (�) ve k karakterleri görünüyor.</desc>
+
+  <text x="18" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Yakalanan ham baytlar (6 bayt)</text>
+  <rect x="18" y="38" width="54" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="45" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#0f172a">41</text>
+  <rect x="80" y="38" width="54" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="107" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#0f172a">E7</text>
+  <rect x="142" y="38" width="54" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="169" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#0f172a">FD</text>
+  <rect x="204" y="38" width="54" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="231" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#0f172a">6B</text>
+  <rect x="266" y="38" width="54" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="293" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#0f172a">0D</text>
+  <rect x="328" y="38" width="54" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="355" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#0f172a">0A</text>
+
+  <line x1="200" y1="84" x2="200" y2="104" stroke="#64748b" stroke-width="2" />
+  <polygon points="194,102 206,102 200,110" fill="#64748b" />
+
+  <text x="18" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Terminal çıktısı (UTF-8 ayarlı)</text>
+  <rect x="18" y="134" width="364" height="56" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+  <text x="36" y="170" font-family="ui-monospace, monospace" font-size="22" fill="#f8fafc">A��k</text>
+</svg>

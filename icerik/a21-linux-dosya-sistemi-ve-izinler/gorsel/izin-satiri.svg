@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296">
+  <rect width="400" height="296" fill="#ffffff" />
+  <title>ls -l izin alanının okunması ve sayısal karşılığı</title>
+  <desc>-rwxr-x--- izin alanının tür harfi (-), sahip (rwx = 7), grup (r-x = 5) ve diğerleri (--- = 0) üçlülerine ayrılışı ile 4-2-1 ağırlıklarının toplamını gösteren şema.</desc>
+
+  
+  <text x="200" y="30" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">ls -l izin alanı: -rwxr-x---</text>
+
+  
+  <rect x="18" y="46" width="38" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="37" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#334155">-</text>
+
+  <rect x="66" y="46" width="100" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="116" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#1e3a8a">r w x</text>
+
+  <rect x="176" y="46" width="100" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+  <text x="226" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#14532d">r - x</text>
+
+  <rect x="286" y="46" width="96" height="40" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" />
+  <text x="334" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#374151">- - -</text>
+
+  
+  <text x="37" y="106" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#475569">Tür</text>
+  <text x="116" y="106" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Sahip (u)</text>
+  <text x="226" y="106" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">Grup (g)</text>
+  <text x="334" y="106" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#4b5563">Diğer (o)</text>
+
+  
+  <rect x="66" y="120" width="100" height="56" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2" />
+  <text x="116" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#1e3a8a">4 + 2 + 1</text>
+  <text x="116" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="700" fill="#1d4ed8">= 7</text>
+
+  <rect x="176" y="120" width="100" height="56" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.2" />
+  <text x="226" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#14532d">4 + 0 + 1</text>
+  <text x="226" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="700" fill="#15803d">= 5</text>
+
+  <rect x="286" y="120" width="96" height="56" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.2" />
+  <text x="334" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#374151">0 + 0 + 0</text>
+  <text x="334" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="700" fill="#4b5563">= 0</text>
+
+  
+  <rect x="18" y="192" width="364" height="88" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="200" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">r = 4 (oku) · w = 2 (yaz) · x = 1 (çalıştır)</text>
+  <text x="200" y="241" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Sayılı biçim: chmod 750</text>
+  <text x="200" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">İlk harf: - dosya, d dizin, c aygıt</text>
+</svg>

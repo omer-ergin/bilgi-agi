@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 658" font-family="sans-serif" font-size="14">
+  <title>SMT hattında dört ana istasyon ve kartın kesit değişimi</title>
+  <desc>Yukarıdan aşağıya dört istasyon: 1 Pasta basma, 2 Pick-and-place (dizgi), 3 Reflow ve 4 AOI. Her istasyon kutusunda o adımın girdisi, sol altta çıkış durumu, sağ altta ise kartın yandan kesiti yer alır. Baskı sonrasında pedlerde taneli gri yaş pasta tümsekleri vardır. Dizgi sonrasında mavi parça yaş pastanın üstüne oturur, henüz lehim bağlantısı yoktur. Reflow sonrasında alaşım eriyip soğur ve parça uçlarıyla pedler arasında pürüzsüz içbükey katı lehim kavisleri oluşur. AOI kartı değiştirmez, üstten tarayarak kusur şüphesi raporu üretir. İstasyonlar arasında baskı sonrası ve reflow öncesi ara kontrol noktaları işaretlidir.</desc>
+  <rect width="380" height="658" fill="#ffffff"/>
+
+  <!-- 1. Pasta basma -->
+  <rect x="14" y="14" width="352" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#0f172a" font-weight="bold" font-size="15">1. Pasta basma</text>
+  <text x="28" y="56" fill="#475569">Girdi: çıplak kart, pasta, stencil</text>
+  <line x1="28" y1="66" x2="352" y2="66" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="92" fill="#0f172a">Pedlerde yaş pasta</text>
+  <text x="28" y="112" fill="#475569">(parça henüz yok)</text>
+  <!-- Kesit 1 -->
+  <rect x="208" y="108" width="140" height="14" rx="2" fill="#2d6a4f"/>
+  <rect x="226" y="102" width="34" height="6" fill="#d97706"/>
+  <rect x="296" y="102" width="34" height="6" fill="#d97706"/>
+  <rect x="229" y="90" width="28" height="12" rx="2" fill="#64748b"/>
+  <rect x="299" y="90" width="28" height="12" rx="2" fill="#64748b"/>
+  <g fill="#cbd5e1">
+    <circle cx="235" cy="94" r="1.2"/><circle cx="243" cy="98" r="1.2"/><circle cx="251" cy="94" r="1.2"/>
+    <circle cx="305" cy="94" r="1.2"/><circle cx="313" cy="98" r="1.2"/><circle cx="321" cy="94" r="1.2"/>
+  </g>
+
+  <!-- Ok 1 + ara kontrol -->
+  <line x1="46" y1="136" x2="46" y2="164" stroke="#334155" stroke-width="2"/>
+  <path d="M46 170 l-5 -8 h10 z" fill="#334155"/>
+  <rect x="70" y="140" width="246" height="24" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="193" y="157" text-anchor="middle" fill="#92400e">Ara kontrol: baskı sonrası</text>
+
+  <!-- 2. Pick-and-place -->
+  <rect x="14" y="172" width="352" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="194" fill="#0f172a" font-weight="bold" font-size="15">2. Pick-and-place (dizgi)</text>
+  <text x="28" y="214" fill="#475569">Girdi: pastalı kart, parçalar, CPL</text>
+  <line x1="28" y1="224" x2="352" y2="224" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="250" fill="#0f172a">Parça yaş pastada</text>
+  <text x="28" y="270" fill="#475569">(henüz lehimsiz)</text>
+  <!-- Kesit 2 -->
+  <rect x="208" y="266" width="140" height="14" rx="2" fill="#2d6a4f"/>
+  <rect x="226" y="260" width="34" height="6" fill="#d97706"/>
+  <rect x="296" y="260" width="34" height="6" fill="#d97706"/>
+  <rect x="229" y="248" width="28" height="12" rx="2" fill="#64748b"/>
+  <rect x="299" y="248" width="28" height="12" rx="2" fill="#64748b"/>
+  <g fill="#cbd5e1">
+    <circle cx="235" cy="252" r="1.2"/><circle cx="243" cy="256" r="1.2"/><circle cx="251" cy="252" r="1.2"/>
+    <circle cx="305" cy="252" r="1.2"/><circle cx="313" cy="256" r="1.2"/><circle cx="321" cy="252" r="1.2"/>
+  </g>
+  <rect x="234" y="230" width="10" height="18" rx="1" fill="#94a3b8"/>
+  <rect x="312" y="230" width="10" height="18" rx="1" fill="#94a3b8"/>
+  <rect x="243" y="230" width="70" height="18" rx="2" fill="#1d4ed8"/>
+
+  <!-- Ok 2 + ara kontrol -->
+  <line x1="46" y1="294" x2="46" y2="322" stroke="#334155" stroke-width="2"/>
+  <path d="M46 328 l-5 -8 h10 z" fill="#334155"/>
+  <rect x="70" y="298" width="246" height="24" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="193" y="315" text-anchor="middle" fill="#92400e">Ara kontrol: reflow öncesi</text>
+
+  <!-- 3. Reflow -->
+  <rect x="14" y="330" width="352" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="352" fill="#0f172a" font-weight="bold" font-size="15">3. Reflow</text>
+  <text x="28" y="372" fill="#475569">Girdi: dizilmiş kart, sıcaklık profili</text>
+  <line x1="28" y1="382" x2="352" y2="382" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="408" fill="#0f172a">Alaşım eridi, soğudu</text>
+  <text x="28" y="428" fill="#475569">(katı lehim kavisi)</text>
+  <!-- Kesit 3 -->
+  <rect x="208" y="424" width="140" height="14" rx="2" fill="#2d6a4f"/>
+  <rect x="226" y="418" width="34" height="6" fill="#d97706"/>
+  <rect x="296" y="418" width="34" height="6" fill="#d97706"/>
+  <rect x="234" y="416" width="10" height="2" fill="#cbd5e1"/>
+  <rect x="312" y="416" width="10" height="2" fill="#cbd5e1"/>
+  <rect x="234" y="398" width="10" height="18" rx="1" fill="#94a3b8"/>
+  <rect x="312" y="398" width="10" height="18" rx="1" fill="#94a3b8"/>
+  <rect x="243" y="398" width="70" height="18" rx="2" fill="#1d4ed8"/>
+  <path d="M226 418 L235 418 L235 402 Q232 412 226 418 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <path d="M330 418 L321 418 L321 402 Q324 412 330 418 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+
+  <!-- Ok 3 -->
+  <line x1="46" y1="452" x2="46" y2="468" stroke="#334155" stroke-width="2"/>
+  <path d="M46 474 l-5 -8 h10 z" fill="#334155"/>
+
+  <!-- 4. AOI -->
+  <rect x="14" y="476" width="352" height="120" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="498" fill="#0f172a" font-weight="bold" font-size="15">4. AOI (optik muayene)</text>
+  <text x="28" y="518" fill="#475569">Girdi: lehimli kart, muayene programı</text>
+  <line x1="28" y1="528" x2="352" y2="528" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="554" fill="#0f172a">Kart değişmez;</text>
+  <text x="28" y="574" fill="#475569">kusur şüphesi raporu</text>
+  <!-- Kesit 4: kamera + lehimli kart -->
+  <polygon points="278,543 226,574 330,574" fill="#fde68a" opacity="0.5"/>
+  <rect x="266" y="532" width="24" height="9" rx="2" fill="#334155"/>
+  <circle cx="278" cy="542" r="3.5" fill="#0f172a"/>
+  <rect x="208" y="579" width="140" height="11" rx="2" fill="#2d6a4f"/>
+  <rect x="226" y="574" width="34" height="5" fill="#d97706"/>
+  <rect x="296" y="574" width="34" height="5" fill="#d97706"/>
+  <rect x="234" y="558" width="10" height="15" rx="1" fill="#94a3b8"/>
+  <rect x="312" y="558" width="10" height="15" rx="1" fill="#94a3b8"/>
+  <rect x="243" y="558" width="70" height="15" rx="2" fill="#1d4ed8"/>
+  <path d="M226 574 L235 574 L235 561 Q232 569 226 574 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <path d="M330 574 L321 574 L321 561 Q324 569 330 574 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+
+  <!-- Açıklama -->
+  <rect x="16" y="610" width="14" height="12" rx="2" fill="#2d6a4f"/>
+  <text x="36" y="621" fill="#334155">Kart</text>
+  <rect x="82" y="610" width="14" height="12" rx="2" fill="#d97706"/>
+  <text x="102" y="621" fill="#334155">Ped</text>
+  <rect x="148" y="610" width="14" height="12" rx="2" fill="#64748b"/>
+  <text x="168" y="621" fill="#334155">Yaş pasta</text>
+  <rect x="16" y="632" width="14" height="12" rx="2" fill="#1d4ed8"/>
+  <text x="36" y="643" fill="#334155">Parça</text>
+  <rect x="96" y="632" width="14" height="12" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <text x="116" y="643" fill="#334155">Katı lehim kavisi</text>
+</svg>

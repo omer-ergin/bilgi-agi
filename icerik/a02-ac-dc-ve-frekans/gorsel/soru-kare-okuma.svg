@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 226">
+  <title>Zaman eksenli kare dalga</title>
+  <desc>Yatay ekseni 0 ile 12 ms arasında ikişer milisaniye işaretli, düşey ekseni 0 V ve 5 V olan grafik. Kare çizgi 0–2 ms arası 0 V, 2–4 ms arası 5 V, 4–10 ms arası 0 V, 10–12 ms arası yeniden 5 V seviyesinde.</desc>
+  <rect x="0" y="0" width="380" height="226" fill="#ffffff"/>
+
+  <!-- Vertical grid lines at 0, 2, 4, 6, 8, 10, 12 ms -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="100" y1="42" x2="100" y2="164"/>
+    <line x1="148" y1="42" x2="148" y2="164"/>
+    <line x1="196" y1="42" x2="196" y2="164"/>
+    <line x1="244" y1="42" x2="244" y2="164"/>
+    <line x1="292" y1="42" x2="292" y2="164"/>
+    <line x1="340" y1="42" x2="340" y2="164"/>
+  </g>
+
+  <!-- Shaded high regions -->
+  <g fill="#e0f2fe">
+    <rect x="100" y="68" width="48" height="82"/>
+    <rect x="292" y="68" width="48" height="82"/>
+  </g>
+
+  <!-- Axes -->
+  <path d="M52 42v122h306m-7-4 7 4-7 4" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Square wave -->
+  <path d="M52 150h48V68h48v82h144V68h48" fill="none" stroke="#075985" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Labels -->
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="18" y="24" font-weight="bold">Gerilim</text>
+    <text x="44" y="73" text-anchor="end">5 V</text>
+    <text x="44" y="155" text-anchor="end">0 V</text>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="52" y="186">0</text>
+    <text x="100" y="186">2</text>
+    <text x="148" y="186">4</text>
+    <text x="196" y="186">6</text>
+    <text x="244" y="186">8</text>
+    <text x="292" y="186">10</text>
+    <text x="340" y="186">12</text>
+    <text x="196" y="209" fill="#0f172a" font-weight="bold">Zaman (ms)</text>
+  </g>
+</svg>

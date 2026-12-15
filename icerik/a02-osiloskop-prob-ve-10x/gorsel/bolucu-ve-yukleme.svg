@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268">
+  <title>10x prob gerilim bölücüsü ve 1x ile yükleme karşılaştırması</title>
+  <desc>Üstte 9 MΩ prob direnci ile 1 MΩ osiloskop girişinin V ÷ 10 gerilim bölücüsü oluşturduğu şema; altta 10x konumunun yaklaşık 10 MΩ ve 10-15 pF yükü ile 1x konumunun 1 MΩ ve metre başına yaklaşık 100 pF kablo kapasitesi karşılaştırılıyor.</desc>
+  <rect width="400" height="268" fill="#ffffff" />
+
+  
+  <rect x="16" y="16" width="180" height="122" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 3" />
+  <text x="106" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Prob (10x)</text>
+
+  
+  <rect x="208" y="16" width="176" height="122" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 3" />
+  <text x="296" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Osiloskop</text>
+
+  
+  <circle cx="36" cy="82" r="4" fill="#1e293b" />
+  <text x="36" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">V</text>
+  <line x1="40" y1="82" x2="68" y2="82" stroke="#1e293b" stroke-width="2" />
+
+  
+  <rect x="68" y="67" width="80" height="30" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <text x="108" y="87" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">9 MΩ</text>
+
+  
+  <line x1="148" y1="82" x2="290" y2="82" stroke="#1e293b" stroke-width="2" />
+  <circle cx="250" cy="82" r="4" fill="#0f766e" />
+  <text x="298" y="87" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f766e">V ÷ 10</text>
+
+  
+  <line x1="250" y1="82" x2="250" y2="94" stroke="#1e293b" stroke-width="2" />
+  <rect x="242" y="94" width="16" height="24" rx="2" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <text x="266" y="112" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">1 MΩ</text>
+  <line x1="250" y1="118" x2="250" y2="124" stroke="#1e293b" stroke-width="2" />
+  <line x1="238" y1="124" x2="262" y2="124" stroke="#1e293b" stroke-width="2" />
+  <line x1="242" y1="129" x2="258" y2="129" stroke="#1e293b" stroke-width="2" />
+  <line x1="246" y1="134" x2="254" y2="134" stroke="#1e293b" stroke-width="2" />
+
+  
+  <rect x="16" y="152" width="178" height="100" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.5" />
+  <text x="105" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f766e">10x: Az yük</text>
+  <text x="105" y="204" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">≈ 10 MΩ direnç</text>
+  <text x="105" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">≈ 10–15 pF</text>
+
+  <rect x="206" y="152" width="178" height="100" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="295" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#b91c1c">1x: Çok yük</text>
+  <text x="295" y="204" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">1 MΩ direnç</text>
+  <text x="295" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">≈ 100 pF/m kablo</text>
+</svg>

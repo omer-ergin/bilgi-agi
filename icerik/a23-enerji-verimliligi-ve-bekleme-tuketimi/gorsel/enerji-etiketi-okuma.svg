@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <title>AB tipi enerji etiketi nasıl okunur</title>
+  <desc>Sol tarafta A'dan G'ye renkli çubukları, C sınıfında siyah oku, altında 195 kWh/yıl tüketimi ve 320 L hacmi gösteren enerji etiketi; sağ tarafta bu üç alanın ne anlattığını gösteren açıklamalar.</desc>
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+
+  
+  <rect x="14" y="14" width="172" height="252" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <rect x="24" y="22" width="152" height="24" rx="4" fill="#1e3a8a" />
+  <text x="100" y="39" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">ENERJİ</text>
+
+  
+  <rect x="24" y="54" width="42" height="18" rx="2" fill="#15803d" />
+  <text x="31" y="68" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">A</text>
+
+  <rect x="24" y="74" width="54" height="18" rx="2" fill="#22c55e" />
+  <text x="31" y="88" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">B</text>
+
+  <rect x="24" y="94" width="66" height="18" rx="2" fill="#84cc16" />
+  <text x="31" y="108" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">C</text>
+  <polygon points="134,103 144,94 174,94 174,112 144,112" fill="#0f172a" />
+  <text x="158" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">C</text>
+
+  <rect x="24" y="114" width="78" height="18" rx="2" fill="#eab308" />
+  <text x="31" y="128" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">D</text>
+
+  <rect x="24" y="134" width="90" height="18" rx="2" fill="#f97316" />
+  <text x="31" y="148" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">E</text>
+
+  <rect x="24" y="154" width="102" height="18" rx="2" fill="#ef4444" />
+  <text x="31" y="168" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">F</text>
+
+  <rect x="24" y="174" width="114" height="18" rx="2" fill="#b91c1c" />
+  <text x="31" y="188" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">G</text>
+
+  
+  <line x1="24" y1="200" x2="176" y2="200" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="100" y="224" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0f172a">195 kWh/yıl</text>
+  <text x="100" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Hacim: 320 L</text>
+
+  
+  <line x1="178" y1="103" x2="198" y2="88" stroke="#475569" stroke-width="1.5" />
+  <text x="204" y="80" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sınıf harfi (A–G)</text>
+  <text x="204" y="99" font-family="sans-serif" font-size="14" fill="#334155">Kendi hacmine göre</text>
+  <text x="204" y="117" font-family="sans-serif" font-size="14" fill="#334155">göreli verimlilik</text>
+
+  <line x1="178" y1="218" x2="198" y2="196" stroke="#475569" stroke-width="1.5" />
+  <text x="204" y="190" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Yıllık tüketim</text>
+  <text x="204" y="209" font-family="sans-serif" font-size="14" fill="#334155">Faturayı belirleyen</text>
+  <text x="204" y="227" font-family="sans-serif" font-size="14" fill="#334155">sayısal değer</text>
+
+  <line x1="178" y1="246" x2="198" y2="255" stroke="#475569" stroke-width="1.5" />
+  <text x="204" y="260" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Kapasite / hacim</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+  <title>8 bacaklı entegre için baskı devre kartı (PCB) yeri, üstten görünüm</title>
+  <desc>Yeşil baskı devre kartı üzerinde 8 bacaklı yatay bir entegre yeri üstten görünüyor: beyaz dikdörtgen serigrafi çizgisinin üstünde 4 yuvarlak bakır ped, altında ise en soldaki kare olmak üzere 4 bakır ped bulunuyor; sol alt kare pedin hemen yanında beyaz bir serigrafi noktası var.</desc>
+  <rect width="360" height="250" fill="#ffffff"/>
+  <rect x="30" y="25" width="300" height="200" rx="10" fill="#166534"/>
+  <rect x="80" y="80" width="200" height="90" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- Üst 4 yuvarlak ped -->
+  <g fill="#eab308">
+    <circle cx="110" cy="60" r="11"/><circle cx="156" cy="60" r="11"/>
+    <circle cx="204" cy="60" r="11"/><circle cx="250" cy="60" r="11"/>
+  </g>
+  <!-- Alt: sol alt kare ped, diğer 3 yuvarlak ped -->
+  <rect x="98" y="178" width="24" height="24" fill="#f59e0b" stroke="#fef08a" stroke-width="2"/>
+  <g fill="#eab308">
+    <circle cx="156" cy="190" r="11"/><circle cx="204" cy="190" r="11"/><circle cx="250" cy="190" r="11"/>
+  </g>
+  <!-- Delikler -->
+  <g fill="#166534">
+    <circle cx="110" cy="60" r="4.5"/><circle cx="156" cy="60" r="4.5"/>
+    <circle cx="204" cy="60" r="4.5"/><circle cx="250" cy="60" r="4.5"/>
+    <circle cx="110" cy="190" r="4.5"/><circle cx="156" cy="190" r="4.5"/>
+    <circle cx="204" cy="190" r="4.5"/><circle cx="250" cy="190" r="4.5"/>
+  </g>
+  <!-- Beyaz serigrafi noktası -->
+  <circle cx="70" cy="186" r="6" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>Arkın iki farklı başlangıç yolu</title>
+  <desc>Üst bölümde iki ayrı elektrot arasındaki durgun havanın yüksek gerilimle iyonlaşıp delinmesi gösterilir. Alt bölümde ise akım taşıyan iki kontak ayrılırken eriyen metal köprünün kopması ve arkın düşük gerilimde de başlaması gösterilir.</desc>
+
+  
+  <rect x="14" y="14" width="372" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1. Yol: Durgun havanın delinmesi</text>
+  <rect x="34" y="56" width="38" height="44" rx="3" fill="#475569" />
+  <rect x="328" y="56" width="38" height="44" rx="3" fill="#475569" />
+  <polyline points="72,78 106,66 138,88 176,64 214,88 252,66 290,86 328,78" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round" />
+  <polyline points="72,78 106,66 138,88 176,64 214,88 252,66 290,86 328,78" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="122" cy="62" r="4" fill="#1d4ed8" />
+  <circle cx="196" cy="94" r="4" fill="#1d4ed8" />
+  <circle cx="272" cy="60" r="4" fill="#1d4ed8" />
+  <text x="200" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Yüksek gerilim havayı iyonlaştırır</text>
+
+  
+  <rect x="14" y="162" width="372" height="134" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5" />
+  <text x="28" y="186" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">2. Yol: Akım taşırken ayrılan kontak</text>
+  <rect x="34" y="214" width="112" height="28" rx="3" fill="#475569" />
+  <rect x="254" y="214" width="112" height="28" rx="3" fill="#475569" />
+  <line x1="274" y1="204" x2="318" y2="204" stroke="#0f172a" stroke-width="2" />
+  <polygon points="318,199 328,204 318,209" fill="#0f172a" />
+  <text x="90" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff">Akım →</text>
+  <circle cx="152" cy="228" r="6" fill="#dc2626" />
+  <circle cx="248" cy="228" r="6" fill="#dc2626" />
+  <polyline points="154,228 176,218 200,238 224,218 246,228" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linejoin="round" />
+  <polyline points="154,228 176,218 200,238 224,218 246,228" fill="none" stroke="#fde047" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="200" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Eriyen köprü kopar, ark akımı sürdürür</text>
+</svg>

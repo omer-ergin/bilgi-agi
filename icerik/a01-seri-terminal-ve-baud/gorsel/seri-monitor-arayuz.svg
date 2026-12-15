@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 285" width="400" height="285">
+  <rect width="400" height="285" fill="#ffffff" />
+  <title>Arduino IDE 2 seri monitör arayüzü</title>
+  <desc>COM6 port seçicisi, FAN 80 yazan mesaj kutusu, New Line satır sonu menüsü, 115200 baud hız menüsü ve HAZIR ile FAN %80 çıktılarını gösteren sadeleştirilmiş seri monitör şeması.</desc>
+
+  <rect x="12" y="12" width="376" height="218" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="26" y="37" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Serial Monitor</text>
+  <circle cx="266" cy="31" r="10" fill="#0284c7" />
+  <text x="266" y="36" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <rect x="284" y="19" width="90" height="26" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2" />
+  <text x="329" y="37" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0369a1">COM6</text>
+
+  <rect x="26" y="58" width="320" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="38" y="78" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#0f172a">FAN 80</text>
+  <circle cx="364" cy="73" r="10" fill="#0284c7" />
+  <text x="364" y="78" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+
+  <rect x="26" y="98" width="146" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="38" y="118" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">New Line ▾</text>
+  <circle cx="188" cy="113" r="10" fill="#0284c7" />
+  <text x="188" y="118" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+
+  <rect x="208" y="98" width="138" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="218" y="118" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">115200 baud ▾</text>
+  <circle cx="364" cy="113" r="10" fill="#0284c7" />
+  <text x="364" y="118" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">4</text>
+
+  <rect x="26" y="140" width="348" height="76" rx="6" fill="#0f172a" />
+  <text x="40" y="168" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#4ade80">HAZIR</text>
+  <text x="40" y="196" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#f8fafc">FAN %80</text>
+
+  <text x="20" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1 Port</text>
+  <text x="192" y="252" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2 Mesaj kutusu</text>
+  <text x="20" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">3 Satır sonu</text>
+  <text x="192" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4 Baud hızı</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 312" width="400" height="312" role="img" aria-labelledby="kapi-baslik kapi-aciklama">
+  <title id="kapi-baslik">Geri alınamaz veri işlemi öncesi kontrol sırası</title>
+  <desc id="kapi-aciklama">Dört adımlı akış şeması: önce ayrı konuma yedek alınır, ardından yedek açılıp içeriği doğrulanır, gerekiyorsa onay alınır ve geri dönüşü olmayan eşik ancak bu adımlardan sonra geçilerek silme veya üzerine yazma çalıştırılır.</desc>
+  <rect x="0" y="0" width="400" height="312" fill="#ffffff"/>
+
+  <!-- Baslik -->
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#1a202c">Geri Alınamaz İşlem Öncesi Kapı</text>
+
+  <!-- Adim 1 -->
+  <rect x="34" y="46" width="332" height="44" rx="8" fill="#eef4fb" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="200" y="73" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1a365d">1. Ayrı konuma yedek al</text>
+
+  <!-- Ok 1 -> 2 -->
+  <line x1="200" y1="90" x2="200" y2="104" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="200,110 195,101 205,101" fill="#4a5568"/>
+
+  <!-- Adim 2 -->
+  <rect x="34" y="110" width="332" height="44" rx="8" fill="#eef4fb" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="200" y="137" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1a365d">2. Yedeği aç ve içeriği doğrula</text>
+
+  <!-- Ok 2 -> 3 -->
+  <line x1="200" y1="154" x2="200" y2="168" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="200,174 195,165 205,165" fill="#4a5568"/>
+
+  <!-- Adim 3 -->
+  <rect x="34" y="174" width="332" height="44" rx="8" fill="#fef6e4" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="200" y="201" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#975a16">3. Gerekiyorsa onay al</text>
+
+  <!-- Esik cizgisi -->
+  <line x1="20" y1="236" x2="122" y2="236" stroke="#c53030" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="200" y="241" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#9b1c1c">GERİ DÖNÜŞ YOK</text>
+  <line x1="278" y1="236" x2="380" y2="236" stroke="#c53030" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Adim 4 -->
+  <rect x="34" y="254" width="332" height="44" rx="8" fill="#fdecec" stroke="#c53030" stroke-width="2"/>
+  <text x="200" y="281" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#9b1c1c">4. Silme veya yazmayı çalıştır</text>
+</svg>

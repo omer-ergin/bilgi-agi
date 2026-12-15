@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect width="400" height="296" fill="#ffffff" />
+  <title>Kanban panosunda darboğaz görünümü</title>
+  <desc>Dört sütunlu Kanban panosu: Bekliyor sütununda 3, Kodlama sütununda 2, Test sütununda 6 ve Bitti sütununda 2 kart yer alıyor. Kartlar Test sütununda birikmiş durumda.</desc>
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Kanban panosunda darboğaz</text>
+
+  
+  <rect x="12" y="38" width="88" height="224" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="12" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="56" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Bekliyor</text>
+  <rect x="18" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-11</text>
+  <rect x="18" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-12</text>
+  <rect x="18" y="136" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="153" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-13</text>
+
+  
+  <rect x="108" y="38" width="88" height="224" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="108" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="152" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kodlama</text>
+  <rect x="114" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-09</text>
+  <rect x="114" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-10</text>
+
+  
+  <rect x="204" y="38" width="88" height="224" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" />
+  <rect x="204" y="38" width="88" height="30" rx="6" fill="#fecaca" />
+  <text x="248" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#7f1d1d">Test</text>
+  <rect x="210" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.2" />
+  <text x="248" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-03</text>
+  <rect x="210" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.2" />
+  <text x="248" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-04</text>
+  <rect x="210" y="136" width="76" height="24" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.2" />
+  <text x="248" y="153" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-05</text>
+  <rect x="210" y="166" width="76" height="24" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.2" />
+  <text x="248" y="183" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-06</text>
+  <rect x="210" y="196" width="76" height="24" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.2" />
+  <text x="248" y="213" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-07</text>
+  <rect x="210" y="226" width="76" height="24" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.2" />
+  <text x="248" y="243" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-08</text>
+
+  
+  <rect x="300" y="38" width="88" height="224" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="300" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="344" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Bitti</text>
+  <rect x="306" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-01</text>
+  <rect x="306" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">T-02</text>
+
+  <text x="200" y="282" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Test sütununda yığılma var (darboğaz)</text>
+</svg>

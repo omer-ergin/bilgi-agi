@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 412" font-family="sans-serif" font-size="14">
+  <title>Gerber görüntüleyicide katman ve delik kontrolü</title>
+  <desc>Üstte dört sembol açıklaması yer alır: turuncu daire bakır pedi, kesikli siyah çizgi kart profilini, mavi daire drill deliğini, yeşil halka baskı yazısını gösterir. İlk panelde kesikli profil içinde üç bakır pedin merkezinde mavi delikler ve sağ üstte yeşil halkanın merkezinde bir montaj deliği bulunur. Alt panelde ise iki sorun gösterilir: solda mavi delikler bakır pedlerin merkezinden sağ üste kaymıştır, sağda yeşil baskı halkasının içinde mavi drill deliği yoktur.</desc>
+  <rect width="380" height="412" fill="#ffffff"/>
+
+  <!-- Açıklama kutusu -->
+  <rect x="14" y="14" width="352" height="62" rx="6" fill="#f7f7f7" stroke="#cccccc" stroke-width="1"/>
+  <circle cx="32" cy="31" r="7" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <text x="46" y="36" fill="#222222">Bakır ped</text>
+  <line x1="186" y1="31" x2="214" y2="31" stroke="#111111" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="222" y="36" fill="#222222">Profil (kesim)</text>
+
+  <circle cx="32" cy="57" r="5.5" fill="#1b66c9"/>
+  <circle cx="32" cy="57" r="1.5" fill="#ffffff"/>
+  <text x="46" y="62" fill="#222222">Drill deliği</text>
+  <circle cx="200" cy="57" r="7" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+  <text x="222" y="62" fill="#222222">Baskı yazısı</text>
+
+  <!-- Panel 1: Doğru hizalanmış paket -->
+  <text x="16" y="102" fill="#1e6b3a" font-size="15" font-weight="bold">Doğru hizalanmış paket</text>
+  <rect x="24" y="114" width="332" height="110" fill="#fafafa" stroke="#111111" stroke-width="2" stroke-dasharray="7 4"/>
+
+  <line x1="78" y1="162" x2="198" y2="162" stroke="#d97724" stroke-width="4"/>
+  <circle cx="78" cy="162" r="13" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="138" cy="162" r="13" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="198" cy="162" r="13" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+
+  <circle cx="78" cy="162" r="5.5" fill="#1b66c9"/>
+  <circle cx="78" cy="162" r="1.5" fill="#ffffff"/>
+  <circle cx="138" cy="162" r="5.5" fill="#1b66c9"/>
+  <circle cx="138" cy="162" r="1.5" fill="#ffffff"/>
+  <circle cx="198" cy="162" r="5.5" fill="#1b66c9"/>
+  <circle cx="198" cy="162" r="1.5" fill="#ffffff"/>
+
+  <circle cx="312" cy="152" r="15" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+  <circle cx="312" cy="152" r="8" fill="#1b66c9"/>
+  <circle cx="312" cy="152" r="2" fill="#ffffff"/>
+
+  <text x="342" y="210" text-anchor="end" fill="#333333">Delikler ped ve halka merkezinde</text>
+
+  <!-- Panel 2: Sorunlu paket -->
+  <text x="16" y="256" fill="#b42318" font-size="15" font-weight="bold">Görüntüleyicide yakalanan iki sorun</text>
+  <rect x="24" y="268" width="332" height="126" fill="#fafafa" stroke="#111111" stroke-width="2" stroke-dasharray="7 4"/>
+
+  <line x1="76" y1="322" x2="136" y2="322" stroke="#d97724" stroke-width="4"/>
+  <circle cx="76" cy="322" r="13" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="136" cy="322" r="13" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+
+  <!-- Kaymış delikler -->
+  <circle cx="94" cy="310" r="5.5" fill="#1b66c9"/>
+  <circle cx="94" cy="310" r="1.5" fill="#ffffff"/>
+  <circle cx="154" cy="310" r="5.5" fill="#1b66c9"/>
+  <circle cx="154" cy="310" r="1.5" fill="#ffffff"/>
+  <text x="42" y="378" fill="#b42318" font-weight="bold">Kaymış delik</text>
+
+  <!-- Deliksiz baskı dairesi -->
+  <circle cx="298" cy="318" r="15" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+  <text x="342" y="378" text-anchor="end" fill="#b42318" font-weight="bold">Delik kaydı yok</text>
+</svg>

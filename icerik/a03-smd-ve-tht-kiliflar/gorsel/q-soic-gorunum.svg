@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 390" font-family="sans-serif" font-size="14">
+  <title>Sekiz bacaklı entegre, üstten ve yandan görünüş</title>
+  <desc>Üst bölümde üstten görünüşte dikdörtgen koyu gövdenin yalnız iki uzun kenarından dörder bacak dışa uzanır, kısa kenarlarda bacak yoktur ve bir köşede yuvarlak işaret bulunur. Alt bölümde yandan görünüşte bacaklar gövdeden yana çıkıp aşağı kıvrılır ve uçları kartın üst yüzündeki bakır pad'lere oturur; kartta delik yoktur.</desc>
+  <rect width="380" height="390" fill="#ffffff"/>
+
+  <!-- Üstten görünüş -->
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Üstten görünüş</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1.2">
+    <rect x="114" y="54" width="16" height="28"/><rect x="158" y="54" width="16" height="28"/>
+    <rect x="202" y="54" width="16" height="28"/><rect x="246" y="54" width="16" height="28"/>
+    <rect x="114" y="162" width="16" height="28"/><rect x="158" y="162" width="16" height="28"/>
+    <rect x="202" y="162" width="16" height="28"/><rect x="246" y="162" width="16" height="28"/>
+  </g>
+  <rect x="96" y="82" width="188" height="80" rx="3" fill="#2f343a"/>
+  <circle cx="116" cy="144" r="6" fill="#d0d7de"/>
+
+  <line x1="24" y1="214" x2="356" y2="214" stroke="#e2e2e2" stroke-width="1"/>
+
+  <!-- Yandan görünüş -->
+  <text x="190" y="242" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Yandan görünüş</text>
+  <rect x="24" y="334" width="332" height="28" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+  <rect x="132" y="282" width="116" height="32" rx="2" fill="#2f343a"/>
+  <rect x="92" y="328" width="30" height="6" fill="#c87a24"/>
+  <rect x="258" y="328" width="30" height="6" fill="#c87a24"/>
+  <path d="M132 298 H118 V330 H98" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M248 298 H262 V330 H282" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+</svg>

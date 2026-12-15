@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <rect width="400" height="340" fill="#ffffff" />
+  <title>Santral türlerine göre elektrik verimi ve ömür boyu karbon salımı</title>
+  <desc>Üst panelde nükleer (%30–32), kömür (%35–38) ve kombine çevrim (%60–64 tam yük) elektrik verimleri; alt panelde aynı kaynakların IPCC 2014 ömür boyu medyan karbon salımları (kömür 820, kombine çevrim 490, nükleer 12 g CO₂ eşdeğeri / kWh) yatay çubuklarla karşılaştırılıyor.</desc>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#1e293b">
+    
+    <text x="16" y="30" font-size="15" font-weight="700">Elektrik verimi (%)</text>
+
+    <text x="16" y="62" font-size="14">Nükleer</text>
+    <rect x="104" y="46" width="62" height="22" rx="4" fill="#0284c7" />
+    <text x="174" y="62" font-size="14" font-weight="600">%30–32</text>
+
+    <text x="16" y="94" font-size="14">Kömür</text>
+    <rect x="104" y="78" width="74" height="22" rx="4" fill="#64748b" />
+    <text x="186" y="94" font-size="14" font-weight="600">%35–38</text>
+
+    <text x="16" y="126" font-size="14">Kombine*</text>
+    <rect x="104" y="110" width="124" height="22" rx="4" fill="#15803d" />
+    <text x="236" y="126" font-size="14" font-weight="600">%60–64</text>
+
+    <text x="16" y="152" font-size="14" fill="#475569">*Tam yükte; işletmede %50 üstü</text>
+
+    <line x1="16" y1="168" x2="384" y2="168" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4" />
+
+    
+    <text x="16" y="194" font-size="15" font-weight="700">Ömür boyu salım (g CO₂ eşd./kWh)</text>
+
+    <text x="16" y="226" font-size="14">Kömür</text>
+    <rect x="104" y="210" width="220" height="22" rx="4" fill="#b91c1c" />
+    <text x="332" y="226" font-size="14" font-weight="600">820</text>
+
+    <text x="16" y="258" font-size="14">Kombine</text>
+    <rect x="104" y="242" width="131" height="22" rx="4" fill="#d97706" />
+    <text x="243" y="258" font-size="14" font-weight="600">490</text>
+
+    <text x="16" y="290" font-size="14">Nükleer</text>
+    <rect x="104" y="274" width="5" height="22" rx="2" fill="#0284c7" />
+    <text x="117" y="290" font-size="14" font-weight="600">12</text>
+
+    <text x="16" y="320" font-size="14" fill="#475569">IPCC 2014 medyan değerleri</text>
+  </g>
+</svg>

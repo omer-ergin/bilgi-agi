@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 188" width="400" height="188">
+  <rect x="0" y="0" width="400" height="188" fill="#ffffff" />
+  <title>Ölçekli uzaklık ekseninde radyo dalgası</title>
+  <desc>0 ile 100 cm arasında 25 cm aralıklarla bölünmüş eksen üzerinde iki tam sinüs döngüsü çizilidir; eksen kesim noktaları 0, 25, 50, 75 ve 100 cm'dedir.</desc>
+
+  <line x1="40" y1="30" x2="40" y2="124" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="120" y1="30" x2="120" y2="124" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="200" y1="30" x2="200" y2="124" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="280" y1="30" x2="280" y2="124" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="360" y1="30" x2="360" y2="124" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  <line x1="28" y1="78" x2="372" y2="78" stroke="#94a3b8" stroke-width="1.2" />
+
+  <path d="M 40 78 C 54.6 58.6, 65.4 44, 80 44 C 94.6 44, 105.4 58.6, 120 78 C 134.6 97.4, 145.4 112, 160 112 C 174.6 112, 185.4 97.4, 200 78 C 214.6 58.6, 225.4 44, 240 44 C 254.6 44, 265.4 58.6, 280 78 C 294.6 97.4, 305.4 112, 320 112 C 334.6 112, 345.4 97.4, 360 78" fill="none" stroke="#1d4ed8" stroke-width="2.8" />
+
+  <circle cx="40" cy="78" r="3.5" fill="#1d4ed8" />
+  <circle cx="120" cy="78" r="3.5" fill="#1d4ed8" />
+  <circle cx="200" cy="78" r="3.5" fill="#1d4ed8" />
+  <circle cx="280" cy="78" r="3.5" fill="#1d4ed8" />
+  <circle cx="360" cy="78" r="3.5" fill="#1d4ed8" />
+
+  <line x1="40" y1="124" x2="360" y2="124" stroke="#334155" stroke-width="1.6" />
+  <line x1="40" y1="124" x2="40" y2="131" stroke="#334155" stroke-width="1.6" />
+  <line x1="120" y1="124" x2="120" y2="131" stroke="#334155" stroke-width="1.6" />
+  <line x1="200" y1="124" x2="200" y2="131" stroke="#334155" stroke-width="1.6" />
+  <line x1="280" y1="124" x2="280" y2="131" stroke="#334155" stroke-width="1.6" />
+  <line x1="360" y1="124" x2="360" y2="131" stroke="#334155" stroke-width="1.6" />
+
+  <text x="40" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">0</text>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">25</text>
+  <text x="200" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">50</text>
+  <text x="280" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">75</text>
+  <text x="360" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">100</text>
+
+  <text x="200" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Uzaklık (cm)</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170">
+  <title>Altı pinli sokette lehim köprüsü örneği</title>
+  <desc>Üstten görünüm: 1'den 6'ya numaralı pad'lerin çoğunda lehim kendi sınırında kalırken 3 ve 4 numaralı pad'ler arasında istenmeyen bir lehim köprüsü oluşmuştur.</desc>
+  <rect width="400" height="170" fill="#ffffff" />
+
+  
+  <rect x="20" y="48" width="360" height="72" rx="8" fill="#2e7d32" />
+
+  
+  <text x="60" y="34" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">1</text>
+  <text x="116" y="34" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">2</text>
+  <text x="172" y="34" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">3</text>
+  <text x="228" y="34" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">4</text>
+  <text x="284" y="34" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">5</text>
+  <text x="340" y="34" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">6</text>
+
+  
+  <circle cx="60" cy="84" r="17" fill="#b0bec5" stroke="#455a64" stroke-width="1.5" />
+  <circle cx="116" cy="84" r="17" fill="#b0bec5" stroke="#455a64" stroke-width="1.5" />
+  <circle cx="284" cy="84" r="17" fill="#b0bec5" stroke="#455a64" stroke-width="1.5" />
+  <circle cx="340" cy="84" r="17" fill="#b0bec5" stroke="#455a64" stroke-width="1.5" />
+
+  
+  <circle cx="172" cy="84" r="17" fill="#b0bec5" stroke="#455a64" stroke-width="1.5" />
+  <circle cx="228" cy="84" r="17" fill="#b0bec5" stroke="#455a64" stroke-width="1.5" />
+  <path d="M 185,73 Q 200,79 215,73 L 215,95 Q 200,89 185,95 Z" fill="#b0bec5" />
+  <path d="M 185,73 Q 200,79 215,73" fill="none" stroke="#455a64" stroke-width="1.5" />
+  <path d="M 185,95 Q 200,89 215,95" fill="none" stroke="#455a64" stroke-width="1.5" />
+
+  
+  <rect x="55" y="79" width="10" height="10" fill="#37474f" />
+  <rect x="111" y="79" width="10" height="10" fill="#37474f" />
+  <rect x="167" y="79" width="10" height="10" fill="#37474f" />
+  <rect x="223" y="79" width="10" height="10" fill="#37474f" />
+  <rect x="279" y="79" width="10" height="10" fill="#37474f" />
+  <rect x="335" y="79" width="10" height="10" fill="#37474f" />
+
+  
+  <line x1="200" y1="134" x2="200" y2="98" stroke="#b91c1c" stroke-width="2" />
+  <polygon points="195,103 200,94 205,103" fill="#b91c1c" />
+  <text x="200" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Lehim köprüsü (3–4)</text>
+</svg>

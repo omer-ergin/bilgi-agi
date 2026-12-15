@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <rect width="400" height="340" fill="#ffffff"/>
+  <title>İki eşit ses kaynağının birleşme durumları</title>
+  <desc>Üç kutuda iki eşit ses kaynağının birleşimi karşılaştırılır: bağımsız (ilintisiz) dalgalarda güçler toplanır (+3 dB), aynı fazlı özdeş dalgalarda basınçlar toplanır (+6 dB), ters fazlı özdeş dalgalarda basınçlar birbirini götürür ve ses zayıflar.</desc>
+
+  <!-- Kart 1: İlintisiz kaynaklar -->
+  <rect x="14" y="14" width="372" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">İlintisiz (bağımsız) kaynaklar</text>
+  <rect x="292" y="21" width="80" height="24" rx="5" fill="#dbeafe"/>
+  <text x="332" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">+3 dB</text>
+  <line x1="28" y1="76" x2="226" y2="76" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 28 76 Q 42 54 56 76 T 84 76 T 112 76 T 140 76 T 168 76 T 196 76 T 224 76" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M 28 66 C 42 94, 52 56, 70 72 C 88 90, 96 58, 118 84 C 138 56, 152 94, 174 64 C 194 92, 208 60, 224 78" fill="none" stroke="#ea580c" stroke-width="2.2"/>
+  <text x="242" y="71" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Güçler toplanır</text>
+  <text x="242" y="91" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(2× güç)</text>
+
+  <!-- Kart 2: Aynı sinyal, aynı fazda -->
+  <rect x="14" y="122" width="372" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="146" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Aynı sinyal, aynı fazda</text>
+  <rect x="292" y="129" width="80" height="24" rx="5" fill="#dcfce7"/>
+  <text x="332" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">+6 dB</text>
+  <line x1="28" y1="184" x2="226" y2="184" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 28 184 Q 44 160 60 184 T 92 184 T 124 184 T 156 184 T 188 184 T 220 184" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <path d="M 28 187 Q 44 163 60 187 T 92 187 T 124 187 T 156 187 T 188 187 T 220 187" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="242" y="179" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Basınç toplanır</text>
+  <text x="242" y="199" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(2× basınç)</text>
+
+  <!-- Kart 3: Aynı sinyal, ters fazda -->
+  <rect x="14" y="230" width="372" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Aynı sinyal, ters fazda</text>
+  <rect x="292" y="237" width="80" height="24" rx="5" fill="#fee2e2"/>
+  <text x="332" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Zayıflar</text>
+  <line x1="28" y1="292" x2="226" y2="292" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 28 292 Q 44 268 60 292 T 92 292 T 124 292 T 156 292 T 188 292 T 220 292" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M 28 292 Q 44 316 60 292 T 92 292 T 124 292 T 156 292 T 188 292 T 220 292" fill="none" stroke="#ea580c" stroke-width="2.2"/>
+  <text x="242" y="287" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Basınçlar</text>
+  <text x="242" y="307" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">birbirini götürür</text>
+</svg>
+

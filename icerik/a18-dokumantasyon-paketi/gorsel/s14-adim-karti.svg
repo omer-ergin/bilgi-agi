@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Adım 4 montaj kartı</title>
+  <desc>Başlığında Adım 4: Sensör soketini J5'e tak yazan kart. Ortadaki yakın çizimde J5 yuvasının sağında çentik, üstteki soketin sağında eşleşen tırnak ve aşağı yönlü takma oku gösteriliyor. Kart, çizim kutusunun hemen altında sonlanıyor.</desc>
+
+  <rect x="16" y="14" width="368" height="232" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <rect x="16" y="14" width="368" height="48" rx="10" fill="#1e293b" />
+  <rect x="16" y="50" width="368" height="12" fill="#1e293b" />
+  <text x="200" y="44" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Adım 4: Sensör soketini J5'e tak</text>
+
+  <rect x="32" y="76" width="336" height="154" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <line x1="106" y1="76" x2="106" y2="94" stroke="#0284c7" stroke-width="2.5" />
+  <line x1="120" y1="76" x2="120" y2="94" stroke="#64748b" stroke-width="2.5" />
+  <line x1="134" y1="76" x2="134" y2="94" stroke="#b45309" stroke-width="2.5" />
+
+  <rect x="88" y="94" width="64" height="32" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <rect x="152" y="104" width="8" height="14" rx="2" fill="#0284c7" stroke="#0369a1" stroke-width="1.5" />
+
+  <line x1="120" y1="133" x2="120" y2="152" stroke="#0284c7" stroke-width="2.5" />
+  <polygon points="113,150 127,150 120,160" fill="#0284c7" />
+
+  <rect x="84" y="162" width="72" height="28" rx="3" fill="#f1f5f9" stroke="#334155" stroke-width="2" />
+  <rect x="148" y="162" width="12" height="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <circle cx="106" cy="176" r="2.8" fill="#475569" />
+  <circle cx="120" cy="176" r="2.8" fill="#475569" />
+  <circle cx="134" cy="176" r="2.8" fill="#475569" />
+
+  <rect x="48" y="190" width="148" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="62" y="209" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#166534">J5</text>
+
+  <line x1="164" y1="111" x2="204" y2="111" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" />
+  <text x="210" y="116" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Tırnak sağda</text>
+
+  <line x1="164" y1="169" x2="204" y2="169" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" />
+  <text x="210" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Çentik sağda</text>
+</svg>

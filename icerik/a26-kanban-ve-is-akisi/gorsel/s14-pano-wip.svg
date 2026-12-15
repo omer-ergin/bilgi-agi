@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Süren iş sınırlı Kanban panosu</title>
+  <desc>Dört sütunlu Kanban panosu: Yapılacak (Sınırsız) sütununda 4, Kodlama (Sınır: 3) sütununda 3, İnceleme (Sınır: 2) sütununda 4, Bitti (Sınırsız) sütununda 5 kart bulunuyor.</desc>
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Yazılım ekibi Kanban panosu</text>
+
+  
+  <rect x="12" y="38" width="88" height="226" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="12" y="38" width="88" height="46" rx="6" fill="#e2e8f0" />
+  <text x="56" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Yapılacak</text>
+  <text x="56" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sınırsız</text>
+  <rect x="18" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-13</text>
+  <rect x="18" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-14</text>
+  <rect x="18" y="154" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="171" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-15</text>
+  <rect x="18" y="184" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="201" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-16</text>
+
+  
+  <rect x="108" y="38" width="88" height="226" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="108" y="38" width="88" height="46" rx="6" fill="#e2e8f0" />
+  <text x="152" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kodlama</text>
+  <text x="152" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sınır: 3</text>
+  <rect x="114" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-10</text>
+  <rect x="114" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-11</text>
+  <rect x="114" y="154" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="171" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-12</text>
+
+  
+  <rect x="204" y="38" width="88" height="226" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="204" y="38" width="88" height="46" rx="6" fill="#e2e8f0" />
+  <text x="248" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">İnceleme</text>
+  <text x="248" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sınır: 2</text>
+  <rect x="210" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="248" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-06</text>
+  <rect x="210" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="248" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-07</text>
+  <rect x="210" y="154" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="248" y="171" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-08</text>
+  <rect x="210" y="184" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="248" y="201" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-09</text>
+
+  
+  <rect x="300" y="38" width="88" height="226" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="300" y="38" width="88" height="46" rx="6" fill="#e2e8f0" />
+  <text x="344" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Bitti</text>
+  <text x="344" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sınırsız</text>
+  <rect x="306" y="94" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="111" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-01</text>
+  <rect x="306" y="124" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-02</text>
+  <rect x="306" y="154" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="171" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-03</text>
+  <rect x="306" y="184" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="201" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-04</text>
+  <rect x="306" y="214" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="231" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">G-05</text>
+</svg>

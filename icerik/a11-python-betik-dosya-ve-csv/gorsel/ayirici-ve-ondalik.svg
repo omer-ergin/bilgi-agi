@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 288">
+  <title>Aynı CSV satırının farklı ayırıcılarla bölünmesi</title>
+  <desc>0,5;12,4;1,85 satırı varsayılan virgül ayırıcısıyla dört parçaya ('0', '5;12', '4;1', '85') bölünür; noktalı virgül ayırıcısıyla üç metin alanına ('0,5', '12,4', '1,85') ayrılır.</desc>
+  <rect width="400" height="288" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Aynı satır, iki farklı ayırıcı</text>
+
+  <rect x="16" y="40" width="368" height="46" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="28" y="68" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Dosya satırı:</text>
+  <text x="130" y="68" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#0f172a">0,5;12,4;1,85</text>
+
+  <rect x="16" y="100" width="368" height="80" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="28" y="122" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Varsayılan (delimiter=",")</text>
+  <text x="372" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#dc2626">4 parça</text>
+
+  <rect x="28" y="134" width="68" height="32" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="62" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#7f1d1d">'0'</text>
+
+  <rect x="104" y="134" width="96" height="32" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="152" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#7f1d1d">'5;12'</text>
+
+  <rect x="208" y="134" width="88" height="32" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="252" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#7f1d1d">'4;1'</text>
+
+  <rect x="304" y="134" width="68" height="32" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="338" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#7f1d1d">'85'</text>
+
+  <rect x="16" y="194" width="368" height="80" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="28" y="216" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#166534">Doğru (delimiter=";")</text>
+  <text x="372" y="216" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#15803d">3 metin alanı</text>
+
+  <rect x="28" y="228" width="108" height="32" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5" />
+  <text x="82" y="249" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#14532d">'0,5'</text>
+
+  <rect x="146" y="228" width="108" height="32" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5" />
+  <text x="200" y="249" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#14532d">'12,4'</text>
+
+  <rect x="264" y="228" width="108" height="32" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5" />
+  <text x="318" y="249" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#14532d">'1,85'</text>
+</svg>

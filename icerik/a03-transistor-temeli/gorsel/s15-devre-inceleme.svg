@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 265">
+  <title>24 V lamba anahtarlama şeması</title>
+  <desc>+24 V hattından 24 V lamba geçip NPN BJT'nin oksuz C koluna bağlanıyor; oklu E kolu ortak GND'ye gidiyor. 3,3 V kontrol pininden B ucuna yalnızca düz bir bağlantı çizgisi gidiyor. Kontrol bloğu ile E kolu altta ortak GND çizgisinde birleşiyor.</desc>
+  <rect width="380" height="265" fill="#ffffff"/>
+
+  <g fill="none" stroke="#0369a1" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M278 30V42M278 80V132L246 150M246 174L278 192V224"/>
+  </g>
+  <path d="M273 189L259 188L265 177Z" fill="#0369a1"/>
+  <rect x="226" y="42" width="104" height="38" rx="4" fill="#f0f9ff" stroke="#0369a1" stroke-width="2.4"/>
+
+  <path d="M104 162H246" fill="none" stroke="#c2410c" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="20" y="144" width="84" height="36" rx="4" fill="#fff7ed" stroke="#c2410c" stroke-width="2.2"/>
+
+  <g fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M246 138V186" stroke-width="3.2"/>
+    <path d="M62 180V224H278"/>
+    <path d="M260 224H296M266 231H290M273 238H283"/>
+  </g>
+  <circle cx="278" cy="224" r="3.2" fill="#0f172a"/>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="278" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#0369a1">+24 V</text>
+    <text x="278" y="66" text-anchor="middle" font-size="14">Lamba 24 V</text>
+    <text x="62" y="167" text-anchor="middle" font-size="14" font-weight="bold" fill="#9a3412">Pin 3,3 V</text>
+    <text x="290" y="134" font-size="15" font-weight="bold">C</text>
+    <text x="290" y="198" font-size="15" font-weight="bold">E</text>
+    <text x="226" y="152" font-size="15" font-weight="bold">B</text>
+    <text x="170" y="248" text-anchor="middle" font-size="14" font-weight="bold">Ortak GND</text>
+  </g>
+</svg>

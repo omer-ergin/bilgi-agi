@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>A ağırlıklama (IEC 61672) frekans eğrisi</title>
+  <desc>Logaritmik frekans ekseninde A ağırlıklama düzeltme eğrisi: 50 Hz'te -30,2 dB, 100 Hz'te -19,1 dB, 1 kHz'te 0 dB, 2 kHz'te +1,2 dB ve 10 kHz'te -2,5 dB değerlerini gösterir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">A ağırlıklama düzeltmesi (dB)</text>
+
+  <line x1="56" y1="66" x2="376" y2="66" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4" />
+  <line x1="56" y1="106" x2="376" y2="106" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="146" x2="376" y2="146" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="186" x2="376" y2="186" stroke="#e2e8f0" stroke-width="1" />
+
+  <line x1="56" y1="42" x2="56" y2="206" stroke="#334155" stroke-width="1.5" />
+  <line x1="56" y1="206" x2="376" y2="206" stroke="#334155" stroke-width="1.5" />
+
+  <path d="M 69 187 C 84 170, 96 155, 107 142 C 138 110, 184 78, 237 66 C 254 62, 265 61, 276 61 C 310 61, 340 68, 366 76" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+
+  <circle cx="69" cy="187" r="4.5" fill="#1d4ed8" />
+  <circle cx="107" cy="142" r="4.5" fill="#1d4ed8" />
+  <circle cx="237" cy="66" r="4.5" fill="#1d4ed8" />
+  <circle cx="276" cy="61" r="4.5" fill="#1d4ed8" />
+  <circle cx="366" cy="76" r="4.5" fill="#1d4ed8" />
+
+  <text x="80" y="194" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">−30,2</text>
+  <text x="118" y="150" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">−19,1</text>
+  <text x="237" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">0 dB</text>
+  <text x="276" y="49" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">+1,2</text>
+  <text x="368" y="98" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">−2,5</text>
+
+  <text x="48" y="71" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="48" y="111" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">−10</text>
+  <text x="48" y="151" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">−20</text>
+  <text x="48" y="191" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">−30</text>
+
+  <text x="69" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">50</text>
+  <text x="107" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="237" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1k</text>
+  <text x="276" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2k</text>
+  <text x="366" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10k</text>
+
+  <text x="216" y="248" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Frekans (Hz, logaritmik)</text>
+</svg>

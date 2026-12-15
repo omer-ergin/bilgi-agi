@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 288" width="400" height="288" role="img" aria-labelledby="t-sezgi d-sezgi">
+  <title id="t-sezgi">Sezginin güvenilir olduğu alan: örnek sayısı ve geri bildirim hızı</title>
+  <desc id="d-sezgi">Dört bölmeli matris: çok örnek ve hızlı net geri bildirim olan bölme güvenilir sezgi alanıdır; yavaş geri bildirim veya az örnek olan diğer üç bölmede Sistem 2 doğrulaması gerekir.</desc>
+  <rect x="0" y="0" width="400" height="288" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sezgi hangi alanda güvenilir?</text>
+
+  <!-- Sütun başlıkları -->
+  <text x="168" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Yavaş / belirsiz</text>
+  <text x="168" y="73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">geri bildirim</text>
+
+  <text x="314" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Hızlı / net</text>
+  <text x="314" y="73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">geri bildirim</text>
+
+  <!-- Satır başlıkları -->
+  <text x="50" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Çok</text>
+  <text x="50" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">örnek</text>
+
+  <text x="50" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Az / yeni</text>
+  <text x="50" y="237" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">örnek</text>
+
+  <!-- Sol üst: Çok örnek + yavaş geri bildirim -->
+  <rect x="98" y="86" width="140" height="86" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="168" y="113" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#92400e">Yanıltabilir</text>
+  <text x="168" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#78350f">Hata geç</text>
+  <text x="168" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#78350f">fark edilir</text>
+
+  <!-- Sağ üst: Çok örnek + hızlı geri bildirim -->
+  <rect x="244" y="86" width="140" height="86" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="314" y="113" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#166534">Güvenilir sezgi</text>
+  <text x="314" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#14532d">Örüntü sonuçla</text>
+  <text x="314" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#14532d">hızla eğitilir</text>
+
+  <!-- Sol alt: Az örnek + yavaş geri bildirim -->
+  <rect x="98" y="180" width="140" height="86" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="168" y="207" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Sistem 2 şart</text>
+  <text x="168" y="229" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7f1d1d">Ne geçmiş var</text>
+  <text x="168" y="249" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7f1d1d">ne hızlı test</text>
+
+  <!-- Sağ alt: Az örnek + hızlı geri bildirim -->
+  <rect x="244" y="180" width="140" height="86" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="314" y="207" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#92400e">Dikkatle sına</text>
+  <text x="314" y="229" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#78350f">Örnek henüz az,</text>
+  <text x="314" y="249" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#78350f">sezgi oturmadı</text>
+</svg>

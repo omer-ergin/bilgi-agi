@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296" font-family="system-ui, -apple-system, sans-serif">
+  <title>Stencil kalınlığı ve alan oranının pasta aktarımına etkisi</title>
+  <desc>İki yatay panelde ince ve kalın stencil karşılaştırılır. Üst panelde alan oranı 0,66 üstündeki ince stencil kaldırıldığında pasta açıklıktan temiz ayrılıp bakır pedin üzerinde düzgün bir blok bırakır. Alt panelde alan oranı 0,66 altındaki kalın stencil kaldırıldığında pastanın bir kısmı açıklığın yan duvarlarına tutunur ve pedde eksik pasta kalır.</desc>
+  <rect width="400" height="296" fill="#ffffff"/>
+
+  <!-- Üst Panel: İnce stencil -->
+  <rect x="14" y="14" width="372" height="126" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="36" font-size="15" font-weight="700" fill="#0f766e">İnce stencil (alan oranı &gt; 0,66)</text>
+
+  <!-- Sol: Baskı anı (ince) -->
+  <rect x="34" y="92" width="136" height="12" fill="#2e7d32"/>
+  <rect x="74" y="86" width="56" height="6" fill="#d97706"/>
+  <rect x="34" y="70" width="40" height="16" fill="#475569"/>
+  <rect x="130" y="70" width="40" height="16" fill="#475569"/>
+  <rect x="74" y="70" width="56" height="16" fill="#94a3b8"/>
+  <text x="102" y="124" font-size="14" text-anchor="middle" fill="#334155">Baskı anı</text>
+
+  <!-- Geçiş oku üst -->
+  <line x1="184" y1="84" x2="206" y2="84" stroke="#64748b" stroke-width="2"/>
+  <polygon points="206,79 216,84 206,89" fill="#64748b"/>
+
+  <!-- Sağ: Temiz ayrılma -->
+  <rect x="230" y="92" width="136" height="12" fill="#2e7d32"/>
+  <rect x="270" y="86" width="56" height="6" fill="#d97706"/>
+  <rect x="230" y="48" width="40" height="16" fill="#475569"/>
+  <rect x="326" y="48" width="40" height="16" fill="#475569"/>
+  <rect x="271" y="71" width="54" height="15" fill="#94a3b8"/>
+  <text x="298" y="124" font-size="14" text-anchor="middle" fill="#0f766e">Temiz ayrılma</text>
+
+  <!-- Alt Panel: Kalın stencil -->
+  <rect x="14" y="154" width="372" height="128" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text x="28" y="176" font-size="15" font-weight="700" fill="#991b1b">Kalın stencil (alan oranı &lt; 0,66)</text>
+
+  <!-- Sol: Baskı anı (kalın) -->
+  <rect x="34" y="234" width="136" height="12" fill="#2e7d32"/>
+  <rect x="74" y="228" width="56" height="6" fill="#d97706"/>
+  <rect x="34" y="194" width="40" height="34" fill="#475569"/>
+  <rect x="130" y="194" width="40" height="34" fill="#475569"/>
+  <rect x="74" y="194" width="56" height="34" fill="#94a3b8"/>
+  <text x="102" y="266" font-size="14" text-anchor="middle" fill="#334155">Duvar alanı büyük</text>
+
+  <!-- Geçiş oku alt -->
+  <line x1="184" y1="220" x2="206" y2="220" stroke="#64748b" stroke-width="2"/>
+  <polygon points="206,215 216,220 206,225" fill="#64748b"/>
+
+  <!-- Sağ: Duvara tutunma ve eksik pasta -->
+  <rect x="230" y="234" width="136" height="12" fill="#2e7d32"/>
+  <rect x="270" y="228" width="56" height="6" fill="#d97706"/>
+  <rect x="230" y="186" width="40" height="30" fill="#475569"/>
+  <rect x="326" y="186" width="40" height="30" fill="#475569"/>
+  <!-- Duvarlarda kalan pasta -->
+  <polygon points="270,186 286,186 282,202 270,214" fill="#94a3b8"/>
+  <polygon points="326,186 310,186 314,202 326,214" fill="#94a3b8"/>
+  <!-- Pedde kalan eksik pasta -->
+  <polygon points="274,228 282,217 298,220 314,216 322,228" fill="#94a3b8"/>
+  <text x="298" y="266" font-size="14" text-anchor="middle" fill="#991b1b">Pedde eksik pasta</text>
+</svg>
+

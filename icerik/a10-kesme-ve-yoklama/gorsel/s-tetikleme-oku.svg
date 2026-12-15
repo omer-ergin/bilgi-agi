@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206" width="400" height="206">
+  <rect width="400" height="206" fill="#ffffff" />
+  <title>Pin sinyali ve ISR tetikleme anları</title>
+  <desc>Pin sinyali iki kez LOW'dan HIGH'a çıkıp tekrar LOW'a iniyor. Alttaki ISR çizgisinde düz LOW ve düz HIGH aralıklarında işaret yok; iki çıkış ve iki iniş geçişinin tam dördünde de birer tetikleme oku bulunuyor.</desc>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="16" y="28" font-size="15" font-weight="700" fill="#0f172a">Pin sinyali</text>
+
+    <text x="16" y="59" font-size="14" font-weight="600" fill="#334155">HIGH</text>
+    <text x="16" y="103" font-size="14" font-weight="600" fill="#334155">LOW</text>
+
+    
+    <path d="M 70 98 H 112 V 54 H 192 V 98 H 272 V 54 H 332 V 98 H 382" fill="none" stroke="#0f172a" stroke-width="2.5" />
+
+    
+    <g stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3">
+      <line x1="112" y1="98" x2="112" y2="152" />
+      <line x1="192" y1="98" x2="192" y2="152" />
+      <line x1="272" y1="98" x2="272" y2="152" />
+      <line x1="332" y1="98" x2="332" y2="152" />
+    </g>
+
+    <text x="16" y="140" font-size="15" font-weight="700" fill="#0f172a">ISR tetikleme anları</text>
+
+    
+    <line x1="70" y1="184" x2="382" y2="184" stroke="#94a3b8" stroke-width="2" />
+
+    
+    <g stroke="#1d4ed8" stroke-width="2.5">
+      <line x1="112" y1="184" x2="112" y2="158" />
+      <line x1="192" y1="184" x2="192" y2="158" />
+      <line x1="272" y1="184" x2="272" y2="158" />
+      <line x1="332" y1="184" x2="332" y2="158" />
+    </g>
+    <g fill="#1d4ed8">
+      <polygon points="112,152 106,162 118,162" />
+      <polygon points="192,152 186,162 198,162" />
+      <polygon points="272,152 266,162 278,162" />
+      <polygon points="332,152 326,162 338,162" />
+    </g>
+  </g>
+</svg>

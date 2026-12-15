@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 400">
+  <title>Entegre gövdesinde ve kartta pin 1 işaretleri</title>
+  <desc>Dört kutuda pin 1 işaretleri gösteriliyor: sol üstte çentikli 8 bacaklı entegrede sol üst bacak, sağ üstte köşe noktalı entegrede noktanın bulunduğu sol alt bacak, sol altta pahlı kenarlı entegrede pahlı kenarın sol ucundaki bacak, sağ altta yeşil baskı devre kartında kare bakır ped ve beyaz serigrafi noktası vurgulu biçimde pin 1 olarak işaretli.</desc>
+  <rect width="380" height="400" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Panel 1: Çentik -->
+    <rect x="12" y="12" width="172" height="182" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="98" y="34" font-weight="bold" text-anchor="middle">Çentik (notch)</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="60" y="66" width="16" height="10" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="60" y="90" width="16" height="10"/>
+      <rect x="60" y="114" width="16" height="10"/>
+      <rect x="60" y="138" width="16" height="10"/>
+      <rect x="120" y="66" width="16" height="10"/>
+      <rect x="120" y="90" width="16" height="10"/>
+      <rect x="120" y="114" width="16" height="10"/>
+      <rect x="120" y="138" width="16" height="10"/>
+    </g>
+    <rect x="76" y="54" width="44" height="104" rx="3" fill="#334155"/>
+    <path d="M88 54A10 10 0 0 0 108 54Z" fill="#f8fafc"/>
+    <text x="48" y="76" fill="#dc2626" font-weight="bold" font-size="15" text-anchor="middle">1</text>
+    <text x="98" y="180" text-anchor="middle">Üst çentik: sol üst</text>
+
+    <!-- Panel 2: Köşe noktası -->
+    <rect x="196" y="12" width="172" height="182" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="282" y="34" font-weight="bold" text-anchor="middle">Köşe noktası</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="242" y="60" width="10" height="16"/>
+      <rect x="266" y="60" width="10" height="16"/>
+      <rect x="290" y="60" width="10" height="16"/>
+      <rect x="314" y="60" width="10" height="16"/>
+      <rect x="242" y="128" width="10" height="16" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="266" y="128" width="10" height="16"/>
+      <rect x="290" y="128" width="10" height="16"/>
+      <rect x="314" y="128" width="10" height="16"/>
+    </g>
+    <rect x="228" y="76" width="108" height="52" rx="3" fill="#334155"/>
+    <circle cx="244" cy="114" r="5" fill="#ffffff"/>
+    <text x="247" y="160" fill="#dc2626" font-weight="bold" font-size="15" text-anchor="middle">1</text>
+    <text x="282" y="180" text-anchor="middle">Noktanın köşesi</text>
+
+    <!-- Panel 3: Pahlı kenar -->
+    <rect x="12" y="206" width="172" height="182" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="98" y="228" font-weight="bold" text-anchor="middle">Pahlı kenar</text>
+    <g fill="#cbd5e1" stroke="#475569">
+      <rect x="58" y="250" width="10" height="16"/>
+      <rect x="82" y="250" width="10" height="16"/>
+      <rect x="106" y="250" width="10" height="16"/>
+      <rect x="130" y="250" width="10" height="16"/>
+      <rect x="58" y="318" width="10" height="16" fill="#ef4444" stroke="#991b1b"/>
+      <rect x="82" y="318" width="10" height="16"/>
+      <rect x="106" y="318" width="10" height="16"/>
+      <rect x="130" y="318" width="10" height="16"/>
+    </g>
+    <rect x="44" y="266" width="108" height="52" rx="3" fill="#334155"/>
+    <polygon points="44,306 152,306 152,318 44,318" fill="#94a3b8"/>
+    <line x1="44" y1="306" x2="152" y2="306" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="63" y="352" fill="#dc2626" font-weight="bold" font-size="15" text-anchor="middle">1</text>
+    <text x="98" y="376" text-anchor="middle">Pah altta: sol uç</text>
+
+    <!-- Panel 4: Kart (PCB) işareti -->
+    <rect x="196" y="206" width="172" height="182" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="282" y="228" font-weight="bold" text-anchor="middle">Kart (PCB) işareti</text>
+    <rect x="220" y="244" width="124" height="108" rx="6" fill="#166534"/>
+    <rect x="252" y="256" width="60" height="84" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M274 256A8 8 0 0 0 290 256" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="236" cy="254" r="4" fill="#ffffff"/>
+    <!-- Pin 1 kare ped -->
+    <rect x="229" y="263" width="14" height="14" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"/>
+    <circle cx="236" cy="270" r="3" fill="#166534"/>
+    <!-- Diğer yuvarlak pedler -->
+    <g fill="#eab308">
+      <circle cx="236" cy="290" r="7"/><circle cx="236" cy="310" r="7"/><circle cx="236" cy="330" r="7"/>
+      <circle cx="328" cy="270" r="7"/><circle cx="328" cy="290" r="7"/><circle cx="328" cy="310" r="7"/><circle cx="328" cy="330" r="7"/>
+    </g>
+    <g fill="#166534">
+      <circle cx="236" cy="290" r="3"/><circle cx="236" cy="310" r="3"/><circle cx="236" cy="330" r="3"/>
+      <circle cx="328" cy="270" r="3"/><circle cx="328" cy="290" r="3"/><circle cx="328" cy="310" r="3"/><circle cx="328" cy="330" r="3"/>
+    </g>
+    <text x="282" y="376" text-anchor="middle">Kare ped ve nokta</text>
+  </g>
+</svg>

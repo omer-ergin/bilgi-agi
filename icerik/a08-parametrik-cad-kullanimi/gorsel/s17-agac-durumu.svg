@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 246" width="400" height="246">
+  <rect width="400" height="246" fill="#ffffff" />
+  <title>Parametre güncellemesi sonrası özellik ağacı</title>
+  <desc>Altı satırlı özellik ağacı: Parametreler, Taban_Eskiz, Govde_Ekstruzyon ve Ic_Kabuk satırları normal; beşinci satır Montaj_Eskiz ve altıncı satır Montaj_Delik kırmızı hata simgeli.</desc>
+
+  <rect x="16" y="14" width="368" height="218" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <rect x="30" y="26" width="340" height="28" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <circle cx="48" cy="40" r="5" fill="#16a34a" />
+  <text x="64" y="45" font-family="sans-serif" font-size="14" fill="#0f172a">Parametreler</text>
+
+  
+  <rect x="30" y="60" width="340" height="28" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <circle cx="48" cy="74" r="5" fill="#16a34a" />
+  <text x="64" y="79" font-family="sans-serif" font-size="14" fill="#0f172a">Taban_Eskiz</text>
+
+  
+  <rect x="30" y="94" width="340" height="28" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <circle cx="48" cy="108" r="5" fill="#16a34a" />
+  <text x="64" y="113" font-family="sans-serif" font-size="14" fill="#0f172a">Govde_Ekstruzyon</text>
+
+  
+  <rect x="30" y="128" width="340" height="28" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <circle cx="48" cy="142" r="5" fill="#16a34a" />
+  <text x="64" y="147" font-family="sans-serif" font-size="14" fill="#0f172a">Ic_Kabuk</text>
+
+  
+  <rect x="30" y="162" width="340" height="28" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <circle cx="48" cy="176" r="8" fill="#dc2626" />
+  <text x="48" y="181" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+  <text x="64" y="181" font-family="sans-serif" font-size="14" font-weight="700" fill="#991b1b">Montaj_Eskiz</text>
+
+  
+  <rect x="30" y="196" width="340" height="28" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <circle cx="48" cy="210" r="8" fill="#dc2626" />
+  <text x="48" y="215" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+  <text x="64" y="215" font-family="sans-serif" font-size="14" font-weight="700" fill="#991b1b">Montaj_Delik</text>
+</svg>

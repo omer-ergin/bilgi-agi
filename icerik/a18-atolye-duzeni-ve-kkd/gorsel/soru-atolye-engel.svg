@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 370" font-family="sans-serif" font-size="14">
+  <title>Atölye yerleşimi kontrol şeması</title>
+  <desc>Üstten görülen atölye yerleşimi. Üst duvarda acil çıkış kapısı bulunur ve önü boştur. Sol duvarda elektrik panosu vardır ve ortadaki çalışma tezgâhıyla arasındaki zemin boştur. Sağ duvarda yangın söndürücü bulunur ve önü boştur. Alt duvarda ilk yardım dolabı yer alır; dolabın hemen önünde dikdörtgen bir koli durur.</desc>
+  <rect x="0" y="0" width="380" height="370" fill="#ffffff"/>
+
+  <!-- Dış duvarlar -->
+  <rect x="16" y="16" width="348" height="336" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
+
+  <!-- Üst duvar: Acil çıkış -->
+  <line x1="156" y1="16" x2="224" y2="16" stroke="#ffffff" stroke-width="6"/>
+  <path d="M156 16 A68 68 0 0 0 224 84" fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text x="190" y="54" text-anchor="middle" fill="#15803d" font-weight="bold">ÇIKIŞ</text>
+
+  <!-- Sol duvar: Elektrik panosu -->
+  <rect x="18" y="140" width="32" height="64" fill="#f1f5f9" stroke="#1e293b" stroke-width="2"/>
+  <text x="58" y="177" fill="#1e293b" font-weight="bold">Pano</text>
+
+  <!-- Sağ duvar: Yangın söndürücü -->
+  <rect x="338" y="78" width="22" height="44" rx="7" fill="#b91c1c"/>
+  <text x="330" y="94" text-anchor="end" fill="#1e293b">Yangın</text>
+  <text x="330" y="112" text-anchor="end" fill="#1e293b">söndürücü</text>
+
+  <!-- Orta: Çalışma tezgâhı -->
+  <rect x="128" y="144" width="124" height="56" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="190" y="177" text-anchor="middle" fill="#1e293b" font-weight="bold">Tezgâh</text>
+
+  <!-- Alt duvar: İlk yardım dolabı -->
+  <rect x="156" y="316" width="68" height="34" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+  <line x1="190" y1="323" x2="190" y2="343" stroke="#15803d" stroke-width="4"/>
+  <line x1="180" y1="333" x2="200" y2="333" stroke="#15803d" stroke-width="4"/>
+  <text x="148" y="330" text-anchor="end" fill="#1e293b">İlk yardım</text>
+  <text x="148" y="346" text-anchor="end" fill="#1e293b">dolabı</text>
+
+  <!-- Dolabın önündeki koli -->
+  <rect x="144" y="256" width="92" height="48" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <text x="190" y="285" text-anchor="middle" fill="#92400e" font-weight="bold">Koli</text>
+</svg>

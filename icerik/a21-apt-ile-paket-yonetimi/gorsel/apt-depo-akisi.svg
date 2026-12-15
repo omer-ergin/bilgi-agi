@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <rect x="0" y="0" width="400" height="316" fill="#ffffff"/>
+  <title>Depodan yerel listeye ve kurulu paketlere apt akışı</title>
+  <desc>Üstte uzak depo, ortada apt update ile yenilenen yerel paket listesi, altta ise install, upgrade ve full-upgrade komutlarının dpkg aracılığıyla değiştirdiği kurulu sistem paketleri gösterilir.</desc>
+
+  <rect x="24" y="16" width="352" height="60" rx="8" fill="#eef4fb" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="200" y="40" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">Depo (repository)</text>
+  <text x="200" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Paketler ve güncel sürüm listeleri</text>
+
+  <line x1="56" y1="76" x2="56" y2="120" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="50,118 62,118 56,128" fill="#1d4ed8"/>
+  <text x="76" y="96" font-family="monospace" font-size="14" font-weight="bold" fill="#1d4ed8">sudo apt update</text>
+  <text x="76" y="115" font-family="sans-serif" font-size="14" fill="#334155">Yalnız yerel listeyi yeniler</text>
+
+  <rect x="24" y="128" width="352" height="60" rx="8" fill="#fef9e7" stroke="#b7791f" stroke-width="2"/>
+  <text x="200" y="152" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#744210">Yerel paket listesi</text>
+  <text x="200" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">search, show ve install buradan okur</text>
+
+  <line x1="56" y1="188" x2="56" y2="232" stroke="#047857" stroke-width="2.5"/>
+  <polygon points="50,230 62,230 56,240" fill="#047857"/>
+  <text x="76" y="208" font-family="monospace" font-size="14" font-weight="bold" fill="#047857">install / upgrade / full-upgrade</text>
+  <text x="76" y="227" font-family="sans-serif" font-size="14" fill="#334155">Bağımlılıkları çözer (altta dpkg)</text>
+
+  <rect x="24" y="240" width="352" height="60" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="200" y="264" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#065f46">Kurulu sistem paketleri</text>
+  <text x="200" y="285" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Programlar bu adımda değişir</text>
+</svg>
+

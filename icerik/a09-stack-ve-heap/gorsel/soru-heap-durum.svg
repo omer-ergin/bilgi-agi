@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350">
+  <title>32 KB heap bellek anlık görüntüsü</title>
+  <desc>32 KB toplam alana sahip bir heap haritası. Yukarıdan aşağıya sırasıyla şu bloklar yer alıyor: 4 KB dolu, 6 KB boş, 4 KB dolu, 8 KB boş, 4 KB dolu, 6 KB boş.</desc>
+  <rect width="400" height="350" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Heap anlık görüntüsü (32 KB)</text>
+  <rect x="48" y="42" width="304" height="294" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2" />
+
+  <rect x="56" y="50" width="288" height="36" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="200" y="73" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Dolu: 4 KB</text>
+
+  <rect x="56" y="90" width="288" height="46" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3" />
+  <text x="200" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Boş: 6 KB</text>
+
+  <rect x="56" y="140" width="288" height="36" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="200" y="163" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Dolu: 4 KB</text>
+
+  <rect x="56" y="180" width="288" height="58" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3" />
+  <text x="200" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Boş: 8 KB</text>
+
+  <rect x="56" y="242" width="288" height="36" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="200" y="265" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Dolu: 4 KB</text>
+
+  <rect x="56" y="282" width="288" height="46" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3" />
+  <text x="200" y="310" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Boş: 6 KB</text>
+</svg>

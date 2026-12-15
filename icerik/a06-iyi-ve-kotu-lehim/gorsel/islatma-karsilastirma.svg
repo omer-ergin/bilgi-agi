@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <title>İyi ıslatma ve ıslanmamış pad karşılaştırması</title>
+  <desc>İki delikli bacak bağlantısının kesit karşılaştırması. Solda iyi ıslatma: lehim iki yanda içbükey fileto kurarak bakır pad kenarına incelerek yayılır. Sağda ıslanmamış pad: lehim bacağın çevresinde yuvarlak kenarlı topak olarak kalır ve pad'e yayılmaz.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+  <line x1="200" y1="16" x2="200" y2="200" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g font-family="sans-serif" fill="#0f172a" text-anchor="middle">
+    <text x="102" y="28" font-size="15" font-weight="bold">İyi ıslatma</text>
+    <text x="102" y="48" font-size="14" fill="#334155">İçbükey, ince kenar</text>
+    <text x="298" y="28" font-size="15" font-weight="bold">Islanmamış pad</text>
+    <text x="298" y="48" font-size="14" fill="#334155">Yuvarlak, dik kenar</text>
+  </g>
+  <g stroke-width="2" stroke-linejoin="round">
+    <!-- Sol: İyi ıslatma -->
+    <rect x="20" y="138" width="164" height="20" fill="#dcfce7" stroke="#334155"/>
+    <rect x="34" y="130" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="116" y="130" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="89" y="64" width="26" height="108" fill="#f8fafc" stroke="#334155"/>
+    <path d="M36 130 Q82 128 89 80 V130 Z M168 130 Q122 128 115 80 V130 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+    <!-- Sağ: Islanmamış pad -->
+    <rect x="216" y="138" width="164" height="20" fill="#dcfce7" stroke="#334155"/>
+    <rect x="230" y="130" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="312" y="130" width="54" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="285" y="64" width="26" height="108" fill="#f8fafc" stroke="#334155"/>
+    <path d="M285 130 C252 130 256 80 285 78 Z M311 130 C344 130 340 80 311 78 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="102" y="194">pad'e yayılır</text>
+    <text x="298" y="194">pad'i tutmaz</text>
+  </g>
+  <!-- Açıklama şeridi -->
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <rect x="18" y="214" width="16" height="12" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text x="40" y="225">lehim</text>
+    <rect x="102" y="216" width="16" height="8" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+    <text x="124" y="225">pad</text>
+    <rect x="178" y="212" width="10" height="16" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <text x="194" y="225">bacak</text>
+    <rect x="262" y="214" width="16" height="12" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+    <text x="284" y="225">kart</text>
+  </g>
+</svg>

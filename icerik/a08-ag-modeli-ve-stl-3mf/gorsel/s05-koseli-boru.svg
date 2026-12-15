@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+  <title>3B önizlemede silindirik burç görünümü</title>
+  <desc>Eğik açıdan mavi tonlarla gölgeli çizilmiş ortası delik silindirik burç; dış yan yüzeyi ve üst kenarı yuvarlak değil çokgen biçimli düz şeritlerden oluşuyor, yüzeyde boşluk ya da uyarı çizgisi yok.</desc>
+  <rect width="360" height="280" fill="#ffffff"/>
+  <defs>
+    <clipPath id="ic-delik">
+      <polygon points="232.0,82.0 225.0,93.0 206.0,101.1 180.0,104.0 154.0,101.1 135.0,93.0 128.0,82.0 135.0,71.0 154.0,62.9 180.0,60.0 206.0,62.9 225.0,71.0"/>
+    </clipPath>
+  </defs>
+  <!-- Dış yan şeritler (ön yarı, 6 düz dikdörtgen) -->
+  <g stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="296.0,82.0 280.5,106.0 280.5,226.0 296.0,202.0" fill="#6488b8"/>
+    <polygon points="280.5,106.0 238.0,123.6 238.0,243.6 280.5,226.0" fill="#82a5d1"/>
+    <polygon points="238.0,123.6 180.0,130.0 180.0,250.0 238.0,243.6" fill="#a4c1e4"/>
+    <polygon points="180.0,130.0 122.0,123.6 122.0,243.6 180.0,250.0" fill="#c3d9f3"/>
+    <polygon points="122.0,123.6 79.5,106.0 79.5,226.0 122.0,243.6" fill="#dbeafe"/>
+    <polygon points="79.5,106.0 64.0,82.0 64.0,202.0 79.5,226.0" fill="#bfdbfe"/>
+  </g>
+  <!-- İç delik arka yan şeritleri (delik içine kırpılmış) -->
+  <g clip-path="url(#ic-delik)" stroke="#0f172a" stroke-width="1.2" stroke-linejoin="round">
+    <polygon points="128.0,82.0 135.0,71.0 135.0,191.0 128.0,202.0" fill="#93b4dc"/>
+    <polygon points="135.0,71.0 154.0,62.9 154.0,182.9 135.0,191.0" fill="#7c9fc9"/>
+    <polygon points="154.0,62.9 180.0,60.0 180.0,180.0 154.0,182.9" fill="#678bb8"/>
+    <polygon points="180.0,60.0 206.0,62.9 206.0,182.9 180.0,180.0" fill="#587aa6"/>
+    <polygon points="206.0,62.9 225.0,71.0 225.0,191.0 206.0,182.9" fill="#6d90bc"/>
+    <polygon points="225.0,71.0 232.0,82.0 232.0,202.0 225.0,191.0" fill="#84a6cf"/>
+  </g>
+  <!-- Üst halka yüzeyi (12 kenarlı dış ve 12 kenarlı iç çokgen) -->
+  <path d="M296.0,82.0 L280.5,106.0 L238.0,123.6 L180.0,130.0 L122.0,123.6 L79.5,106.0 L64.0,82.0 L79.5,58.0 L122.0,40.4 L180.0,34.0 L238.0,40.4 L280.5,58.0 Z M232.0,82.0 L225.0,71.0 L206.0,62.9 L180.0,60.0 L154.0,62.9 L135.0,71.0 L128.0,82.0 L135.0,93.0 L154.0,101.1 L180.0,104.0 L206.0,101.1 L225.0,93.0 Z" fill="#eff6ff" fill-rule="evenodd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

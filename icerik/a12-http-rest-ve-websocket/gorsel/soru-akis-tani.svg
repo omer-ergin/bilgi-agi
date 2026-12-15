@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 288" width="400" height="288">
+  <title>İstemci ve sunucu arasındaki mesaj zaman akışı</title>
+  <desc>Solda İstemci, sağda Sunucu dikey çizgileri bulunur. t=0 s anında istemciden sunucuya GET /api/depo oku ve sunucudan istemciye 200 OK (42) oku gider. t=5 s anında yine GET /api/depo ve 200 OK (42) döner. t=10 s anında üçüncü kez GET /api/depo ve 200 OK (45) görülür.</desc>
+  <rect width="400" height="288" fill="#ffffff" />
+
+  <rect x="64" y="16" width="84" height="28" rx="5" fill="#e8f0f8" stroke="#2b5b84" stroke-width="1.2" />
+  <text x="106" y="35" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4d72">İstemci</text>
+
+  <rect x="300" y="16" width="84" height="28" rx="5" fill="#e8f0f8" stroke="#2b5b84" stroke-width="1.2" />
+  <text x="342" y="35" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4d72">Sunucu</text>
+
+  <line x1="106" y1="44" x2="106" y2="272" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="342" y1="44" x2="342" y2="272" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  
+  <text x="16" y="80" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">t = 0 s</text>
+  <text x="224" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">GET /api/depo</text>
+  <line x1="112" y1="79" x2="330" y2="79" stroke="#2b5b84" stroke-width="2" />
+  <polygon points="328,74 338,79 328,84" fill="#2b5b84" />
+
+  <text x="224" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">200 OK (42)</text>
+  <line x1="336" y1="111" x2="118" y2="111" stroke="#246b45" stroke-width="2" />
+  <polygon points="120,106 110,111 120,116" fill="#246b45" />
+
+  
+  <text x="16" y="156" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">t = 5 s</text>
+  <text x="224" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">GET /api/depo</text>
+  <line x1="112" y1="155" x2="330" y2="155" stroke="#2b5b84" stroke-width="2" />
+  <polygon points="328,150 338,155 328,160" fill="#2b5b84" />
+
+  <text x="224" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">200 OK (42)</text>
+  <line x1="336" y1="187" x2="118" y2="187" stroke="#246b45" stroke-width="2" />
+  <polygon points="120,182 110,187 120,192" fill="#246b45" />
+
+  
+  <text x="16" y="232" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">t = 10 s</text>
+  <text x="224" y="224" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">GET /api/depo</text>
+  <line x1="112" y1="231" x2="330" y2="231" stroke="#2b5b84" stroke-width="2" />
+  <polygon points="328,226 338,231 328,236" fill="#2b5b84" />
+
+  <text x="224" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">200 OK (45)</text>
+  <line x1="336" y1="263" x2="118" y2="263" stroke="#246b45" stroke-width="2" />
+  <polygon points="120,258 110,263 120,268" fill="#246b45" />
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="338" viewBox="0 0 400 338">
+  <rect width="400" height="338" fill="#ffffff" />
+  <title>LF, HF ve UHF bantlarının frekans ve pasif okuma mesafesi karşılaştırması</title>
+  <desc>Üç RFID bandının frekans aralıkları, pasif okuma mesafesi çubukları, tipik kullanım örnekleri, RC522 sınırı ve UHF bölgesel alt bantları gösterilir.</desc>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">RFID bantları ve pasif mesafe</text>
+
+  
+  <rect x="16" y="42" width="368" height="80" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="28" y="54" width="48" height="24" rx="4" fill="#475569" />
+  <text x="52" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">LF</text>
+  <text x="88" y="71" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">120–150 kHz</text>
+  <text x="370" y="71" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">≈ 10 cm</text>
+  <rect x="28" y="86" width="342" height="6" rx="3" fill="#e2e8f0" />
+  <rect x="28" y="86" width="4" height="6" rx="2" fill="#475569" />
+  <text x="28" y="111" font-family="sans-serif" font-size="14" fill="#334155">125 kHz kart • 134,2 kHz hayvan çipi</text>
+
+  
+  <rect x="16" y="132" width="368" height="80" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+  <rect x="28" y="144" width="48" height="24" rx="4" fill="#2563eb" />
+  <text x="52" y="161" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">HF</text>
+  <text x="88" y="161" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">13,56 MHz</text>
+  <text x="370" y="161" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">0,1–1 m</text>
+  <rect x="28" y="176" width="342" height="6" rx="3" fill="#dbeafe" />
+  <rect x="28" y="176" width="29" height="6" rx="3" fill="#2563eb" />
+  <text x="28" y="201" font-family="sans-serif" font-size="14" fill="#1e3a8a">Akıllı kart, NFC • RC522 ≤ 50 mm</text>
+
+  
+  <rect x="16" y="222" width="368" height="102" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5" />
+  <rect x="28" y="234" width="48" height="24" rx="4" fill="#059669" />
+  <text x="52" y="251" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">UHF</text>
+  <text x="88" y="251" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">860–960 MHz</text>
+  <text x="370" y="251" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">1–12 m</text>
+  <rect x="28" y="266" width="342" height="6" rx="3" fill="#059669" />
+  <text x="28" y="291" font-family="sans-serif" font-size="14" fill="#065f46">Depo, palet, demiryolu</text>
+  <text x="28" y="311" font-family="sans-serif" font-size="14" fill="#065f46">Avrupa 865–868 • K. Amerika 902–928</text>
+</svg>

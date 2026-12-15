@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265">
+  <rect width="400" height="265" fill="#ffffff" />
+  <title>K ve L malzemelerinin enerji şeritleri</title>
+  <desc>Solda 0'dan 4 eV'ye kadar işaretli enerji ekseni bulunan grafikte K ve L adlı iki malzeme gösteriliyor. Her ikisinin bağlı hâl şeridi 0 eV hizasında bitiyor. K'nin serbest hâl şeridi 1,5 eV'den 3,5 eV'ye, L'nin serbest hâl şeridi ise 2,5 eV'den 3,5 eV'ye uzanıyor.</desc>
+
+  
+  <rect x="96" y="12" width="16" height="14" rx="2" fill="#334155" />
+  <text x="118" y="24" font-family="sans-serif" font-size="14" fill="#334155">Bağlı hâl</text>
+
+  <rect x="224" y="12" width="16" height="14" rx="2" fill="#2563eb" />
+  <text x="246" y="24" font-family="sans-serif" font-size="14" fill="#334155">Serbest hâl</text>
+
+  
+  <line x1="64" y1="180" x2="368" y2="180" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="64" y1="160" x2="368" y2="160" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="64" y1="140" x2="368" y2="140" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="64" y1="120" x2="368" y2="120" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="64" y1="100" x2="368" y2="100" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="64" y1="80" x2="368" y2="80" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="64" y1="60" x2="368" y2="60" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="64" y1="40" x2="368" y2="40" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <line x1="64" y1="36" x2="64" y2="226" stroke="#334155" stroke-width="2" />
+  <text x="52" y="24" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">eV</text>
+
+  <line x1="58" y1="200" x2="64" y2="200" stroke="#334155" stroke-width="2" />
+  <text x="52" y="205" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <line x1="58" y1="160" x2="64" y2="160" stroke="#334155" stroke-width="2" />
+  <text x="52" y="165" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1</text>
+
+  <line x1="58" y1="120" x2="64" y2="120" stroke="#334155" stroke-width="2" />
+  <text x="52" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+
+  <line x1="58" y1="80" x2="64" y2="80" stroke="#334155" stroke-width="2" />
+  <text x="52" y="85" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+
+  <line x1="58" y1="40" x2="64" y2="40" stroke="#334155" stroke-width="2" />
+  <text x="52" y="45" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">4</text>
+
+  
+  <rect x="116" y="200" width="80" height="26" rx="2" fill="#334155" />
+  <rect x="116" y="60" width="80" height="80" rx="2" fill="#2563eb" />
+  <text x="156" y="248" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">K</text>
+
+  
+  <rect x="252" y="200" width="80" height="26" rx="2" fill="#334155" />
+  <rect x="252" y="60" width="80" height="40" rx="2" fill="#2563eb" />
+  <text x="292" y="248" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">L</text>
+</svg>

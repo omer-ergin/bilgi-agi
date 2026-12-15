@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Sarım sayılarından çıkış gerilimi bulma şekli</title>
+  <desc>Kapalı çekirdeğin sol kolunda 3 sarımlı birincil sargı, sağ kolunda 6 sarımlı ikincil sargı yer alır; iki sargı arasında tel bağlantısı yoktur.</desc>
+
+  <text x="114" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">Birincil</text>
+  <text x="286" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">İkincil</text>
+
+  <rect x="110" y="40" width="180" height="172" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <rect x="150" y="66" width="100" height="120" rx="4" fill="#ffffff" stroke="#475569" stroke-width="2" />
+
+  <g fill="none" stroke="#1d4ed8" stroke-width="3.6" stroke-linecap="round">
+    <path d="M 56 90 L 106 90" />
+    <path d="M 56 162 L 106 162" />
+    <path d="M 104 90 Q 130 84 156 90" />
+    <path d="M 104 126 Q 130 120 156 126" />
+    <path d="M 104 162 Q 130 156 156 162" />
+  </g>
+  <circle cx="56" cy="90" r="3.5" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="56" cy="162" r="3.5" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="32" y="131" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">Vp</text>
+
+  <g fill="none" stroke="#c2410c" stroke-width="3.6" stroke-linecap="round">
+    <path d="M 294 76 L 340 76" />
+    <path d="M 294 176 L 340 176" />
+    <path d="M 244 76 Q 270 71 296 76" />
+    <path d="M 244 96 Q 270 91 296 96" />
+    <path d="M 244 116 Q 270 111 296 116" />
+    <path d="M 244 136 Q 270 131 296 136" />
+    <path d="M 244 156 Q 270 151 296 156" />
+    <path d="M 244 176 Q 270 171 296 176" />
+  </g>
+  <circle cx="340" cy="76" r="3.5" fill="#ffffff" stroke="#c2410c" stroke-width="2" />
+  <circle cx="340" cy="176" r="3.5" fill="#ffffff" stroke="#c2410c" stroke-width="2" />
+  <text x="364" y="131" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">Vs = ?</text>
+
+  <text x="200" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">İdeal trafo</text>
+</svg>

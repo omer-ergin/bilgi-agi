@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 330" width="380" height="330">
+  <title>dBm ve doğrusal güç ölçeği</title>
+  <desc>−30 dBm ile +30 dBm arasındaki dBm değerlerinin 1 µW ile 1 W arasındaki doğrusal güç karşılıklarını, 0 dBm = 1 mW referans noktasını ve 10 dB'lik on kat adımlarını gösteren dikey ölçek.</desc>
+  <rect width="380" height="330" fill="#ffffff"/>
+
+  <text x="150" y="26" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2937">dBm (logaritmik)</text>
+  <text x="186" y="26" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Güç (doğrusal)</text>
+
+  <rect x="78" y="160" width="248" height="32" rx="6" fill="#e8f1fb" stroke="#2563eb" stroke-width="1.5"/>
+
+  <line x1="168" y1="52" x2="168" y2="300" stroke="#9ca3af" stroke-width="2"/>
+
+  <circle cx="168" cy="56" r="4" fill="#374151"/>
+  <text x="150" y="61" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">+30 dBm</text>
+  <text x="186" y="61" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">1 W (1000 mW)</text>
+
+  <circle cx="168" cy="96" r="4" fill="#374151"/>
+  <text x="150" y="101" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">+20 dBm</text>
+  <text x="186" y="101" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">100 mW</text>
+
+  <circle cx="168" cy="136" r="4" fill="#374151"/>
+  <text x="150" y="141" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">+10 dBm</text>
+  <text x="186" y="141" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">10 mW</text>
+
+  <circle cx="168" cy="176" r="5" fill="#2563eb"/>
+  <text x="150" y="181" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">0 dBm</text>
+  <text x="186" y="181" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">1 mW (referans)</text>
+
+  <circle cx="168" cy="216" r="4" fill="#374151"/>
+  <text x="150" y="221" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">−10 dBm</text>
+  <text x="186" y="221" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">0,1 mW</text>
+
+  <circle cx="168" cy="256" r="4" fill="#374151"/>
+  <text x="150" y="261" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">−20 dBm</text>
+  <text x="186" y="261" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">0,01 mW</text>
+
+  <circle cx="168" cy="296" r="4" fill="#374151"/>
+  <text x="150" y="301" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">−30 dBm</text>
+  <text x="186" y="301" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">1 µW</text>
+
+  <line x1="74" y1="134" x2="74" y2="100" stroke="#15803d" stroke-width="2"/>
+  <polygon points="74,96 69,105 79,105" fill="#15803d"/>
+  <text x="66" y="121" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">+10 dB</text>
+
+  <line x1="312" y1="134" x2="312" y2="100" stroke="#15803d" stroke-width="2"/>
+  <polygon points="312,96 307,105 317,105" fill="#15803d"/>
+  <text x="322" y="121" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">×10</text>
+
+  <line x1="74" y1="218" x2="74" y2="252" stroke="#b91c1c" stroke-width="2"/>
+  <polygon points="74,256 69,247 79,247" fill="#b91c1c"/>
+  <text x="66" y="241" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">−10 dB</text>
+
+  <line x1="312" y1="218" x2="312" y2="252" stroke="#b91c1c" stroke-width="2"/>
+  <polygon points="312,256 307,247 317,247" fill="#b91c1c"/>
+  <text x="322" y="241" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">÷10</text>
+</svg>
+

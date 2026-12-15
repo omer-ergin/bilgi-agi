@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270">
+  <rect width="380" height="270" fill="#ffffff"/>
+  <title>Kesişim, bağlantı noktası ve direnç içeren şema parçası</title>
+  <desc>Solda U3 pin 6'dan çıkan yatay tel sağa giderek R3 pin 1'e ulaşır. Alttaki J2 parçasının 1 numaralı pininden yukarı çıkan dikey tel bu yatay teli nokta olmadan çapraz kesip CLK_OUT yazısına gider. J2 pin 2'den yukarı çıkan dikey tel ise yatay tele dolu bir bağlantı noktasında birleşir. R3 pin 2 sağa devam edip GND güç sembolüne bağlanır.</desc>
+
+  <!-- Teller ve parçalar -->
+  <g fill="none" stroke="#334155" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- U3 pin 6 -> R3 pin 1 yatay teli -->
+    <line x1="86" y1="114" x2="248" y2="114"/>
+    <!-- J2 pin 1 -> CLK_OUT noktasız dikey tel -->
+    <line x1="142" y1="44" x2="142" y2="194"/>
+    <!-- J2 pin 2 -> yatay tele dolu noktalı dal -->
+    <line x1="202" y1="114" x2="202" y2="194"/>
+    <!-- R3 pin 2 -> GND -->
+    <path d="M296 114 H340 V148"/>
+    <path d="M324 148 H356 M329 155 H351 M334 162 H346"/>
+
+    <!-- Parçalar -->
+    <rect x="18" y="82" width="68" height="64" rx="4" fill="#f8fafc"/>
+    <rect x="114" y="194" width="116" height="48" rx="4" fill="#f8fafc"/>
+    <rect x="248" y="104" width="48" height="20" fill="#f8fafc"/>
+  </g>
+
+  <!-- Dolu bağlantı noktası -->
+  <circle cx="202" cy="114" r="5.5" fill="#0f172a"/>
+
+  <!-- Parça adları -->
+  <g font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="52" y="119">U3</text>
+    <text x="172" y="224">J2</text>
+    <text x="272" y="95">R3</text>
+  </g>
+
+  <!-- Pin numaraları -->
+  <g font-family="sans-serif" font-size="14" fill="#334155">
+    <text x="95" y="106">6</text>
+    <text x="126" y="185">1</text>
+    <text x="212" y="185">2</text>
+    <text x="236" y="136" text-anchor="middle">1</text>
+    <text x="308" y="136" text-anchor="middle">2</text>
+  </g>
+
+  <!-- Hat ve güç adları -->
+  <g font-family="monospace" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="142" y="34">CLK_OUT</text>
+    <text x="340" y="182">GND</text>
+  </g>
+</svg>

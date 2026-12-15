@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 436" width="400" height="436" role="img">
+  <rect width="400" height="436" fill="#ffffff" />
+  <title>Read, Notify ve Indicate iletişim akışları</title>
+  <desc>İstemci ve sunucu arasındaki üç akış: Read tek değer döndürür; CCCD 01-00 sonrası Notify onay beklemeden akar; CCCD 02-00 sonrası her Indicate istemciden onay bekler.</desc>
+
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="ok-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+    </marker>
+    <marker id="ok-gri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="#0f172a">
+    <rect x="16" y="14" width="128" height="36" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+    <text x="80" y="37" text-anchor="middle" font-size="14" font-weight="700" fill="#0369a1">İstemci</text>
+
+    <rect x="256" y="14" width="128" height="36" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+    <text x="320" y="37" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">Sunucu</text>
+
+    <line x1="80" y1="50" x2="80" y2="422" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+    <line x1="320" y1="50" x2="320" y2="422" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+
+    <text x="200" y="76" text-anchor="middle" font-size="14">Read isteği</text>
+    <line x1="88" y1="84" x2="310" y2="84" stroke="#0284c7" stroke-width="2" marker-end="url(#ok-mavi)" />
+
+    <text x="200" y="112" text-anchor="middle" font-size="14">Tek değer (AA-05)</text>
+    <line x1="312" y1="120" x2="90" y2="120" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)" />
+
+    <line x1="16" y1="142" x2="384" y2="142" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3" />
+
+    <text x="200" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#0369a1">CCCD (0x2902) ← 01-00</text>
+    <line x1="88" y1="174" x2="310" y2="174" stroke="#0284c7" stroke-width="2" marker-end="url(#ok-mavi)" />
+
+    <text x="200" y="202" text-anchor="middle" font-size="14" fill="#15803d">Notify (yeni değer)</text>
+    <line x1="312" y1="210" x2="90" y2="210" stroke="#16a34a" stroke-width="2" marker-end="url(#ok-yesil)" />
+
+    <text x="200" y="238" text-anchor="middle" font-size="14" fill="#15803d">Notify (onay beklenmez)</text>
+    <line x1="312" y1="246" x2="90" y2="246" stroke="#16a34a" stroke-width="2" marker-end="url(#ok-yesil)" />
+
+    <line x1="16" y1="268" x2="384" y2="268" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3" />
+
+    <text x="200" y="292" text-anchor="middle" font-size="14" font-weight="700" fill="#0369a1">CCCD (0x2902) ← 02-00</text>
+    <line x1="88" y1="300" x2="310" y2="300" stroke="#0284c7" stroke-width="2" marker-end="url(#ok-mavi)" />
+
+    <text x="200" y="328" text-anchor="middle" font-size="14" fill="#b45309">Indicate (arıza kodu)</text>
+    <line x1="312" y1="336" x2="90" y2="336" stroke="#d97706" stroke-width="2" marker-end="url(#ok-amber)" />
+
+    <text x="200" y="364" text-anchor="middle" font-size="14" fill="#0369a1">Onay (Confirmation)</text>
+    <line x1="88" y1="372" x2="310" y2="372" stroke="#0284c7" stroke-width="2" marker-end="url(#ok-mavi)" />
+
+    <text x="200" y="400" text-anchor="middle" font-size="14" fill="#b45309">Sonraki Indicate</text>
+    <line x1="312" y1="408" x2="90" y2="408" stroke="#d97706" stroke-width="2" marker-end="url(#ok-amber)" />
+  </g>
+</svg>

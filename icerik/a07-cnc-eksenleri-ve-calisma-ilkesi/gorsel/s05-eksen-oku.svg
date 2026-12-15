@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Dikey frezede kesici ucun hareket yönü</title>
+  <desc>Eğik görünümde CNC freze tablası, üstünde blok ve dikey iş mili bulunuyor. Operatör tablanın ön kenarında. Kesici ucun yanından çıkan kalın turuncu ok, tablanın yan kenarına ve yüzeyine paralel biçimde operatörün durduğu ön kenara doğru uzanıyor.</desc>
+
+  
+  <polygon points="40,200 260,200 350,128 130,128" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+  <polygon points="40,200 260,200 260,212 40,212" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5" />
+  <polygon points="260,200 350,128 350,140 260,212" fill="#94a3b8" stroke="#64748b" stroke-width="1.5" />
+
+  
+  <line x1="85" y1="164" x2="305" y2="164" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="113" y1="200" x2="203" y2="128" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="186" y1="200" x2="276" y2="128" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <polygon points="150,168 250,168 286,139 186,139" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5" />
+  <polygon points="150,168 250,168 250,190 150,190" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5" />
+  <polygon points="250,168 286,139 286,161 250,190" fill="#60a5fa" stroke="#2563eb" stroke-width="1.5" />
+
+  
+  <rect x="197" y="16" width="36" height="46" rx="4" fill="#475569" />
+  <rect x="205" y="62" width="20" height="14" fill="#64748b" />
+  <rect x="211" y="76" width="8" height="44" fill="#1e293b" />
+  <text x="244" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">İş mili</text>
+
+  
+  <line x1="202" y1="114" x2="122" y2="178" stroke="#ea580c" stroke-width="5" />
+  <polygon points="108,189 128,185 117,171" fill="#ea580c" />
+
+  
+  <text x="150" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Operatör (ön)</text>
+</svg>

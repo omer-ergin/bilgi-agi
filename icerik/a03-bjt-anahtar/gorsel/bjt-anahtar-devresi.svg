@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Alçak taraf NPN BJT anahtar devresi</title>
+  <desc>Kontrol pini V_pin, baz direnci R_B üzerinden NPN transistörün bazına bağlı; baz akımı Ib baza doğru akıyor. Yük +V_besleme ile kolektör arasında, kolektör akımı Ic aşağı yönlü. Emitör GND'ye bağlı; Vbe(sat) baz–emitör, Vce(sat) kolektör–emitör arasında işaretli.</desc>
+
+  
+  <text x="250" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">+V_besleme</text>
+  <line x1="250" y1="32" x2="250" y2="46" stroke="#212529" stroke-width="2" />
+  <rect x="224" y="46" width="52" height="44" rx="4" fill="#f8f9fa" stroke="#212529" stroke-width="2" />
+  <text x="250" y="73" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">Yük</text>
+  <line x1="250" y1="90" x2="250" y2="146" stroke="#212529" stroke-width="2" />
+
+  
+  <line x1="266" y1="100" x2="266" y2="128" stroke="#c92a2a" stroke-width="2" />
+  <polygon points="266,133 261,123 271,123" fill="#c92a2a" />
+  <text x="284" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c92a2a">Ic</text>
+
+  
+  <circle cx="242" cy="170" r="26" fill="#f8f9fa" stroke="#212529" stroke-width="2" />
+  <line x1="230" y1="154" x2="230" y2="186" stroke="#212529" stroke-width="3" />
+  <line x1="230" y1="162" x2="250" y2="146" stroke="#212529" stroke-width="2" />
+  <line x1="230" y1="178" x2="250" y2="194" stroke="#212529" stroke-width="2" />
+  <polygon points="248,192 238,190 244,183" fill="#212529" />
+
+  
+  <line x1="250" y1="194" x2="250" y2="236" stroke="#212529" stroke-width="2" />
+  <line x1="234" y1="236" x2="266" y2="236" stroke="#212529" stroke-width="2" />
+  <line x1="240" y1="242" x2="260" y2="242" stroke="#212529" stroke-width="2" />
+  <line x1="245" y1="248" x2="255" y2="248" stroke="#212529" stroke-width="2" />
+  <text x="250" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#212529">GND</text>
+
+  
+  <circle cx="42" cy="170" r="4" fill="#ffffff" stroke="#212529" stroke-width="2" />
+  <text x="42" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#212529">V_pin</text>
+  <line x1="46" y1="170" x2="80" y2="170" stroke="#212529" stroke-width="2" />
+  <rect x="80" y="156" width="64" height="28" rx="4" fill="#f8f9fa" stroke="#212529" stroke-width="2" />
+  <text x="112" y="175" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">R_B</text>
+  <line x1="144" y1="170" x2="230" y2="170" stroke="#212529" stroke-width="2" />
+
+  
+  <line x1="156" y1="156" x2="194" y2="156" stroke="#1971c2" stroke-width="2" />
+  <polygon points="199,156 189,151 189,161" fill="#1971c2" />
+  <text x="176" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1971c2">Ib</text>
+
+  
+  <line x1="196" y1="178" x2="196" y2="228" stroke="#1971c2" stroke-width="1.5" />
+  <polygon points="196,173 192,181 200,181" fill="#1971c2" />
+  <polygon points="196,233 192,225 200,225" fill="#1971c2" />
+  <line x1="196" y1="236" x2="234" y2="236" stroke="#868e96" stroke-width="1.2" stroke-dasharray="4,3" />
+  <text x="138" y="212" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1971c2">Vbe(sat)</text>
+
+  
+  <line x1="254" y1="138" x2="306" y2="138" stroke="#868e96" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="254" y1="208" x2="306" y2="208" stroke="#868e96" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="302" y1="144" x2="302" y2="202" stroke="#c92a2a" stroke-width="1.5" />
+  <polygon points="302,139 298,147 306,147" fill="#c92a2a" />
+  <polygon points="302,207 298,199 306,199" fill="#c92a2a" />
+  <text x="348" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c92a2a">Vce(sat)</text>
+</svg>

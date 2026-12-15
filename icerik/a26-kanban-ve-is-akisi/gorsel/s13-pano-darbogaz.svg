@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282">
+  <rect width="400" height="282" fill="#ffffff" />
+  <title>Üretim Kanban panosu</title>
+  <desc>Dört sütunlu üretim panosu: Sırada sütununda 2, Montaj sütununda 5, Kontrol sütununda 1, Bitti sütununda 6 kart bulunuyor.</desc>
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Üretim panosu</text>
+
+  
+  <rect x="12" y="38" width="88" height="228" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="12" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="56" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Sırada</text>
+  <rect x="18" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-13</text>
+  <rect x="18" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="56" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-14</text>
+
+  
+  <rect x="108" y="38" width="88" height="228" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="108" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="152" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Montaj</text>
+  <rect x="114" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-08</text>
+  <rect x="114" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-09</text>
+  <rect x="114" y="136" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="153" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-10</text>
+  <rect x="114" y="166" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="183" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-11</text>
+  <rect x="114" y="196" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="152" y="213" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-12</text>
+
+  
+  <rect x="204" y="38" width="88" height="228" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="204" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="248" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kontrol</text>
+  <rect x="210" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="248" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-07</text>
+
+  
+  <rect x="300" y="38" width="88" height="228" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="300" y="38" width="88" height="30" rx="6" fill="#e2e8f0" />
+  <text x="344" y="58" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Bitti</text>
+  <rect x="306" y="76" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="93" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-01</text>
+  <rect x="306" y="106" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="123" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-02</text>
+  <rect x="306" y="136" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="153" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-03</text>
+  <rect x="306" y="166" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="183" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-04</text>
+  <rect x="306" y="196" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="213" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-05</text>
+  <rect x="306" y="226" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="344" y="243" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">P-06</text>
+</svg>

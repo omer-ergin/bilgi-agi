@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200">
+  <rect width="380" height="200" fill="#ffffff" />
+  <title>Kart kenarındaki bağlantı noktası</title>
+  <desc>Kart kenarında alçak ve geniş bir yuva, üst kenarında yukarı kalkmış koyu renkli bir kapak ve yuvaya giren ince, düz, paralel iletken şeritli bir kablo.</desc>
+
+  
+  <rect x="22" y="22" width="336" height="92" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+
+  
+  <rect x="64" y="74" width="252" height="36" rx="3" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <rect x="54" y="80" width="12" height="24" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" />
+  <rect x="314" y="80" width="12" height="24" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" />
+
+  
+  <polygon points="78,74 88,46 292,46 302,74" fill="#334155" stroke="#0f172a" stroke-width="2" />
+  <line x1="94" y1="56" x2="286" y2="56" stroke="#64748b" stroke-width="2" />
+
+  
+  <rect x="86" y="110" width="208" height="72" fill="#fef3c7" stroke="#92400e" stroke-width="1.8" />
+  <rect x="86" y="156" width="208" height="26" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.2" />
+
+  
+  <g stroke="#b45309" stroke-width="2">
+    <line x1="102" y1="110" x2="102" y2="156" />
+    <line x1="118" y1="110" x2="118" y2="156" />
+    <line x1="134" y1="110" x2="134" y2="156" />
+    <line x1="150" y1="110" x2="150" y2="156" />
+    <line x1="166" y1="110" x2="166" y2="156" />
+    <line x1="182" y1="110" x2="182" y2="156" />
+    <line x1="198" y1="110" x2="198" y2="156" />
+    <line x1="214" y1="110" x2="214" y2="156" />
+    <line x1="230" y1="110" x2="230" y2="156" />
+    <line x1="246" y1="110" x2="246" y2="156" />
+    <line x1="262" y1="110" x2="262" y2="156" />
+    <line x1="278" y1="110" x2="278" y2="156" />
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356" role="img" aria-labelledby="baslik aciklama">
+  <title id="baslik">Toplantı notundaki üç listenin sonraki durağı</title>
+  <desc id="aciklama">Soldaki toplantı notu kutusu karar, açık soru ve eylem maddesi olmak üzere üç liste içerir. Oklar her listenin toplantı sonrasındaki durağını gösterir: onaylanan karar kalıcıysa karar kaydına eklenir, bekleyen açık soru sonraki gündeme taşınır, eylem maddesi ise sorumlusundan durum kontrolüyle izlenir.</desc>
+  <rect x="0" y="0" width="400" height="356" fill="#ffffff"/>
+
+  <rect x="12" y="14" width="178" height="328" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="101" y="40" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Toplantı notu</text>
+  <text x="306" y="40" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Toplantı sonrası</text>
+
+  <!-- Satır 1: Karar -> Karar kaydı -->
+  <rect x="24" y="60" width="154" height="78" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="101" y="91" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#065f46">Karar</text>
+  <text x="101" y="115" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#047857">Onaylanan seçim</text>
+
+  <line x1="184" y1="99" x2="212" y2="99" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="210,93 221,99 210,105" fill="#059669"/>
+
+  <rect x="224" y="60" width="164" height="78" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="306" y="91" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Karar kaydı</text>
+  <text x="306" y="115" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#475569">Kalıcıysa ekle</text>
+
+  <!-- Satır 2: Açık soru -> Sonraki gündem -->
+  <rect x="24" y="154" width="154" height="78" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="101" y="185" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#92400e">Açık soru</text>
+  <text x="101" y="209" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#b45309">Bekleyen seçim</text>
+
+  <line x1="184" y1="193" x2="212" y2="193" stroke="#d97706" stroke-width="2.5"/>
+  <polygon points="210,187 221,193 210,199" fill="#d97706"/>
+
+  <rect x="224" y="154" width="164" height="78" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="306" y="185" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sonraki gündem</text>
+  <text x="306" y="209" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#475569">Karar için taşı</text>
+
+  <!-- Satır 3: Eylem maddesi -> Durum kontrolü -->
+  <rect x="24" y="248" width="154" height="78" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="101" y="279" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#1e40af">Eylem maddesi</text>
+  <text x="101" y="303" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#1d4ed8">Kim · çıktı · tarih</text>
+
+  <line x1="184" y1="287" x2="212" y2="287" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="210,281 221,287 210,293" fill="#2563eb"/>
+
+  <rect x="224" y="248" width="164" height="78" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="306" y="279" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Durum kontrolü</text>
+  <text x="306" y="303" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#475569">Sorumludan izle</text>
+</svg>

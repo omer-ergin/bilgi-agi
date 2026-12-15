@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 326">
+  <title>Aynı kurulu güce sahip iki santralin 24 saatlik güç profilleri</title>
+  <desc>Aynı 10 MW kurulu güç tavanına sahip iki 24 saatlik güç grafiği. Üstteki Santral A 00-06 ve 18-24 arasında 0 MW iken öğlen 12'de 10 MW tepe yapan çan eğrisi çiziyor. Alttaki Santral B ise 00'dan 24'e kadar tüm gün boyunca 7 MW düzeyinde yatay bir şerit oluşturuyor.</desc>
+  <rect width="400" height="326" fill="#ffffff" />
+
+  <text x="20" y="26" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Santral A (kurulu güç: 10 MW)</text>
+  <rect x="68" y="38" width="288" height="100" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,4" />
+  <path d="M 140 138 C 168 138, 184 38, 212 38 C 240 38, 256 138, 284 138 Z" fill="#f59e0b" fill-opacity="0.35" stroke="#d97706" stroke-width="2.5" />
+  <line x1="68" y1="34" x2="68" y2="138" stroke="#334155" stroke-width="1.5" />
+  <line x1="68" y1="138" x2="362" y2="138" stroke="#334155" stroke-width="1.5" />
+  <text x="60" y="43" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">10 MW</text>
+  <text x="60" y="143" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <text x="20" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Santral B (kurulu güç: 10 MW)</text>
+  <rect x="68" y="186" width="288" height="100" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,4" />
+  <rect x="68" y="216" width="288" height="70" fill="#0d9488" fill-opacity="0.35" />
+  <line x1="68" y1="216" x2="356" y2="216" stroke="#0f766e" stroke-width="2.5" />
+  <line x1="68" y1="182" x2="68" y2="286" stroke="#334155" stroke-width="1.5" />
+  <line x1="68" y1="286" x2="362" y2="286" stroke="#334155" stroke-width="1.5" />
+  <text x="60" y="191" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">10 MW</text>
+  <text x="60" y="221" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">7 MW</text>
+  <text x="60" y="291" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <text x="68" y="308" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">00</text>
+  <text x="140" y="308" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">06</text>
+  <text x="212" y="308" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">12</text>
+  <text x="284" y="308" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">18</text>
+  <text x="356" y="308" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">24 h</text>
+</svg>

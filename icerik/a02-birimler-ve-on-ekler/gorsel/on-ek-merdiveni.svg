@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" font-family="sans-serif" font-size="14">
+  <title>Elektronikte SI ön ek merdiveni</title>
+  <desc>Yukarıdan aşağıya yedi basamak: M (mega, 10 üzeri 6), k (kilo, 10 üzeri 3), ön eksiz birim (V, A, Ω, W, F, H, Hz; 10 üzeri 0), m (mili, 10 üzeri eksi 3), µ veya u (mikro, 10 üzeri eksi 6), n (nano, 10 üzeri eksi 9) ve p (piko, 10 üzeri eksi 12). Komşu her iki basamak arası 1000 kattır. Yukarı çıkarken birim büyür ve sayı 1000'e bölünür; aşağı inerken birim küçülür ve sayı 1000 ile çarpılır. Altta eşitlik örneği: 0,47 µF = 470 nF = 470 000 pF.</desc>
+  <rect width="400" height="456" fill="#ffffff"/>
+
+  <g fill="#f8fafc" stroke="#1e3a5f" stroke-width="1.8">
+    <rect x="16" y="18" width="212" height="44" rx="8"/>
+    <rect x="16" y="70" width="212" height="44" rx="8"/>
+    <rect x="16" y="122" width="212" height="44" rx="8" fill="#e8f1fb" stroke="#1d4ed8" stroke-dasharray="6 4"/>
+    <rect x="16" y="174" width="212" height="44" rx="8"/>
+    <rect x="16" y="226" width="212" height="44" rx="8"/>
+    <rect x="16" y="278" width="212" height="44" rx="8"/>
+    <rect x="16" y="330" width="212" height="44" rx="8"/>
+  </g>
+
+  <g text-anchor="start" fill="#1e3a5f" font-weight="bold" font-size="16">
+    <text x="28" y="46">M</text>
+    <text x="28" y="98">k</text>
+    <text x="28" y="150" fill="#1d4ed8">birim</text>
+    <text x="28" y="202">m</text>
+    <text x="28" y="254">µ (u)</text>
+    <text x="28" y="306">n</text>
+    <text x="28" y="358">p</text>
+  </g>
+
+  <g text-anchor="start" fill="#475569" font-size="14">
+    <text x="88" y="45">mega</text>
+    <text x="88" y="97">kilo</text>
+    <text x="88" y="149">V, A, Ω…</text>
+    <text x="88" y="201">mili</text>
+    <text x="88" y="253">mikro</text>
+    <text x="88" y="305">nano</text>
+    <text x="88" y="357">piko</text>
+  </g>
+
+  <g text-anchor="end" fill="#0f172a" font-weight="bold" font-size="15">
+    <text x="216" y="45">10⁶</text>
+    <text x="216" y="97">10³</text>
+    <text x="216" y="149" fill="#1d4ed8">10⁰</text>
+    <text x="216" y="201">10⁻³</text>
+    <text x="216" y="253">10⁻⁶</text>
+    <text x="216" y="305">10⁻⁹</text>
+    <text x="216" y="357">10⁻¹²</text>
+  </g>
+
+  <g stroke="#0f766e" stroke-width="2.2" fill="#0f766e">
+    <line x1="248" y1="162" x2="248" y2="30"/>
+    <polygon points="242,34 248,22 254,34"/>
+  </g>
+  <g fill="#0f766e" font-size="14">
+    <text x="264" y="66" font-weight="bold">Yukarı her adım</text>
+    <text x="264" y="88">birim büyür</text>
+    <text x="264" y="110">sayı ÷ 1000</text>
+  </g>
+
+  <rect x="242" y="176" width="142" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="313" y="198" text-anchor="middle" fill="#1e293b" font-weight="bold" font-size="14">Her adım 1000×</text>
+
+  <g stroke="#b45309" stroke-width="2.2" fill="#b45309">
+    <line x1="248" y1="226" x2="248" y2="362"/>
+    <polygon points="242,358 248,370 254,358"/>
+  </g>
+  <g fill="#b45309" font-size="14">
+    <text x="264" y="282" font-weight="bold">Aşağı her adım</text>
+    <text x="264" y="304">birim küçülür</text>
+    <text x="264" y="326">sayı × 1000</text>
+  </g>
+
+  <rect x="16" y="392" width="368" height="46" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="200" y="420" text-anchor="middle" fill="#0f172a" font-size="14">0,47 µF = 470 nF = 470 000 pF</text>
+</svg>

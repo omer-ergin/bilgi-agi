@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="348" viewBox="0 0 400 348">
+  <rect x="0" y="0" width="400" height="348" fill="#ffffff" />
+  <title>Prototipte PoE ayırıcı ve seri üretimde kart içi PoE yapısı</title>
+  <desc>Üstte PSE'den en çok 100 m kabloyla gelen veri ve 48 V gücün PoE ayırıcı ile veri ucu ve 5 V ya da 12 V güç ucuna ayrılması; altta seri üretim kartının içinde RJ45 girişi, PD denetleyici ve 1500 V izolasyonlu DC-DC dönüştürücü sıralaması gösteriliyor.</desc>
+
+  <rect x="12" y="12" width="376" height="176" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="24" y="36" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">1. Prototip: hazır PoE ayırıcı ile</text>
+
+  <rect x="24" y="48" width="124" height="50" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="86" y="69" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">PSE</text>
+  <text x="86" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">Veri + ~48 V</text>
+
+  <line x1="148" y1="73" x2="192" y2="73" stroke="#334155" stroke-width="2" />
+  <polygon points="192,68 200,73 192,78" fill="#334155" />
+  <text x="174" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">≤100 m</text>
+
+  <rect x="200" y="48" width="176" height="50" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="288" y="69" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">PoE ayırıcı (PD)</text>
+  <text x="288" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#047857">Veri ve gücü ayırır</text>
+
+  <line x1="288" y1="98" x2="288" y2="110" stroke="#059669" stroke-width="2" />
+  <line x1="107" y1="110" x2="291" y2="110" stroke="#059669" stroke-width="2" />
+  <line x1="107" y1="110" x2="107" y2="116" stroke="#475569" stroke-width="2" />
+  <polygon points="102,115 107,122 112,115" fill="#475569" />
+  <line x1="291" y1="110" x2="291" y2="116" stroke="#ca8a04" stroke-width="2" />
+  <polygon points="286,115 291,122 296,115" fill="#ca8a04" />
+
+  <rect x="24" y="122" width="166" height="52" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+  <text x="107" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Veri ucu (RJ45)</text>
+  <text x="107" y="163" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Kartın ağ girişi</text>
+
+  <rect x="206" y="122" width="170" height="52" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+  <text x="291" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#854d0e">Güç: 5 V / 12 V</text>
+  <text x="291" y="163" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#713f12">Önce ölç, sonra tak</text>
+
+  <rect x="12" y="200" width="376" height="136" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="24" y="224" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">2. Seri üretim: kendi kartının içi</text>
+
+  <rect x="24" y="238" width="66" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="57" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">RJ45</text>
+  <text x="57" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">~48 V</text>
+
+  <line x1="90" y1="267" x2="97" y2="267" stroke="#334155" stroke-width="2" />
+  <polygon points="97,262 104,267 97,272" fill="#334155" />
+
+  <rect x="104" y="238" width="118" height="58" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5" />
+  <text x="163" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#115e59">PD</text>
+  <text x="163" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">denetleyici</text>
+
+  <line x1="222" y1="267" x2="229" y2="267" stroke="#334155" stroke-width="2" />
+  <polygon points="229,262 236,267 229,272" fill="#334155" />
+
+  <rect x="236" y="238" width="140" height="58" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+  <text x="306" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#854d0e">İzolasyonlu</text>
+  <text x="306" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#713f12">DC-DC (1500 V)</text>
+
+  <text x="200" y="320" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">İmza + akım sınırı → kartın 5 V / 12 V rayı</text>
+</svg>

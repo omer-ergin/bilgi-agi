@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect x="0" y="0" width="380" height="230" fill="#ffffff" />
+  <title>Toner transfer sonrası iki paralel iz görünümü</title>
+  <desc>Bakır plaka üzerinde siyah toner maskesi: üstte PWR-5 yazısı soldan sağa düz okunuyor; dört pedi bağlayan iki yakın yatay iz kesintisiz ama orta kısımda iki iz arasındaki bakırı kapatan siyah bir toner lekesi var.</desc>
+
+  <rect x="20" y="18" width="340" height="194" rx="8" fill="#e5a566" stroke="#8c5319" stroke-width="2" />
+
+  <text x="190" y="58" text-anchor="middle" font-family="monospace, sans-serif" font-size="18" font-weight="700" fill="#18181b">PWR-5</text>
+
+  
+  <line x1="72" y1="114" x2="308" y2="114" stroke="#18181b" stroke-width="10" />
+  <line x1="72" y1="148" x2="308" y2="148" stroke="#18181b" stroke-width="10" />
+
+  
+  <path d="M 176 114 Q 186 131 178 148 L 204 148 Q 198 131 206 114 Z" fill="#18181b" />
+
+  
+  <circle cx="72" cy="114" r="13" fill="#18181b" />
+  <circle cx="72" cy="114" r="4.5" fill="#e5a566" />
+  <circle cx="308" cy="114" r="13" fill="#18181b" />
+  <circle cx="308" cy="114" r="4.5" fill="#e5a566" />
+  <circle cx="72" cy="148" r="13" fill="#18181b" />
+  <circle cx="72" cy="148" r="4.5" fill="#e5a566" />
+  <circle cx="308" cy="148" r="13" fill="#18181b" />
+  <circle cx="308" cy="148" r="4.5" fill="#e5a566" />
+</svg>

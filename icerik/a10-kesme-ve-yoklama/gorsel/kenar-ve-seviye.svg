@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282">
+  <rect width="400" height="282" fill="#ffffff" />
+  <title>Kenar ve seviye tetikleme kiplerinin karşılaştırması</title>
+  <desc>Üstte HIGH'dan LOW'a inip bir süre LOW kalan ve sonra HIGH'a çıkan bir pin sinyali gösterilir. FALLING yalnız iniş kenarında bir kez, RISING yalnız çıkış kenarında bir kez, CHANGE her iki kenarda birer kez, LOW ise sinyal düşük kaldığı sürece art arda tetikler.</desc>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    
+    <text x="16" y="37" font-size="14" font-weight="600" fill="#334155">HIGH</text>
+    <text x="16" y="75" font-size="14" font-weight="600" fill="#334155">LOW</text>
+
+    
+    <path d="M 74 32 H 148 V 70 H 284 V 32 H 382" fill="none" stroke="#0f172a" stroke-width="2.5" />
+
+    
+    <line x1="148" y1="72" x2="148" y2="262" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+    <line x1="284" y1="72" x2="284" y2="262" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+
+    
+    <text x="16" y="120" font-size="14" font-weight="700" fill="#1d4ed8">FALLING</text>
+    <line x1="104" y1="115" x2="382" y2="115" stroke="#e2e8f0" stroke-width="2" />
+    <line x1="148" y1="115" x2="148" y2="95" stroke="#1d4ed8" stroke-width="2.5" />
+    <circle cx="148" cy="95" r="4.5" fill="#1d4ed8" />
+    <text x="162" y="120" font-size="14" fill="#1e3a8a">1 kez</text>
+
+    
+    <text x="16" y="164" font-size="14" font-weight="700" fill="#15803d">RISING</text>
+    <line x1="104" y1="159" x2="382" y2="159" stroke="#e2e8f0" stroke-width="2" />
+    <line x1="284" y1="159" x2="284" y2="139" stroke="#15803d" stroke-width="2.5" />
+    <circle cx="284" cy="139" r="4.5" fill="#15803d" />
+    <text x="298" y="164" font-size="14" fill="#166534">1 kez</text>
+
+    
+    <text x="16" y="208" font-size="14" font-weight="700" fill="#7e22ce">CHANGE</text>
+    <line x1="104" y1="203" x2="382" y2="203" stroke="#e2e8f0" stroke-width="2" />
+    <line x1="148" y1="203" x2="148" y2="183" stroke="#7e22ce" stroke-width="2.5" />
+    <circle cx="148" cy="183" r="4.5" fill="#7e22ce" />
+    <text x="162" y="208" font-size="14" fill="#6b21a8">1 kez</text>
+    <line x1="284" y1="203" x2="284" y2="183" stroke="#7e22ce" stroke-width="2.5" />
+    <circle cx="284" cy="183" r="4.5" fill="#7e22ce" />
+    <text x="298" y="208" font-size="14" fill="#6b21a8">1 kez</text>
+
+    
+    <text x="16" y="254" font-size="14" font-weight="700" fill="#b91c1c">LOW</text>
+    <line x1="104" y1="249" x2="382" y2="249" stroke="#e2e8f0" stroke-width="2" />
+    <g stroke="#b91c1c" stroke-width="2">
+      <line x1="156" y1="249" x2="156" y2="231" />
+      <line x1="173" y1="249" x2="173" y2="231" />
+      <line x1="190" y1="249" x2="190" y2="231" />
+      <line x1="207" y1="249" x2="207" y2="231" />
+      <line x1="224" y1="249" x2="224" y2="231" />
+      <line x1="241" y1="249" x2="241" y2="231" />
+      <line x1="258" y1="249" x2="258" y2="231" />
+      <line x1="275" y1="249" x2="275" y2="231" />
+    </g>
+    <g fill="#b91c1c">
+      <circle cx="156" cy="231" r="3.2" />
+      <circle cx="173" cy="231" r="3.2" />
+      <circle cx="190" cy="231" r="3.2" />
+      <circle cx="207" cy="231" r="3.2" />
+      <circle cx="224" cy="231" r="3.2" />
+      <circle cx="241" cy="231" r="3.2" />
+      <circle cx="258" cy="231" r="3.2" />
+      <circle cx="275" cy="231" r="3.2" />
+    </g>
+    <text x="298" y="254" font-size="14" font-weight="600" fill="#b91c1c">Sürekli</text>
+  </g>
+</svg>

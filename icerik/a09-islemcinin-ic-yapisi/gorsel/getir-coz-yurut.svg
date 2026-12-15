@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206" width="400" height="206">
+  <title>Getir–çöz–yürüt döngüsü</title>
+  <desc>Soldan sağa üç aşama: 1. Getir kutusunda PC ile bellekten komut okunur, 2. Çöz kutusunda kontrol birimi sinyal üretir, 3. Yürüt kutusunda ALU işlemi yapar ve sonuç yazılır. Alttan 3. kutudan 1. kutuya dönen ok döngünün sürdüğünü ve atlama varsa PC'ye yeni adres yazıldığını gösterir.</desc>
+  <rect width="400" height="206" fill="#ffffff" />
+  <defs>
+    <marker id="ok-akis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Getir – Çöz – Yürüt Döngüsü</text>
+
+  
+  <rect x="14" y="46" width="108" height="84" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <text x="68" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">1. Getir</text>
+  <text x="68" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">PC → RAM</text>
+  <text x="68" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">komut oku</text>
+
+  
+  <rect x="146" y="46" width="108" height="84" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2" />
+  <text x="200" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#065f46">2. Çöz</text>
+  <text x="200" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#065f46">Kontrol</text>
+  <text x="200" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#065f46">sinyal üret</text>
+
+  
+  <rect x="278" y="46" width="108" height="84" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
+  <text x="332" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#991b1b">3. Yürüt</text>
+  <text x="332" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#991b1b">ALU işler,</text>
+  <text x="332" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#991b1b">sonuç yazar</text>
+
+  
+  <line x1="122" y1="88" x2="144" y2="88" stroke="#334155" stroke-width="2" marker-end="url(#ok-akis)" />
+  <line x1="254" y1="88" x2="276" y2="88" stroke="#334155" stroke-width="2" marker-end="url(#ok-akis)" />
+
+  
+  <path d="M 332 130 L 332 158 L 68 158 L 68 132" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-akis)" />
+  <text x="200" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">PC ilerler; atlama varsa yeni adres yazılır</text>
+</svg>

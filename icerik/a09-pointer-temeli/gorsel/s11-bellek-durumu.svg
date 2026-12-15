@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210">
+  <rect width="380" height="210" fill="#ffffff" />
+  <title>Dört değişkenin bellek durumu</title>
+  <desc>Solda 0x3008 adresindeki p kutusunda 0x3000 yazar ve oku 0x3000 adresindeki x kutusuna gider; x içinde 40 bulunur. 0x3010 adresindeki q kutusunda 0x3004 yazar ve oku 0x3004 adresindeki y kutusuna gider; y içinde 40 bulunur.</desc>
+
+  <text x="85" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#475569">Pointer'lar</text>
+  <text x="295" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#475569">Değişkenler</text>
+
+  <text x="85" y="54" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">0x3008</text>
+  <rect x="22" y="62" width="126" height="44" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2" />
+  <text x="85" y="89" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#1e293b">p: 0x3000</text>
+
+  <text x="295" y="54" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">0x3000</text>
+  <rect x="232" y="62" width="126" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="295" y="89" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#1e293b">x: 40</text>
+
+  <line x1="148" y1="84" x2="222" y2="84" stroke="#2563eb" stroke-width="2.5" />
+  <polygon points="230,84 220,79 220,89" fill="#2563eb" />
+
+  <text x="85" y="136" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">0x3010</text>
+  <rect x="22" y="144" width="126" height="44" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2" />
+  <text x="85" y="171" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#1e293b">q: 0x3004</text>
+
+  <text x="295" y="136" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">0x3004</text>
+  <rect x="232" y="144" width="126" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="295" y="171" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#1e293b">y: 40</text>
+
+  <line x1="148" y1="166" x2="222" y2="166" stroke="#2563eb" stroke-width="2.5" />
+  <polygon points="230,166 220,161 220,171" fill="#2563eb" />
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Aynı parçanın iki kılıfında farklı pin dizilimi</title>
+  <desc id="d2">Aynı entegrenin üstten görünümle çizilmiş 8 bacaklı ve 14 bacaklı kılıf pin dizilimleri yan yana duruyor. 8 bacaklı kılıfta pin 1 VDD iken 14 bacaklı kılıfta pin 1 SCL, VDD ise pin 14 olarak yer değiştirmiş.</desc>
+  <rect width="400" height="286" fill="#ffffff"/>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Aynı parça, iki kılıf (üstten görünüm)</text>
+
+  <!-- Ayırıcı -->
+  <line x1="194" y1="40" x2="194" y2="246" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Sol: 8 bacaklı kılıf -->
+  <text x="98" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">8 bacaklı kılıf</text>
+
+  <rect x="74" y="72" width="48" height="114" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <path d="M 90,72 A 8,8 0 0,0 106,72" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="84" cy="88" r="4" fill="#0284c7"/>
+
+  <!-- 8-pin sol bacaklar (1-4) -->
+  <line x1="64" y1="88" x2="74" y2="88" stroke="#0284c7" stroke-width="2.5"/>
+  <text x="60" y="93" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0369a1">1 VDD</text>
+
+  <line x1="64" y1="114" x2="74" y2="114" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="119" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">2 GND</text>
+
+  <line x1="64" y1="140" x2="74" y2="140" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="145" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">3 EN</text>
+
+  <line x1="64" y1="166" x2="74" y2="166" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="171" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">4 NC</text>
+
+  <!-- 8-pin sağ bacaklar (8-5 yukarıdan aşağı) -->
+  <line x1="122" y1="88" x2="132" y2="88" stroke="#475569" stroke-width="2"/>
+  <text x="136" y="93" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">8 SCL</text>
+
+  <line x1="122" y1="114" x2="132" y2="114" stroke="#475569" stroke-width="2"/>
+  <text x="136" y="119" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">7 SDA</text>
+
+  <line x1="122" y1="140" x2="132" y2="140" stroke="#475569" stroke-width="2"/>
+  <text x="136" y="145" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">6 INT</text>
+
+  <line x1="122" y1="166" x2="132" y2="166" stroke="#475569" stroke-width="2"/>
+  <text x="136" y="171" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">5 CS</text>
+
+  <!-- Sağ: 14 bacaklı kılıf -->
+  <text x="294" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">14 bacaklı kılıf</text>
+
+  <rect x="268" y="68" width="48" height="176" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <path d="M 284,68 A 8,8 0 0,0 300,68" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="278" cy="84" r="4" fill="#0284c7"/>
+
+  <!-- 14-pin sol bacaklar (1-7) -->
+  <line x1="258" y1="84" x2="268" y2="84" stroke="#0284c7" stroke-width="2.5"/>
+  <text x="254" y="89" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0369a1">1 SCL</text>
+
+  <line x1="258" y1="108" x2="268" y2="108" stroke="#475569" stroke-width="2"/>
+  <text x="254" y="113" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">2 SDA</text>
+
+  <line x1="258" y1="132" x2="268" y2="132" stroke="#475569" stroke-width="2"/>
+  <text x="254" y="137" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">3 NC</text>
+
+  <line x1="258" y1="156" x2="268" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="254" y="161" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">4 GND</text>
+
+  <line x1="258" y1="180" x2="268" y2="180" stroke="#475569" stroke-width="2"/>
+  <text x="254" y="185" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">5 CS</text>
+
+  <line x1="258" y1="204" x2="268" y2="204" stroke="#475569" stroke-width="2"/>
+  <text x="254" y="209" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">6 EN</text>
+
+  <line x1="258" y1="228" x2="268" y2="228" stroke="#475569" stroke-width="2"/>
+  <text x="254" y="233" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">7 NC</text>
+
+  <!-- 14-pin sağ bacaklar (14-8 yukarıdan aşağı) -->
+  <line x1="316" y1="84" x2="326" y2="84" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="330" y="89" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">14 VDD</text>
+
+  <line x1="316" y1="108" x2="326" y2="108" stroke="#475569" stroke-width="2"/>
+  <text x="330" y="113" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">13 NC</text>
+
+  <line x1="316" y1="132" x2="326" y2="132" stroke="#475569" stroke-width="2"/>
+  <text x="330" y="137" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">12 INT</text>
+
+  <line x1="316" y1="156" x2="326" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="330" y="161" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">11 NC</text>
+
+  <line x1="316" y1="180" x2="326" y2="180" stroke="#475569" stroke-width="2"/>
+  <text x="330" y="185" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">10 NC</text>
+
+  <line x1="316" y1="204" x2="326" y2="204" stroke="#475569" stroke-width="2"/>
+  <text x="330" y="209" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">9 GND</text>
+
+  <line x1="316" y1="228" x2="326" y2="228" stroke="#475569" stroke-width="2"/>
+  <text x="330" y="233" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">8 NC</text>
+
+  <!-- Alt özet -->
+  <text x="200" y="272" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">Pin 1 ve VDD her iki kılıfta farklı yerde</text>
+</svg>

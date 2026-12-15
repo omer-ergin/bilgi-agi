@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206" font-family="system-ui, -apple-system, sans-serif">
+  <title>Saat, veri ve çıkış zamanlama diyagramı</title>
+  <desc>Saat sinyali iki yüksek darbe içerir. 1. darbenin başında Veri 0'dır ve Çıkış 0 kalır; 1. darbe 1 düzeyindeyken Veri 1'e çıkar ama Çıkış 0'da kalır, darbe inerken de değişmez. 2. darbenin yükseldiği anda Veri 1'dir ve Çıkış tam bu anda 1'e yükselir; 2. darbe 1 düzeyindeyken Veri 0'a düşse de ve darbe inse de Çıkış 1'de kalır.</desc>
+  <rect width="400" height="206" fill="#ffffff" />
+
+  
+  <line x1="130" y1="22" x2="130" y2="176" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="260" y1="22" x2="260" y2="176" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  
+  <text x="16" y="51" font-size="14" font-weight="700" fill="#334155">Saat</text>
+  <polyline points="76,58 130,58 130,30 210,30 210,58 260,58 260,30 340,30 340,58 384,58" fill="none" stroke="#475569" stroke-width="2" />
+
+  
+  <text x="16" y="105" font-size="14" font-weight="700" fill="#0f172a">Veri</text>
+  <polyline points="76,112 170,112 170,84 300,84 300,112 384,112" fill="none" stroke="#0f172a" stroke-width="2" />
+
+  
+  <text x="16" y="159" font-size="14" font-weight="700" fill="#1d4ed8">Çıkış</text>
+  <polyline points="76,166 260,166 260,138 384,138" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+
+  <text x="170" y="194" text-anchor="middle" font-size="14" fill="#475569">1. darbe</text>
+  <text x="300" y="194" text-anchor="middle" font-size="14" fill="#475569">2. darbe</text>
+</svg>

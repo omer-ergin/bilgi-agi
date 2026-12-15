@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Tek modülden iki ayrı dosyaya içe aktarma</title>
+  <desc>ozet.py ve uyari.py dosyaları import sensor satırıyla aynı klasördeki sensor.py modülünü içe aktarır ve sensor.duzelt çağrısıyla ortak fonksiyonu kullanır.</desc>
+  <rect width="400" height="220" fill="#ffffff"/>
+
+  <!-- Üst kutu: ortak modül -->
+  <rect x="36" y="16" width="328" height="68" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="200" y="42" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#166534">sensor.py</text>
+  <text x="200" y="68" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#15803d">def duzelt(ham, katsayi, sapma)</text>
+
+  <!-- Oklar -->
+  <line x1="102" y1="134" x2="102" y2="96" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="96,98 102,86 108,98" fill="#2563eb"/>
+
+  <line x1="298" y1="134" x2="298" y2="96" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="292,98 298,86 304,98" fill="#2563eb"/>
+
+  <!-- Orta etiket -->
+  <rect x="126" y="96" width="148" height="28" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="200" y="115" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#1d4ed8">import sensor</text>
+
+  <!-- Sol alt kutu: ozet.py -->
+  <rect x="16" y="136" width="172" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="102" y="162" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#1d4ed8">ozet.py</text>
+  <text x="102" y="187" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#334155">sensor.duzelt(…)</text>
+
+  <!-- Sağ alt kutu: uyari.py -->
+  <rect x="212" y="136" width="172" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="298" y="162" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#1d4ed8">uyari.py</text>
+  <text x="298" y="187" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#334155">sensor.duzelt(…)</text>
+</svg>

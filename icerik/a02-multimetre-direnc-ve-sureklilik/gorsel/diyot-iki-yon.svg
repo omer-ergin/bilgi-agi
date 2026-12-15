@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="296" fill="#ffffff" />
+  <title>Diyot kipinde ileri ve ters yön ölçümü</title>
+  <desc>Üst kutuda kırmızı prob anoda, siyah prob katoda değdiğinde ekran 0,62 V gösterir. Alt kutuda problar ters çevrildiğinde (kırmızı katotta, siyah anotta) sağlam diyot OL gösterir.</desc>
+
+  
+  <rect x="14" y="12" width="372" height="130" rx="8" fill="#f4f8f5" stroke="#2e7d32" stroke-width="1.5" />
+  <text x="28" y="36" font-size="15" font-weight="700" fill="#1b5e20">1. İleri yön: kırmızı anotta</text>
+
+  <text x="96" y="60" font-size="14" fill="#334155" text-anchor="middle">Anot</text>
+  <text x="158" y="60" font-size="14" fill="#334155" text-anchor="middle">Katot</text>
+
+  <line x1="56" y1="86" x2="106" y2="86" stroke="#1e293b" stroke-width="2.5" />
+  <polygon points="106,70 106,102 138,86" fill="#1e293b" />
+  <line x1="138" y1="68" x2="138" y2="104" stroke="#1e293b" stroke-width="4" />
+  <line x1="138" y1="86" x2="190" y2="86" stroke="#1e293b" stroke-width="2.5" />
+
+  <circle cx="56" cy="86" r="7" fill="#dc2626" />
+  <circle cx="190" cy="86" r="7" fill="#1e293b" />
+  <text x="56" y="124" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle">Kırmızı</text>
+  <text x="190" y="124" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Siyah</text>
+
+  <rect x="236" y="54" width="136" height="70" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.2" />
+  <text x="304" y="80" font-size="14" fill="#475569" text-anchor="middle">Diyot kipi</text>
+  <text x="304" y="108" font-size="18" font-weight="700" fill="#1b5e20" text-anchor="middle">0,62 V</text>
+
+  
+  <rect x="14" y="154" width="372" height="130" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="28" y="178" font-size="15" font-weight="700" fill="#1e293b">2. Ters yön: kırmızı katotta</text>
+
+  <text x="96" y="202" font-size="14" fill="#334155" text-anchor="middle">Anot</text>
+  <text x="158" y="202" font-size="14" fill="#334155" text-anchor="middle">Katot</text>
+
+  <line x1="56" y1="228" x2="106" y2="228" stroke="#1e293b" stroke-width="2.5" />
+  <polygon points="106,212 106,244 138,228" fill="#1e293b" />
+  <line x1="138" y1="210" x2="138" y2="246" stroke="#1e293b" stroke-width="4" />
+  <line x1="138" y1="228" x2="190" y2="228" stroke="#1e293b" stroke-width="2.5" />
+
+  <circle cx="56" cy="228" r="7" fill="#1e293b" />
+  <circle cx="190" cy="228" r="7" fill="#dc2626" />
+  <text x="56" y="266" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Siyah</text>
+  <text x="190" y="266" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle">Kırmızı</text>
+
+  <rect x="236" y="196" width="136" height="70" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="304" y="222" font-size="14" fill="#475569" text-anchor="middle">Diyot kipi</text>
+  <text x="304" y="250" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">OL</text>
+</svg>

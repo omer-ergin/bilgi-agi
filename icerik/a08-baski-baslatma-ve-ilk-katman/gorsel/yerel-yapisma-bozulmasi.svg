@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Yerel yapışma bozulması örneği</title>
+  <desc>Üstten görünüşte düz levha üzerindeki kare ilk katmanın üç köşesi düzgün ve kaynamış, sağ alt köşesi ise halkalı yağ lekesi üzerinde kopmuş ve sürüklenmiş çizgilerden oluşur.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">Yerel yapışma bozulması (üstten)</text>
+
+  
+  <rect x="22" y="42" width="202" height="176" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2" />
+
+  
+  <path d="M 48 64 H 196 V 138 H 138 V 192 H 48 Z" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5" />
+  <line x1="50" y1="80" x2="194" y2="80" stroke="#60a5fa" stroke-width="1" />
+  <line x1="50" y1="96" x2="194" y2="96" stroke="#60a5fa" stroke-width="1" />
+  <line x1="50" y1="112" x2="194" y2="112" stroke="#60a5fa" stroke-width="1" />
+  <line x1="50" y1="128" x2="194" y2="128" stroke="#60a5fa" stroke-width="1" />
+  <line x1="50" y1="144" x2="136" y2="144" stroke="#60a5fa" stroke-width="1" />
+  <line x1="50" y1="160" x2="136" y2="160" stroke="#60a5fa" stroke-width="1" />
+  <line x1="50" y1="176" x2="136" y2="176" stroke="#60a5fa" stroke-width="1" />
+
+  
+  <ellipse cx="170" cy="168" rx="26" ry="20" fill="#fef3c7" fill-opacity="0.7" stroke="#d97706" stroke-width="1.2" stroke-opacity="0.7" />
+  <ellipse cx="170" cy="168" rx="18" ry="13" fill="none" stroke="#d97706" stroke-width="1.2" stroke-opacity="0.7" />
+  <ellipse cx="170" cy="168" rx="10" ry="7" fill="none" stroke="#d97706" stroke-width="1.2" stroke-opacity="0.7" />
+
+  
+  <path d="M 138 148 Q 160 144 176 156 T 204 150" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+  <path d="M 138 164 Q 156 176 180 166 T 206 178" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+  <path d="M 138 182 Q 162 192 184 184" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" />
+
+  
+  <line x1="186" y1="88" x2="238" y2="88" stroke="#334155" stroke-width="1.5" />
+  <circle cx="186" cy="88" r="3" fill="#334155" />
+  <text x="246" y="84" font-family="sans-serif" font-size="14" font-weight="600" fill="#15803d">3 köşe düzgün</text>
+  <text x="246" y="102" font-family="sans-serif" font-size="14" fill="#334155">kaynamış</text>
+
+  <line x1="196" y1="168" x2="238" y2="168" stroke="#b91c1c" stroke-width="1.5" />
+  <circle cx="196" cy="168" r="3" fill="#b91c1c" />
+  <text x="246" y="164" font-family="sans-serif" font-size="14" font-weight="600" fill="#b91c1c">Lekeli köşede</text>
+  <text x="246" y="182" font-family="sans-serif" font-size="14" fill="#334155">çizgi kalkmış</text>
+</svg>

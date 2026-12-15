@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <title>Güç faktörünün hat akımına etkisi</title>
+  <desc>230 V şebekede her ikisi de 100 W gerçek güç çeken iki cihazın karşılaştırması. Üstte PF 1,0 iken görünür güç 100 VA ve akım 0,43 A; altta PF 0,5 iken görünür güç 200 VA ve akım iki katı olan 0,87 A.</desc>
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">230 V hatta aynı 100 W iş, iki farklı akım</text>
+
+  
+  <rect x="16" y="44" width="368" height="94" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="30" y="68" font-family="sans-serif" font-size="15" font-weight="bold" fill="#166534">Yüksek güç faktörü: PF = 1,0</text>
+  <text x="30" y="90" font-family="sans-serif" font-size="14" fill="#1e293b">Gerçek: 100 W   |   Görünür: 100 VA</text>
+  <rect x="30" y="104" width="95" height="20" rx="4" fill="#16a34a" />
+  <text x="137" y="119" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Hat akımı: 0,43 A</text>
+
+  
+  <rect x="16" y="152" width="368" height="94" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="30" y="176" font-family="sans-serif" font-size="15" font-weight="bold" fill="#991b1b">Düşük güç faktörü: PF = 0,5</text>
+  <text x="30" y="198" font-family="sans-serif" font-size="14" fill="#1e293b">Gerçek: 100 W   |   Görünür: 200 VA</text>
+  <rect x="30" y="212" width="190" height="20" rx="4" fill="#dc2626" />
+  <text x="232" y="227" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">0,87 A (2× akım)</text>
+</svg>

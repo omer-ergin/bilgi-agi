@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>8N1 UART çerçevesi ve alıcı örneklemesi</title>
+  <desc>Boşta yüksek 1 seviyesinden başlangıç 0 bitine düşen, ardından 8 veri biti ve 1 bitiş bitiyle kapanan 10 bitlik 8N1 çerçevesi ile alıcı örnekleme noktaları.</desc>
+
+  <line x1="60" y1="54" x2="60" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="88" y1="54" x2="88" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="116" y1="54" x2="116" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="144" y1="54" x2="144" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="172" y1="54" x2="172" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="200" y1="54" x2="200" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="228" y1="54" x2="228" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="256" y1="54" x2="256" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="284" y1="54" x2="284" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="312" y1="54" x2="312" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="340" y1="54" x2="340" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+
+  <text x="74" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Başla</text>
+  <line x1="60" y1="42" x2="88" y2="42" stroke="#c2410c" stroke-width="3" />
+
+  <text x="200" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">8 veri biti</text>
+  <line x1="88" y1="42" x2="312" y2="42" stroke="#1d4ed8" stroke-width="3" />
+
+  <text x="326" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Bitiş</text>
+  <line x1="312" y1="42" x2="340" y2="42" stroke="#15803d" stroke-width="3" />
+
+  <text x="18" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">1</text>
+  <text x="18" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">0</text>
+
+  <polyline points="32,72 60,72 60,124 88,124 88,72 116,72 116,124 144,124 144,72 200,72 200,124 256,124 256,72 284,72 284,124 312,124 312,72 368,72" fill="none" stroke="#0f172a" stroke-width="2.5" />
+
+  <polygon points="74,134 69,144 79,144" fill="#dc2626" />
+  <polygon points="102,134 97,144 107,144" fill="#dc2626" />
+  <polygon points="130,134 125,144 135,144" fill="#dc2626" />
+  <polygon points="158,134 153,144 163,144" fill="#dc2626" />
+  <polygon points="186,134 181,144 191,144" fill="#dc2626" />
+  <polygon points="214,134 209,144 219,144" fill="#dc2626" />
+  <polygon points="242,134 237,144 247,144" fill="#dc2626" />
+  <polygon points="270,134 265,144 275,144" fill="#dc2626" />
+  <polygon points="298,134 293,144 303,144" fill="#dc2626" />
+  <polygon points="326,134 321,144 331,144" fill="#dc2626" />
+
+  <text x="200" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#dc2626">Alıcı her biti 1 / baud aralıkla ortadan okur</text>
+  <text x="200" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">8N1 çerçevesi: 1 + 8 + 1 = 10 bit</text>
+</svg>

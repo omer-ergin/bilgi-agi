@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>Mikro anahtar ve rölede COM, NC ve NO kontak hâlleri</title>
+  <desc>Üstte kol serbest veya bobin enerjisiz hâlde COM ucunun NC ucuna bağlı olduğu, altta kol basılı veya bobin enerjili hâlde COM ucunun NO ucuna geçtiği iki durumlu şema.</desc>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    
+    <rect x="14" y="14" width="372" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="38" font-size="14" font-weight="700" fill="#0f172a">Serbest / bobin enerjisiz</text>
+
+    <text x="28" y="87" font-size="14" font-weight="700" fill="#0f172a">COM</text>
+    <line x1="68" y1="82" x2="88" y2="82" stroke="#0f172a" stroke-width="2.5" />
+    <circle cx="88" cy="82" r="4" fill="#0f172a" />
+
+    <line x1="88" y1="82" x2="168" y2="62" stroke="#15803d" stroke-width="3" />
+
+    <circle cx="168" cy="62" r="4" fill="#15803d" />
+    <line x1="168" y1="62" x2="186" y2="62" stroke="#15803d" stroke-width="2.5" />
+    <text x="192" y="67" font-size="14" font-weight="700" fill="#15803d">NC</text>
+
+    <circle cx="168" cy="102" r="4" fill="#94a3b8" />
+    <line x1="168" y1="102" x2="186" y2="102" stroke="#94a3b8" stroke-width="2.5" />
+    <text x="192" y="107" font-size="14" fill="#64748b">NO</text>
+
+    <rect x="234" y="64" width="138" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+    <text x="303" y="87" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">COM–NC bağlı</text>
+
+    
+    <rect x="14" y="140" width="372" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="164" font-size="14" font-weight="700" fill="#0f172a">Basılı / bobin enerjili</text>
+
+    <text x="28" y="213" font-size="14" font-weight="700" fill="#0f172a">COM</text>
+    <line x1="68" y1="208" x2="88" y2="208" stroke="#0f172a" stroke-width="2.5" />
+    <circle cx="88" cy="208" r="4" fill="#0f172a" />
+
+    <line x1="88" y1="208" x2="168" y2="228" stroke="#1d4ed8" stroke-width="3" />
+
+    <circle cx="168" cy="188" r="4" fill="#94a3b8" />
+    <line x1="168" y1="188" x2="186" y2="188" stroke="#94a3b8" stroke-width="2.5" />
+    <text x="192" y="193" font-size="14" fill="#64748b">NC</text>
+
+    <circle cx="168" cy="228" r="4" fill="#1d4ed8" />
+    <line x1="168" y1="228" x2="186" y2="228" stroke="#1d4ed8" stroke-width="2.5" />
+    <text x="192" y="233" font-size="14" font-weight="700" fill="#1d4ed8">NO</text>
+
+    <rect x="234" y="190" width="138" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+    <text x="303" y="213" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">COM–NO bağlı</text>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 324" width="400" height="324">
+  <rect x="0" y="0" width="400" height="324" fill="#ffffff" />
+  <title>Aşındırma öncesi büyüteç kontrolünde dört maske durumu</title>
+  <desc>Dört panelli karşılaştırma: temiz maskede yazı düz ve izler sağlam; aynalı desende MTR-2 yazısı ters; kopuk izde alt izin ortasında boşluk var; iz köprüsünde iki iz siyah lekeyle birleşmiş.</desc>
+
+  
+  <rect x="12" y="12" width="182" height="144" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5" />
+  <text x="103" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">Temiz maske</text>
+  <rect x="24" y="42" width="158" height="84" rx="4" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <circle cx="44" cy="60" r="7" fill="#18181b" />
+  <circle cx="162" cy="60" r="7" fill="#18181b" />
+  <line x1="44" y1="60" x2="162" y2="60" stroke="#18181b" stroke-width="6" />
+  <circle cx="44" cy="84" r="7" fill="#18181b" />
+  <circle cx="162" cy="84" r="7" fill="#18181b" />
+  <line x1="44" y1="84" x2="162" y2="84" stroke="#18181b" stroke-width="6" />
+  <text x="103" y="114" text-anchor="middle" font-family="monospace, sans-serif" font-size="14" font-weight="700" fill="#18181b">MTR-2</text>
+  <text x="103" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#15803d">Banyoya hazır</text>
+
+  
+  <rect x="206" y="12" width="182" height="144" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5" />
+  <text x="297" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Aynalı desen</text>
+  <rect x="218" y="42" width="158" height="84" rx="4" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <circle cx="238" cy="60" r="7" fill="#18181b" />
+  <circle cx="356" cy="60" r="7" fill="#18181b" />
+  <line x1="238" y1="60" x2="356" y2="60" stroke="#18181b" stroke-width="6" />
+  <circle cx="238" cy="84" r="7" fill="#18181b" />
+  <circle cx="356" cy="84" r="7" fill="#18181b" />
+  <line x1="238" y1="84" x2="356" y2="84" stroke="#18181b" stroke-width="6" />
+  <g transform="translate(297, 114) scale(-1, 1)">
+    <text x="0" y="0" text-anchor="middle" font-family="monospace, sans-serif" font-size="14" font-weight="700" fill="#18181b">MTR-2</text>
+  </g>
+  <text x="297" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Sil, yeniden bas</text>
+
+  
+  <rect x="12" y="168" width="182" height="144" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5" />
+  <text x="103" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Kopuk iz</text>
+  <rect x="24" y="198" width="158" height="84" rx="4" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <circle cx="44" cy="216" r="7" fill="#18181b" />
+  <circle cx="162" cy="216" r="7" fill="#18181b" />
+  <line x1="44" y1="216" x2="162" y2="216" stroke="#18181b" stroke-width="6" />
+  <circle cx="44" cy="240" r="7" fill="#18181b" />
+  <circle cx="162" cy="240" r="7" fill="#18181b" />
+  <line x1="44" y1="240" x2="92" y2="240" stroke="#18181b" stroke-width="6" />
+  <line x1="114" y1="240" x2="162" y2="240" stroke="#18181b" stroke-width="6" />
+  <circle cx="103" cy="240" r="14" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4 3" />
+  <text x="103" y="270" text-anchor="middle" font-family="monospace, sans-serif" font-size="14" font-weight="700" fill="#18181b">MTR-2</text>
+  <text x="103" y="302" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b45309">Kalemle doldur</text>
+
+  
+  <rect x="206" y="168" width="182" height="144" rx="8" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5" />
+  <text x="297" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">İz köprüsü</text>
+  <rect x="218" y="198" width="158" height="84" rx="4" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <circle cx="238" cy="216" r="7" fill="#18181b" />
+  <circle cx="356" cy="216" r="7" fill="#18181b" />
+  <line x1="238" y1="216" x2="356" y2="216" stroke="#18181b" stroke-width="6" />
+  <circle cx="238" cy="238" r="7" fill="#18181b" />
+  <circle cx="356" cy="238" r="7" fill="#18181b" />
+  <line x1="238" y1="238" x2="356" y2="238" stroke="#18181b" stroke-width="6" />
+  <path d="M 288 216 Q 297 227 290 238 L 306 238 Q 302 227 308 216 Z" fill="#18181b" />
+  <circle cx="298" cy="227" r="15" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4 3" />
+  <text x="297" y="270" text-anchor="middle" font-family="monospace, sans-serif" font-size="14" font-weight="700" fill="#18181b">MTR-2</text>
+  <text x="297" y="302" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b45309">Bıçakla kazı</text>
+</svg>

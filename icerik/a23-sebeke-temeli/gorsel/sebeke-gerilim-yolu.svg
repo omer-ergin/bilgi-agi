@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">
+  <rect x="0" y="0" width="400" height="440" fill="#ffffff" />
+  <title>Santralden eve elektrik gerilim basamakları</title>
+  <desc>Elektrik santralden çıkıp yükseltici trafo ile 400 veya 154 kV iletim hattına girer, indirici trafolarla 36 kV'a kadar dağıtıma düşürülür ve dağıtım trafosundan evdeki prize 230 V, 50 Hz olarak ulaşır.</desc>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    
+    <rect x="20" y="16" width="360" height="54" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+    <text x="36" y="39" font-size="15" font-weight="bold" fill="#111827">1. Santral ve yükseltici trafo</text>
+    <text x="36" y="59" font-size="14" fill="#374151">Gerilim yükseltilir, akım küçülür</text>
+
+    
+    <line x1="200" y1="70" x2="200" y2="88" stroke="#4b5563" stroke-width="2" />
+    <polygon points="194,85 206,85 200,94" fill="#4b5563" />
+
+    
+    <rect x="20" y="96" width="360" height="76" rx="8" fill="#e8f1fb" stroke="#1d5fa7" stroke-width="2" />
+    <text x="36" y="120" font-size="15" font-weight="bold" fill="#1e3a8a">2. İletim hattı</text>
+    <text x="364" y="120" font-size="15" font-weight="bold" text-anchor="end" fill="#1d5fa7">400 / 154 kV</text>
+    <text x="36" y="142" font-size="14" fill="#1f2937">Uzak mesafeye düşük akımla taşıma</text>
+    <text x="36" y="161" font-size="14" font-weight="bold" fill="#1d5fa7">Teldeki I²R ısı kaybı en aza iner</text>
+
+    
+    <line x1="200" y1="172" x2="200" y2="190" stroke="#4b5563" stroke-width="2" />
+    <polygon points="194,187 206,187 200,196" fill="#4b5563" />
+
+    
+    <rect x="20" y="198" width="360" height="54" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+    <text x="36" y="221" font-size="15" font-weight="bold" fill="#111827">3. İndirici trafolar</text>
+    <text x="36" y="241" font-size="14" fill="#374151">Şehir girişinde gerilimi düşürür</text>
+
+    
+    <line x1="200" y1="252" x2="200" y2="270" stroke="#4b5563" stroke-width="2" />
+    <polygon points="194,267 206,267 200,276" fill="#4b5563" />
+
+    
+    <rect x="20" y="278" width="360" height="58" rx="8" fill="#fef6e6" stroke="#b86b00" stroke-width="1.5" />
+    <text x="36" y="302" font-size="15" font-weight="bold" fill="#7c2d12">4. Dağıtım hattı</text>
+    <text x="364" y="302" font-size="15" font-weight="bold" text-anchor="end" fill="#9a5700">36 kV'a kadar</text>
+    <text x="36" y="324" font-size="14" fill="#374151">Mahallelere ve tesislere yayılım</text>
+
+    
+    <line x1="200" y1="336" x2="200" y2="354" stroke="#4b5563" stroke-width="2" />
+    <polygon points="194,351 206,351 200,360" fill="#4b5563" />
+
+    
+    <rect x="20" y="362" width="360" height="60" rx="8" fill="#edf7ee" stroke="#26734d" stroke-width="1.5" />
+    <text x="36" y="386" font-size="15" font-weight="bold" fill="#14532d">5. Dağıtım trafosu</text>
+    <text x="364" y="386" font-size="15" font-weight="bold" text-anchor="end" fill="#1e6040">230 V, 50 Hz</text>
+    <text x="36" y="408" font-size="14" fill="#374151">Son indirme ile evdeki prize ulaşır</text>
+  </g>
+</svg>

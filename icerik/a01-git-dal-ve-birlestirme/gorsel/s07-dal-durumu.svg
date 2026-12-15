@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <rect width="400" height="180" fill="#ffffff" />
+  <title>Tek hat üzerinde iki dal işaretçisi</title>
+  <desc>C1, C2, C3 ve C4 commit'leri soldan sağa tek düz hatta oklarla bağlıdır. C2 üzerinde HEAD → main etiketi, C4 altında pwm-ayari etiketi bulunur.</desc>
+
+  
+  <rect x="78" y="28" width="124" height="26" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <text x="140" y="46" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">HEAD → main</text>
+  <line x1="140" y1="54" x2="140" y2="76" stroke="#2563eb" stroke-width="1.5" />
+
+  
+  <line x1="66" y1="94" x2="116" y2="94" stroke="#475569" stroke-width="2" />
+  <polygon points="124,94 114,89 114,99" fill="#475569" />
+
+  <line x1="156" y1="94" x2="212" y2="94" stroke="#15803d" stroke-width="2" />
+  <polygon points="220,94 210,89 210,99" fill="#15803d" />
+
+  <line x1="252" y1="94" x2="306" y2="94" stroke="#15803d" stroke-width="2" />
+  <polygon points="314,94 304,89 304,99" fill="#15803d" />
+
+  
+  <circle cx="50" cy="94" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="50" y="99" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">C1</text>
+
+  <circle cx="140" cy="94" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="140" y="99" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">C2</text>
+
+  <circle cx="236" cy="94" r="16" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+  <text x="236" y="99" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#14532d">C3</text>
+
+  <circle cx="330" cy="94" r="16" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+  <text x="330" y="99" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#14532d">C4</text>
+
+  
+  <line x1="330" y1="110" x2="330" y2="128" stroke="#15803d" stroke-width="1.5" />
+  <rect x="272" y="128" width="112" height="26" rx="5" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="328" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#14532d">pwm-ayari</text>
+</svg>

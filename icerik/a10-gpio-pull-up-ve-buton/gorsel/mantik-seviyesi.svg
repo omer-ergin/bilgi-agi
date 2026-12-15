@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>3,3 V CMOS mantık seviyeleri</title>
+  <desc>3,3 V besleme için genel CMOS eşikleri: 2,31 V üstü (%70) HIGH, 0,99 V altı (%30) LOW, aradaki bölge tanımsızdır.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">3,3 V CMOS mantık seviyeleri</text>
+
+  
+  <rect x="96" y="46" width="286" height="45" fill="#dcfce7" stroke="#86efac" stroke-width="1" />
+  <text x="239" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">HIGH (%70 üstü)</text>
+
+  
+  <rect x="96" y="91" width="286" height="60" fill="#fef3c7" stroke="#fcd34d" stroke-width="1" />
+  <text x="239" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Tanımsız bölge</text>
+  <text x="239" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Okuma garanti değil</text>
+
+  
+  <rect x="96" y="151" width="286" height="45" fill="#dbeafe" stroke="#93c5fd" stroke-width="1" />
+  <text x="239" y="179" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">LOW (%30 altı)</text>
+
+  
+  <line x1="90" y1="46" x2="90" y2="196" stroke="#334155" stroke-width="2" />
+  <line x1="86" y1="46" x2="96" y2="46" stroke="#334155" stroke-width="2" />
+  <line x1="86" y1="91" x2="382" y2="91" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5,4" />
+  <line x1="86" y1="151" x2="382" y2="151" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5,4" />
+  <line x1="86" y1="196" x2="96" y2="196" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="80" y="51" text-anchor="end" font-family="sans-serif" font-size="14" fill="#0f172a">3,3 V</text>
+  <text x="80" y="96" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">2,31 V</text>
+  <text x="80" y="156" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">0,99 V</text>
+  <text x="80" y="201" text-anchor="end" font-family="sans-serif" font-size="14" fill="#0f172a">0 V</text>
+</svg>

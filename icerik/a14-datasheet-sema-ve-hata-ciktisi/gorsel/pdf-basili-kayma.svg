@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" width="400" height="228">
+  <title>PDF görüntüleyici sayacı ile basılı sayfa numarası farkı</title>
+  <desc>ACC-301_RevB.pdf penceresinin üst çubuğunda PDF: 22 / 38 yazarken sayfanın sağ alt köşesinde Basılı: s. 19 görünür. Alttaki kutu, ilk 3 sayfanın kapak ve içindekiler olması nedeniyle PDF sayfasının basılı sayfadan 3 fazla olduğunu gösterir.</desc>
+  <rect width="400" height="228" fill="#ffffff" />
+
+  <rect x="16" y="14" width="368" height="148" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <path d="M24,14 H376 A8,8 0 0 1 384,22 V50 H16 V22 A8,8 0 0 1 24,14 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+
+  <text x="28" y="37" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">ACC-301_RevB.pdf</text>
+
+  <rect x="246" y="19" width="128" height="26" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="310" y="37" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">PDF: 22 / 38</text>
+
+  <text x="28" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Tablo 8 — Register Özeti</text>
+  <text x="28" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">WHO_AM_I  |  0x0F  |  Rst: 0x33</text>
+
+  <rect x="246" y="122" width="128" height="28" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+  <text x="310" y="141" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Basılı: s. 19</text>
+
+  <rect x="16" y="172" width="368" height="44" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+  <text x="200" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">İlk 3 sayfa kapak ve içindekiler</text>
+  <text x="200" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">PDF sayfası = Basılı sayfa + 3</text>
+</svg>

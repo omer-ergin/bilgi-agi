@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 368" width="400" height="368">
+  <rect width="400" height="368" fill="#ffffff"/>
+  <title>Sınıf gövdesindeki ortak liste ile örnek listelerinin karşılaştırması</title>
+  <desc>Üst bölümde Batarya sınıfında tanımlı tek liste b1 ve b2 tarafından paylaşılır. Alt bölümde __init__ içinde self.uyarilar ile kurulan b1 ve b2 ayrı listelere sahiptir.</desc>
+
+  <rect x="10" y="10" width="380" height="166" rx="10" fill="#fff5f5" stroke="#feb2b2" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="sans-serif" font-size="15" font-weight="700" fill="#9b2c2c">1. Sınıf gövdesinde: uyarilar = []</text>
+
+  <rect x="24" y="48" width="112" height="52" rx="6" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="36" y="69" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a202c">b1</text>
+  <text x="36" y="89" font-family="monospace" font-size="14" fill="#2d3748">kod="B1"</text>
+
+  <rect x="24" y="112" width="112" height="52" rx="6" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="36" y="133" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a202c">b2</text>
+  <text x="36" y="153" font-family="monospace" font-size="14" fill="#2d3748">kod="B2"</text>
+
+  <rect x="164" y="76" width="100" height="58" rx="6" fill="#ffffff" stroke="#c53030" stroke-width="1.5"/>
+  <text x="178" y="100" font-family="sans-serif" font-size="14" font-weight="700" fill="#9b2c2c">Batarya</text>
+  <text x="178" y="121" font-family="monospace" font-size="14" fill="#2d3748">uyarilar</text>
+
+  <rect x="288" y="76" width="88" height="58" rx="6" fill="#fed7d7" stroke="#c53030" stroke-width="1.5"/>
+  <text x="300" y="100" font-family="sans-serif" font-size="14" font-weight="700" fill="#9b2c2c">ortak</text>
+  <text x="300" y="121" font-family="monospace" font-size="14" fill="#1a202c">["ısı"]</text>
+
+  <line x1="136" y1="74" x2="161" y2="95" stroke="#c53030" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="164,97 154,96 159,88" fill="#c53030"/>
+
+  <line x1="136" y1="138" x2="161" y2="115" stroke="#c53030" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="164,113 159,122 154,114" fill="#c53030"/>
+
+  <line x1="264" y1="105" x2="284" y2="105" stroke="#c53030" stroke-width="2"/>
+  <polygon points="288,105 280,100 280,110" fill="#c53030"/>
+
+  <rect x="10" y="190" width="380" height="168" rx="10" fill="#f0fff4" stroke="#9ae6b4" stroke-width="1.5"/>
+  <text x="24" y="214" font-family="sans-serif" font-size="15" font-weight="700" fill="#22543d">2. __init__ içinde: self.uyarilar = []</text>
+
+  <rect x="24" y="228" width="180" height="54" rx="6" fill="#ffffff" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="38" y="250" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a202c">b1</text>
+  <text x="66" y="250" font-family="monospace" font-size="14" fill="#2d3748">kod="B1"</text>
+  <text x="38" y="271" font-family="monospace" font-size="14" fill="#22543d">uyarilar</text>
+
+  <rect x="248" y="228" width="128" height="54" rx="6" fill="#c6f6d5" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="264" y="260" font-family="monospace" font-size="14" fill="#1a202c">["ısı"]</text>
+
+  <line x1="204" y1="255" x2="244" y2="255" stroke="#2f855a" stroke-width="2"/>
+  <polygon points="248,255 240,250 240,260" fill="#2f855a"/>
+
+  <rect x="24" y="294" width="180" height="54" rx="6" fill="#ffffff" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="38" y="316" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a202c">b2</text>
+  <text x="66" y="316" font-family="monospace" font-size="14" fill="#2d3748">kod="B2"</text>
+  <text x="38" y="337" font-family="monospace" font-size="14" fill="#22543d">uyarilar</text>
+
+  <rect x="248" y="294" width="128" height="54" rx="6" fill="#c6f6d5" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="264" y="326" font-family="monospace" font-size="14" fill="#1a202c">[]</text>
+
+  <line x1="204" y1="321" x2="244" y2="321" stroke="#2f855a" stroke-width="2"/>
+  <polygon points="248,321 240,316 240,326" fill="#2f855a"/>
+</svg>
+

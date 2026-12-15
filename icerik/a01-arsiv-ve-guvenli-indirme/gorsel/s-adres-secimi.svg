@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 288" width="400" height="288" font-family="sans-serif" font-size="14">
+  <title>Üç indirme adresi</title>
+  <desc>Üç kutuda üç indirme adresi gösterilir. 1. adres: https://hareket-tek.dosya-depo.example/paket/step-surucu-1.5.zip. 2. adres: https://indir.hareket-tek.example/surum/step-surucu-1.5.exe. 3. adres: https://kod.hareket-tek.example/surum/step-surucu-1.5.zip.</desc>
+  <rect width="400" height="288" fill="#ffffff"/>
+  <text x="16" y="26" font-size="15" font-weight="bold" fill="#1a1a1a">Üç indirme adresi</text>
+
+  <rect x="14" y="38" width="372" height="72" rx="8" fill="#f4f6f9" stroke="#333333" stroke-width="1.5"/>
+  <text x="26" y="58" font-weight="bold" fill="#1a1a1a">1. adres</text>
+  <text x="26" y="78" fill="#222222">https://hareket-tek.dosya-depo.example</text>
+  <text x="26" y="96" fill="#222222">/paket/step-surucu-1.5.zip</text>
+
+  <rect x="14" y="120" width="372" height="72" rx="8" fill="#f4f6f9" stroke="#333333" stroke-width="1.5"/>
+  <text x="26" y="140" font-weight="bold" fill="#1a1a1a">2. adres</text>
+  <text x="26" y="160" fill="#222222">https://indir.hareket-tek.example</text>
+  <text x="26" y="178" fill="#222222">/surum/step-surucu-1.5.exe</text>
+
+  <rect x="14" y="202" width="372" height="72" rx="8" fill="#f4f6f9" stroke="#333333" stroke-width="1.5"/>
+  <text x="26" y="222" font-weight="bold" fill="#1a1a1a">3. adres</text>
+  <text x="26" y="242" fill="#222222">https://kod.hareket-tek.example</text>
+  <text x="26" y="260" fill="#222222">/surum/step-surucu-1.5.zip</text>
+</svg>

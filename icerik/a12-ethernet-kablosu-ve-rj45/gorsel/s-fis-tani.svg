@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" font-family="sans-serif">
+  <title>Önden görülen bir modüler fiş</title>
+  <desc>Bir modüler fişin önden görünüşü. Fiş gövdesinin genişliği ölçü çizgisiyle yaklaşık 10 mm olarak verilmiş; ön yüzde 6 kanal var ve 6 kanalın tamamında metal kontak görülüyor.</desc>
+  <rect width="380" height="156" fill="#ffffff"/>
+
+  <rect x="82" y="28" width="216" height="54" rx="6" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <g fill="#ca8a04" stroke="#854d0e" stroke-width="1">
+    <rect x="123.5" y="37" width="13" height="35" rx="1.5"/>
+    <rect x="147.5" y="37" width="13" height="35" rx="1.5"/>
+    <rect x="171.5" y="37" width="13" height="35" rx="1.5"/>
+    <rect x="195.5" y="37" width="13" height="35" rx="1.5"/>
+    <rect x="219.5" y="37" width="13" height="35" rx="1.5"/>
+    <rect x="243.5" y="37" width="13" height="35" rx="1.5"/>
+  </g>
+
+  <line x1="82" y1="100" x2="298" y2="100" stroke="#334155" stroke-width="1.5"/>
+  <line x1="82" y1="94" x2="82" y2="106" stroke="#334155" stroke-width="1.5"/>
+  <line x1="298" y1="94" x2="298" y2="106" stroke="#334155" stroke-width="1.5"/>
+  <text x="190" y="126" font-size="14" text-anchor="middle" fill="#334155">yaklaşık 10 mm</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" width="400" height="390" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Girişimci tutum döngüsü</title>
+  <desc id="svg-desc">Üç temel adım ve ölçüm sonrası iki dallı karar akışı: 1. Fark et ve sahiplen, 2. Eldekiyle küçük adım at, 3. Sonucu ölç. Ölçüm değer ürettiğini gösterirse çözüm kalıcılaştırılır; yetersiz kalırsa yön değiştirilip döngünün başına dönülür.</desc>
+  <rect width="400" height="390" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <text x="182" y="29" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Girişimci tutum döngüsü</text>
+
+  <!-- Step 1 -->
+  <rect x="28" y="46" width="308" height="58" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="182" y="71" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">1. Fark et ve sahiplen</text>
+  <text x="182" y="92" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#1e40af">Tekrarlayan sorunu fırsat gör</text>
+
+  <line x1="182" y1="104" x2="182" y2="124" stroke="#475569" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- Step 2 -->
+  <rect x="28" y="128" width="308" height="58" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="182" y="153" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">2. Eldekiyle küçük adım at</text>
+  <text x="182" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#1e40af">Onay al, kaybı küçük tut</text>
+
+  <line x1="182" y1="186" x2="182" y2="206" stroke="#475569" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- Step 3 -->
+  <rect x="28" y="210" width="308" height="58" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+  <text x="182" y="235" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a">3. Sonucu ölç</text>
+  <text x="182" y="256" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#334155">Önce ve sonrayı karşılaştır</text>
+
+  <!-- Branch arrows -->
+  <path d="M 130 268 L 101 298" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <path d="M 234 268 L 263 298" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <!-- Left branch: Value created -->
+  <rect x="28" y="302" width="146" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="101" y="328" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#065f46">Değer üretti</text>
+  <text x="101" y="350" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#047857">Kalıcılaştır</text>
+
+  <!-- Right branch: Pivot -->
+  <rect x="190" y="302" width="146" height="64" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="263" y="328" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#92400e">Yetersiz kaldı</text>
+  <text x="263" y="350" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#b45309">Yön değiştir</text>
+
+  <!-- Loop-back arrow from pivot to step 1 -->
+  <path d="M 336 334 H 368 V 75 H 341" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow-amber)"/>
+</svg>

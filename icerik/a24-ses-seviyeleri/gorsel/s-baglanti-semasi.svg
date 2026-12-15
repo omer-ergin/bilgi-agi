@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 298" width="400" height="298" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="298" fill="#ffffff" />
+  <title>Sahne ses bağlantı şeması</title>
+  <desc>Dört numaralı bağlantı kablosunu gösteren şema: 1 numaralı kablo ses kartının hat çıkışından mikserin hat girişine, 2 numaralı kablo mikserin hat çıkışından güç yükseltecinin hat girişine gider. Güç yükseltecinin hoparlör çıkışından ayrılan 3 numaralı kablo 8 ohm pasif hoparlöre, 4 numaralı kablo ise kayıt cihazının hat girişine bağlanır.</desc>
+
+  <rect x="16" y="20" width="144" height="50" rx="6" fill="#f0f4f8" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="88" y="41" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a365d">Ses kartı</text>
+  <text x="88" y="60" text-anchor="middle" font-size="14" fill="#2d3748">Hat çıkışı</text>
+
+  <rect x="216" y="20" width="148" height="50" rx="6" fill="#f0f4f8" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="290" y="41" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a365d">Mikser</text>
+  <text x="290" y="60" text-anchor="middle" font-size="14" fill="#2d3748">Hat girişi</text>
+
+  <line x1="160" y1="45" x2="208" y2="45" stroke="#2d3748" stroke-width="2" />
+  <polygon points="206,40 216,45 206,50" fill="#2d3748" />
+  <circle cx="186" cy="28" r="12" fill="#2d3748" />
+  <text x="186" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+
+  <line x1="290" y1="70" x2="290" y2="112" stroke="#2d3748" stroke-width="2" />
+  <polygon points="285,110 295,110 290,120" fill="#2d3748" />
+  <circle cx="268" cy="94" r="12" fill="#2d3748" />
+  <text x="268" y="99" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+  <text x="300" y="99" font-size="14" fill="#2d3748">Hat çıkışı</text>
+
+  <rect x="216" y="120" width="148" height="50" rx="6" fill="#f0f4f8" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="290" y="141" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a365d">Güç yükselteci</text>
+  <text x="290" y="160" text-anchor="middle" font-size="14" fill="#2d3748">Hat girişi</text>
+
+  <line x1="290" y1="170" x2="290" y2="194" stroke="#2d3748" stroke-width="2" />
+  <circle cx="290" cy="194" r="4" fill="#2d3748" />
+  <text x="300" y="189" font-size="14" fill="#2d3748">Hoparlör</text>
+  <text x="300" y="206" font-size="14" fill="#2d3748">çıkışı</text>
+
+  <line x1="290" y1="194" x2="290" y2="224" stroke="#2d3748" stroke-width="2" />
+  <polygon points="285,222 295,222 290,232" fill="#2d3748" />
+  <circle cx="268" cy="212" r="12" fill="#2d3748" />
+  <text x="268" y="217" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">3</text>
+
+  <polyline fill="none" stroke="#2d3748" stroke-width="2" points="290,194 88,194 88,224" />
+  <polygon points="83,222 93,222 88,232" fill="#2d3748" />
+  <circle cx="164" cy="176" r="12" fill="#2d3748" />
+  <text x="164" y="181" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">4</text>
+
+  <rect x="216" y="232" width="148" height="50" rx="6" fill="#f0f4f8" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="290" y="253" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a365d">Pasif hoparlör</text>
+  <text x="290" y="272" text-anchor="middle" font-size="14" fill="#2d3748">8 Ω</text>
+
+  <rect x="16" y="232" width="144" height="50" rx="6" fill="#f0f4f8" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="88" y="253" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a365d">Kayıt cihazı</text>
+  <text x="88" y="272" text-anchor="middle" font-size="14" fill="#2d3748">Hat girişi</text>
+</svg>

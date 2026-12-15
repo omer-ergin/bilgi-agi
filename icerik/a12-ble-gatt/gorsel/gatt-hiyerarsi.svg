@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364" role="img">
+  <rect width="400" height="364" fill="#ffffff"/>
+  <title>GATT tablosunun üç katmanlı yapısı</title>
+  <desc>GATT sunucusu içinde Fan kontrol servisi; onun altında Anlık devir karakteristiği ile CCCD (0x2902) tanımlayıcısı ve Akım sınırı karakteristiği yer alır.</desc>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="#0f172a">
+    <rect x="12" y="12" width="376" height="340" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+    <text x="28" y="36" font-size="15" font-weight="700">GATT Sunucusu (Kart)</text>
+
+    <rect x="26" y="48" width="348" height="290" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="42" y="72" font-size="14" font-weight="700" fill="#0369a1">Servis: Fan kontrol</text>
+    <text x="42" y="92" font-size="14" fill="#0c4a6e">UUID: 4b8c0001-…</text>
+
+    <rect x="40" y="106" width="320" height="132" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="54" y="128" font-size="14" font-weight="700" fill="#15803d">Karakteristik: Anlık devir</text>
+    <text x="54" y="148" font-size="14">4b8c0002-… | Read, Notify</text>
+    <text x="54" y="168" font-size="14">Değer: AA-05 (1450 RPM)</text>
+
+    <rect x="54" y="178" width="292" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="68" y="198" font-size="14" font-weight="700" fill="#b45309">Tanımlayıcı: CCCD (0x2902)</text>
+    <text x="68" y="218" font-size="14">Değer: 01-00 (Notify açık)</text>
+
+    <rect x="40" y="250" width="320" height="74" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="54" y="272" font-size="14" font-weight="700" fill="#15803d">Karakteristik: Akım sınırı</text>
+    <text x="54" y="292" font-size="14">4b8c0004-… | Read, Write</text>
+    <text x="54" y="312" font-size="14">Değer: DC-05 (1500 mA)</text>
+  </g>
+</svg>
+

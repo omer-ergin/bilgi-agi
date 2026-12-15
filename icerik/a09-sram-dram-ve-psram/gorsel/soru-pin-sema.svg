@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 276" width="400" height="276">
+  <rect width="400" height="276" fill="#ffffff" />
+  <title>ESP32-S3-WROOM-1-N16R8 taslak bağlantı şeması</title>
+  <desc>Sol tarafta ESP32-S3-WROOM-1-N16R8 modülü ve dört çıkış bacağı yer alır: GPIO4 durum LED'ine, GPIO12 sıcaklık sensörüne, GPIO37 buzzera ve GPIO18 butona bağlıdır.</desc>
+
+  <text x="200" y="25" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kart Bağlantı Şeması (Taslak)</text>
+
+  
+  <rect x="16" y="42" width="154" height="218" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.8" />
+  <text x="93" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">ESP32-S3</text>
+  <text x="93" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">WROOM-1</text>
+  <text x="93" y="108" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e40af">N16R8</text>
+  <line x1="28" y1="118" x2="158" y2="118" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <text x="160" y="144" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">GPIO4</text>
+  <text x="160" y="176" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">GPIO12</text>
+  <text x="160" y="208" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">GPIO37</text>
+  <text x="160" y="240" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">GPIO18</text>
+
+  
+  <line x1="170" y1="139" x2="228" y2="139" stroke="#475569" stroke-width="2" />
+  <line x1="170" y1="171" x2="228" y2="171" stroke="#475569" stroke-width="2" />
+  <line x1="170" y1="203" x2="228" y2="203" stroke="#475569" stroke-width="2" />
+  <line x1="170" y1="235" x2="228" y2="235" stroke="#475569" stroke-width="2" />
+
+  
+  <rect x="228" y="125" width="156" height="28" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+  <text x="306" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Durum LED'i</text>
+
+  <rect x="228" y="157" width="156" height="28" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+  <text x="306" y="176" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Sıcaklık sensörü</text>
+
+  <rect x="228" y="189" width="156" height="28" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+  <text x="306" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Buzzer</text>
+
+  <rect x="228" y="221" width="156" height="28" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+  <text x="306" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Buton</text>
+</svg>

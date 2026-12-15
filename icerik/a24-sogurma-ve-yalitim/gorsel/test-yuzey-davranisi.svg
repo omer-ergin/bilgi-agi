@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#ffffff" />
+  <title>Bölme X üzerinden ses enerjisi dağılımı</title>
+  <desc>Soldan X bölmesine 100 birim ses enerjisi geliyor; 15 birim geri dönüyor, 45 birim bölmede tutuluyor, 40 birim sağ tarafa geçiyor.</desc>
+  <defs>
+    <marker id="t-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <marker id="t-acik" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa" />
+    </marker>
+    <marker id="t-turuncu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Test edilen bölme (X)</text>
+
+  <text x="20" y="64" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Gelen: 100</text>
+  <line x1="20" y1="80" x2="148" y2="80" stroke="#2563eb" stroke-width="6" marker-end="url(#t-mavi)" />
+
+  <line x1="152" y1="136" x2="82" y2="136" stroke="#60a5fa" stroke-width="2" marker-end="url(#t-acik)" />
+  <text x="20" y="164" font-family="sans-serif" font-size="14" fill="#3b82f6">Geri dönen: 15</text>
+
+  <rect x="162" y="50" width="72" height="112" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+  <text x="198" y="114" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#334155">X</text>
+  <text x="198" y="188" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Tutulan: 45</text>
+
+  <text x="250" y="92" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Geçen: 40</text>
+  <line x1="242" y1="108" x2="366" y2="108" stroke="#ea580c" stroke-width="4.5" marker-end="url(#t-turuncu)" />
+</svg>

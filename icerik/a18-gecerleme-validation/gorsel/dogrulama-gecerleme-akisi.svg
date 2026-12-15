@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 332">
+  <rect x="0" y="0" width="400" height="332" fill="#ffffff"/>
+  <title>Doğrulama ve geçerleme akışı</title>
+  <desc>Kullanıcı ihtiyacından gereksinimlere ve üretim eşdeğeri ürüne giden akışta doğrulama ürünü yazılı gereksinimlerle, geçerleme ise gerçek koşulda kullanıcı ihtiyacıyla sınar.</desc>
+
+  <!-- Kutu 1: Kullanıcı ihtiyacı -->
+  <rect x="16" y="20" width="196" height="60" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="114" y="46" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Kullanıcı ihtiyacı</text>
+  <text x="114" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">Kullanıcının işi</text>
+
+  <!-- Ok 1 -> 2 -->
+  <line x1="114" y1="80" x2="114" y2="128" stroke="#475569" stroke-width="2"/>
+  <polygon points="109,126 119,126 114,135" fill="#475569"/>
+  <text x="104" y="113" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Çeviri</text>
+
+  <!-- Kutu 2: Gereksinimler -->
+  <rect x="16" y="136" width="196" height="60" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="114" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Gereksinimler</text>
+  <text x="114" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">Ölçülebilir sınırlar</text>
+
+  <!-- Ok 2 -> 3 -->
+  <line x1="114" y1="196" x2="114" y2="244" stroke="#475569" stroke-width="2"/>
+  <polygon points="109,242 119,242 114,251" fill="#475569"/>
+  <text x="104" y="229" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Tasarım</text>
+
+  <!-- Kutu 3: Üretim eşdeğeri ürün -->
+  <rect x="16" y="252" width="196" height="60" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="114" y="278" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Üretim eşdeğeri ürün</text>
+  <text x="114" y="298" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kasa, donanım, yazılım</text>
+
+  <!-- İç döngü: Doğrulama -->
+  <path d="M 212 268 H 240 V 166 H 220" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="222,161 222,171 213,166" fill="#1d4ed8"/>
+  <text x="250" y="204" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Doğrulama</text>
+  <text x="250" y="224" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Doğru mu yaptık?</text>
+  <text x="250" y="244" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Yazılı şarta göre</text>
+
+  <!-- Dış döngü: Geçerleme -->
+  <path d="M 212 296 H 382 V 50 H 220" fill="none" stroke="#15803d" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="222,45 222,55 213,50" fill="#15803d"/>
+  <text x="228" y="86" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">Geçerleme</text>
+  <text x="228" y="106" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Doğru şeyi mi</text>
+  <text x="228" y="124" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">yaptık?</text>
+  <text x="228" y="144" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Gerçek koşulda</text>
+</svg>
+

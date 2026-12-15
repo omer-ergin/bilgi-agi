@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Isı makinesinin enerji akışı</title>
+  <desc>Sıcak kaynaktan alınan ısı, ısı makinesine girer; bir kısmı sağa doğru iş olarak çıkar, kalanı atık ısı olarak soğuk tarafa gider. Altta alınan ısının iş ile atık ısının toplamına eşit olduğu belirtilir.</desc>
+
+  <rect x="40" y="16" width="220" height="44" rx="8" fill="#fde8e8" stroke="#b91c1c" stroke-width="2" />
+  <text x="150" y="43" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7f1d1d" text-anchor="middle">Sıcak kaynak (Tsıcak)</text>
+
+  <line x1="150" y1="60" x2="150" y2="96" stroke="#b91c1c" stroke-width="3" />
+  <polygon points="143,94 157,94 150,105" fill="#b91c1c" />
+  <text x="168" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#991b1b">Alınan ısı</text>
+
+  <rect x="65" y="106" width="170" height="48" rx="24" fill="#f3f4f6" stroke="#374151" stroke-width="2" />
+  <text x="150" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Isı makinesi</text>
+
+  <line x1="235" y1="130" x2="298" y2="130" stroke="#1e6f5c" stroke-width="3" />
+  <polygon points="296,123 296,137 308,130" fill="#1e6f5c" />
+  <text x="318" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e6f5c">İş</text>
+
+  <line x1="150" y1="154" x2="150" y2="190" stroke="#0369a1" stroke-width="3" />
+  <polygon points="143,188 157,188 150,199" fill="#0369a1" />
+  <text x="168" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0369a1">Atık ısı</text>
+
+  <rect x="40" y="200" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="150" y="227" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e" text-anchor="middle">Soğuk taraf (Tsoğuk)</text>
+
+  <text x="200" y="268" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">Alınan ısı = İş + Atık ısı</text>
+</svg>

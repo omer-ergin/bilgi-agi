@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 132" font-family="sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Üç SMD direnç baskısı</title>
+  <desc>Yan yana duran üç SMD direnç: A üzerinde 330, B üzerinde 3300, C üzerinde 331 yazıyor.</desc>
+  <rect width="380" height="132" fill="#ffffff"/>
+
+  <!-- A: 330 -->
+  <text x="66" y="36" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+  <rect x="16" y="50" width="14" height="50" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <rect x="30" y="50" width="72" height="50" fill="#222222"/>
+  <rect x="102" y="50" width="14" height="50" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <text x="66" y="82" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">330</text>
+
+  <!-- B: 3300 -->
+  <text x="190" y="36" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+  <rect x="140" y="50" width="14" height="50" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <rect x="154" y="50" width="72" height="50" fill="#222222"/>
+  <rect x="226" y="50" width="14" height="50" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <text x="190" y="82" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">3300</text>
+
+  <!-- C: 331 -->
+  <text x="314" y="36" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+  <rect x="264" y="50" width="14" height="50" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <rect x="278" y="50" width="72" height="50" fill="#222222"/>
+  <rect x="350" y="50" width="14" height="50" fill="#bdbdbd" stroke="#555555" stroke-width="1.5"/>
+  <text x="314" y="82" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">331</text>
+</svg>

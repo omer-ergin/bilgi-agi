@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 304" font-family="sans-serif" font-size="14">
+  <title>182 (0xB6) baytının bitleri, ağırlıkları ve nibble yapısı</title>
+  <desc>Sekiz kutuda soldan sağa 1, 0, 1, 1, 0, 1, 1, 0 bitleri yer alır. Üst satırda LSB 0 düzeniyle bit 7'den bit 0'a numaralar, alt satırda 128'den 1'e ağırlıklar gösterilir. En soldaki bit 7 MSB, en sağdaki bit 0 LSB'dir. Üst nibble 1011 (B), alt nibble 0110 (6) olarak gruplanmıştır. Bit 4 kutusu vurgulu ve değeri 1'dir.</desc>
+  <rect width="384" height="304" fill="#ffffff"/>
+  <text x="192" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a1a">182 = 0xB6 = 0b10110110</text>
+  <g fill="#555555" font-size="14">
+    <text x="39" y="52" text-anchor="middle" font-weight="bold">MSB</text>
+    <text x="192" y="52" text-anchor="middle">bit numarası (LSB 0)</text>
+    <text x="345" y="52" text-anchor="middle" font-weight="bold">LSB</text>
+  </g>
+  <g text-anchor="middle" font-size="15" fill="#222222">
+    <text x="39" y="76">7</text>
+    <text x="81" y="76">6</text>
+    <text x="123" y="76">5</text>
+    <text x="165" y="76" font-weight="bold" fill="#b3540e">4</text>
+    <text x="219" y="76">3</text>
+    <text x="261" y="76">2</text>
+    <text x="303" y="76">1</text>
+    <text x="345" y="76">0</text>
+  </g>
+  <g fill="#fafafa" stroke="#333333" stroke-width="2">
+    <rect x="20" y="84" width="38" height="44" rx="4"/>
+    <rect x="62" y="84" width="38" height="44" rx="4"/>
+    <rect x="104" y="84" width="38" height="44" rx="4"/>
+    <rect x="200" y="84" width="38" height="44" rx="4"/>
+    <rect x="242" y="84" width="38" height="44" rx="4"/>
+    <rect x="284" y="84" width="38" height="44" rx="4"/>
+    <rect x="326" y="84" width="38" height="44" rx="4"/>
+  </g>
+  <rect x="146" y="84" width="38" height="44" rx="4" fill="#fde7c4" stroke="#b3540e" stroke-width="2.5"/>
+  <g text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a1a">
+    <text x="39" y="114">1</text>
+    <text x="81" y="114">0</text>
+    <text x="123" y="114">1</text>
+    <text x="165" y="114" fill="#8f3f06">1</text>
+    <text x="219" y="114">0</text>
+    <text x="261" y="114">1</text>
+    <text x="303" y="114">1</text>
+    <text x="345" y="114">0</text>
+  </g>
+  <text x="20" y="152" font-size="14" fill="#555555">ağırlık</text>
+  <g text-anchor="middle" font-size="14" fill="#222222">
+    <text x="39" y="174">128</text>
+    <text x="81" y="174">64</text>
+    <text x="123" y="174">32</text>
+    <text x="165" y="174" font-weight="bold" fill="#b3540e">16</text>
+    <text x="219" y="174">8</text>
+    <text x="261" y="174">4</text>
+    <text x="303" y="174">2</text>
+    <text x="345" y="174">1</text>
+  </g>
+  <g stroke="#1f5fa8" stroke-width="2" fill="none">
+    <path d="M20 188 v10 h164 v-10"/>
+    <path d="M200 188 v10 h164 v-10"/>
+  </g>
+  <g text-anchor="middle" font-size="14" font-weight="bold" fill="#1f5fa8">
+    <text x="102" y="220">üst nibble: 1011 = B</text>
+    <text x="282" y="220">alt nibble: 0110 = 6</text>
+  </g>
+  <rect x="20" y="240" width="344" height="48" rx="6" fill="#fff7ec" stroke="#e0b078" stroke-width="1.5"/>
+  <text x="192" y="261" text-anchor="middle" font-size="14" font-weight="bold" fill="#8f3f06">bit 4 = 1: aşırı sıcaklık etkin</text>
+  <text x="192" y="280" text-anchor="middle" font-size="14" fill="#444444">bit 3 = 0: düşük gerilim yok</text>
+</svg>

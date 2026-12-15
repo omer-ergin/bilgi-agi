@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" font-family="sans-serif" font-size="15">
+  <title>Aynı kart üzerindeki iki parçanın yandan kesiti</title>
+  <desc>Tek bir baskı devre kartının yandan kesitinde iki parça yer alır. Soldaki X parçasının iki metal bacağı karttaki deliklerden aşağı inip alt yüzde lehimlenmiştir. Sağdaki Y parçası ise delik olmadan doğrudan kartın üst yüzündeki iki bakır pad üzerine oturan küçük bir bloktur.</desc>
+  <rect width="380" height="220" fill="#ffffff"/>
+
+  <!-- PCB -->
+  <rect x="20" y="122" width="340" height="32" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+  <text x="190" y="144" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d4a2d">PCB</text>
+
+  <!-- X (sol: delikten geçen bacaklar) -->
+  <text x="104" y="36" text-anchor="middle" font-weight="bold" fill="#1a1a1a">X</text>
+  <rect x="64" y="54" width="80" height="36" rx="4" fill="#2f343a"/>
+  <rect x="74" y="122" width="14" height="32" fill="#ffffff" stroke="#c87a24" stroke-width="2"/>
+  <rect x="120" y="122" width="14" height="32" fill="#ffffff" stroke="#c87a24" stroke-width="2"/>
+  <path d="M81 90 V172 M127 90 V172" stroke="#7d8590" stroke-width="5"/>
+  <path d="M66 154 Q81 172 96 154 Z" fill="#c87a24"/>
+  <path d="M112 154 Q127 172 142 154 Z" fill="#c87a24"/>
+
+  <!-- Y (sağ: yüzeyde oturan blok) -->
+  <text x="282" y="36" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Y</text>
+  <rect x="242" y="116" width="22" height="6" fill="#c87a24"/>
+  <rect x="300" y="116" width="22" height="6" fill="#c87a24"/>
+  <rect x="250" y="96" width="14" height="20" fill="#9aa2ac" stroke="#333333" stroke-width="1"/>
+  <rect x="300" y="96" width="14" height="20" fill="#9aa2ac" stroke="#333333" stroke-width="1"/>
+  <rect x="264" y="96" width="36" height="20" fill="#2f343a"/>
+
+  <text x="190" y="202" text-anchor="middle" font-size="14" fill="#555555">Turuncu: bakır pad ve lehim</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" font-family="sans-serif">
+  <title>Kumaş şerit üstten görünüm</title>
+  <desc>Arka yüzünde tela şeridi bulunan kumaş üzerinde çıtçıtla bağlı bir modül ve aralarında geniş boşluk olan iki paralel iletken iplik hattı bir LED'e ulaşıyor. Üst hattaki düğümden çıkan uzun ve kesilmemiş bir iplik ucu aradaki boşluğu geçip alt hatta temas ediyor.</desc>
+  <rect width="400" height="210" fill="#ffffff"/>
+
+  <!-- Kumaş şerit -->
+  <rect x="16" y="34" width="368" height="126" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <!-- Arka yüzde tela (kesikli çizgi) -->
+  <rect x="26" y="44" width="348" height="106" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Çıtçıtlı modül -->
+  <rect x="36" y="58" width="66" height="66" rx="5" fill="#1e293b"/>
+  <text x="66" y="96" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Modül</text>
+  <circle cx="102" cy="76" r="5.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="102" cy="112" r="5.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <text x="69" y="142" font-size="14" fill="#334155" text-anchor="middle">Çıtçıtlı</text>
+
+  <!-- Paralel iletken iplik hatları -->
+  <line x1="108" y1="76" x2="322" y2="76" stroke="#b91c1c" stroke-width="2.5"/>
+  <line x1="108" y1="112" x2="322" y2="112" stroke="#1d4ed8" stroke-width="2.5"/>
+
+  <!-- LED -->
+  <line x1="322" y1="76" x2="322" y2="112" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="322" cy="94" r="10" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="352" y="99" font-size="14" fill="#1e293b" text-anchor="middle">LED</text>
+
+  <!-- Üst hatta düğüm ve uzun sarkan uç -->
+  <circle cx="204" cy="76" r="5" fill="#b91c1c"/>
+  <path d="M 204 76 C 214 89 200 100 212 112" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="204" y="64" font-size="14" fill="#b91c1c" text-anchor="middle">Düğüm</text>
+  <text x="248" y="99" font-size="14" fill="#b91c1c">Uzun uç</text>
+  <line x1="214" y1="94" x2="243" y2="94" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+  <!-- Alt etiket -->
+  <text x="200" y="188" font-size="14" fill="#92400e" text-anchor="middle">Kesikli çerçeve: arka yüzde yapışkanlı tela</text>
+</svg>

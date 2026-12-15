@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 500" width="380" height="500" role="img" aria-labelledby="t1 d1">
+  <rect width="380" height="500" fill="#ffffff"/>
+  <title id="t1">Geri bildirim alma akışı</title>
+  <desc id="d1">Bir inceleme yorumu geldiğinde izlenen beş adımlı akış: 1. Aktif dinleme ile söz kesmeden dinleyip not alma. 2. Yorum belirsizse netleştirici soru ile yer veya ölçüt isteme, netse doğrudan devam etme. 3. Anlaşılanı kendi cümlenle özetleyip doğrulama. 4. Teknik kısıt varsa gerekçeli itiraz ile veri sunup kararı sorma, yoksa devam etme. 5. Somut iş ve tarih içeren eylem maddesi yazıp sonraki teslimde kapanışı gösterme.</desc>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-warm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#b45309"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Başlık -->
+  <rect x="40" y="16" width="300" height="36" rx="18" fill="#1e293b"/>
+  <text x="190" y="39" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600">Yorum geldiğinde izlenen akış</text>
+
+  <!-- Ok: Başlık -> Adım 1 -->
+  <line x1="190" y1="52" x2="190" y2="70" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Adım 1: Aktif dinleme -->
+  <rect x="18" y="72" width="344" height="58" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="34" y="96" fill="#1e3a8a" font-size="15" font-weight="700">1. Aktif dinleme</text>
+  <text x="34" y="117" fill="#334155" font-size="14">Söz kesmeden dinle, olduğu gibi not al</text>
+
+  <!-- Ok: Adım 1 -> Karar 1 -->
+  <line x1="76" y1="130" x2="76" y2="150" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Karar 1: Belirsiz mi? -->
+  <rect x="18" y="152" width="116" height="64" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="76" y="179" text-anchor="middle" fill="#854d0e" font-size="14" font-weight="700">Yorum</text>
+  <text x="76" y="199" text-anchor="middle" fill="#854d0e" font-size="14" font-weight="700">belirsiz mi?</text>
+
+  <!-- Ok: Karar 1 -> Adım 2 (Evet) -->
+  <line x1="134" y1="184" x2="176" y2="184" stroke="#b45309" stroke-width="2" marker-end="url(#arr-warm)"/>
+  <text x="155" y="176" text-anchor="middle" fill="#92400e" font-size="14" font-weight="600">Evet</text>
+
+  <!-- Adım 2: Netleştirici soru -->
+  <rect x="178" y="152" width="184" height="64" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="270" y="179" text-anchor="middle" fill="#9a3412" font-size="14" font-weight="700">2. Netleştirici soru</text>
+  <text x="270" y="199" text-anchor="middle" fill="#334155" font-size="14">Yer veya ölçüt iste</text>
+
+  <!-- Oklar: Karar 1 (Hayır) ve Adım 2 -> Adım 3 -->
+  <line x1="76" y1="216" x2="76" y2="244" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="86" y="236" fill="#475569" font-size="14" font-weight="600">Hayır</text>
+  <path d="M 270 216 L 270 231 L 190 231 L 190 244" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Adım 3: Kendi cümlenle özetle -->
+  <rect x="18" y="246" width="344" height="58" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="34" y="270" fill="#1e3a8a" font-size="15" font-weight="700">3. Kendi cümlenle özetle</text>
+  <text x="34" y="291" fill="#334155" font-size="14">İki taraf aynı düzeltmeyi doğrular</text>
+
+  <!-- Ok: Adım 3 -> Karar 2 -->
+  <line x1="76" y1="304" x2="76" y2="326" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Karar 2: Teknik kısıt var mı? -->
+  <rect x="18" y="328" width="116" height="64" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="76" y="355" text-anchor="middle" fill="#854d0e" font-size="14" font-weight="700">Teknik kısıt</text>
+  <text x="76" y="375" text-anchor="middle" fill="#854d0e" font-size="14" font-weight="700">var mı?</text>
+
+  <!-- Ok: Karar 2 -> Adım 4 (Evet) -->
+  <line x1="134" y1="360" x2="176" y2="360" stroke="#b45309" stroke-width="2" marker-end="url(#arr-warm)"/>
+  <text x="155" y="352" text-anchor="middle" fill="#92400e" font-size="14" font-weight="600">Evet</text>
+
+  <!-- Adım 4: Gerekçeli itiraz -->
+  <rect x="178" y="328" width="184" height="64" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="1.5"/>
+  <text x="270" y="355" text-anchor="middle" fill="#9d174d" font-size="14" font-weight="700">4. Gerekçeli itiraz</text>
+  <text x="270" y="375" text-anchor="middle" fill="#334155" font-size="14">Veri sun, kararı sor</text>
+
+  <!-- Oklar: Karar 2 (Hayır) ve Adım 4 -> Adım 5 -->
+  <line x1="76" y1="392" x2="76" y2="420" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="86" y="412" fill="#475569" font-size="14" font-weight="600">Hayır</text>
+  <path d="M 270 392 L 270 407 L 190 407 L 190 420" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Adım 5: Eylem maddesi ve kapanış -->
+  <rect x="18" y="422" width="344" height="62" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="34" y="447" fill="#065f46" font-size="15" font-weight="700">5. Eylem maddesi ve kapanış</text>
+  <text x="34" y="468" fill="#334155" font-size="14">Somut iş + tarih yaz, teslimde göster</text>
+</svg>

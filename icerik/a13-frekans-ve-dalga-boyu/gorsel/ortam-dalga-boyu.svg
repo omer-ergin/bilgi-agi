@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 212" width="400" height="212">
+  <rect x="0" y="0" width="400" height="212" fill="#ffffff" />
+  <title>Dalganın kart malzemesinde yavaşlaması ve dalga boyunun kısalması</title>
+  <desc>Soldan sağa ilerleyen bir elektromanyetik dalga havadan devre kartı malzemesine geçiyor. Hava tarafında dalga tepeleri geniş aralıklı, kart tarafında ise daha sık aralıklıdır.</desc>
+
+  <text x="110" y="25" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Hava (v ≈ c)</text>
+  <text x="290" y="25" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Kart (v &lt; c)</text>
+
+  <rect x="20" y="38" width="180" height="130" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <rect x="200" y="38" width="180" height="130" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1.2" />
+  <line x1="200" y1="38" x2="200" y2="168" stroke="#475569" stroke-width="1.8" stroke-dasharray="5 4" />
+
+  <line x1="20" y1="114" x2="380" y2="114" stroke="#94a3b8" stroke-width="1.1" />
+
+  <line x1="52" y1="74" x2="168" y2="74" stroke="#1d4ed8" stroke-width="1.6" />
+  <polygon points="50,74 58,70 58,78" fill="#1d4ed8" />
+  <polygon points="170,74 162,70 162,78" fill="#1d4ed8" />
+  <text x="110" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">λ (hava)</text>
+
+  <line x1="247" y1="74" x2="303" y2="74" stroke="#0f766e" stroke-width="1.6" />
+  <polygon points="245,74 253,70 253,78" fill="#0f766e" />
+  <polygon points="305,74 297,70 297,78" fill="#0f766e" />
+  <text x="275" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">λ (kart)</text>
+
+  <path d="M 20 114 C 30.9 99.1, 39.1 88, 50 88 C 60.9 88, 69.1 99.1, 80 114 C 90.9 128.9, 99.1 140, 110 140 C 120.9 140, 129.1 128.9, 140 114 C 150.9 99.1, 159.1 88, 170 88 C 180.9 88, 189.1 99.1, 200 114" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+
+  <path d="M 200 114 C 205.5 128.9, 209.5 140, 215 140 C 220.5 140, 224.5 128.9, 230 114 C 235.5 99.1, 239.5 88, 245 88 C 250.5 88, 254.5 99.1, 260 114 C 265.5 128.9, 269.5 140, 275 140 C 280.5 140, 284.5 128.9, 290 114 C 295.5 99.1, 299.5 88, 305 88 C 310.5 88, 314.5 99.1, 320 114 C 325.5 128.9, 329.5 140, 335 140 C 340.5 140, 344.5 128.9, 350 114 C 355.5 99.1, 359.5 88, 365 88 C 370.5 88, 374.5 99.1, 380 114" fill="none" stroke="#0f766e" stroke-width="2.6" />
+
+  <text x="200" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Frekans aynı kalır; hız düşünce λ kısalır</text>
+</svg>

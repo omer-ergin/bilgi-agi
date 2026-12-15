@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 216">
+  <title>Commit şeması: origin/main, yerel main ve sunucu konumları</title>
+  <desc>C1 commit'inden C2 commit'ine tek ok uzanır. Yerel iz olan origin/main C2'yi gösterir. C2'den iki dal ayrılır: üstteki C3'te origin (sunucu), alttaki C4'te yerel main bulunur.</desc>
+  <rect width="400" height="216" fill="#ffffff" />
+  <defs>
+    <marker id="arr-s15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+    </marker>
+  </defs>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Deponun şu anki commit durumu</text>
+
+  <line x1="62" y1="122" x2="110" y2="122" stroke="#475569" stroke-width="2" marker-end="url(#arr-s15)" />
+  <line x1="145" y1="115" x2="205" y2="87" stroke="#475569" stroke-width="2" marker-end="url(#arr-s15)" />
+  <line x1="145" y1="129" x2="205" y2="157" stroke="#475569" stroke-width="2" marker-end="url(#arr-s15)" />
+
+  <text x="106" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">origin/main</text>
+  <line x1="116" y1="70" x2="125" y2="102" stroke="#b45309" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arr-amber)" />
+
+  <circle cx="46" cy="122" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="46" y="127" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C1</text>
+
+  <circle cx="130" cy="122" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="130" y="127" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C2</text>
+
+  <circle cx="224" cy="78" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <text x="224" y="83" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">C3</text>
+  <text x="250" y="83" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">origin (sunucu)</text>
+
+  <circle cx="224" cy="166" r="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="224" y="171" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">C4</text>
+  <text x="250" y="171" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">yerel main</text>
+</svg>

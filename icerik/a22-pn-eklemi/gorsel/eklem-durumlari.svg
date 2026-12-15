@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 348" width="400" height="348" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="348" fill="#ffffff" />
+  <title>p-n ekleminin üç çalışma durumu</title>
+  <desc>Üstte dengede orta genişlikte fakirleşmiş bölge, ortada ileri yönde daralmış bölge ve altta ters yönde genişlemiş bölge gösteren üç p-n eklemi şeması.</desc>
+
+  
+  <text x="20" y="34" font-size="15" font-weight="700" fill="#0f172a">1. Denge (dış gerilim yok)</text>
+  <rect x="70" y="46" width="106" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <rect x="176" y="46" width="48" height="44" fill="#cbd5e1" stroke="#64748b" stroke-width="2" />
+  <rect x="224" y="46" width="106" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <text x="123" y="74" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">p</text>
+  <text x="277" y="74" font-size="18" font-weight="700" text-anchor="middle" fill="#92400e">n</text>
+  <text x="200" y="110" font-size="14" text-anchor="middle" fill="#334155">Orta genişlikte fakirleşmiş bölge</text>
+
+  <line x1="20" y1="124" x2="380" y2="124" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <text x="20" y="148" font-size="15" font-weight="700" fill="#15803d">2. İleri yön (p artı, n eksi)</text>
+  <text x="34" y="188" font-size="20" font-weight="700" text-anchor="middle" fill="#dc2626">+</text>
+  <line x1="48" y1="182" x2="70" y2="182" stroke="#0f172a" stroke-width="3" />
+  <rect x="70" y="160" width="122" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <rect x="192" y="160" width="16" height="44" fill="#cbd5e1" stroke="#64748b" stroke-width="2" />
+  <rect x="208" y="160" width="122" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <line x1="330" y1="182" x2="352" y2="182" stroke="#0f172a" stroke-width="3" />
+  <text x="366" y="188" font-size="20" font-weight="700" text-anchor="middle" fill="#1d4ed8">−</text>
+  <text x="131" y="188" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">p →</text>
+  <text x="269" y="188" font-size="18" font-weight="700" text-anchor="middle" fill="#92400e">← n</text>
+  <text x="200" y="224" font-size="14" text-anchor="middle" fill="#15803d">Bölge daralır, 0,6–0,7 V sonrası akım akar</text>
+
+  <line x1="20" y1="238" x2="380" y2="238" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <text x="20" y="262" font-size="15" font-weight="700" fill="#b91c1c">3. Ters yön (p eksi, n artı)</text>
+  <text x="34" y="302" font-size="20" font-weight="700" text-anchor="middle" fill="#1d4ed8">−</text>
+  <line x1="48" y1="296" x2="70" y2="296" stroke="#0f172a" stroke-width="3" />
+  <rect x="70" y="274" width="82" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <rect x="152" y="274" width="96" height="44" fill="#cbd5e1" stroke="#64748b" stroke-width="2" />
+  <rect x="248" y="274" width="82" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <line x1="330" y1="296" x2="352" y2="296" stroke="#0f172a" stroke-width="3" />
+  <text x="366" y="302" font-size="20" font-weight="700" text-anchor="middle" fill="#dc2626">+</text>
+  <text x="111" y="302" font-size="18" font-weight="700" text-anchor="middle" fill="#1e3a8a">← p</text>
+  <text x="289" y="302" font-size="18" font-weight="700" text-anchor="middle" fill="#92400e">n →</text>
+  <text x="200" y="336" font-size="14" text-anchor="middle" fill="#b91c1c">Bölge genişler, yalnız sızıntı akımı kalır</text>
+</svg>

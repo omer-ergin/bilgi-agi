@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+  <rect width="400" height="270" fill="#ffffff" />
+  <title>Gerilim bölücü ve modül bağlantı şeması</title>
+  <desc>5 V giriş ucundan 1 kΩ değerinde R1 ve 2 kΩ değerinde R2 seri olarak GND'ye iner. İki direnç arasındaki Hedef 3,3 V etiketli düğümden çıkan hat, Kablosuz Modül yazan ve 20–180 mA akım aralığı belirtilen kutunun VCC ucuna bağlanır; kutunun alt ucu GND'ye iner.</desc>
+
+  <text x="120" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">5 V</text>
+  <circle cx="120" cy="40" r="3.5" fill="#1d4ed8" />
+  <line x1="120" y1="40" x2="120" y2="58" stroke="#1e293b" stroke-width="2" />
+
+  <rect x="106" y="58" width="28" height="50" fill="#f8fafc" stroke="#1e293b" stroke-width="2" rx="2" />
+  <text x="96" y="88" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0f172a">R1 = 1 kΩ</text>
+
+  <line x1="120" y1="108" x2="120" y2="154" stroke="#1e293b" stroke-width="2" />
+  <circle cx="120" cy="130" r="3.5" fill="#1e293b" />
+  <line x1="120" y1="130" x2="222" y2="130" stroke="#1e293b" stroke-width="2" />
+  <text x="172" y="118" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">Hedef: 3,3 V</text>
+
+  <rect x="106" y="154" width="28" height="50" fill="#f8fafc" stroke="#1e293b" stroke-width="2" rx="2" />
+  <text x="96" y="184" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0f172a">R2 = 2 kΩ</text>
+
+  <rect x="222" y="110" width="158" height="96" fill="#f8fafc" stroke="#334155" stroke-width="2" rx="6" />
+  <circle cx="222" cy="130" r="3.5" fill="#1e293b" />
+  <text x="234" y="135" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">VCC</text>
+  <text x="301" y="164" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kablosuz Modül</text>
+  <text x="301" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">20–180 mA</text>
+
+  <line x1="120" y1="204" x2="120" y2="232" stroke="#1e293b" stroke-width="2" />
+  <polyline points="301,206 301,224 120,224" fill="none" stroke="#1e293b" stroke-width="2" />
+  <circle cx="120" cy="224" r="3.5" fill="#1e293b" />
+
+  <line x1="106" y1="232" x2="134" y2="232" stroke="#1e293b" stroke-width="2" />
+  <line x1="110" y1="237" x2="130" y2="237" stroke="#1e293b" stroke-width="2" />
+  <line x1="115" y1="242" x2="125" y2="242" stroke="#1e293b" stroke-width="2" />
+  <text x="120" y="258" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">GND</text>
+</svg>

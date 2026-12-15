@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260">
+  <rect x="0" y="0" width="380" height="260" fill="#ffffff" />
+  <title>Tek bobinin endüktans-akım eğrisi</title>
+  <desc>0 ile 5 A akım ve 0 ile 25 µH endüktans eksenlerinde tek bir bobinin eğrisi. Eğri 0 ile 2,0 A arasında 25 µH'de düz gider; 2,5 A'de 24 µH, 3,0 A'de 22,5 µH, 3,5 A'de 20 µH, 4,0 A'de 10 µH ve 5,0 A'de 2 µH değerlerinden geçer.</desc>
+
+  
+  <text x="16" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">L (µH)</text>
+
+  
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="93" y1="38" x2="93" y2="198" />
+    <line x1="151" y1="38" x2="151" y2="198" />
+    <line x1="209" y1="38" x2="209" y2="198" />
+    <line x1="267" y1="38" x2="267" y2="198" />
+    <line x1="325" y1="38" x2="325" y2="198" />
+  </g>
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="122" y1="38" x2="122" y2="198" />
+    <line x1="180" y1="38" x2="180" y2="198" />
+    <line x1="238" y1="38" x2="238" y2="198" />
+    <line x1="296" y1="38" x2="296" y2="198" />
+    <line x1="354" y1="38" x2="354" y2="198" />
+    <line x1="64" y1="38" x2="354" y2="38" />
+    <line x1="64" y1="70" x2="354" y2="70" />
+    <line x1="64" y1="102" x2="354" y2="102" />
+    <line x1="64" y1="134" x2="354" y2="134" />
+    <line x1="64" y1="166" x2="354" y2="166" />
+  </g>
+
+  
+  <line x1="64" y1="38" x2="64" y2="198" stroke="#334155" stroke-width="1.5" />
+  <line x1="64" y1="198" x2="354" y2="198" stroke="#334155" stroke-width="1.5" />
+
+  
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">
+    <text x="56" y="43">25</text>
+    <text x="56" y="75">20</text>
+    <text x="56" y="107">15</text>
+    <text x="56" y="139">10</text>
+    <text x="56" y="171">5</text>
+    <text x="56" y="203">0</text>
+  </g>
+
+  
+  <g font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="64" y="218">0</text>
+    <text x="122" y="218">1</text>
+    <text x="180" y="218">2</text>
+    <text x="238" y="218">3</text>
+    <text x="296" y="218">4</text>
+    <text x="354" y="218">5</text>
+    <text x="209" y="244" font-weight="bold" fill="#1e293b">Akım (A)</text>
+  </g>
+
+  
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="64,38 180,38 209,44.4 238,54 267,70 281.5,98 296,134 310.5,158 325,172.4 354,185.2" />
+</svg>

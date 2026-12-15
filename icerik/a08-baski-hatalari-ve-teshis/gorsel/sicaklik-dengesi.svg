@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" width="400" height="186">
+  <rect width="400" height="186" fill="#ffffff" />
+  <title>Nozül sıcaklığı ve iki ters kusur</title>
+  <desc>Yatay sıcaklık çubuğu üç bölgeye ayrılmıştır: solda soğuk nozül ve katman ayrılması, ortada etiket aralığı ve sağlam kaynaşma, sağda fazla sıcak nozül ve ipliklenme.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Nozül sıcaklığı ve iki ters kusur</text>
+
+  <text x="77" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">← Soğut</text>
+  <text x="200" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Etiket aralığı</text>
+  <text x="323" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Isıt →</text>
+
+  <rect x="16" y="62" width="122" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+  <rect x="138" y="62" width="124" height="34" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" />
+  <rect x="262" y="62" width="122" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8" />
+
+  <text x="77" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Soğuk</text>
+  <text x="200" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#166534">Uygun</text>
+  <text x="323" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Sıcak</text>
+
+  <text x="77" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">Katman</text>
+  <text x="77" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">ayrılması</text>
+
+  <text x="200" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#166534">Sağlam</text>
+  <text x="200" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#166534">kaynaşma</text>
+
+  <text x="323" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#991b1b">İpliklenme</text>
+  <text x="323" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#991b1b">(sızma)</text>
+
+  <text x="200" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">Sıcaklık iki kusuru ters yönde etkiler</text>
+</svg>

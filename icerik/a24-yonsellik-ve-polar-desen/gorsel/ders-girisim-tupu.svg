@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-labelledby="t-tup d-tup">
+  <title id="t-tup">Av tüfeği mikrofonda girişim tüpü çalışma mantığı</title>
+  <desc id="d-tup">Önden gelen sesin girişim tüpü boyunca doğrudan kapsüle ulaşması, yandan farklı yarıklardan giren dalgaların içeride birbirini söndürmesi ve kapsülün arkasında kalan küçük arka alım bölgesi.</desc>
+  <rect width="400" height="220" fill="#ffffff" />
+
+  
+  <text x="195" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Yan ses (90°) yarıklarda söner</text>
+
+  
+  <line x1="125" y1="38" x2="125" y2="88" stroke="#dc2626" stroke-width="2" />
+  <polygon points="125,94 120,84 130,84" fill="#dc2626" />
+  <line x1="165" y1="38" x2="165" y2="88" stroke="#dc2626" stroke-width="2" />
+  <polygon points="165,94 160,84 170,84" fill="#dc2626" />
+  <line x1="205" y1="38" x2="205" y2="88" stroke="#dc2626" stroke-width="2" />
+  <polygon points="205,94 200,84 210,84" fill="#dc2626" />
+  <line x1="245" y1="38" x2="245" y2="88" stroke="#dc2626" stroke-width="2" />
+  <polygon points="245,94 240,84 250,84" fill="#dc2626" />
+
+  
+  <rect x="95" y="98" width="190" height="44" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2" />
+  
+  <rect x="120" y="96" width="10" height="9" fill="#ffffff" stroke="#334155" stroke-width="1" />
+  <rect x="160" y="96" width="10" height="9" fill="#ffffff" stroke="#334155" stroke-width="1" />
+  <rect x="200" y="96" width="10" height="9" fill="#ffffff" stroke="#334155" stroke-width="1" />
+  <rect x="240" y="96" width="10" height="9" fill="#ffffff" stroke="#334155" stroke-width="1" />
+
+  
+  <line x1="142" y1="107" x2="150" y2="115" stroke="#dc2626" stroke-width="2" />
+  <line x1="150" y1="107" x2="142" y2="115" stroke="#dc2626" stroke-width="2" />
+  <line x1="182" y1="107" x2="190" y2="115" stroke="#dc2626" stroke-width="2" />
+  <line x1="190" y1="107" x2="182" y2="115" stroke="#dc2626" stroke-width="2" />
+  <line x1="222" y1="107" x2="230" y2="115" stroke="#dc2626" stroke-width="2" />
+  <line x1="230" y1="107" x2="222" y2="115" stroke="#dc2626" stroke-width="2" />
+
+  
+  <rect x="285" y="92" width="46" height="56" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="293" y1="98" x2="293" y2="142" stroke="#1d4ed8" stroke-width="2.5" />
+
+  
+  <line x1="18" y1="126" x2="86" y2="126" stroke="#1d4ed8" stroke-width="3" />
+  <polygon points="94,126 82,120 82,132" fill="#1d4ed8" />
+  <line x1="104" y1="126" x2="274" y2="126" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6 4" />
+  <polygon points="282,126 271,121 271,131" fill="#1d4ed8" />
+
+  
+  <path d="M 335 104 Q 368 120 335 136" fill="#fef3c7" fill-opacity="0.7" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3" />
+
+  
+  <text x="16" y="106" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Ön (0°)</text>
+  <text x="190" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Girişim tüpü</text>
+  <text x="190" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">Ön ses doğrudan kapsüle ulaşır</text>
+  <text x="308" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Kapsül</text>
+  <text x="358" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Arka</text>
+  <text x="358" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">alım</text>
+</svg>

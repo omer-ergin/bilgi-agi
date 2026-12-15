@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Genel havalandırma ve masaüstü karbon filtre sınırı</title>
+  <desc id="d2">Üstte açık pencere oda havasını yeniler ama lehim noktasından yükselen duman önce yüz bölgesine ulaşır. Altta masaüstü kaba karbon filtreli kutudan çıkan hava hâlâ zararlı duman taşır, bu yüzden yan tezgâha çevrilmez.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+
+  <defs>
+    <marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0369a1"/>
+    </marker>
+    <marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+
+  <!-- Üst kart: Açık pencere sınırı -->
+  <rect x="12" y="12" width="376" height="142" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">1. Açık pencere yerel emmenin yerini tutmaz</text>
+
+  <!-- Tezgâh ve lehim noktası -->
+  <line x1="26" y1="134" x2="236" y2="134" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <rect x="52" y="124" width="60" height="8" rx="2" fill="#15803d"/>
+  <circle cx="82" cy="122" r="4" fill="#d97706"/>
+
+  <!-- Yüz / soluma bölgesi -->
+  <circle cx="82" cy="64" r="18" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="82" y="69" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Yüz</text>
+
+  <!-- Yükselen duman -->
+  <path d="M77,116 C73,104 81,95 78,86" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#a-red)"/>
+  <path d="M87,116 C91,104 83,95 86,86" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#a-red)"/>
+  <text x="110" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#991b1b">Duman önce</text>
+  <text x="110" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#991b1b">yüze ulaşır</text>
+
+  <!-- Açık pencere -->
+  <rect x="348" y="48" width="24" height="88" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="348" y1="92" x2="372" y2="92" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M340,70 C320,66 300,72 282,70" fill="none" stroke="#0369a1" stroke-width="1.8" marker-end="url(#a-blue)"/>
+  <path d="M340,114 C320,110 300,116 282,114" fill="none" stroke="#0369a1" stroke-width="1.8" marker-end="url(#a-blue)"/>
+  <text x="292" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0369a1">Açık pencere</text>
+  <text x="292" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(genel hava)</text>
+
+  <!-- Alt kart: Masaüstü karbon filtre -->
+  <rect x="12" y="166" width="376" height="142" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="26" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9a3412">2. Karbon kutu dumanı tam temizlemez</text>
+
+  <!-- Lehim ve giriş akışı -->
+  <circle cx="42" cy="274" r="5" fill="#d97706"/>
+  <path d="M46,268 C58,252 72,248 92,248" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a-amber)"/>
+  <path d="M48,272 C62,262 76,260 92,260" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a-amber)"/>
+  <text x="26" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Lehim</text>
+
+  <!-- Masaüstü kutu -->
+  <rect x="98" y="220" width="84" height="66" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <line x1="112" y1="224" x2="112" y2="282" stroke="#64748b" stroke-width="3" stroke-dasharray="4,3"/>
+  <text x="148" y="248" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Karbon</text>
+  <text x="148" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">filtre</text>
+
+  <!-- Çıkış dumanı -->
+  <path d="M188,244 L256,244" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#a-amber)"/>
+  <path d="M188,262 L256,262" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#a-amber)"/>
+  <text x="224" y="228" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#9a3412">Kalan</text>
+  <text x="224" y="286" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#9a3412">duman</text>
+
+  <!-- Yasak yön kutusu -->
+  <rect x="266" y="220" width="108" height="66" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="320" y="248" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Yan tezgâha</text>
+  <text x="320" y="268" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">çevirme!</text>
+</svg>

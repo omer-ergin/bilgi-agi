@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Yandan parça görünümü</title>
+  <desc>Tabla üzerinde düz oturan basamaklı bir gövdenin yandan görünümü. Alt bölüm düzgün ve hizalıyken orta yükseklikten sonraki üst bölümün tamamı sola doğru belirgin biçimde kaymış durumda.</desc>
+
+  <rect x="36" y="182" width="328" height="12" rx="3" fill="#475569" />
+  <text x="342" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Tabla</text>
+
+  <rect x="108" y="148" width="184" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
+  <rect x="136" y="108" width="128" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
+  <rect x="104" y="42" width="128" height="66" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2" />
+
+  <line x1="110" y1="165" x2="290" y2="165" stroke="#93c5fd" stroke-width="1" />
+  <line x1="138" y1="128" x2="262" y2="128" stroke="#93c5fd" stroke-width="1" />
+  <line x1="106" y1="64" x2="230" y2="64" stroke="#93c5fd" stroke-width="1" />
+  <line x1="106" y1="86" x2="230" y2="86" stroke="#93c5fd" stroke-width="1" />
+
+  <line x1="264" y1="42" x2="264" y2="108" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4" />
+</svg>

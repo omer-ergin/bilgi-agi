@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256" font-family="sans-serif" font-size="14">
+  <title>Donanım ürününde karma çalışma akışı</title>
+  <desc>Üst şeritte yazılım ve gömülü kod dört kısa döngü hâlinde ilerler: Tur 1, Tur 2, Tur 3 ve Tur 4. Alt şeritte geri dönüşü pahalı donanım adımları üç uzun kapı olarak sıralanır: PCB siparişi, Gövde kalıbı ve Sertifika.</desc>
+  <rect width="400" height="256" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="16" y="28" font-size="15" font-weight="bold" fill="#0f172a">Donanım ürününde karma akış</text>
+
+  <text x="16" y="56" font-weight="bold" fill="#1d4ed8">Yazılım ve gömülü kod (kısa döngüler)</text>
+  <g stroke="#1d4ed8" stroke-width="1.8" fill="#eff6ff">
+    <rect x="16" y="66" width="74" height="34" rx="6"/>
+    <rect x="110" y="66" width="74" height="34" rx="6"/>
+    <rect x="204" y="66" width="74" height="34" rx="6"/>
+    <rect x="298" y="66" width="74" height="34" rx="6"/>
+  </g>
+  <g fill="#0f172a" text-anchor="middle">
+    <text x="53" y="88">Tur 1</text>
+    <text x="147" y="88">Tur 2</text>
+    <text x="241" y="88">Tur 3</text>
+    <text x="335" y="88">Tur 4</text>
+  </g>
+  <g stroke="#334155" stroke-width="1.8" fill="none">
+    <line x1="90" y1="83" x2="107" y2="83" marker-end="url(#ok)"/>
+    <line x1="184" y1="83" x2="201" y2="83" marker-end="url(#ok)"/>
+    <line x1="278" y1="83" x2="295" y2="83" marker-end="url(#ok)"/>
+  </g>
+  <text x="16" y="120" fill="#475569">Değiştirmesi ucuz: sık deneme ve güncelleme</text>
+
+  <line x1="16" y1="136" x2="384" y2="136" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <text x="16" y="162" font-weight="bold" fill="#9a3412">Donanım kapıları (önden inceleme)</text>
+  <g stroke="#9a3412" stroke-width="1.8" fill="#fff7ed">
+    <rect x="16" y="174" width="110" height="36" rx="6"/>
+    <rect x="146" y="174" width="110" height="36" rx="6"/>
+    <rect x="276" y="174" width="108" height="36" rx="6"/>
+  </g>
+  <g fill="#0f172a" text-anchor="middle">
+    <text x="71" y="197">PCB siparişi</text>
+    <text x="201" y="197">Gövde kalıbı</text>
+    <text x="330" y="197">Sertifika</text>
+  </g>
+  <g stroke="#334155" stroke-width="1.8" fill="none">
+    <line x1="126" y1="192" x2="143" y2="192" marker-end="url(#ok)"/>
+    <line x1="256" y1="192" x2="273" y2="192" marker-end="url(#ok)"/>
+  </g>
+  <text x="16" y="232" fill="#475569">Geri dönüşü pahalı: önce doğrula, sonra onayla</text>
+</svg>

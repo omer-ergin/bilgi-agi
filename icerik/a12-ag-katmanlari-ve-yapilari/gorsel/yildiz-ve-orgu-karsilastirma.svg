@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Yıldız yapı ve örgü ağ karşılaştırması</title>
+  <desc>Solda A, B, C ve D cihazlarının yalnızca M merkezine bağlı olduğu yıldız yapı; sağda A, B, C, D ve E cihazlarının komşularıyla birden çok yolla bağlı olduğu örgü ağ.</desc>
+
+  <line x1="200" y1="16" x2="200" y2="224" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="100" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Yıldız yapı</text>
+  <text x="300" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Örgü ağ</text>
+
+  
+  <g stroke="#64748b" stroke-width="2">
+    <line x1="100" y1="120" x2="44" y2="72" />
+    <line x1="100" y1="120" x2="156" y2="72" />
+    <line x1="100" y1="120" x2="44" y2="168" />
+    <line x1="100" y1="120" x2="156" y2="168" />
+  </g>
+
+  
+  <circle cx="100" cy="120" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" />
+  <text x="100" y="125" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">M</text>
+
+  <g fill="#f8fafc" stroke="#334155" stroke-width="2">
+    <circle cx="44" cy="72" r="16" />
+    <circle cx="156" cy="72" r="16" />
+    <circle cx="44" cy="168" r="16" />
+    <circle cx="156" cy="168" r="16" />
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">
+    <text x="44" y="77">A</text>
+    <text x="156" y="77">B</text>
+    <text x="44" y="173">C</text>
+    <text x="156" y="173">D</text>
+  </g>
+  <text x="100" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Tek merkez üzerinden</text>
+
+  
+  <g stroke="#64748b" stroke-width="2">
+    <line x1="244" y1="72" x2="356" y2="72" />
+    <line x1="244" y1="72" x2="300" y2="120" />
+    <line x1="244" y1="72" x2="244" y2="168" />
+    <line x1="356" y1="72" x2="300" y2="120" />
+    <line x1="356" y1="72" x2="356" y2="168" />
+    <line x1="300" y1="120" x2="244" y2="168" />
+    <line x1="300" y1="120" x2="356" y2="168" />
+    <line x1="244" y1="168" x2="356" y2="168" />
+  </g>
+
+  
+  <g fill="#dcfce7" stroke="#16a34a" stroke-width="2">
+    <circle cx="244" cy="72" r="16" />
+    <circle cx="356" cy="72" r="16" />
+    <circle cx="300" cy="120" r="16" />
+    <circle cx="244" cy="168" r="16" />
+    <circle cx="356" cy="168" r="16" />
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">
+    <text x="244" y="77">A</text>
+    <text x="356" y="77">B</text>
+    <text x="300" y="125">C</text>
+    <text x="244" y="173">D</text>
+    <text x="356" y="173">E</text>
+  </g>
+  <text x="300" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Komşudan komşuya</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356">
+  <rect x="0" y="0" width="400" height="356" fill="#ffffff" />
+  <title>Bağlayıcıda iki temel sembol hatası</title>
+  <desc>Üst bölümde aranan fan_ayarla sembolünün hiçbir nesne dosyasında tanımlı olmaması nedeniyle undefined reference, alt bölümde ise hedef_rpm sembolünün iki nesne dosyasında birden tanımlı olması nedeniyle multiple definition gösterilir.</desc>
+
+  
+  <rect x="12" y="12" width="376" height="156" rx="8" fill="#fff8f8" stroke="#d9534f" stroke-width="1.5" />
+  <text x="26" y="35" font-family="sans-serif" font-size="14" font-weight="bold" fill="#a61d24">1) undefined reference (eksik tanım)</text>
+
+  <rect x="24" y="48" width="168" height="72" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="108" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">main.o</text>
+  <text x="34" y="90" font-family="sans-serif" font-size="14" fill="#334155">Tanımlı: main</text>
+  <text x="34" y="110" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b42318">Aranan: fan_ayarla</text>
+
+  <rect x="208" y="48" width="168" height="72" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="292" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">panel.o</text>
+  <text x="218" y="90" font-family="sans-serif" font-size="14" fill="#334155">Tanımlı: panel_ciz</text>
+  <text x="218" y="110" font-family="sans-serif" font-size="14" fill="#64748b">Aranan: yok</text>
+
+  <text x="26" y="150" font-family="sans-serif" font-size="14" fill="#a61d24">fan_ayarla hiçbir .o dosyasında tanımlı değil</text>
+
+  
+  <rect x="12" y="184" width="376" height="156" rx="8" fill="#fffaf0" stroke="#d97706" stroke-width="1.5" />
+  <text x="26" y="207" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">2) multiple definition (çift tanım)</text>
+
+  <rect x="24" y="220" width="168" height="72" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="108" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">main.o</text>
+  <text x="34" y="262" font-family="sans-serif" font-size="14" fill="#334155">Tanımlı: main</text>
+  <text x="34" y="282" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Tanımlı: hedef_rpm</text>
+
+  <rect x="208" y="220" width="168" height="72" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="292" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">panel.o</text>
+  <text x="218" y="262" font-family="sans-serif" font-size="14" fill="#334155">Tanımlı: panel_ciz</text>
+  <text x="218" y="282" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Tanımlı: hedef_rpm</text>
+
+  <text x="26" y="322" font-family="sans-serif" font-size="14" fill="#9a3412">hedef_rpm iki .o dosyasında birden tanımlı</text>
+</svg>

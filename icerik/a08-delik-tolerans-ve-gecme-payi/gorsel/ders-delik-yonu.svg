@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <rect width="400" height="230" fill="#ffffff" />
+  <title>Dikey ve yatay delik yönlerinin baskıya etkisi</title>
+  <desc>Solda ekseni tablaya dik olan dikey delik düzgün kenarlı görünür; sağda ekseni tablaya paralel yatay deliğin üst tavanı desteksiz kaldığı için aşağı sarkmıştır.</desc>
+
+  <line x1="200" y1="16" x2="200" y2="216" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="104" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Dikey delik</text>
+  <text x="296" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Yatay delik</text>
+
+  
+  <rect x="46" y="74" width="116" height="94" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <line x1="46" y1="90" x2="162" y2="90" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="46" y1="106" x2="162" y2="106" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="46" y1="122" x2="162" y2="122" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="46" y1="138" x2="162" y2="138" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="46" y1="154" x2="162" y2="154" stroke="#cbd5e1" stroke-width="1" />
+  <rect x="82" y="74" width="44" height="94" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
+  <line x1="104" y1="48" x2="104" y2="174" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,4" />
+  <polygon points="104,40 99,50 109,50" fill="#0284c7" />
+  <line x1="22" y1="168" x2="186" y2="168" stroke="#475569" stroke-width="3" />
+  <text x="104" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Tabla</text>
+  <text x="104" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f766e">Daire tabla düzleminde</text>
+
+  
+  <rect x="238" y="74" width="116" height="94" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <line x1="238" y1="90" x2="354" y2="90" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="238" y1="106" x2="354" y2="106" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="238" y1="122" x2="354" y2="122" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="238" y1="138" x2="354" y2="138" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="238" y1="154" x2="354" y2="154" stroke="#cbd5e1" stroke-width="1" />
+
+  <path d="M 272 122 A 24 24 0 1 0 320 122 C 320 110 310 104 296 105 C 282 104 272 110 272 122 Z" fill="#ffffff" stroke="#334155" stroke-width="2" />
+  <path d="M 276 108 Q 296 103 316 108" fill="none" stroke="#dc2626" stroke-width="3" />
+  <circle cx="296" cy="122" r="24" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  <line x1="262" y1="54" x2="330" y2="54" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4" />
+  <polygon points="338,54 328,49 328,59" fill="#dc2626" />
+  <polygon points="254,54 264,49 264,59" fill="#dc2626" />
+
+  <line x1="214" y1="168" x2="378" y2="168" stroke="#475569" stroke-width="3" />
+  <text x="296" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Tabla</text>
+  <text x="296" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">Tavan desteksiz sarkar</text>
+</svg>

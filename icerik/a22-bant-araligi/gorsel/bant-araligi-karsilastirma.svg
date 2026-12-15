@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 285" width="400" height="285">
+  <rect width="400" height="285" fill="#ffffff" />
+  <title>Oda sıcaklığında Si, 4H-SiC ve GaN bant aralığı karşılaştırması</title>
+  <desc>Solda 0'dan 4 eV'ye kadar işaretli enerji ekseni bulunan diyagramda Si için 1,1 eV, 4H-SiC için 3,2 eV ve GaN için 3,4 eV enerji basamakları bağlı hâl ve serbest hâl şeritleri arasında gösterilir. 2 eV hizasında geniş bant aralığı sınırını gösteren kesikli kırmızı çizgi yer alır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Oda sıcaklığında bant aralığı</text>
+
+  
+  <line x1="56" y1="52" x2="56" y2="224" stroke="#334155" stroke-width="2" />
+  <text x="46" y="45" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">eV</text>
+
+  
+  <line x1="50" y1="200" x2="56" y2="200" stroke="#334155" stroke-width="2" />
+  <text x="44" y="205" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <line x1="50" y1="165" x2="56" y2="165" stroke="#334155" stroke-width="2" />
+  <text x="44" y="170" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1</text>
+
+  <line x1="50" y1="130" x2="56" y2="130" stroke="#dc2626" stroke-width="2" />
+  <text x="44" y="135" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">2</text>
+
+  <line x1="50" y1="95" x2="56" y2="95" stroke="#334155" stroke-width="2" />
+  <text x="44" y="100" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+
+  <line x1="50" y1="60" x2="56" y2="60" stroke="#334155" stroke-width="2" />
+  <text x="44" y="65" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">4</text>
+
+  
+  <line x1="56" y1="130" x2="384" y2="130" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="116" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Geniş bant</text>
+  <text x="116" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">sınırı (2 eV)</text>
+
+  
+  <rect x="82" y="200" width="68" height="24" rx="2" fill="#334155" />
+  <rect x="82" y="134" width="68" height="28" rx="2" fill="#2563eb" />
+  <line x1="90" y1="165" x2="90" y2="197" stroke="#0f172a" stroke-width="1.5" />
+  <polygon points="90,162 86,169 94,169" fill="#0f172a" />
+  <polygon points="90,200 86,193 94,193" fill="#0f172a" />
+  <text x="122" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1,1 eV</text>
+  <text x="116" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Si</text>
+
+  
+  <rect x="188" y="200" width="68" height="24" rx="2" fill="#334155" />
+  <rect x="188" y="60" width="68" height="28" rx="2" fill="#2563eb" />
+  <line x1="196" y1="91" x2="196" y2="197" stroke="#0f172a" stroke-width="1.5" />
+  <polygon points="196,88 192,95 200,95" fill="#0f172a" />
+  <polygon points="196,200 192,193 200,193" fill="#0f172a" />
+  <text x="228" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3,2 eV</text>
+  <text x="222" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">SiC (4H)</text>
+
+  
+  <rect x="294" y="200" width="68" height="24" rx="2" fill="#334155" />
+  <rect x="294" y="53" width="68" height="28" rx="2" fill="#2563eb" />
+  <line x1="302" y1="84" x2="302" y2="197" stroke="#0f172a" stroke-width="1.5" />
+  <polygon points="302,81 298,88 306,88" fill="#0f172a" />
+  <polygon points="302,200 298,193 306,193" fill="#0f172a" />
+  <text x="334" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3,4 eV</text>
+  <text x="328" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">GaN</text>
+
+  
+  <rect x="86" y="260" width="16" height="14" rx="2" fill="#334155" />
+  <text x="108" y="272" font-family="sans-serif" font-size="14" fill="#334155">Bağlı hâl</text>
+
+  <rect x="218" y="260" width="16" height="14" rx="2" fill="#2563eb" />
+  <text x="240" y="272" font-family="sans-serif" font-size="14" fill="#334155">Serbest hâl</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 424">
+  <title>Katı model ve ağ modelinde aynı dairesel parça</title>
+  <desc>Aynı dairesel parçanın üstten görünüşü. Üst kutuda katı model (CAD ve STEP): pürüzsüz tam daire ve 16 mm çap; özgün CAD dosyasında tek sayıyla, STEP dosyasında ise doğrudan yüzey düzenlemeyle değişir. Alt kutuda ağ modeli: 10 üçgenden ve 11 köşe noktasından oluşan 10 kenarlı çokgen; kenar düz parçalara bölünmüş ve dosyada çap değeri yok.</desc>
+  <rect width="380" height="424" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <!-- Üst kart: Katı model -->
+    <rect x="16" y="16" width="348" height="186" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="32" y="44" font-size="16" font-weight="bold">Katı model (CAD / STEP)</text>
+    <circle cx="96" cy="122" r="54" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="42" y1="122" x2="150" y2="122" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <circle cx="96" cy="122" r="3" fill="#0f172a"/>
+    <text x="96" y="114" font-size="14" font-weight="bold" text-anchor="middle">⌀ 16 mm</text>
+    <g font-size="14">
+      <text x="172" y="94">Tam daire yüzeyi</text>
+      <text x="172" y="122">CAD: tek sayı değişir</text>
+      <text x="172" y="150">STEP: yüzey doğrudan</text>
+      <text x="172" y="170">düzenlenir</text>
+    </g>
+
+    <!-- Alt kart: Ağ modeli -->
+    <rect x="16" y="218" width="348" height="190" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="32" y="246" font-size="16" font-weight="bold">Ağ modeli (üçgen kabuk)</text>
+    <!-- 10 kenarlı çokgen: merkez (96, 326), r = 54 -->
+    <polygon points="150.0,326.0 139.7,357.7 112.7,377.4 79.3,377.4 52.3,357.7 42.0,326.0 52.3,294.3 79.3,274.6 112.7,274.6 139.7,294.3" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+    <g stroke="#9a3412" stroke-width="1.2">
+      <line x1="96" y1="326" x2="150.0" y2="326.0"/>
+      <line x1="96" y1="326" x2="139.7" y2="357.7"/>
+      <line x1="96" y1="326" x2="112.7" y2="377.4"/>
+      <line x1="96" y1="326" x2="79.3" y2="377.4"/>
+      <line x1="96" y1="326" x2="52.3" y2="357.7"/>
+      <line x1="96" y1="326" x2="42.0" y2="326.0"/>
+      <line x1="96" y1="326" x2="52.3" y2="294.3"/>
+      <line x1="96" y1="326" x2="79.3" y2="274.6"/>
+      <line x1="96" y1="326" x2="112.7" y2="274.6"/>
+      <line x1="96" y1="326" x2="139.7" y2="294.3"/>
+    </g>
+    <g fill="#c2410c">
+      <circle cx="96" cy="326" r="3.5"/>
+      <circle cx="150.0" cy="326.0" r="3.5"/>
+      <circle cx="139.7" cy="357.7" r="3.5"/>
+      <circle cx="112.7" cy="377.4" r="3.5"/>
+      <circle cx="79.3" cy="377.4" r="3.5"/>
+      <circle cx="52.3" cy="357.7" r="3.5"/>
+      <circle cx="42.0" cy="326.0" r="3.5"/>
+      <circle cx="52.3" cy="294.3" r="3.5"/>
+      <circle cx="79.3" cy="274.6" r="3.5"/>
+      <circle cx="112.7" cy="274.6" r="3.5"/>
+      <circle cx="139.7" cy="294.3" r="3.5"/>
+    </g>
+    <g font-size="14">
+      <text x="172" y="298">10 üçgen, 11 köşe</text>
+      <text x="172" y="326">Eğri kenar düz</text>
+      <text x="172" y="346">parçalara bölünür</text>
+      <text x="172" y="376">Dosyada "çap" yok</text>
+    </g>
+  </g>
+</svg>

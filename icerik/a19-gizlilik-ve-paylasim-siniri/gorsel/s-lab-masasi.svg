@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif" font-size="14">
+  <title>Sosyal medya için çekilen atölye tezgâhı fotoğrafı</title>
+  <desc>Bir atölye masası ve arka duvarının sade çizimi. Arka duvardaki mantar panoda Prototip K3 — Test başlıklı grafikli bir sayfa ile Teslim: 18 Mayıs yazılı bir not asılı. Ön plandaki masanın solunda ISO 2768 yazılı açık bir standart kitapçığı, sağında ise standart bir tornavida ve düz bir kupa duruyor.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+
+  <!-- Duvar -->
+  <rect x="0" y="0" width="380" height="154" fill="#f7fafc"/>
+
+  <!-- Mantar pano -->
+  <rect x="20" y="16" width="340" height="122" rx="4" fill="#f3e9d2" stroke="#8c7a5b" stroke-width="2"/>
+
+  <!-- Panodaki test kagidi -->
+  <rect x="34" y="28" width="192" height="98" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+  <circle cx="130" cy="35" r="4" fill="#718096"/>
+  <text x="46" y="56" font-weight="bold" fill="#1a202c">Prototip K3 — Test</text>
+  <line x1="48" y1="110" x2="210" y2="110" stroke="#718096" stroke-width="1.5"/>
+  <line x1="48" y1="70" x2="48" y2="110" stroke="#718096" stroke-width="1.5"/>
+  <polyline points="54,102 88,92 124,78 162,84 202,72" fill="none" stroke="#2b6cb0" stroke-width="2"/>
+
+  <!-- Panodaki teslim notu -->
+  <rect x="240" y="34" width="106" height="84" fill="#fefcbf" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="252" y="64" font-weight="bold" fill="#1a202c">Teslim:</text>
+  <text x="252" y="90" fill="#1a202c">18 Mayıs</text>
+
+  <!-- Masa yuzeyi -->
+  <rect x="0" y="154" width="380" height="146" fill="#e2e8f0"/>
+
+  <!-- Acik standart kitapcigi -->
+  <rect x="24" y="172" width="144" height="106" rx="3" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="96" y1="172" x2="96" y2="278" stroke="#a0aec0" stroke-width="1.5"/>
+  <text x="36" y="204" font-weight="bold" fill="#1a202c">ISO</text>
+  <text x="36" y="226" font-weight="bold" fill="#1a202c">2768</text>
+  <line x1="108" y1="194" x2="156" y2="194" stroke="#a0aec0" stroke-width="4"/>
+  <line x1="108" y1="214" x2="156" y2="214" stroke="#a0aec0" stroke-width="4"/>
+  <line x1="108" y1="234" x2="156" y2="234" stroke="#a0aec0" stroke-width="4"/>
+  <line x1="108" y1="254" x2="144" y2="254" stroke="#a0aec0" stroke-width="4"/>
+
+  <!-- Tornavida -->
+  <rect x="194" y="236" width="54" height="20" rx="8" fill="#4a5568" stroke="#1a202c" stroke-width="1.5"/>
+  <rect x="248" y="243" width="66" height="6" fill="#a0aec0" stroke="#2d3748" stroke-width="1"/>
+  <polygon points="314,242 324,244 324,248 314,250" fill="#718096" stroke="#2d3748" stroke-width="1"/>
+
+  <!-- Duz kupa -->
+  <rect x="296" y="174" width="44" height="48" rx="4" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+  <path d="M340 184 h8 a8 8 0 0 1 0 24 h-8" fill="none" stroke="#4a5568" stroke-width="2"/>
+</svg>

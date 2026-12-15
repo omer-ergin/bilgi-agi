@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 444" width="400" height="444">
+  <title>Laboratuvar aletleri haritası: etki verenler ve ölçenler</title>
+  <desc>Yedi temel laboratuvar aletinin iki gruba ayrılışı. Üstte etki veren iki alet: sabit DC besleme ve akım sınırı veren güç kaynağı ile bilinen test dalga biçimleri üreten sinyal üreteci. Altta ölçen beş alet: tek sayı veren multimetre, gerilim-zaman eğrisi çizen osiloskop, çok hatta 0-1 verisi kaydeden lojik analizör, yüzey ısı haritası çıkaran termal kamera ve L, C, R parça değerlerini ölçen LCR metre.</desc>
+  <rect width="400" height="444" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Laboratuvar masasının iki yarısı</text>
+
+  <!-- Etki verenler -->
+  <rect x="12" y="44" width="376" height="120" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="26" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9a3412">ETKİ VERENLER (besler ya da uyarır)</text>
+
+  <rect x="24" y="80" width="168" height="72" rx="8" fill="#ffffff" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="108" y="104" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Güç kaynağı</text>
+  <text x="108" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sabit DC gerilim</text>
+  <text x="108" y="142" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">ve akım sınırı</text>
+
+  <rect x="208" y="80" width="168" height="72" rx="8" fill="#ffffff" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="292" y="104" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Sinyal üreteci</text>
+  <text x="292" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Bilinen test</text>
+  <text x="292" y="142" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">dalga biçimleri</text>
+
+  <!-- Ölçenler -->
+  <rect x="12" y="178" width="376" height="254" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="26" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e40af">ÖLÇENLER (soruna göre seç)</text>
+
+  <rect x="24" y="214" width="352" height="36" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="38" y="237" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Multimetre</text>
+  <text x="166" y="237" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2563eb">→</text>
+  <text x="184" y="237" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Tek sayı: V, A, Ω</text>
+
+  <rect x="24" y="256" width="352" height="36" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="38" y="279" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Osiloskop</text>
+  <text x="166" y="279" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2563eb">→</text>
+  <text x="184" y="279" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Gerilim-zaman eğrisi</text>
+
+  <rect x="24" y="298" width="352" height="36" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="38" y="321" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Lojik analizör</text>
+  <text x="166" y="321" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2563eb">→</text>
+  <text x="184" y="321" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Çok hatta 0–1 verisi</text>
+
+  <rect x="24" y="340" width="352" height="36" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="38" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Termal kamera</text>
+  <text x="166" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2563eb">→</text>
+  <text x="184" y="363" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yüzey ısı haritası</text>
+
+  <rect x="24" y="382" width="352" height="36" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="38" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">LCR metre</text>
+  <text x="166" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2563eb">→</text>
+  <text x="184" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Parça değeri: L, C, R</text>
+</svg>

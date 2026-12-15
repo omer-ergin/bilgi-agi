@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Seri monitör ekran görüntüsü</title>
+  <desc>COM8, New Line ve 115200 baud ayarlı seri monitör; ilk üç satırda okunaklı ESP32 açılış metinleri, sonraki iki satırda anlamsız simgeler görünüyor.</desc>
+
+  <rect x="12" y="12" width="376" height="226" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="26" y="37" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Serial Monitor</text>
+  <rect x="296" y="19" width="78" height="26" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2" />
+  <text x="335" y="37" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0369a1">COM8</text>
+
+  <rect x="26" y="54" width="160" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="38" y="73" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">New Line ▾</text>
+
+  <rect x="202" y="54" width="172" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="214" y="73" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">115200 baud ▾</text>
+
+  <rect x="26" y="94" width="348" height="130" rx="6" fill="#0f172a" />
+  <text x="40" y="118" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#4ade80">ets Jun 8 2016</text>
+  <text x="40" y="140" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#4ade80">rst:0x1 (POWERON_RESET)</text>
+  <text x="40" y="162" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#4ade80">boot:0x13 (SPI_FAST_FLASH)</text>
+  <text x="40" y="186" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#fbbf24">??x#~@?%x!#</text>
+  <text x="40" y="208" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#fbbf24">#@?~%x??!</text>
+</svg>

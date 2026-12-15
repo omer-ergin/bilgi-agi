@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 264" font-family="sans-serif" font-size="14">
+  <title>B-rep katı model ile üçgen ağ modeli arasındaki fark</title>
+  <desc>İki kart yan yana. Solda B-rep katı model kartında düz bir plaka içinde pürüzsüz dairesel bir delik ve Ø 12 çap etiketi var; altında "Tek silindir yüzü, kesin çap bilgisi" yazıyor. Sağda Ağ modeli (STL) kartında aynı delik on kenarlı bir çokgen, etrafındaki düz plaka yüzeyi ise çok sayıda üçgene bölünmüş; altında "Düz üçgenler, yaklaşık çevre" yazıyor.</desc>
+  <rect x="0" y="0" width="380" height="264" fill="#ffffff"/>
+
+  <!-- Sol kart: B-rep -->
+  <rect x="10" y="12" width="174" height="240" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="97" y="38" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d4ed8">B-rep katı model</text>
+
+  <!-- Sol plaka ve pürüzsüz delik -->
+  <rect x="37" y="58" width="120" height="114" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <circle cx="97" cy="115" r="32" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+  <line x1="97" y1="77" x2="97" y2="153" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="59" y1="115" x2="135" y2="115" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="97" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d4ed8">Ø 12</text>
+
+  <text x="97" y="204" text-anchor="middle" font-size="14" fill="#1e293b">Tek silindir yüzü,</text>
+  <text x="97" y="226" text-anchor="middle" font-size="14" fill="#1e293b">kesin çap bilgisi</text>
+
+  <!-- Sağ kart: Ağ modeli (STL) -->
+  <rect x="196" y="12" width="174" height="240" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="283" y="38" text-anchor="middle" font-size="15" font-weight="bold" fill="#b45309">Ağ modeli (STL)</text>
+
+  <!-- Sağ plaka, üçgen ağ çizgileri ve çokgen delik -->
+  <rect x="223" y="58" width="120" height="114" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <g stroke="#64748b" stroke-width="1.1" fill="none">
+    <!-- Üst, alt, yan kenarlardan 10-gen köşelerine üçgenleme -->
+    <path d="M223 58 L264 89 M223 58 L252 105"/>
+    <path d="M343 58 L302 89 M343 58 L314 105"/>
+    <path d="M223 115 L252 105 M223 115 L252 125"/>
+    <path d="M343 115 L314 105 M343 115 L314 125"/>
+    <path d="M223 172 L252 125 M223 172 L264 141"/>
+    <path d="M343 172 L314 125 M343 172 L302 141"/>
+    <path d="M283 58 L264 89 M283 58 L283 83 M283 58 L302 89"/>
+    <path d="M283 172 L264 141 M283 172 L283 147 M283 172 L302 141"/>
+  </g>
+  <!-- 10-gen delik (merkez 283,115, r=32) -->
+  <polygon points="283,83 302,89 314,105 314,125 302,141 283,147 264,141 252,125 252,105 264,89" fill="#ffffff" stroke="#b45309" stroke-width="2.2" stroke-linejoin="miter"/>
+
+  <text x="283" y="204" text-anchor="middle" font-size="14" fill="#1e293b">Düz üçgenler,</text>
+  <text x="283" y="226" text-anchor="middle" font-size="14" fill="#1e293b">yaklaşık çevre</text>
+</svg>

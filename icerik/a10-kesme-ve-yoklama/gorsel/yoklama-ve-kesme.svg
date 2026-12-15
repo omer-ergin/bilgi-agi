@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect width="400" height="296" fill="#ffffff"/>
+  <title>Yoklama ve kesme zamanlama karşılaştırması</title>
+  <desc>Üst bölümde düzenli aralıklarla yapılan yoklamada birinci kısa darbe iki okumanın arasına düşüp kaçar, ikinci darbe bir okuma anına denk gelip yakalanır. Alt bölümde FALLING kesmesi her iki düşen kenarda da loop() akışını duraklatıp kısa ISR çalıştırır.</desc>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <!-- Üst bölüm: Yoklama -->
+    <text x="16" y="30" font-size="15" font-weight="700" fill="#0f172a">Yoklama (polling)</text>
+
+    <!-- Sensör sinyali (HIGH=50, LOW=76) -->
+    <path d="M 16 50 H 96 V 76 H 114 V 50 H 248 V 76 H 266 V 50 H 384"
+          fill="none" stroke="#1e293b" stroke-width="2.5"/>
+
+    <!-- Okuma noktaları: x=56, 156, 256, 356 -->
+    <line x1="56" y1="80" x2="56" y2="102" stroke="#64748b" stroke-width="2"/>
+    <polygon points="56,78 51,87 61,87" fill="#64748b"/>
+    <text x="56" y="120" font-size="14" text-anchor="middle" fill="#475569">Oku</text>
+
+    <line x1="156" y1="80" x2="156" y2="102" stroke="#64748b" stroke-width="2"/>
+    <polygon points="156,78 151,87 161,87" fill="#64748b"/>
+    <text x="156" y="120" font-size="14" text-anchor="middle" fill="#475569">Oku</text>
+
+    <line x1="256" y1="80" x2="256" y2="102" stroke="#15803d" stroke-width="2.5"/>
+    <polygon points="256,78 251,87 261,87" fill="#15803d"/>
+    <text x="256" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="#15803d">Yakalandı</text>
+
+    <line x1="356" y1="80" x2="356" y2="102" stroke="#64748b" stroke-width="2"/>
+    <polygon points="356,78 351,87 361,87" fill="#64748b"/>
+    <text x="356" y="120" font-size="14" text-anchor="middle" fill="#475569">Oku</text>
+
+    <!-- Kaçan darbe etiketi -->
+    <text x="105" y="100" font-size="14" font-weight="600" text-anchor="middle" fill="#b91c1c">Kaçtı</text>
+
+    <!-- Ayırıcı -->
+    <line x1="16" y1="140" x2="384" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+    <!-- Alt bölüm: Kesme -->
+    <text x="16" y="166" font-size="15" font-weight="700" fill="#0f172a">Kesme (FALLING)</text>
+
+    <!-- Aynı sinyal (HIGH=182, LOW=206) -->
+    <path d="M 16 182 H 96 V 206 H 114 V 182 H 248 V 206 H 266 V 182 H 384"
+          fill="none" stroke="#1e293b" stroke-width="2.5"/>
+
+    <!-- Düşen kenar tetikleme çizgileri -->
+    <line x1="96" y1="206" x2="96" y2="224" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="3,2"/>
+    <line x1="248" y1="206" x2="248" y2="224" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="3,2"/>
+
+    <!-- İşlemci yürütme şeridi -->
+    <rect x="16" y="226" width="80" height="32" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <text x="56" y="247" font-size="14" text-anchor="middle" fill="#334155">loop()</text>
+
+    <rect x="96" y="226" width="50" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="121" y="247" font-size="14" font-weight="700" text-anchor="middle" fill="#1e3a8a">ISR</text>
+
+    <rect x="146" y="226" width="102" height="32" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <text x="197" y="247" font-size="14" text-anchor="middle" fill="#334155">loop()</text>
+
+    <rect x="248" y="226" width="50" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="273" y="247" font-size="14" font-weight="700" text-anchor="middle" fill="#1e3a8a">ISR</text>
+
+    <rect x="298" y="226" width="86" height="32" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <text x="341" y="247" font-size="14" text-anchor="middle" fill="#334155">loop()</text>
+
+    <text x="200" y="280" font-size="14" text-anchor="middle" fill="#334155">Her düşen kenar anında yakalanır</text>
+  </g>
+</svg>
+

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 246" font-family="sans-serif">
+  <title>Üç zaman aralığında giriş ve çıkış gerilimleri</title>
+  <desc>Yatay eksen zaman (A, B ve C aralıkları), dikey eksen 0 ile 6 V arası gerilim. Kesik mavi giriş çizgisi A aralığında 5,8 V'tan 5,0 V'a, B aralığında 5,0 V'tan 3,8 V'a, C aralığında 3,8 V'tan 2,8 V'a iner. Düz koyu yeşil çıkış çizgisi A ve B aralıklarında 3,3 V'ta sabit kalır, C aralığında 3,3 V'tan 2,3 V'a düşer.</desc>
+  <rect width="380" height="246" fill="#ffffff"/>
+  <line x1="154" y1="36" x2="154" y2="200" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="258" y1="36" x2="258" y2="200" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="50" y1="200" x2="362" y2="200" stroke="#334155" stroke-width="1.8"/>
+  <line x1="50" y1="200" x2="50" y2="36" stroke="#334155" stroke-width="1.8"/>
+  <line x1="45" y1="128" x2="50" y2="128" stroke="#334155" stroke-width="1.5"/>
+  <line x1="45" y1="56" x2="50" y2="56" stroke="#334155" stroke-width="1.5"/>
+  <text x="41" y="205" font-size="14" text-anchor="end" fill="#334155">0</text>
+  <text x="41" y="133" font-size="14" text-anchor="end" fill="#334155">3</text>
+  <text x="41" y="61" font-size="14" text-anchor="end" fill="#334155">6</text>
+  <text x="16" y="24" font-size="14" font-weight="bold" fill="#334155">Gerilim (V)</text>
+  <text x="362" y="228" font-size="14" text-anchor="end" fill="#334155">Zaman</text>
+  <text x="102" y="44" font-size="15" font-weight="bold" text-anchor="middle" fill="#475569">A</text>
+  <text x="206" y="44" font-size="15" font-weight="bold" text-anchor="middle" fill="#475569">B</text>
+  <text x="310" y="44" font-size="15" font-weight="bold" text-anchor="middle" fill="#475569">C</text>
+  <polyline points="50,61 154,80 258,109 360,133" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <polyline points="50,121 154,121 258,121 360,145" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <line x1="68" y1="178" x2="98" y2="178" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <text x="106" y="183" font-size="14" font-weight="bold" fill="#1d4ed8">Giriş</text>
+  <line x1="178" y1="178" x2="208" y2="178" stroke="#0f766e" stroke-width="3"/>
+  <text x="216" y="183" font-size="14" font-weight="bold" fill="#0f766e">Çıkış</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364">
+  <rect width="400" height="364" fill="#ffffff" />
+  <title>Olay döngüsünden iş mantığına sinyal-slot akışı</title>
+  <desc>Arayüz katmanında tıklama olayı, olay döngüsü, düğmenin clicked sinyali ve slot sırayla akar; kesikli sınırın altındaki PyQt6 içermeyen iş mantığı modülü değer veya istisna döndürür.</desc>
+
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#333333" />
+    </marker>
+  </defs>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2b579a">Arayüz katmanı (panel.py)</text>
+
+  <rect x="32" y="40" width="336" height="38" rx="6" fill="#f0f4fa" stroke="#2b579a" stroke-width="1.5" />
+  <text x="200" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111111">1. İşletim sistemi: tıklama olayı</text>
+
+  <line x1="200" y1="78" x2="200" y2="96" stroke="#333333" stroke-width="1.5" marker-end="url(#ok)" />
+
+  <rect x="32" y="98" width="336" height="38" rx="6" fill="#f0f4fa" stroke="#2b579a" stroke-width="1.5" />
+  <text x="200" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111111">2. Olay döngüsü: app.exec()</text>
+
+  <line x1="200" y1="136" x2="200" y2="154" stroke="#333333" stroke-width="1.5" marker-end="url(#ok)" />
+
+  <rect x="32" y="156" width="336" height="38" rx="6" fill="#e8f3e8" stroke="#2e7d32" stroke-width="1.5" />
+  <text x="200" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111111">3. QPushButton → clicked sinyali</text>
+
+  <line x1="200" y1="194" x2="200" y2="216" stroke="#333333" stroke-width="1.5" marker-end="url(#ok)" />
+  <text x="214" y="210" font-family="sans-serif" font-size="14" fill="#2e7d32">connect()</text>
+
+  <rect x="32" y="218" width="336" height="38" rx="6" fill="#fff8e1" stroke="#b26a00" stroke-width="1.5" />
+  <text x="200" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111111">4. Slot: hucre_oku (try–except)</text>
+
+  <line x1="16" y1="274" x2="384" y2="274" stroke="#888888" stroke-width="1.5" stroke-dasharray="6,4" />
+  <line x1="200" y1="258" x2="200" y2="296" stroke="#333333" stroke-width="1.5" marker-start="url(#ok)" marker-end="url(#ok)" />
+
+  <text x="20" y="292" font-family="sans-serif" font-size="14" font-weight="bold" fill="#6a1b9a">İş mantığı (PyQt6 yok)</text>
+
+  <rect x="32" y="302" width="336" height="46" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5" />
+  <text x="200" y="322" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111111">5. pil_testi.py: PilOlcer.oku()</text>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#444444">değer veya istisna döner</text>
+</svg>

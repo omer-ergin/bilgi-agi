@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 318" width="400" height="318">
+  <rect width="400" height="318" fill="#ffffff" />
+  <title>S-108 Basınç Sensörü veri sayfası özeti</title>
+  <desc>S-108 sensörünün veri sayfasından iki tablo. İlk tablo Mutlak en büyük değerler: Besleme (VDD) −0,3 ile 4,2 V; Çıkış pin akımı 20 mA; Depolama sıcaklığı −55 ile 125 °C. İkinci tablo Önerilen çalışma koşulları: Besleme (VDD) 2,2 ile 3,6 V; Çıkış pin akımı en çok 8 mA; Ortam sıcaklığı −10 ile 70 °C. Tablo alt notu: Doğruluk ±0,5 kPa (Ta = 25 °C).</desc>
+
+  <text x="200" y="27" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">S-108 Sensör — Veri Sayfası Özeti</text>
+
+  <rect x="16" y="42" width="368" height="110" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+  <rect x="16" y="42" width="368" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="28" y="61" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Mutlak en büyük değerler</text>
+  <line x1="216" y1="70" x2="216" y2="152" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="16" y1="98" x2="384" y2="98" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="16" y1="125" x2="384" y2="125" stroke="#e2e8f0" stroke-width="1" />
+
+  <text x="28" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Besleme (VDD)</text>
+  <text x="228" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">−0,3 ile 4,2 V</text>
+
+  <text x="28" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Çıkış pin akımı</text>
+  <text x="228" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">20 mA</text>
+
+  <text x="28" y="144" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Depolama sıcaklığı</text>
+  <text x="228" y="144" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">−55 ile 125 °C</text>
+
+  <rect x="16" y="166" width="368" height="136" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+  <rect x="16" y="166" width="368" height="28" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="28" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Önerilen çalışma koşulları</text>
+  <line x1="216" y1="194" x2="216" y2="274" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="16" y1="221" x2="384" y2="221" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="16" y1="248" x2="384" y2="248" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="16" y1="274" x2="384" y2="274" stroke="#cbd5e1" stroke-width="1" />
+
+  <text x="28" y="213" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Besleme (VDD)</text>
+  <text x="228" y="213" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">2,2 ile 3,6 V</text>
+
+  <text x="28" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Çıkış pin akımı</text>
+  <text x="228" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">en çok 8 mA</text>
+
+  <text x="28" y="266" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Ortam sıcaklığı</text>
+  <text x="228" y="266" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">−10 ile 70 °C</text>
+
+  <text x="28" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Doğruluk: ±0,5 kPa (Ta = 25 °C)</text>
+</svg>

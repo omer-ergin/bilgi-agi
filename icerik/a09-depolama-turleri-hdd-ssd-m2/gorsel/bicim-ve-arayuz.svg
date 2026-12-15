@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284" width="400" height="284" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="284" fill="#ffffff" />
+  <title>SSD biçim ve arayüz karşılaştırması</title>
+  <desc>2,5 inç SATA SSD ile M.2 SATA SSD farklı biçimde olsa da SATA 3.0 üzerinden en çok 600 MB/s hızında kalır; M.2 NVMe SSD ise aynı M.2 biçiminde PCIe üzerinden binlerce MB/s hızına çıkar.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Biçim (form faktörü) ve arayüz</text>
+
+  <text x="82" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">Biçim</text>
+  <text x="212" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">Arayüz</text>
+  <text x="329" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">Hız tavanı</text>
+
+  <rect x="14" y="64" width="136" height="52" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <rect x="24" y="75" width="24" height="30" rx="3" fill="#475569" />
+  <rect x="28" y="81" width="16" height="8" rx="1" fill="#cbd5e1" />
+  <text x="58" y="86" font-size="14" font-weight="700" fill="#0f172a">2,5 inç</text>
+  <text x="58" y="104" font-size="14" fill="#334155">kutu</text>
+
+  <line x1="152" y1="90" x2="164" y2="90" stroke="#64748b" stroke-width="2" />
+  <polygon points="166,90 160,86 160,94" fill="#64748b" />
+
+  <rect x="168" y="68" width="88" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="212" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">SATA 3.0</text>
+
+  <line x1="258" y1="90" x2="268" y2="90" stroke="#64748b" stroke-width="2" />
+  <polygon points="270,90 264,86 264,94" fill="#64748b" />
+
+  <rect x="272" y="68" width="114" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="329" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">≤ 600 MB/s</text>
+
+  <rect x="14" y="128" width="136" height="52" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="22" y="147" width="34" height="14" rx="2" fill="#0f172a" />
+  <rect x="52" y="149" width="4" height="10" fill="#eab308" />
+  <text x="66" y="150" font-size="14" font-weight="700" fill="#0f172a">M.2</text>
+  <text x="66" y="168" font-size="14" fill="#334155">kart</text>
+
+  <line x1="152" y1="154" x2="164" y2="154" stroke="#64748b" stroke-width="2" />
+  <polygon points="166,154 160,150 160,158" fill="#64748b" />
+
+  <rect x="168" y="132" width="88" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="212" y="159" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">SATA 3.0</text>
+
+  <line x1="258" y1="154" x2="268" y2="154" stroke="#64748b" stroke-width="2" />
+  <polygon points="270,154 264,150 264,158" fill="#64748b" />
+
+  <rect x="272" y="132" width="114" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="329" y="159" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">≤ 600 MB/s</text>
+
+  <rect x="14" y="192" width="136" height="52" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="22" y="211" width="34" height="14" rx="2" fill="#0f172a" />
+  <rect x="52" y="213" width="4" height="10" fill="#eab308" />
+  <text x="66" y="214" font-size="14" font-weight="700" fill="#0f172a">M.2</text>
+  <text x="66" y="232" font-size="14" fill="#334155">kart</text>
+
+  <line x1="152" y1="218" x2="164" y2="218" stroke="#64748b" stroke-width="2" />
+  <polygon points="166,218 160,214 160,222" fill="#64748b" />
+
+  <rect x="168" y="194" width="88" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+  <text x="212" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">NVMe</text>
+  <text x="212" y="232" text-anchor="middle" font-size="14" fill="#166534">(PCIe)</text>
+
+  <line x1="258" y1="218" x2="268" y2="218" stroke="#64748b" stroke-width="2" />
+  <polygon points="270,218 264,214 264,222" fill="#64748b" />
+
+  <rect x="272" y="194" width="114" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+  <text x="329" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Binlerce</text>
+  <text x="329" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">MB/s</text>
+
+  <text x="200" y="268" text-anchor="middle" font-size="14" fill="#334155">Aynı M.2 biçimi, farklı arayüz ve hız</text>
+</svg>

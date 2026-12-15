@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="220" fill="#ffffff"/>
+  <title>Yüzey enerjisi ve su damlası yayılması</title>
+  <desc>Solda PP yüzeyinde yüksek ve top biçiminde duran su damlası (yaklaşık 102 derece temas açısı), sağda ABS yüzeyinde daha basık yayılmış su damlası (yaklaşık 81 derece temas açısı).</desc>
+
+  <rect x="12" y="14" width="182" height="192" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="103" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">PP (30,5 mN/m)</text>
+  <rect x="28" y="122" width="150" height="18" rx="3" fill="#94a3b8"/>
+  <path d="M 78 122 C 66 96, 76 72, 103 72 C 130 72, 140 96, 128 122 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/>
+  <line x1="128" y1="122" x2="137" y2="96" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="157" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">~102°</text>
+  <text x="103" y="168" text-anchor="middle" font-size="14" fill="#334155">Düşük enerji</text>
+  <text x="103" y="188" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Damla top olur</text>
+
+  <rect x="206" y="14" width="182" height="192" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="297" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">ABS (38,5 mN/m)</text>
+  <rect x="222" y="122" width="150" height="18" rx="3" fill="#64748b"/>
+  <path d="M 255 122 C 260 96, 276 90, 297 90 C 318 90, 334 96, 339 122 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/>
+  <line x1="339" y1="122" x2="333" y2="96" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="357" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">~81°</text>
+  <text x="297" y="168" text-anchor="middle" font-size="14" fill="#334155">Daha yüksek enerji</text>
+  <text x="297" y="188" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Damla yayılır</text>
+</svg>
+

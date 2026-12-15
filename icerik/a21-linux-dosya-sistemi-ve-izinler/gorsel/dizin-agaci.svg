@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 314">
+  <rect width="400" height="314" fill="#ffffff"/>
+  <title>Linux kök dizini ve dört temel dizin</title>
+  <desc>Kök dizin (/) altında /etc (makine ayarları), /var/log (günlük dosyaları), /home (kullanıcı ev dizinleri) ve /dev (aygıt dosyaları) dallarını gösteren ağaç şeması.</desc>
+
+  <!-- Kök dizin kutusu -->
+  <rect x="20" y="16" width="186" height="36" rx="7" fill="#1e293b"/>
+  <text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#38bdf8">/</text>
+  <text x="58" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#ffffff">kök dizin</text>
+
+  <!-- Ağaç gövdesi ve dallar -->
+  <path d="M 42 52 L 42 272 M 42 92 L 66 92 M 42 152 L 66 152 M 42 212 L 66 212 M 42 272 L 66 272" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- /etc -->
+  <rect x="66" y="68" width="318" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="74" y="77" width="94" height="30" rx="6" fill="#dbeafe"/>
+  <text x="121" y="97" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#1d4ed8">/etc</text>
+  <text x="180" y="89" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Makine ayarları</text>
+  <text x="180" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Ağ ve servis ayarları</text>
+
+  <!-- /var/log -->
+  <rect x="66" y="128" width="318" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="74" y="137" width="94" height="30" rx="6" fill="#fef3c7"/>
+  <text x="121" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#b45309">/var/log</text>
+  <text x="180" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Günlük dosyaları</text>
+  <text x="180" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Servis hata kayıtları</text>
+
+  <!-- /home -->
+  <rect x="66" y="188" width="318" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="74" y="197" width="94" height="30" rx="6" fill="#dcfce7"/>
+  <text x="121" y="217" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#15803d">/home</text>
+  <text x="180" y="209" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Ev dizinleri</text>
+  <text x="180" y="228" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Kendi betik ve verin</text>
+
+  <!-- /dev -->
+  <rect x="66" y="248" width="318" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="74" y="257" width="94" height="30" rx="6" fill="#ede9fe"/>
+  <text x="121" y="277" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#6d28d9">/dev</text>
+  <text x="180" y="269" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Aygıt dosyaları</text>
+  <text x="180" y="288" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Örn: /dev/ttyACM0</text>
+</svg>
+

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 304">
+  <title>E04 ve E17 hata kodlarının 8 günlük tekrar takvimi</title>
+  <desc>1. günden 8. güne uzanan iki satırlı takvim. Üst satırda E04 kodu 1. günde öğreniliyor; 2., 4. ve 8. günlerde tam doğru hatırlanarak aralığı +1, +2 ve +4 gün uzuyor, sonraki tekrar 16. güne (+8 gün) gidiyor. Alt satırda E17 kodu 2. günde hatırlanamıyor ve 3. güne (+1 gün) iniyor; 3. günde doğru hatırlanıp 5. güne (+2 gün) gidiyor, 5. günde eksik kaldığı için 6. güne (+1 gün) iniyor; 6. ve 8. günlerde doğru hatırlanarak sonraki tekrarı 12. güne (+4 gün) çıkıyor.</desc>
+  <rect x="0" y="0" width="400" height="304" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Açıklama -->
+    <rect x="16" y="13" width="13" height="13" fill="#334155"/>
+    <text x="35" y="24">İlk öğrenme</text>
+    <circle cx="152" cy="19" r="7" fill="#15803d"/>
+    <text x="166" y="24">D: tam doğru</text>
+    <circle cx="22" cy="43" r="7" fill="#b91c1c"/>
+    <text x="35" y="48">Y: hatırlanamadı veya eksik</text>
+
+    <!-- Gün başlıkları -->
+    <text x="16" y="82" font-weight="bold" fill="#475569">Gün</text>
+    <g text-anchor="middle" fill="#475569">
+      <text x="62" y="82">1</text>
+      <text x="106" y="82">2</text>
+      <text x="150" y="82">3</text>
+      <text x="194" y="82">4</text>
+      <text x="238" y="82">5</text>
+      <text x="282" y="82">6</text>
+      <text x="326" y="82">7</text>
+      <text x="370" y="82">8</text>
+    </g>
+
+    <!-- Dikey gün çizgileri -->
+    <g stroke="#f1f5f9" stroke-width="1">
+      <line x1="62" y1="90" x2="62" y2="278"/>
+      <line x1="106" y1="90" x2="106" y2="278"/>
+      <line x1="150" y1="90" x2="150" y2="278"/>
+      <line x1="194" y1="90" x2="194" y2="278"/>
+      <line x1="238" y1="90" x2="238" y2="278"/>
+      <line x1="282" y1="90" x2="282" y2="278"/>
+      <line x1="326" y1="90" x2="326" y2="278"/>
+      <line x1="370" y1="90" x2="370" y2="278"/>
+    </g>
+
+    <!-- E04 satırı -->
+    <text x="16" y="151" font-weight="bold">E04</text>
+    <line x1="62" y1="146" x2="382" y2="146" stroke="#cbd5e1" stroke-width="2"/>
+    <g fill="none" stroke="#334155" stroke-width="2">
+      <path d="M62 138Q84 114 106 134"/>
+      <path d="M106 134Q150 102 194 134"/>
+      <path d="M194 134Q282 90 370 134"/>
+    </g>
+    <g text-anchor="middle" fill="#334155">
+      <text x="84" y="114">+1</text>
+      <text x="150" y="108">+2</text>
+      <text x="282" y="104">+4</text>
+    </g>
+    <rect x="55" y="139" width="14" height="14" fill="#334155"/>
+    <g fill="#15803d">
+      <circle cx="106" cy="146" r="11"/>
+      <circle cx="194" cy="146" r="11"/>
+      <circle cx="370" cy="146" r="11"/>
+    </g>
+    <g fill="#ffffff" font-weight="bold" text-anchor="middle">
+      <text x="106" y="151">D</text>
+      <text x="194" y="151">D</text>
+      <text x="370" y="151">D</text>
+    </g>
+    <text x="382" y="176" text-anchor="end" fill="#15803d">Sonraki: Gün 16 (+8 gün)</text>
+
+    <!-- Ayırıcı -->
+    <line x1="16" y1="190" x2="384" y2="190" stroke="#e2e8f0" stroke-width="1.5"/>
+
+    <!-- E17 satırı -->
+    <text x="16" y="257" font-weight="bold">E17</text>
+    <line x1="62" y1="252" x2="382" y2="252" stroke="#cbd5e1" stroke-width="2"/>
+    <g fill="none" stroke="#334155" stroke-width="2">
+      <path d="M62 244Q84 220 106 240"/>
+      <path d="M106 240Q128 220 150 240"/>
+      <path d="M150 240Q194 208 238 240"/>
+      <path d="M238 240Q260 220 282 240"/>
+      <path d="M282 240Q326 208 370 240"/>
+    </g>
+    <g text-anchor="middle" fill="#334155">
+      <text x="84" y="218">+1</text>
+      <text x="128" y="218">+1</text>
+      <text x="194" y="214">+2</text>
+      <text x="260" y="218">+1</text>
+      <text x="326" y="214">+2</text>
+    </g>
+    <rect x="55" y="245" width="14" height="14" fill="#334155"/>
+    <circle cx="106" cy="252" r="11" fill="#b91c1c"/>
+    <circle cx="150" cy="252" r="11" fill="#15803d"/>
+    <circle cx="238" cy="252" r="11" fill="#b91c1c"/>
+    <circle cx="282" cy="252" r="11" fill="#15803d"/>
+    <circle cx="370" cy="252" r="11" fill="#15803d"/>
+    <g fill="#ffffff" font-weight="bold" text-anchor="middle">
+      <text x="106" y="257">Y</text>
+      <text x="150" y="257">D</text>
+      <text x="238" y="257">Y</text>
+      <text x="282" y="257">D</text>
+      <text x="370" y="257">D</text>
+    </g>
+    <text x="382" y="284" text-anchor="end" fill="#15803d">Sonraki: Gün 12 (+4 gün)</text>
+  </g>
+</svg>

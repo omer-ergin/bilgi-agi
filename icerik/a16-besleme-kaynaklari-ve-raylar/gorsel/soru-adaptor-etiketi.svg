@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170" font-family="sans-serif">
+  <title>Güç adaptörü etiketi</title>
+  <desc>Bir güç adaptörünün etiketinde GİRİŞ satırında 100–240 V ~, ÇIKIŞ satırında ise 5 V, doğru akım simgesi ve 2,5 A yazılıdır.</desc>
+  <rect width="400" height="170" fill="#ffffff"/>
+
+  <rect x="36" y="20" width="328" height="130" rx="12" fill="#f8fafc" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="56" y="50" font-size="14" font-weight="700" fill="#475569">GÜÇ ADAPTÖRÜ</text>
+  <line x1="52" y1="62" x2="348" y2="62" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="56" y="94" font-size="16" fill="#0f172a">GİRİŞ : 100–240 V ~</text>
+  <text x="56" y="128" font-size="16" font-weight="700" fill="#0f172a">ÇIKIŞ : 5 V</text>
+
+  <!-- DC simgesi -->
+  <g stroke="#0f172a" stroke-width="2.2" stroke-linecap="round">
+    <line x1="168" y1="119" x2="194" y2="119"/>
+    <line x1="168" y1="127" x2="174" y2="127"/>
+    <line x1="178" y1="127" x2="184" y2="127"/>
+    <line x1="188" y1="127" x2="194" y2="127"/>
+  </g>
+
+  <text x="206" y="128" font-size="16" font-weight="700" fill="#0f172a">2,5 A</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Temizlik sonrası kart inceleme görüntüsü</title>
+  <desc id="d3">Yeşil devre kartının solunda kare bir basma düğmesi, sağında sekiz bacaklı bir entegre bulunuyor. Entegrenin lehim bacaklarının çevresi temiz ve beyaz pus görünmüyor. Ancak düğmenin siyah plastik gövdesinin sağ ve alt kenarları matlaşıp pürüzlenmiş, hemen altındaki beyaz SW1 parça yazısı ise silikleşip dağılmış.</desc>
+  <rect width="400" height="245" fill="#ffffff"/>
+
+  <defs>
+    <marker id="ptr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L10,5 L0,9 Z" fill="#37474f"/>
+    </marker>
+  </defs>
+
+  <text x="200" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#212121">Temizlik sonrası mercek görünümü</text>
+
+  <!-- Devre karti -->
+  <rect x="20" y="42" width="360" height="148" rx="8" fill="#2e7d32" stroke="#1b5e20" stroke-width="2"/>
+  <!-- Bakir yollar (ince arka plan detayi) -->
+  <path d="M132,80 L190,80 L206,96 L228,96" fill="none" stroke="#388e3c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132,120 L184,120 L202,114 L228,114" fill="none" stroke="#388e3c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Sol: Basma dugmesi (plastik kenari matlasmis ve puruzlenmis) -->
+  <path d="M52,64 L126,64 L130,78 L125,92 L131,108 L126,124 L128,140 L106,138 L90,142 L72,138 L52,140 Z" fill="#263238" stroke="#102027" stroke-width="1.8"/>
+  <!-- Matlasmis, acik griye donmus puruzlu kenar bolgesi -->
+  <path d="M104,66 L125,66 L129,78 L124,92 L130,108 L125,124 L127,138 L106,137 L90,140 L74,137 L74,124 L106,124 Z" fill="#90a4ae" fill-opacity="0.72"/>
+  <path d="M116,74 L126,76 M114,96 L127,98 M112,118 L124,122 M84,132 L104,134" stroke="#cfd8dc" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="88" cy="100" r="20" fill="#37474f" stroke="#546e7a" stroke-width="2"/>
+  <circle cx="88" cy="100" r="12" fill="#455a64"/>
+
+  <!-- Siliklesmis, dagilmis SW1 yazisi -->
+  <ellipse cx="94" cy="164" rx="28" ry="11" fill="#ffffff" fill-opacity="0.22"/>
+  <ellipse cx="104" cy="166" rx="16" ry="7" fill="#cfd8dc" fill-opacity="0.24"/>
+  <text x="72" y="169" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e0e0e0" opacity="0.48">SW1</text>
+
+  <!-- Sag: 8 bacakli entegre (temiz lehim bacaklari, keskin U2 yazisi) -->
+  <rect x="248" y="66" width="58" height="72" rx="3" fill="#212121" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="260" cy="78" r="3.5" fill="#757575"/>
+  <!-- Sol bacaklar -->
+  <rect x="228" y="75" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <rect x="228" y="92" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <rect x="228" y="109" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <rect x="228" y="126" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <!-- Sag bacaklar -->
+  <rect x="306" y="75" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <rect x="306" y="92" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <rect x="306" y="109" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <rect x="306" y="126" width="20" height="7" rx="2" fill="#eceff1" stroke="#78909c" stroke-width="1.2"/>
+  <!-- Net U2 yazisi -->
+  <text x="277" y="169" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">U2</text>
+
+  <!-- Alt gozlemsel isaretler (teshis vermez) -->
+  <line x1="110" y1="205" x2="110" y2="178" stroke="#37474f" stroke-width="1.8" marker-end="url(#ptr)"/>
+  <text x="108" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#37474f">Mat kenar, silik yazı</text>
+
+  <line x1="298" y1="205" x2="314" y2="142" stroke="#37474f" stroke-width="1.8" marker-end="url(#ptr)"/>
+  <text x="296" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#37474f">Temiz lehim bacakları</text>
+</svg>

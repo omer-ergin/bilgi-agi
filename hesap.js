@@ -251,8 +251,8 @@ async function oturumuKur(oturum) {
     hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih, ayrinti').eq('kullanici_id', uid).order('tarih')),
     hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'))
       .then(data => ({ data }), error => ({ error })),
-    // Pratik görev ve tekrar kayıtları (olay: gorev_tamam, tekrar). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.
-    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).in('tur', ['gorev_tamam', 'tekrar']).order('zaman'))
+    // Tekrar kayıtları (olay: tekrar). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.
+    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).eq('tur', 'tekrar').order('zaman'))
       .catch(() => []),
   ]);
   if (p.error) throw p.error;
@@ -305,7 +305,6 @@ function hesabiBagla(uid, profil, veri) {
     kayitlar: kayitlariTopla(veri.d),
     denemeler: veri.d,
     okumalar: veri.o.error ? null : veri.o.data,
-    gorevler: veri.g.filter(x => x.tur === 'gorev_tamam'),
     tekrarlar: veri.g.filter(x => x.tur === 'tekrar'),
     kimlik: uid,
     yazicilar,

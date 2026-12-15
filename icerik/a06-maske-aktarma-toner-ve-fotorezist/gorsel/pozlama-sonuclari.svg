@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286">
+  <rect x="0" y="0" width="400" height="286" fill="#ffffff" />
+  <title>Fotorezist deneme şeridinde geliştirme sonrası üç sonuç</title>
+  <desc>Üç bakır şerit karşılaştırması: az pozlamada yeşil fotorezist izleri incelmiş ve kopuk, dengeli pozlamada kenarlar keskin ve aralar temiz, fazla pozlamada ise iki iz arasında ince film kalıntısı kalmış.</desc>
+
+  <text x="16" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">Deneme şeridi: geliştirme sonrası üç sonuç</text>
+
+  
+  <text x="16" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Az pozlama: izler incelmiş ve kopuk</text>
+  <rect x="16" y="62" width="368" height="48" rx="5" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <circle cx="56" cy="76" r="6" fill="#0f766e" />
+  <circle cx="344" cy="76" r="6" fill="#0f766e" />
+  <path d="M 60 76 L 130 75 L 185 77 L 260 75 L 340 76" stroke="#0f766e" stroke-width="3.5" stroke-dasharray="28 4 18 3" fill="none" />
+  <circle cx="56" cy="96" r="5.5" fill="#0f766e" />
+  <circle cx="344" cy="96" r="6" fill="#0f766e" />
+  <line x1="60" y1="96" x2="174" y2="96" stroke="#0f766e" stroke-width="3" />
+  <line x1="216" y1="96" x2="340" y2="96" stroke="#0f766e" stroke-width="3" />
+
+  
+  <text x="16" y="138" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">Dengeli pozlama: keskin kenar, temiz ara</text>
+  <rect x="16" y="146" width="368" height="48" rx="5" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <circle cx="56" cy="160" r="8" fill="#0f766e" />
+  <circle cx="344" cy="160" r="8" fill="#0f766e" />
+  <line x1="56" y1="160" x2="344" y2="160" stroke="#0f766e" stroke-width="6" />
+  <circle cx="56" cy="180" r="8" fill="#0f766e" />
+  <circle cx="344" cy="180" r="8" fill="#0f766e" />
+  <line x1="56" y1="180" x2="344" y2="180" stroke="#0f766e" stroke-width="6" />
+
+  
+  <text x="16" y="222" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Fazla pozlama: iz araları tam açılmamış</text>
+  <rect x="16" y="230" width="368" height="44" rx="5" fill="#e5a566" stroke="#9a5b25" stroke-width="1.5" />
+  <rect x="64" y="246" width="272" height="12" fill="#0f766e" opacity="0.45" />
+  <circle cx="56" cy="244" r="8.5" fill="#0f766e" />
+  <circle cx="344" cy="244" r="8.5" fill="#0f766e" />
+  <line x1="56" y1="244" x2="344" y2="244" stroke="#0f766e" stroke-width="8" />
+  <circle cx="56" cy="260" r="8.5" fill="#0f766e" />
+  <circle cx="344" cy="260" r="8.5" fill="#0f766e" />
+  <line x1="56" y1="260" x2="344" y2="260" stroke="#0f766e" stroke-width="8" />
+</svg>

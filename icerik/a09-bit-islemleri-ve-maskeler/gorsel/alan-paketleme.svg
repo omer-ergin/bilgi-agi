@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 232" width="400" height="232">
+  <rect width="400" height="232" fill="#ffffff" />
+  <title>AYAR register'ında çok bitli alan paketleme</title>
+  <desc>Sekiz bitlik AYAR register'ı: bit 7-5 üç bitlik KANAL alanı (101 = 5, kaydırma 5, maske 0x07), bit 4-1 dört bitlik ESIK alanı (0110 = 6, kaydırma 1, maske 0x0F), bit 0 tek bitlik EN bayrağı (1, kaydırma 0, maske 0x01). Toplam değer 0xAD.</desc>
+
+  <text x="16" y="26" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">AYAR register'ı (8 bit) — örnek: 0xAD</text>
+
+  
+  <g font-family="sans-serif" font-size="14" fill="#64748b" text-anchor="middle">
+    <text x="39" y="52">7</text>
+    <text x="85" y="52">6</text>
+    <text x="131" y="52">5</text>
+    <text x="177" y="52">4</text>
+    <text x="223" y="52">3</text>
+    <text x="269" y="52">2</text>
+    <text x="315" y="52">1</text>
+    <text x="361" y="52">0</text>
+  </g>
+
+  
+  <rect x="16" y="62" width="138" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+  <rect x="154" y="62" width="184" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <rect x="338" y="62" width="46" height="44" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+
+  <text x="85" y="89" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e40af" text-anchor="middle">KANAL</text>
+  <text x="246" y="89" font-family="sans-serif" font-size="15" font-weight="bold" fill="#92400e" text-anchor="middle">ESIK</text>
+  <text x="361" y="89" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">EN</text>
+
+  
+  <g stroke-width="1.2">
+    <rect x="16" y="106" width="46" height="32" fill="#eff6ff" stroke="#93c5fd" />
+    <rect x="62" y="106" width="46" height="32" fill="#eff6ff" stroke="#93c5fd" />
+    <rect x="108" y="106" width="46" height="32" fill="#eff6ff" stroke="#93c5fd" />
+    <rect x="154" y="106" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="200" y="106" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="246" y="106" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="292" y="106" width="46" height="32" fill="#fffbeb" stroke="#fcd34d" />
+    <rect x="338" y="106" width="46" height="32" fill="#f0fdf4" stroke="#86efac" />
+  </g>
+  <g font-family="monospace" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">
+    <text x="39" y="128">1</text>
+    <text x="85" y="128">0</text>
+    <text x="131" y="128">1</text>
+    <text x="177" y="128">0</text>
+    <text x="223" y="128">1</text>
+    <text x="269" y="128">1</text>
+    <text x="315" y="128">0</text>
+    <text x="361" y="128">1</text>
+  </g>
+
+  
+  <g font-family="monospace" font-size="14" fill="#334155" text-anchor="middle">
+    <text x="85" y="162">&lt;&lt; 5</text>
+    <text x="246" y="162">&lt;&lt; 1</text>
+    <text x="361" y="162">&lt;&lt; 0</text>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="85" y="184" fill="#1e40af">değer: 5</text>
+    <text x="246" y="184" fill="#92400e">değer: 6</text>
+    <text x="361" y="184" fill="#166534">1</text>
+  </g>
+
+  <text x="200" y="214" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Maskeler: KANAL 0x07 · ESIK 0x0F · EN 0x01</text>
+</svg>

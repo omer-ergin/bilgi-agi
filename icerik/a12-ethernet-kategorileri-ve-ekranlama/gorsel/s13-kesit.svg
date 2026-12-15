@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>İncelenecek Ethernet kablosu kesiti</title>
+  <desc>Dış kılıfın hemen içinde dört çiftin tamamını saran tek bir metal folyo katmanı, içeride ise ayrı ekranı bulunmayan dört bükümlü çift.</desc>
+
+  
+  <circle cx="116" cy="112" r="68" fill="#e2e8f0" stroke="#475569" stroke-width="5" />
+  <circle cx="116" cy="112" r="56" fill="#fef3c7" stroke="#d97706" stroke-width="4" />
+
+  
+  <circle cx="84" cy="90" r="8.5" fill="#f97316" />
+  <circle cx="100" cy="90" r="8.5" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2" />
+
+  <circle cx="132" cy="90" r="8.5" fill="#22c55e" />
+  <circle cx="148" cy="90" r="8.5" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" />
+
+  <circle cx="84" cy="130" r="8.5" fill="#3b82f6" />
+  <circle cx="100" cy="130" r="8.5" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.2" />
+
+  <circle cx="132" cy="130" r="8.5" fill="#92400e" />
+  <circle cx="148" cy="130" r="8.5" fill="#fde68a" stroke="#92400e" stroke-width="1.2" />
+
+  
+  <circle cx="116" cy="154" r="4" fill="#64748b" />
+
+  
+  <rect x="214" y="42" width="170" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="230" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Katman anahtarı</text>
+
+  <line x1="230" y1="98" x2="260" y2="98" stroke="#475569" stroke-width="5" />
+  <text x="270" y="103" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Dış kılıf</text>
+
+  <line x1="230" y1="128" x2="260" y2="128" stroke="#d97706" stroke-width="4" />
+  <text x="270" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Metal folyo</text>
+
+  <line x1="230" y1="158" x2="260" y2="158" stroke="#1e293b" stroke-width="4" stroke-dasharray="5 3" />
+  <text x="270" y="163" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Metal örgü</text>
+</svg>

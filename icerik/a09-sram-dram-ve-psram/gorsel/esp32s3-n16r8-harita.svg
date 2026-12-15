@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>ESP32-S3-WROOM-1-N16R8 bellek haritası ve pin kısıtı</title>
+  <desc>ESP32-S3-WROOM-1-N16R8 modül kodunda N16'nın 16 MB kalıcı Flash'ı, R8'in 8 MB uçucu sekiz hatlı PSRAM'i gösterdiğini; işlemci çipinin 512 KB iç SRAM ve önbellek içerdiğini; GPIO35, GPIO36 ve GPIO37 bacaklarının Octal PSRAM'e ayrıldığı için kullanılamadığını gösteren şema.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">ESP32-S3-WROOM-1-N16R8 Haritası</text>
+
+  
+  <rect x="16" y="40" width="176" height="46" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="104" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">N16 → 16 MB Flash</text>
+  <text x="104" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Program (kalıcı)</text>
+
+  <rect x="208" y="40" width="176" height="46" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5" />
+  <text x="296" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#166534">R8 → 8 MB PSRAM</text>
+  <text x="296" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Tampon (uçucu)</text>
+
+  
+  <rect x="44" y="102" width="312" height="52" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8" />
+  <text x="200" y="124" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">ESP32-S3 İşlemci Çipi</text>
+  <text x="200" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">512 KB İç SRAM + Önbellek</text>
+
+  
+  <line x1="104" y1="154" x2="104" y2="176" stroke="#2563eb" stroke-width="2" />
+  <line x1="296" y1="154" x2="296" y2="176" stroke="#15803d" stroke-width="2" />
+
+  
+  <rect x="16" y="176" width="176" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="104" y="197" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">16 MB Flash</text>
+  <text x="104" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Kod ve ayarlar</text>
+
+  <rect x="208" y="176" width="176" height="50" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5" />
+  <text x="296" y="197" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#166534">8 MB Octal PSRAM</text>
+  <text x="296" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">8 veri hattı (OPI)</text>
+
+  
+  <line x1="296" y1="226" x2="296" y2="242" stroke="#dc2626" stroke-width="2" />
+  <rect x="16" y="242" width="368" height="54" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="200" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#991b1b">GPIO35, GPIO36, GPIO37</text>
+  <text x="200" y="284" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Octal PSRAM'e ayrılı — kullanılamaz</text>
+</svg>

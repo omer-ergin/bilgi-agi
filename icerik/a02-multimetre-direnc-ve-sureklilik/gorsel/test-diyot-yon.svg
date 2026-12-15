@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>İki yönlü diyot ölçümü</title>
+  <desc>Yön işareti olmayan P ve Q uçlu bir diyodun iki ölçümü. 1. Ölçümde kırmızı prob P ucunda, siyah prob Q ucunda ve ekranda OL yazıyor. 2. Ölçümde siyah prob P ucunda, kırmızı prob Q ucunda ve ekranda 0,64 V yazıyor.</desc>
+
+  
+  <rect x="14" y="12" width="372" height="122" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="28" y="36" font-size="15" font-weight="700" fill="#1e293b">1. Ölçüm</text>
+
+  <text x="58" y="62" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">P</text>
+  <text x="186" y="62" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Q</text>
+
+  <line x1="58" y1="80" x2="96" y2="80" stroke="#475569" stroke-width="3" />
+  <rect x="96" y="66" width="52" height="28" rx="4" fill="#334155" />
+  <line x1="148" y1="80" x2="186" y2="80" stroke="#475569" stroke-width="3" />
+
+  <circle cx="58" cy="80" r="7" fill="#dc2626" />
+  <circle cx="186" cy="80" r="7" fill="#1e293b" />
+  <text x="58" y="116" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle">Kırmızı</text>
+  <text x="186" y="116" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Siyah</text>
+
+  <rect x="236" y="48" width="136" height="68" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.2" />
+  <text x="304" y="74" font-size="14" fill="#475569" text-anchor="middle">Diyot kipi</text>
+  <text x="304" y="102" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">OL</text>
+
+  
+  <rect x="14" y="146" width="372" height="122" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="28" y="170" font-size="15" font-weight="700" fill="#1e293b">2. Ölçüm</text>
+
+  <text x="58" y="196" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">P</text>
+  <text x="186" y="196" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Q</text>
+
+  <line x1="58" y1="214" x2="96" y2="214" stroke="#475569" stroke-width="3" />
+  <rect x="96" y="200" width="52" height="28" rx="4" fill="#334155" />
+  <line x1="148" y1="214" x2="186" y2="214" stroke="#475569" stroke-width="3" />
+
+  <circle cx="58" cy="214" r="7" fill="#1e293b" />
+  <circle cx="186" cy="214" r="7" fill="#dc2626" />
+  <text x="58" y="250" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Siyah</text>
+  <text x="186" y="250" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle">Kırmızı</text>
+
+  <rect x="236" y="182" width="136" height="68" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.2" />
+  <text x="304" y="208" font-size="14" fill="#475569" text-anchor="middle">Diyot kipi</text>
+  <text x="304" y="236" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">0,64 V</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 265" font-family="sans-serif" font-size="14">
+  <title>Diyot ve LED akım–gerilim davranışı</title>
+  <desc>Şematik akım-gerilim grafiği. Sol tarafta ters yönde akım sıfır çizgisinde kalır. Sağ tarafta direnç kesikli düz çizgiyle orantılı artar; silisyum diyot yaklaşık 0,7 V, kırmızı LED yaklaşık 1,8 V ve mavi/beyaz LED yaklaşık 3 V eşiğinden sonra dik biçimde yükselir.</desc>
+  <rect width="380" height="265" fill="#ffffff"/>
+
+  <text x="16" y="26" font-size="15" font-weight="bold" fill="#0f172a">Akım–gerilim davranışı (şematik)</text>
+
+  <!-- Eksenler -->
+  <line x1="20" y1="195" x2="358" y2="195" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="358,190 368,195 358,200" fill="#475569"/>
+  <line x1="110" y1="212" x2="110" y2="48" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="105,50 110,40 115,50" fill="#475569"/>
+
+  <text x="102" y="56" text-anchor="end" font-size="14" fill="#334155">Akım</text>
+  <text x="104" y="214" text-anchor="end" font-size="14" fill="#334155">0</text>
+  <text x="364" y="216" text-anchor="end" font-size="14" fill="#334155">V</text>
+
+  <!-- Ters yön -->
+  <line x1="28" y1="195" x2="110" y2="195" stroke="#64748b" stroke-width="3.2"/>
+  <text x="20" y="164" font-size="14" fill="#475569">Ters yön:</text>
+  <text x="20" y="182" font-size="14" fill="#475569">akım yok</text>
+
+  <!-- Direnç karşılaştırması -->
+  <line x1="110" y1="195" x2="360" y2="162" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="364" y="154" text-anchor="end" font-size="14" fill="#64748b">Direnç</text>
+
+  <!-- Silisyum diyot (~0,7 V) -->
+  <path d="M110,195 L138,195 Q150,195 154,172 L160,68" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="154" y1="191" x2="154" y2="199" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="158" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d4ed8">Silisyum</text>
+  <text x="154" y="216" text-anchor="middle" font-size="14" fill="#1d4ed8">~0,7 V</text>
+
+  <!-- Kırmızı LED (~1,8 V) -->
+  <path d="M110,195 L206,195 Q218,195 222,172 L228,68" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="222" y1="191" x2="222" y2="199" stroke="#b91c1c" stroke-width="2"/>
+  <text x="226" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">Kırmızı</text>
+  <text x="222" y="216" text-anchor="middle" font-size="14" fill="#b91c1c">~1,8 V</text>
+
+  <!-- Mavi/Beyaz LED (~3 V) -->
+  <path d="M110,195 L278,195 Q290,195 294,172 L300,68" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <line x1="294" y1="191" x2="294" y2="199" stroke="#0f766e" stroke-width="2"/>
+  <text x="302" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f766e">Mavi/Beyaz</text>
+  <text x="294" y="216" text-anchor="middle" font-size="14" fill="#0f766e">~3 V</text>
+
+  <!-- Alt özet -->
+  <text x="190" y="248" text-anchor="middle" font-size="14" fill="#334155">Vf eşiği geçilince akım dik biçimde artar</text>
+</svg>

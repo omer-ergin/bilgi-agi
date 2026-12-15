@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>İki ısı makinesi düzeneğinin karşılaştırılması</title>
+  <desc>Solda Düzenek I: sıcak taraf 327 °C, soğuk taraf 27 °C, alınan ısı 400 J, iş 160 J, atık ısı 240 J. Sağda Düzenek II: sıcak taraf 327 °C, soğuk taraf 27 °C, alınan ısı 400 J, iş 240 J, atık ısı 160 J.</desc>
+
+  <line x1="200" y1="16" x2="200" y2="246" stroke="#d1d5db" stroke-width="2" stroke-dasharray="4,4" />
+
+  <text x="100" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Düzenek I</text>
+  <rect x="14" y="40" width="172" height="36" rx="6" fill="#fde8e8" stroke="#b91c1c" stroke-width="2" />
+  <text x="100" y="63" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#7f1d1d" text-anchor="middle">Sıcak: 327 °C</text>
+
+  <line x1="64" y1="76" x2="64" y2="109" stroke="#b91c1c" stroke-width="2.5" />
+  <polygon points="58,107 70,107 64,117" fill="#b91c1c" />
+  <text x="76" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#991b1b">400 J</text>
+
+  <rect x="18" y="118" width="92" height="38" rx="19" fill="#f3f4f6" stroke="#374151" stroke-width="2" />
+  <text x="64" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Makine</text>
+
+  <line x1="110" y1="137" x2="126" y2="137" stroke="#1e6f5c" stroke-width="2.5" />
+  <polygon points="124,131 124,143 134,137" fill="#1e6f5c" />
+  <text x="139" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6f5c">160 J</text>
+  <text x="139" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e6f5c">iş</text>
+
+  <line x1="64" y1="156" x2="64" y2="191" stroke="#0369a1" stroke-width="2.5" />
+  <polygon points="58,189 70,189 64,199" fill="#0369a1" />
+  <text x="76" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0369a1">240 J atık</text>
+
+  <rect x="14" y="200" width="172" height="36" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="100" y="223" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0c4a6e" text-anchor="middle">Soğuk: 27 °C</text>
+
+  <text x="300" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Düzenek II</text>
+  <rect x="214" y="40" width="172" height="36" rx="6" fill="#fde8e8" stroke="#b91c1c" stroke-width="2" />
+  <text x="300" y="63" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#7f1d1d" text-anchor="middle">Sıcak: 327 °C</text>
+
+  <line x1="264" y1="76" x2="264" y2="109" stroke="#b91c1c" stroke-width="2.5" />
+  <polygon points="258,107 270,107 264,117" fill="#b91c1c" />
+  <text x="276" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#991b1b">400 J</text>
+
+  <rect x="218" y="118" width="92" height="38" rx="19" fill="#f3f4f6" stroke="#374151" stroke-width="2" />
+  <text x="264" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Makine</text>
+
+  <line x1="310" y1="137" x2="326" y2="137" stroke="#1e6f5c" stroke-width="2.5" />
+  <polygon points="324,131 324,143 334,137" fill="#1e6f5c" />
+  <text x="339" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6f5c">240 J</text>
+  <text x="339" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e6f5c">iş</text>
+
+  <line x1="264" y1="156" x2="264" y2="191" stroke="#0369a1" stroke-width="2.5" />
+  <polygon points="258,189 270,189 264,199" fill="#0369a1" />
+  <text x="276" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0369a1">160 J atık</text>
+
+  <rect x="214" y="200" width="172" height="36" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="300" y="223" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0c4a6e" text-anchor="middle">Soğuk: 27 °C</text>
+</svg>

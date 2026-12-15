@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Üstten görünüş ve alttan görünüşte pin numara artış yönü</title>
+  <desc>Solda üstten görünüşte (Top View) sekiz bacaklı entegrenin pin 1 işareti sol üstte, numaralar saat yönünün tersine 1'den 8'e artıyor. Sağda alttan görünüşte (Bottom View) ayna simetrisiyle pin 1 sağ üstte, numaralar saat yönünde 1'den 8'e artıyor.</desc>
+
+  
+  <text x="100" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f3b5c">Üstten görünüş</text>
+  <text x="100" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#57606a">Top View</text>
+
+  <rect x="48" y="68" width="16" height="8" fill="#5b7a9d" />
+  <rect x="48" y="96" width="16" height="8" fill="#5b7a9d" />
+  <rect x="48" y="124" width="16" height="8" fill="#5b7a9d" />
+  <rect x="48" y="152" width="16" height="8" fill="#5b7a9d" />
+
+  <rect x="136" y="68" width="16" height="8" fill="#5b7a9d" />
+  <rect x="136" y="96" width="16" height="8" fill="#5b7a9d" />
+  <rect x="136" y="124" width="16" height="8" fill="#5b7a9d" />
+  <rect x="136" y="152" width="16" height="8" fill="#5b7a9d" />
+
+  <rect x="64" y="58" width="72" height="114" rx="4" fill="#e9eef5" stroke="#1f3b5c" stroke-width="1.8" />
+  <circle cx="76" cy="72" r="5" fill="#c0392b" />
+
+  <text x="40" y="77" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2328">1</text>
+  <text x="40" y="105" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">2</text>
+  <text x="40" y="133" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">3</text>
+  <text x="40" y="161" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">4</text>
+
+  <text x="160" y="77" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">8</text>
+  <text x="160" y="105" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">7</text>
+  <text x="160" y="133" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">6</text>
+  <text x="160" y="161" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">5</text>
+
+  
+  <path d="M 100 106 A 16 16 0 1 0 116 122" fill="none" stroke="#1f3b5c" stroke-width="2.2" />
+  <polygon points="116,113 111,123 121,123" fill="#1f3b5c" />
+
+  <text x="100" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f3b5c">Saat yönü tersi</text>
+
+  
+  <line x1="200" y1="54" x2="200" y2="180" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5,5" />
+
+  
+  <text x="300" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7a450b">Alttan görünüş</text>
+  <text x="300" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#57606a">Bottom View</text>
+
+  <rect x="248" y="68" width="16" height="8" fill="#a87c4f" />
+  <rect x="248" y="96" width="16" height="8" fill="#a87c4f" />
+  <rect x="248" y="124" width="16" height="8" fill="#a87c4f" />
+  <rect x="248" y="152" width="16" height="8" fill="#a87c4f" />
+
+  <rect x="336" y="68" width="16" height="8" fill="#a87c4f" />
+  <rect x="336" y="96" width="16" height="8" fill="#a87c4f" />
+  <rect x="336" y="124" width="16" height="8" fill="#a87c4f" />
+  <rect x="336" y="152" width="16" height="8" fill="#a87c4f" />
+
+  <rect x="264" y="58" width="72" height="114" rx="4" fill="#f7efe6" stroke="#7a450b" stroke-width="1.8" />
+  <circle cx="324" cy="72" r="5" fill="#c0392b" />
+
+  <text x="240" y="77" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">8</text>
+  <text x="240" y="105" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">7</text>
+  <text x="240" y="133" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">6</text>
+  <text x="240" y="161" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1f2328">5</text>
+
+  <text x="360" y="77" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2328">1</text>
+  <text x="360" y="105" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">2</text>
+  <text x="360" y="133" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">3</text>
+  <text x="360" y="161" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1f2328">4</text>
+
+  
+  <path d="M 300 106 A 16 16 0 1 1 284 122" fill="none" stroke="#7a450b" stroke-width="2.2" />
+  <polygon points="284,113 279,123 289,123" fill="#7a450b" />
+
+  <text x="300" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7a450b">Saat yönü</text>
+</svg>

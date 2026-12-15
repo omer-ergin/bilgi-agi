@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" font-family="system-ui, -apple-system, sans-serif">
+  <title>CMOS evirici yapısı ve iki kararlı çalışma durumu</title>
+  <desc>Üstte VCC'ye bağlı P kanallı MOSFET, altta GND'ye bağlı N kanallı MOSFET, ortak giriş ve orta çıkış düğümü. Giriş 0 iken P iletir ve çıkış 1 olur; giriş 1 iken N iletir ve çıkış 0 olur.</desc>
+  <rect width="400" height="250" fill="#ffffff" />
+
+  
+  <text x="134" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">VCC</text>
+  <line x1="116" y1="28" x2="152" y2="28" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="134" y1="28" x2="134" y2="62" stroke="#0f172a" stroke-width="2" />
+
+  
+  <line x1="118" y1="62" x2="134" y2="62" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="118" y1="58" x2="118" y2="98" stroke="#1d4ed8" stroke-width="2.5" />
+  <line x1="110" y1="62" x2="110" y2="94" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="105" cy="78" r="4.5" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="118" y1="94" x2="134" y2="94" stroke="#1d4ed8" stroke-width="2" />
+  <text x="148" y="83" font-size="14" font-weight="700" fill="#1d4ed8">P</text>
+
+  
+  <line x1="134" y1="94" x2="134" y2="150" stroke="#0f172a" stroke-width="2" />
+  <circle cx="134" cy="122" r="3.5" fill="#0f172a" />
+  <line x1="134" y1="122" x2="158" y2="122" stroke="#0f172a" stroke-width="2" />
+  <text x="163" y="127" font-size="14" font-weight="700" fill="#0f172a">Çıkış</text>
+
+  
+  <line x1="118" y1="150" x2="134" y2="150" stroke="#047857" stroke-width="2" />
+  <line x1="118" y1="146" x2="118" y2="186" stroke="#047857" stroke-width="2.5" />
+  <line x1="110" y1="150" x2="110" y2="182" stroke="#047857" stroke-width="2" />
+  <line x1="118" y1="182" x2="134" y2="182" stroke="#047857" stroke-width="2" />
+  <text x="148" y="171" font-size="14" font-weight="700" fill="#047857">N</text>
+
+  
+  <line x1="134" y1="182" x2="134" y2="206" stroke="#0f172a" stroke-width="2" />
+  <line x1="118" y1="206" x2="150" y2="206" stroke="#0f172a" stroke-width="2" />
+  <line x1="124" y1="212" x2="144" y2="212" stroke="#0f172a" stroke-width="2" />
+  <line x1="130" y1="218" x2="138" y2="218" stroke="#0f172a" stroke-width="2" />
+  <text x="134" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">GND</text>
+
+  
+  <text x="14" y="127" font-size="14" font-weight="700" fill="#0f172a">Giriş</text>
+  <line x1="56" y1="122" x2="86" y2="122" stroke="#0f172a" stroke-width="2" />
+  <circle cx="86" cy="122" r="3" fill="#0f172a" />
+  <line x1="86" y1="78" x2="86" y2="166" stroke="#0f172a" stroke-width="2" />
+  <line x1="86" y1="78" x2="100.5" y2="78" stroke="#0f172a" stroke-width="2" />
+  <line x1="86" y1="166" x2="110" y2="166" stroke="#0f172a" stroke-width="2" />
+
+  
+  <rect x="214" y="22" width="172" height="88" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="228" y="46" font-size="14" font-weight="700" fill="#0f172a">Giriş = 0</text>
+  <text x="228" y="70" font-size="14" fill="#334155">P iletir, N kapalı</text>
+  <text x="228" y="94" font-size="14" font-weight="700" fill="#1d4ed8">Çıkış = 1 (VCC)</text>
+
+  
+  <rect x="214" y="124" width="172" height="88" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5" />
+  <text x="228" y="148" font-size="14" font-weight="700" fill="#0f172a">Giriş = 1</text>
+  <text x="228" y="172" font-size="14" fill="#334155">N iletir, P kapalı</text>
+  <text x="228" y="196" font-size="14" font-weight="700" fill="#047857">Çıkış = 0 (GND)</text>
+
+  <text x="300" y="236" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">Biri hep kapalıdır</text>
+</svg>

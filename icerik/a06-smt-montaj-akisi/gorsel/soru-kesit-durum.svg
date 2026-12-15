@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 184" font-family="sans-serif" font-size="14">
+  <title>Montaj sırasında kartın yandan kesiti</title>
+  <desc>Yeşil kart yüzeyindeki iki turuncu pedin üzerinde köşeli, mat ve taneli gri tümsekler duruyor. İki uçlu mavi bir parça bu gri tümseklerin üstüne oturmuş hâlde görünüyor; parça uçlarıyla pedler arasında pürüzsüz, içbükey bir metal kavisi yok.</desc>
+  <rect width="380" height="184" fill="#ffffff"/>
+
+  <rect x="16" y="16" width="348" height="152" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Kart ve pedler -->
+  <rect x="52" y="114" width="276" height="22" rx="3" fill="#2d6a4f"/>
+  <rect x="94" y="104" width="60" height="10" fill="#d97706"/>
+  <rect x="226" y="104" width="60" height="10" fill="#d97706"/>
+
+  <!-- Taneli gri tümsekler -->
+  <rect x="99" y="84" width="50" height="20" rx="3" fill="#64748b"/>
+  <rect x="231" y="84" width="50" height="20" rx="3" fill="#64748b"/>
+  <g fill="#cbd5e1">
+    <circle cx="109" cy="91" r="1.8"/><circle cx="122" cy="97" r="1.8"/><circle cx="136" cy="91" r="1.8"/>
+    <circle cx="115" cy="99" r="1.5"/><circle cx="141" cy="98" r="1.5"/>
+    <circle cx="241" cy="91" r="1.8"/><circle cx="254" cy="97" r="1.8"/><circle cx="268" cy="91" r="1.8"/>
+    <circle cx="247" cy="99" r="1.5"/><circle cx="273" cy="98" r="1.5"/>
+  </g>
+
+  <!-- İki uçlu mavi parça tümseklerin üstünde -->
+  <rect x="114" y="54" width="18" height="30" rx="2" fill="#94a3b8"/>
+  <rect x="248" y="54" width="18" height="30" rx="2" fill="#94a3b8"/>
+  <rect x="131" y="54" width="118" height="30" rx="3" fill="#1d4ed8"/>
+
+  <!-- Yalnız nötr geometrik yönlendirme -->
+  <text x="190" y="156" text-anchor="middle" fill="#475569">Kartın yandan kesiti</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 312" width="380" height="312" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="380" height="312" fill="#ffffff" />
+  <title>Temiz çıkış ve kırpılma karşılaştırması</title>
+  <desc>Üst panelde üst ve alt çıkış sınırları içinde kalan düzgün bir sinüs dalgası, alt panelde ise sınırları aşan giriş sinyali nedeniyle tepeleri ve dipleri düzleşmiş kırpılmış dalga gösterilir.</desc>
+
+  <text x="20" y="28" font-size="15" font-weight="bold" fill="#234e52">Sınır içinde: temiz çıkış</text>
+  <rect x="20" y="40" width="278" height="100" rx="4" fill="#f7fafc" stroke="#cbd5e0" stroke-width="1.2" />
+  <line x1="20" y1="90" x2="298" y2="90" stroke="#a0aec0" stroke-width="1" />
+  <line x1="20" y1="58" x2="298" y2="58" stroke="#c53030" stroke-width="1.5" stroke-dasharray="6,4" />
+  <line x1="20" y1="122" x2="298" y2="122" stroke="#c53030" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="306" y="63" font-size="14" fill="#9b2c2c">+Sınır</text>
+  <text x="306" y="95" font-size="14" fill="#4a5568">0 V</text>
+  <text x="306" y="127" font-size="14" fill="#9b2c2c">−Sınır</text>
+  <polyline fill="none" stroke="#2c7a7b" stroke-width="2.5" stroke-linejoin="round" points="30,90 38,80.1 46,71.6 54,66 62,64 70,66 78,71.6 86,80.1 94,90 102,99.9 110,108.4 118,114 126,116 134,114 142,108.4 150,99.9 158,90 166,80.1 174,71.6 182,66 190,64 198,66 206,71.6 214,80.1 222,90 230,99.9 238,108.4 246,114 254,116 262,114 270,108.4 278,99.9 286,90" />
+
+  <text x="20" y="176" font-size="15" font-weight="bold" fill="#9b2c2c">Sınır aşıldığında: kırpılma</text>
+  <rect x="20" y="188" width="278" height="104" rx="4" fill="#fff5f5" stroke="#feb2b2" stroke-width="1.2" />
+  <line x1="20" y1="240" x2="298" y2="240" stroke="#a0aec0" stroke-width="1" />
+  <line x1="20" y1="210" x2="298" y2="210" stroke="#c53030" stroke-width="1.5" stroke-dasharray="6,4" />
+  <line x1="20" y1="270" x2="298" y2="270" stroke="#c53030" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="306" y="215" font-size="14" fill="#9b2c2c">+Sınır</text>
+  <text x="306" y="245" font-size="14" fill="#4a5568">0 V</text>
+  <text x="306" y="275" font-size="14" fill="#9b2c2c">−Sınır</text>
+  <polyline fill="none" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="4,4" points="30,240 38,222.4 46,207.5 54,197.5 62,194 70,197.5 78,207.5 86,222.4 94,240 102,257.6 110,272.5 118,282.5 126,286 134,282.5 142,272.5 150,257.6 158,240 166,222.4 174,207.5 182,197.5 190,194 198,197.5 206,207.5 214,222.4 222,240 230,257.6 238,272.5 246,282.5 254,286 262,282.5 270,272.5 278,257.6 286,240" />
+  <polyline fill="none" stroke="#c53030" stroke-width="2.6" stroke-linejoin="round" points="30,240 38,222.4 44.5,210 79.5,210 86,222.4 94,240 102,257.6 108.5,270 143.5,270 150,257.6 158,240 166,222.4 172.5,210 207.5,210 214,222.4 222,240 230,257.6 236.5,270 271.5,270 278,257.6 286,240" />
+</svg>

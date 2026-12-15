@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 236">
+  <title>5 V kaynak, anahtar ve R dirençli devre şeması</title>
+  <desc>Sol kolda 5 V güç kaynağı, üst kolda kapalı konumda bir anahtar, sağ kolda R direnci var. Alt dönüş hattında K ve L uçları arasında boşluk bulunuyor; iki uç birbirine bağlı değil.</desc>
+  <rect width="380" height="236" fill="#ffffff"/>
+
+  <g fill="none" stroke="#334155" stroke-width="2.5">
+    <!-- Sol kol: 5 V kaynak -->
+    <path d="M84 58 V106 M84 122 V182"/>
+    <path d="M66 106 H102" stroke-width="3"/>
+    <path d="M74 122 H94" stroke-width="5"/>
+
+    <!-- Üst kol: kapalı anahtar -->
+    <path d="M84 58 H302"/>
+    <circle cx="166" cy="58" r="3.5" fill="#334155"/>
+    <circle cx="212" cy="58" r="3.5" fill="#334155"/>
+
+    <!-- Sağ kol: R direnci -->
+    <path d="M302 58 V82 M302 150 V182"/>
+    <rect x="290" y="82" width="24" height="68" rx="2" fill="#f8fafc"/>
+
+    <!-- Alt kol: K ve L arasında açık boşluk -->
+    <path d="M84 182 H160"/>
+    <path d="M222 182 H302"/>
+    <circle cx="160" cy="182" r="4.5" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+    <circle cx="222" cy="182" r="4.5" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+  </g>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="189" y="40" text-anchor="middle" font-size="14" fill="#0369a1">anahtar kapalı</text>
+    <text x="20" y="120" font-size="15" font-weight="bold">5 V</text>
+    <text x="108" y="102" font-size="15">+</text>
+    <text x="108" y="134" font-size="15">−</text>
+    <text x="302" y="122" text-anchor="middle" font-size="15" font-weight="bold">R</text>
+    <text x="160" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#b45309">K</text>
+    <text x="222" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#b45309">L</text>
+  </g>
+</svg>

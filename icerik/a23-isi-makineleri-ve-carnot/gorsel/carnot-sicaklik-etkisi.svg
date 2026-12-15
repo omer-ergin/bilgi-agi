@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Sıcak kaynak arttıkça Carnot verimi ve gerçek santral karşılaştırması</title>
+  <desc>Soğuk taraf 25 °C sabit tutulduğunda sıcak kaynak 100 °C'den 600 °C'ye çıktıkça Carnot sınırı %20'den %66'ya yükselir. 565 °C'de Carnot sınırı %64 iken kömürlü bir santralin ölçülen verimi %36 olarak eğrinin altında kalır.</desc>
+
+  <text x="214" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Tsoğuk = 25 °C (298,15 K)</text>
+
+  <line x1="64" y1="52" x2="364" y2="52" stroke="#e5e7eb" stroke-width="1" />
+  <line x1="64" y1="94" x2="364" y2="94" stroke="#e5e7eb" stroke-width="1" />
+  <line x1="64" y1="136" x2="364" y2="136" stroke="#e5e7eb" stroke-width="1" />
+  <line x1="64" y1="178" x2="364" y2="178" stroke="#e5e7eb" stroke-width="1" />
+
+  <line x1="64" y1="52" x2="64" y2="220" stroke="#374151" stroke-width="2" />
+  <line x1="64" y1="220" x2="364" y2="220" stroke="#374151" stroke-width="2" />
+
+  <text x="54" y="57" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="end">%80</text>
+  <text x="54" y="99" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="end">%60</text>
+  <text x="54" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="end">%40</text>
+  <text x="54" y="183" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="end">%20</text>
+  <text x="54" y="225" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="end">%0</text>
+
+  <text x="64" y="241" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="middle">100</text>
+  <text x="184" y="241" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="middle">300</text>
+  <text x="304" y="241" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="middle">500</text>
+  <text x="364" y="241" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151" text-anchor="middle">600</text>
+  <text x="214" y="266" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">Sıcak kaynak, Tsıcak (°C)</text>
+
+  <polyline points="64,178 94,158 124,142 154,130 184,119 214,110 244,103 274,97 304,91 343,85 364,82" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="184" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="middle">Carnot sınırı</text>
+
+  <line x1="343" y1="91" x2="343" y2="138" stroke="#6b7280" stroke-width="2" stroke-dasharray="4,4" />
+  <circle cx="343" cy="85" r="5" fill="#b91c1c" />
+  <text x="343" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="middle">%64</text>
+
+  <circle cx="343" cy="144" r="5" fill="#0369a1" />
+  <text x="332" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0369a1" text-anchor="end">Kömürlü santral</text>
+  <text x="332" y="186" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0369a1" text-anchor="end">ölçülen: %36</text>
+</svg>

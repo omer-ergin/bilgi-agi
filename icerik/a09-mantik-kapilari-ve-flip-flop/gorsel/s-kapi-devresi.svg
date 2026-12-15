@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 164" font-family="system-ui, -apple-system, sans-serif">
+  <title>İki kapılı mantık devresi sorusu</title>
+  <desc>Solda giriş kenarı kavisli ve çıkışı sivri 1. kapıya A=1 ve B=0 giriyor. Bu kapının çıkışı iki kola ayrılarak, giriş kenarı düz, çıkışı yarım daire ve ucunda küçük çember bulunan 2. kapının iki girişine birden bağlanıyor. Devrenin son çıkışı Y olarak işaretli.</desc>
+  <rect width="400" height="164" fill="#ffffff" />
+
+  <text x="142" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">1. kapı</text>
+  <text x="282" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">2. kapı</text>
+
+  
+  <text x="16" y="72" font-size="15" font-weight="700" fill="#0f172a">A = 1</text>
+  <text x="16" y="114" font-size="15" font-weight="700" fill="#0f172a">B = 0</text>
+  <line x1="66" y1="67" x2="115" y2="67" stroke="#0f172a" stroke-width="2" />
+  <line x1="66" y1="109" x2="115" y2="109" stroke="#0f172a" stroke-width="2" />
+
+  
+  <path d="M 108,50 Q 124,88 108,126 L 136,126 Q 162,126 176,88 Q 162,50 136,50 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+
+  
+  <line x1="176" y1="88" x2="218" y2="88" stroke="#0f172a" stroke-width="2" />
+  <circle cx="218" cy="88" r="3.5" fill="#0f172a" />
+  <polyline points="246,70 218,70 218,106 246,106" fill="none" stroke="#0f172a" stroke-width="2" />
+
+  
+  <path d="M 246,54 L 274,54 A 34,34 0 0,1 274,122 L 246,122 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+  <circle cx="314" cy="88" r="6" fill="#ffffff" stroke="#c2410c" stroke-width="2" />
+
+  
+  <line x1="320" y1="88" x2="342" y2="88" stroke="#0f172a" stroke-width="2" />
+  <text x="348" y="93" font-size="15" font-weight="700" fill="#1d4ed8">Y = ?</text>
+</svg>

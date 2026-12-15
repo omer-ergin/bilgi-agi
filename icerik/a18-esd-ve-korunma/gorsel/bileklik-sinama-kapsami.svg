@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308" font-family="sans-serif" font-size="14">
+  <title>Ayrık kablo multimetre ölçümü ile takılı bileklik test cihazı sınamasının kapsam farkı</title>
+  <desc>Üst panelde ayrık kablonun multimetre ile ölçümü yalnızca kabloyu ve 1 MΩ direnci kapsar, cilt ile bileklik teması kesikli kutu içinde kapsam dışı kalır. Alt panelde test cihazı cildi, bilekliği ve kabloyu tek bir sürekli yol olarak birlikte sınar.</desc>
+  <rect width="400" height="308" fill="#ffffff"/>
+
+  <!-- Üst panel: Multimetre -->
+  <rect x="16" y="16" width="368" height="128" rx="10" fill="#fafafa" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="28" y="40" font-weight="bold" font-size="15" fill="#8a3b00">Ayrık kablo + multimetre (eksik)</text>
+
+  <rect x="28" y="54" width="120" height="46" rx="6" fill="#f0f0f0" stroke="#888888" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="88" y="74" text-anchor="middle" font-size="14" fill="#555555">Cilt + bileklik</text>
+  <text x="88" y="92" text-anchor="middle" font-size="14" fill="#555555">(ölçülmez)</text>
+
+  <rect x="164" y="54" width="94" height="46" rx="6" fill="#eef5fc" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="211" y="74" text-anchor="middle" font-size="14" fill="#1a1a1a">Kablo</text>
+  <text x="211" y="92" text-anchor="middle" font-weight="bold" font-size="14" fill="#1f5fa8">1 MΩ</text>
+
+  <line x1="258" y1="77" x2="274" y2="77" stroke="#333333" stroke-width="2"/>
+
+  <rect x="274" y="54" width="98" height="46" rx="6" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="323" y="82" text-anchor="middle" font-size="14" fill="#1a1a1a">Multimetre</text>
+
+  <text x="28" y="128" font-size="14" fill="#444444">Kabloyu ölçer, cilt temasını görmez.</text>
+
+  <!-- Alt panel: Test cihazı -->
+  <rect x="16" y="162" width="368" height="130" rx="10" fill="#f2f9f4" stroke="#2e7d4f" stroke-width="2"/>
+  <text x="28" y="186" font-weight="bold" font-size="15" fill="#1f5e3b">Takılı takım + test cihazı (tam kontrol)</text>
+
+  <rect x="28" y="200" width="230" height="46" rx="6" fill="#ffffff" stroke="#2e7d4f" stroke-width="2"/>
+  <text x="143" y="219" text-anchor="middle" font-size="14" fill="#1a1a1a">Cilt + bileklik</text>
+  <text x="143" y="237" text-anchor="middle" font-size="14" fill="#1f5e3b">+ 1 MΩ kablo</text>
+
+  <line x1="258" y1="223" x2="274" y2="223" stroke="#1f5e3b" stroke-width="2"/>
+
+  <rect x="274" y="200" width="98" height="46" rx="6" fill="#2e7d4f" stroke="#1f5e3b" stroke-width="2"/>
+  <text x="323" y="228" text-anchor="middle" font-weight="bold" font-size="14" fill="#ffffff">Test cihazı</text>
+
+  <text x="28" y="274" font-size="14" fill="#1f5e3b">Tüm yolu tek seferde sınar: geçti / kaldı.</text>
+</svg>

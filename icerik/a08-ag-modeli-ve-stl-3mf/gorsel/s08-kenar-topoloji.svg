@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270">
+  <title>Ağ modelinde işaretli kenar kesiti</title>
+  <desc>Üç boyutlu ağ kesitinde ortadaki dikey kırmızı kenar boyunca birleşen üç ayrı üçgen yüz (Yüz 1, Yüz 2 ve Yüz 3) görünüyor; kenar boyunca boşluk yok.</desc>
+  <rect width="360" height="270" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">
+    <!-- Yüz 1 (sol) -->
+    <polygon points="180,44 180,194 42,126" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Yüz 2 (sağ arka) -->
+    <polygon points="180,44 180,194 324,78" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Yüz 3 (sağ ön çıkıntı) -->
+    <polygon points="180,44 180,194 294,228" fill="#fde68a" fill-opacity="0.9" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Ortak kırmızı kenar -->
+    <line x1="180" y1="44" x2="180" y2="194" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="180" cy="44" r="4" fill="#dc2626"/>
+    <circle cx="180" cy="194" r="4" fill="#dc2626"/>
+    <!-- Etiketler -->
+    <text x="128" y="130" text-anchor="middle">Yüz 1</text>
+    <text x="268" y="98" text-anchor="middle">Yüz 2</text>
+    <text x="242" y="196" text-anchor="middle">Yüz 3</text>
+    <text x="180" y="254" text-anchor="middle" font-weight="normal" fill="#475569">Kırmızı çizgi: incelenen kenar</text>
+  </g>
+</svg>

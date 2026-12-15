@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 356">
+  <title>Test ve canlı ortamlar arasında veri yalıtımı</title>
+  <desc>İki karşılaştırma paneli. Üst panelde doğru yalıtım gösterilir: Test sunucusu kendi test verisine, canlı sunucu ise canlı veriye bağlanır ve arada kesik bir yalıtım çizgisi vardır. Alt panelde kırılan yalıtım gösterilir: Test sunucusu doğrudan canlı veriye bağlanmıştır; alttaki not test hatasının gerçek kaydı bozabileceğini ve kullanıcıya yanlış bildirim gidebileceğini belirtir.</desc>
+  <rect width="380" height="356" fill="#ffffff"/>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#0369a1"/>
+    </marker>
+    <marker id="ok-kehribar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#b45309"/>
+    </marker>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" fill="#0f172a">
+    <rect x="16" y="14" width="348" height="160" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="30" y="39" font-size="15" font-weight="bold" fill="#166534">Doğru yalıtım: veri ve bildirim ayrı</text>
+
+    <rect x="30" y="54" width="136" height="44" rx="6" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.8"/>
+    <text x="98" y="81" text-anchor="middle" font-size="14">Test sunucusu</text>
+    <path d="M166 76 H210" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#ok-mavi)"/>
+    <rect x="214" y="54" width="136" height="44" rx="6" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.8"/>
+    <text x="282" y="81" text-anchor="middle" font-size="14">Test verisi</text>
+
+    <line x1="30" y1="108" x2="350" y2="108" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+    <rect x="30" y="118" width="136" height="44" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
+    <text x="98" y="145" text-anchor="middle" font-size="14">Canlı sunucu</text>
+    <path d="M166 140 H210" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#ok-kehribar)"/>
+    <rect x="214" y="118" width="136" height="44" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
+    <text x="282" y="145" text-anchor="middle" font-size="14">Canlı veri</text>
+
+    <rect x="16" y="190" width="348" height="152" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+    <text x="30" y="215" font-size="15" font-weight="bold" fill="#991b1b">Kırılan yalıtım: test canlıya sızar</text>
+
+    <rect x="30" y="232" width="136" height="44" rx="6" fill="#ffffff" stroke="#0369a1" stroke-width="1.8"/>
+    <text x="98" y="259" text-anchor="middle" font-size="14">Test sunucusu</text>
+    <path d="M166 254 H210" fill="none" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ok-kirmizi)"/>
+    <rect x="214" y="232" width="136" height="44" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+    <text x="282" y="259" text-anchor="middle" font-size="14">Canlı veri</text>
+
+    <text x="30" y="303" font-size="14" fill="#7f1d1d">Test hatası gerçek kaydı bozar;</text>
+    <text x="30" y="324" font-size="14" fill="#7f1d1d">kullanıcıya yanlış bildirim gider.</text>
+  </g>
+</svg>

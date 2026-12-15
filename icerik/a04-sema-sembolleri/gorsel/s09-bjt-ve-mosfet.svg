@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" font-family="sans-serif" font-size="16">
+  <title>Q1 ve Q2 üç bacaklı sembolleri</title>
+  <desc>Solda Q1: soldaki bacak dikey bir çubukta bitiyor, arada boşluk bırakılarak paralel üç parçalı dikey çizgiye dik yatay kollar bağlanmış ve ortadaki kolda sola bakan küçük bir ok var. Sağda Q2: soldaki bacak ortadaki dikey çizgiye doğrudan değiyor, sağa doğru iki eğik bacak çıkıyor ve alttaki eğik bacakta dışa bakan ok var.</desc>
+  <rect x="0" y="0" width="380" height="176" fill="#ffffff"/>
+  <line x1="190" y1="12" x2="190" y2="164" stroke="#d4d8df" stroke-width="1"/>
+
+  <g stroke="#1f2937" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Sol: Q1 (MOSFET) -->
+    <line x1="36" y1="74" x2="74" y2="74"/>
+    <line x1="74" y1="50" x2="74" y2="98"/>
+    <line x1="86" y1="48" x2="86" y2="60"/>
+    <line x1="86" y1="68" x2="86" y2="80"/>
+    <line x1="86" y1="88" x2="86" y2="100"/>
+    <polyline points="86,54 118,54 118,22"/>
+    <polyline points="86,74 118,74 118,124"/>
+    <line x1="86" y1="94" x2="118" y2="94"/>
+
+    <!-- Sağ: Q2 (BJT) -->
+    <line x1="226" y1="74" x2="270" y2="74"/>
+    <line x1="270" y1="50" x2="270" y2="98"/>
+    <polyline points="270,64 304,42 304,22"/>
+    <polyline points="270,84 304,106 304,124"/>
+  </g>
+
+  <g fill="#1f2937">
+    <polygon points="88,74 99,69 99,79"/>
+    <circle cx="118" cy="94" r="2.6"/>
+    <polygon points="298,102 286,100 292,92"/>
+  </g>
+
+  <g fill="#1d4ed8" font-weight="bold" text-anchor="middle" font-size="16">
+    <text x="95" y="154">Q1</text>
+    <text x="285" y="154">Q2</text>
+  </g>
+</svg>

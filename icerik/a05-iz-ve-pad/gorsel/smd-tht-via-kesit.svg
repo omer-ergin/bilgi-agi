@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370">
+  <title>SMD pad, THT pad ve via: üstten görünüm ve kesit</title>
+  <desc>Üç satırlı karşılaştırma şeması. İlk satırda SMD pad: üstten görünümde dikdörtgen ve yuvarlak iki deliksiz bakır alan, kesitte yalıtkan kartın yalnız üst yüzünde duran bakır ve üzerine oturan parça ucu. İkinci satırda THT pad: üstten görünümde yuvarlak ve kare iki delikli bakır alan, kesitte kartı delen kaplamalı delikten geçen parça bacağı. Üçüncü satırda via: üstten görünümde üst bakırdan gelip delikten alt bakıra geçen küçük halka, kesitte bacak olmadan üst ve alt bakırı bağlayan kaplamalı delik.</desc>
+  <rect width="400" height="370" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">
+    <text x="52" y="25" text-anchor="middle">Üstten</text>
+    <text x="155" y="25" text-anchor="middle">Kesit</text>
+    <text x="222" y="25">İşlevi</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="1.5">
+    <line x1="12" y1="35" x2="388" y2="35"/>
+    <line x1="12" y1="133" x2="388" y2="133"/>
+    <line x1="12" y1="231" x2="388" y2="231"/>
+    <line x1="12" y1="329" x2="388" y2="329"/>
+  </g>
+
+  <!-- Satır 1: SMD pad -->
+  <g fill="#d97706">
+    <rect x="20" y="60" width="26" height="22" rx="2"/>
+    <circle cx="70" cy="71" r="12"/>
+  </g>
+  <text x="52" y="108" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Deliksiz</text>
+  <rect x="108" y="80" width="94" height="24" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="128" y="73" width="54" height="7" fill="#d97706"/>
+  <polygon points="131,73 141,61 141,73" fill="#94a3b8"/>
+  <polygon points="179,73 169,61 169,73" fill="#94a3b8"/>
+  <rect x="141" y="54" width="28" height="19" rx="2" fill="#475569"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="222" y="68" font-size="15" font-weight="700">SMD pad</text>
+    <text x="222" y="90" font-size="14" fill="#334155">Uç yüzeyde oturur,</text>
+    <text x="222" y="110" font-size="14" fill="#334155">kartta delik açılmaz.</text>
+  </g>
+
+  <!-- Satır 2: THT pad -->
+  <g fill="#d97706">
+    <circle cx="34" cy="168" r="14"/>
+    <rect x="57" y="155" width="26" height="26" rx="2"/>
+  </g>
+  <g fill="#ffffff" stroke="#1e293b" stroke-width="1.5">
+    <circle cx="34" cy="168" r="6"/>
+    <circle cx="70" cy="168" r="6"/>
+  </g>
+  <text x="52" y="206" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Delikli</text>
+  <g fill="#cbd5e1" stroke="#64748b" stroke-width="1.5">
+    <rect x="108" y="172" width="38" height="24"/>
+    <rect x="164" y="172" width="38" height="24"/>
+  </g>
+  <g fill="#d97706">
+    <rect x="126" y="165" width="21" height="7"/>
+    <rect x="163" y="165" width="21" height="7"/>
+    <rect x="126" y="196" width="21" height="7"/>
+    <rect x="163" y="196" width="21" height="7"/>
+    <rect x="144" y="165" width="4" height="38"/>
+    <rect x="162" y="165" width="4" height="38"/>
+  </g>
+  <g fill="#94a3b8">
+    <polygon points="145,165 152,155 152,165"/>
+    <polygon points="165,165 158,155 158,165"/>
+    <polygon points="145,203 152,213 152,203"/>
+    <polygon points="165,203 158,213 158,203"/>
+  </g>
+  <rect x="152" y="146" width="6" height="72" fill="#475569"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="222" y="166" font-size="15" font-weight="700">THT pad</text>
+    <text x="222" y="188" font-size="14" fill="#334155">Bacak delikten geçer,</text>
+    <text x="222" y="208" font-size="14" fill="#334155">duvara lehimlenir.</text>
+  </g>
+
+  <!-- Satır 3: Via -->
+  <line x1="18" y1="266" x2="43" y2="266" stroke="#d97706" stroke-width="6"/>
+  <line x1="61" y1="266" x2="86" y2="266" stroke="#0369a1" stroke-width="5" stroke-dasharray="6 4"/>
+  <circle cx="52" cy="266" r="10" fill="#d97706"/>
+  <circle cx="52" cy="266" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="52" y="304" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Küçük delik</text>
+  <g fill="#cbd5e1" stroke="#64748b" stroke-width="1.5">
+    <rect x="108" y="270" width="41" height="24"/>
+    <rect x="161" y="270" width="41" height="24"/>
+  </g>
+  <g fill="#d97706">
+    <rect x="108" y="264" width="42" height="6"/>
+    <rect x="160" y="264" width="12" height="6"/>
+    <rect x="148" y="264" width="3" height="36"/>
+    <rect x="159" y="264" width="3" height="36"/>
+  </g>
+  <g fill="#0369a1">
+    <rect x="138" y="294" width="12" height="6"/>
+    <rect x="160" y="294" width="42" height="6"/>
+  </g>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="222" y="264" font-size="15" font-weight="700">Via (katman geçişi)</text>
+    <text x="222" y="286" font-size="14" fill="#334155">Bacak girmez; hattı</text>
+    <text x="222" y="306" font-size="14" fill="#334155">diğer katmana taşır.</text>
+  </g>
+
+  <!-- Alt açıklama -->
+  <g font-family="sans-serif" font-size="14" fill="#334155">
+    <rect x="18" y="344" width="18" height="10" rx="2" fill="#d97706"/>
+    <text x="42" y="354">Üst bakır</text>
+    <rect x="142" y="344" width="18" height="10" rx="2" fill="#0369a1"/>
+    <text x="166" y="354">Alt bakır</text>
+    <rect x="262" y="344" width="18" height="10" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+    <text x="286" y="354">Yalıtkan</text>
+  </g>
+</svg>

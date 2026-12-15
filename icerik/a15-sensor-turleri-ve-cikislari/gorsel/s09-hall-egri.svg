@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 248">
+  <title>Hall sensörü çıkış gerilimi kaydı</title>
+  <desc>Yatay eksen zaman, dikey eksen 0 V ile 3,3 V arası gerilim. Eğri 1,65 V düzeyinde başlıyor, mıknatıs yaklaşırken keskin sıçrama yapmadan sürekli biçimde yaklaşık 2,8 V düzeyine yükseliyor ve mıknatıs uzaklaşırken yumuşak biçimde yeniden 1,65 V düzeyine dönüyor.</desc>
+  <rect width="380" height="248" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="20" y="24" font-size="14" font-weight="bold" fill="#334155">Gerilim</text>
+
+    <!-- Eksenler -->
+    <path d="M76 34V184H356" stroke="#64748b" stroke-width="1.5" fill="none"/>
+    <line x1="76" y1="109" x2="356" y2="109" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- Y ekseni degerleri -->
+    <text x="68" y="46" font-size="14" text-anchor="end" fill="#475569">3,3 V</text>
+    <text x="68" y="114" font-size="14" text-anchor="end" fill="#475569">1,65 V</text>
+    <text x="68" y="188" font-size="14" text-anchor="end" fill="#475569">0 V</text>
+
+    <!-- Olay cizgileri -->
+    <line x1="144" y1="36" x2="144" y2="184" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="276" y1="36" x2="276" y2="184" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="144" y="206" font-size="14" text-anchor="middle" fill="#475569">Yaklaştı</text>
+    <text x="276" y="206" font-size="14" text-anchor="middle" fill="#475569">Uzaklaştı</text>
+    <text x="356" y="232" font-size="14" text-anchor="end" fill="#334155">Zaman →</text>
+
+    <!-- Surekli egri -->
+    <path d="M78 109 H118 C148 109 170 54 210 54 C250 54 272 109 304 109 H352" stroke="#0369a1" stroke-width="3" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <rect width="400" height="256" fill="#ffffff" />
+  <title>4 katmanlı kart kesitinde sinyal via ve dikiş via</title>
+  <desc>L1 katmanından L4 katmanına sinyal via ile geçen bir iz ve hemen yanında L2 GND ile L3 GND düzlemlerini bağlayarak dönüş akımına kısa yol veren dikiş via kesiti.</desc>
+  <defs>
+    <marker id="do" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+    <marker id="db" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#0369a1" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">4 katmanlı kesit: dikiş via ile dönüş</text>
+
+  <rect x="82" y="42" width="302" height="172" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="16" y="65" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">L1</text>
+  <text x="16" y="109" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">L2 GND</text>
+  <text x="16" y="161" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">L3 GND</text>
+  <text x="16" y="203" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">L4</text>
+
+  <rect x="88" y="100" width="102" height="8" fill="#94a3b8" />
+  <rect x="210" y="100" width="168" height="8" fill="#94a3b8" />
+  <rect x="88" y="152" width="102" height="8" fill="#94a3b8" />
+  <rect x="210" y="152" width="168" height="8" fill="#94a3b8" />
+
+  <polyline points="90,60 200,60 200,198 374,198" fill="none" stroke="#ea580c" stroke-width="5" stroke-linejoin="round" />
+  <line x1="126" y1="60" x2="152" y2="60" stroke="#ea580c" stroke-width="3" marker-end="url(#do)" />
+  <line x1="305" y1="198" x2="335" y2="198" stroke="#ea580c" stroke-width="3" marker-end="url(#do)" />
+
+  <rect x="252" y="100" width="8" height="60" fill="#1e3a8a" />
+
+  <polyline points="370,168 266,168 266,92 94,92" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="6,4" stroke-linejoin="round" />
+  <line x1="325" y1="168" x2="298" y2="168" stroke="#0369a1" stroke-width="3" marker-end="url(#db)" />
+  <line x1="158" y1="92" x2="132" y2="92" stroke="#0369a1" stroke-width="3" marker-end="url(#db)" />
+
+  <text x="142" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#c2410c">Sinyal via</text>
+  <text x="320" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">Dikiş via</text>
+
+  <text x="200" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0369a1">Kesikli mavi: L3 GND → L2 GND dönüş yolu</text>
+</svg>

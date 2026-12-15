@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" width="400" height="248">
+  <rect width="400" height="248" fill="#ffffff" />
+  <title>Yuvarlatma ve kabuk sırasının köşe kesitine etkisi</title>
+  <desc>Solda önce yuvarlatma sonra kabuk uygulanmış köşe kesiti: dış ve iç yay eşmerkezli, duvar kalınlığı her yerde sabit. Sağda önce kabuk sonra dış yuvarlatma uygulanmış köşe kesiti: iç köşe keskin dik açılı ve duvar köşede inceliyor.</desc>
+
+  
+  <rect x="12" y="12" width="182" height="224" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="103" y="36" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Önce yuvarlatma</text>
+  <text x="103" y="56" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Sonra kabuk</text>
+  <path d="M 48 168 L 48 122 A 46 46 0 0 1 94 76 L 154 76 L 154 98 L 94 98 A 24 24 0 0 0 70 122 L 70 168 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <text x="48" y="92" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">R</text>
+  <text x="94" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#15803d">R−t</text>
+  <text x="103" y="198" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">İç köşe yuvarlak</text>
+  <text x="103" y="218" font-family="sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">Duvar sabit</text>
+
+  
+  <rect x="206" y="12" width="182" height="224" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="297" y="36" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Önce kabuk</text>
+  <text x="297" y="56" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Sonra yuvarlatma</text>
+  <path d="M 242 168 L 242 122 A 46 46 0 0 1 288 76 L 348 76 L 348 98 L 264 98 L 264 168 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <line x1="255.5" y1="89.5" x2="264" y2="98" stroke="#dc2626" stroke-width="3" />
+  <text x="282" y="136" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Keskin</text>
+  <text x="297" y="198" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">İç köşe keskin</text>
+  <text x="297" y="218" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="middle">Duvar incelir</text>
+</svg>

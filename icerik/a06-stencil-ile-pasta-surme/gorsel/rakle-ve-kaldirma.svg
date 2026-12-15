@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <rect width="400" height="230" fill="#ffffff" />
+  <title>Rakle ile tek geçiş ve stencil'in dik kaldırılması</title>
+  <desc>İki panelli kesit şeması: solda 45–60 derece açıyla sağa ilerleyen rakle, önünde yuvarlanarak stencil açıklığını dolduran pasta; sağda ise kart yüzeyine dik yukarı kaldırılan stencil ve pedlerin üstünde kalan keskin kenarlı pasta baskıları.</desc>
+
+  
+  <rect x="8" y="10" width="188" height="210" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="102" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">1. Tek geçiş (45–60°)</text>
+
+  
+  <rect x="24" y="152" width="156" height="20" rx="2" fill="#2d7a46" />
+  <rect x="52" y="145" width="36" height="7" fill="#d97706" />
+  <rect x="116" y="145" width="36" height="7" fill="#d97706" />
+
+  
+  <rect x="24" y="131" width="28" height="14" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="88" y="131" width="28" height="14" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="152" y="131" width="28" height="14" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+
+  
+  <rect x="52" y="131" width="36" height="14" fill="#64748b" />
+  <polygon points="116,131 140,131 132,145 116,145" fill="#64748b" />
+  <circle cx="131" cy="117" r="14" fill="#64748b" />
+  <path d="M 126 111 A 7 7 0 1 1 126 123" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  <polygon points="124,125 130,124 126,119" fill="#ffffff" />
+
+  
+  <polygon points="116,131 107,131 65,75 74,75" fill="#334155" />
+
+  
+  <line x1="94" y1="68" x2="146" y2="68" stroke="#0f172a" stroke-width="2" />
+  <polygon points="154,68 144,63 144,73" fill="#0f172a" />
+
+  <text x="102" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Pasta yuvarlanır</text>
+
+  
+  <rect x="204" y="10" width="188" height="210" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="298" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">2. Dik kaldırış</text>
+
+  
+  <rect x="220" y="152" width="156" height="20" rx="2" fill="#2d7a46" />
+  <rect x="248" y="145" width="36" height="7" fill="#d97706" />
+  <rect x="312" y="145" width="36" height="7" fill="#d97706" />
+  <rect x="248" y="131" width="36" height="14" fill="#64748b" />
+  <rect x="312" y="131" width="36" height="14" fill="#64748b" />
+
+  
+  <rect x="220" y="90" width="28" height="12" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="284" y="90" width="28" height="12" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="348" y="90" width="28" height="12" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+
+  
+  <line x1="234" y1="84" x2="234" y2="62" stroke="#0f172a" stroke-width="2" />
+  <polygon points="234,54 229,64 239,64" fill="#0f172a" />
+  <line x1="362" y1="84" x2="362" y2="62" stroke="#0f172a" stroke-width="2" />
+  <polygon points="362,54 357,64 367,64" fill="#0f172a" />
+
+  <text x="298" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yüzeye dik çekilir</text>
+</svg>

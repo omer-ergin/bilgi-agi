@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 488">
+  <title>DC ve AC işaretlerde sıfır çizgisi ayrımı</title>
+  <desc>Dört gerilim-zaman grafiği alt alta. İlk ikisinde çizgi sıfır çizgisinin altına geçmez (sabit DC ve 0–5 V darbe). Son ikisinde sinüs dalgası ve −5/+5 V kare dalga sıfır çizgisinin bir üstüne bir altına geçer (AC).</desc>
+  <rect x="0" y="0" width="380" height="488" fill="#ffffff"/>
+
+  <!-- Panel dividers -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="18" y1="122" x2="362" y2="122"/>
+    <line x1="18" y1="244" x2="362" y2="244"/>
+    <line x1="18" y1="366" x2="362" y2="366"/>
+  </g>
+
+  <!-- Vertical axes -->
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <path d="M46 38v68M46 160v68M46 282v68M46 404v68"/>
+  </g>
+
+  <!-- Dashed zero lines -->
+  <g fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4">
+    <path d="M46 72h314M46 194h314M46 316h314M46 438h314"/>
+  </g>
+
+  <!-- DC waveforms -->
+  <g fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46 48h310"/>
+    <path d="M46 194h30v-28h56v28h56v-28h56v28h56v-28h56"/>
+  </g>
+
+  <!-- AC waveforms -->
+  <g fill="none" stroke="#c2410c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46 316Q84 256 122 316T198 316T274 316T350 316"/>
+    <path d="M46 410h56v56h56v-56h56v56h56v-56h56v56h30"/>
+  </g>
+
+  <!-- Axis markers -->
+  <g fill="#475569" font-family="sans-serif" font-size="14" text-anchor="end">
+    <text x="38" y="49">+</text>
+    <text x="38" y="77">0</text>
+    <text x="38" y="105">−</text>
+
+    <text x="38" y="171">+</text>
+    <text x="38" y="199">0</text>
+    <text x="38" y="227">−</text>
+
+    <text x="38" y="293">+</text>
+    <text x="38" y="321">0</text>
+    <text x="38" y="349">−</text>
+
+    <text x="38" y="415">+</text>
+    <text x="38" y="443">0</text>
+    <text x="38" y="471">−</text>
+  </g>
+
+  <!-- Titles and classification tags -->
+  <g font-family="sans-serif" font-weight="bold">
+    <text x="18" y="24" font-size="15" fill="#0f172a">Sabit DC</text>
+    <text x="362" y="24" font-size="14" fill="#0f766e" text-anchor="end">Yön değişmez → DC</text>
+
+    <text x="18" y="146" font-size="15" fill="#0f172a">Darbe (0–5 V)</text>
+    <text x="362" y="146" font-size="14" fill="#0f766e" text-anchor="end">Sıfırı geçmez → DC</text>
+
+    <text x="18" y="268" font-size="15" fill="#0f172a">Sinüs dalgası</text>
+    <text x="362" y="268" font-size="14" fill="#c2410c" text-anchor="end">Sıfırı geçer → AC</text>
+
+    <text x="18" y="390" font-size="15" fill="#0f172a">Kare (−5/+5 V)</text>
+    <text x="362" y="390" font-size="14" fill="#c2410c" text-anchor="end">Sıfırı geçer → AC</text>
+  </g>
+</svg>

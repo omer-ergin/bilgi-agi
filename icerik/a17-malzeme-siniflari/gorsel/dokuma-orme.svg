@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" font-family="sans-serif">
+  <title>Dokuma ve örme kumaşın iplik yapısı</title>
+  <desc>Solda dokuma kumaş: dikey ve yatay iplikler dik açıyla altlı üstlü geçer, iplik yönünde az esner. Sağda örme kumaş: kavisli ilmekler bir üst sıranın ilmeklerinin içinden geçer, her yöne esner.</desc>
+  <rect width="400" height="250" fill="#ffffff"/>
+
+  <rect x="14" y="14" width="180" height="222" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="104" y="40" font-size="15" font-weight="700" text-anchor="middle" fill="#1e293b">Dokuma kumaş</text>
+
+  <g stroke="#1f4e79" stroke-width="10" stroke-linecap="butt">
+    <line x1="56" y1="56" x2="56" y2="172"/>
+    <line x1="88" y1="56" x2="88" y2="172"/>
+    <line x1="120" y1="56" x2="120" y2="172"/>
+    <line x1="152" y1="56" x2="152" y2="172"/>
+  </g>
+  <g stroke="#c05621" stroke-width="10" stroke-linecap="butt">
+    <line x1="36" y1="80" x2="172" y2="80"/>
+    <line x1="36" y1="114" x2="172" y2="114"/>
+    <line x1="36" y1="148" x2="172" y2="148"/>
+  </g>
+  <g stroke="#f8fafc" stroke-width="14" stroke-linecap="butt">
+    <line x1="56" y1="73" x2="56" y2="87"/>
+    <line x1="120" y1="73" x2="120" y2="87"/>
+    <line x1="88" y1="107" x2="88" y2="121"/>
+    <line x1="152" y1="107" x2="152" y2="121"/>
+    <line x1="56" y1="141" x2="56" y2="155"/>
+    <line x1="120" y1="141" x2="120" y2="155"/>
+  </g>
+  <g stroke="#1f4e79" stroke-width="10" stroke-linecap="butt">
+    <line x1="56" y1="71" x2="56" y2="89"/>
+    <line x1="120" y1="71" x2="120" y2="89"/>
+    <line x1="88" y1="105" x2="88" y2="123"/>
+    <line x1="152" y1="105" x2="152" y2="123"/>
+    <line x1="56" y1="139" x2="56" y2="157"/>
+    <line x1="120" y1="139" x2="120" y2="157"/>
+  </g>
+
+  <text x="104" y="198" font-size="14" text-anchor="middle" fill="#334155">Altlı üstlü iplik</text>
+  <text x="104" y="218" font-size="14" text-anchor="middle" fill="#334155">İplik yönü az esner</text>
+
+  <rect x="206" y="14" width="180" height="222" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="296" y="40" font-size="15" font-weight="700" text-anchor="middle" fill="#1e293b">Örme kumaş</text>
+
+  <!-- Three deeply interlocking knit rows: each row's arch rises inside the upper row's loop -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Row 1 (y base 102, arch apex 62) -->
+    <path stroke="#1f4e79" stroke-width="6" d="M226 102 C226 48 258 48 258 102 C258 112 264 112 264 102 C264 48 296 48 296 102 C296 112 302 112 302 102 C302 48 334 48 334 102 C334 112 340 112 340 102 C340 48 366 48 366 102"/>
+    <!-- Row 2 halo + stroke (y base 134, arch apex 94 -> passes inside Row 1 arches) -->
+    <path stroke="#f8fafc" stroke-width="10" d="M226 134 C226 80 258 80 258 134 C258 144 264 144 264 134 C264 80 296 80 296 134 C296 144 302 144 302 134 C302 80 334 80 334 134 C334 144 340 144 340 134 C340 80 366 80 366 134"/>
+    <path stroke="#2c7a7b" stroke-width="6" d="M226 134 C226 80 258 80 258 134 C258 144 264 144 264 134 C264 80 296 80 296 134 C296 144 302 144 302 134 C302 80 334 80 334 134 C334 144 340 144 340 134 C340 80 366 80 366 134"/>
+    <!-- Row 3 halo + stroke (y base 166, arch apex 126 -> passes inside Row 2 arches) -->
+    <path stroke="#f8fafc" stroke-width="10" d="M226 166 C226 112 258 112 258 166 C258 176 264 176 264 166 C264 112 296 112 296 166 C296 176 302 176 302 166 C302 112 334 112 334 166 C334 176 340 176 340 166 C340 112 366 112 366 166"/>
+    <path stroke="#1f4e79" stroke-width="6" d="M226 166 C226 112 258 112 258 166 C258 176 264 176 264 166 C264 112 296 112 296 166 C296 176 302 176 302 166 C302 112 334 112 334 166 C334 176 340 176 340 166 C340 112 366 112 366 166"/>
+  </g>
+
+  <text x="296" y="198" font-size="14" text-anchor="middle" fill="#334155">İç içe ilmekler</text>
+  <text x="296" y="218" font-size="14" text-anchor="middle" fill="#334155">Her yöne esner</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268">
+  <rect width="400" height="268" fill="#ffffff"/>
+  <title>Aynı 8 bitin işaretsiz ve ikiye tümleyen ağırlıkları</title>
+  <desc>1111 1100 (0xFC) bit dizisinin üstte uint8_t ağırlıklarıyla (+128, 64, 32, 16, 8, 4, 2, 1) 252, altta int8_t ağırlıklarıyla (−128, 64, 32, 16, 8, 4, 2, 1) −4 olarak okunuşu.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Aynı 8 bit (0xFC), iki farklı okuma</text>
+
+  <text x="20" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">uint8_t (işaretsiz) bit ağırlıkları</text>
+
+  <rect x="20" y="58" width="44" height="24" rx="5" fill="#dbeafe"/>
+  <text x="42" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">+128</text>
+  <text x="87" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">64</text>
+  <text x="132" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">32</text>
+  <text x="177" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">16</text>
+  <text x="222" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">8</text>
+  <text x="267" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="312" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">2</text>
+  <text x="357" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">1</text>
+
+  <rect x="20" y="90" width="44" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="65" y="90" width="44" height="44" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="110" y="90" width="44" height="44" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="155" y="90" width="44" height="44" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="200" y="90" width="44" height="44" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="245" y="90" width="44" height="44" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="290" y="90" width="44" height="44" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="335" y="90" width="44" height="44" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <text x="42" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#92400e">1</text>
+  <text x="87" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="132" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="177" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="222" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="267" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="312" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#64748b">0</text>
+  <text x="357" y="119" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#64748b">0</text>
+
+  <rect x="20" y="142" width="44" height="24" rx="5" fill="#fee2e2"/>
+  <text x="42" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">−128</text>
+  <text x="87" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">64</text>
+  <text x="132" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">32</text>
+  <text x="177" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">16</text>
+  <text x="222" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">8</text>
+  <text x="267" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="312" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">2</text>
+  <text x="357" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">1</text>
+
+  <text x="20" y="186" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">int8_t (işaretli) bit ağırlıkları</text>
+
+  <rect x="20" y="198" width="359" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="200" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">uint8_t: +128 + 124 = 252</text>
+  <text x="200" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">int8_t: −128 + 124 = −4  (fark: 256)</text>
+</svg>

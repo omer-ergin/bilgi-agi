@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 256" font-family="sans-serif" font-size="14">
+  <title>0,4 mm nozzle ile iki farklı katman yüksekliği</title>
+  <desc>Solda 0,4 mm nozzle ile 0,20 mm katman yüksekliğinde erimiş plastik alt katmana bastırılarak düzleşir ve geniş temas yüzeyi kurar. Sağda 0,38 mm katman yüksekliğinde şerit neredeyse yuvarlak kalır ve alt katmanla temas alanı çok daralır.</desc>
+  <rect width="380" height="256" fill="#ffffff"/>
+
+  <text x="190" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">0,4 mm nozzle: iki katman yüksekliği</text>
+
+  <!-- Sol kart: 0,20 mm -->
+  <rect x="14" y="42" width="168" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="98" y="65" text-anchor="middle" font-weight="bold" fill="#166534">0,20 mm (%50)</text>
+
+  <!-- Sol nozzle (ağız genişliği 40 px = 0,4 mm) -->
+  <polygon points="70,104 126,104 118,138 78,138" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+  <!-- Sol ezilmiş şerit (yükseklik 20 px = 0,20 mm) -->
+  <rect x="66" y="138" width="64" height="20" rx="10" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Sol alt katman -->
+  <rect x="34" y="158" width="128" height="18" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Geniş temas çizgisi -->
+  <line x1="76" y1="158" x2="120" y2="158" stroke="#16a34a" stroke-width="4"/>
+
+  <text x="98" y="204" text-anchor="middle" fill="#1e293b">Şerit ezilir,</text>
+  <text x="98" y="224" text-anchor="middle" fill="#166534" font-weight="bold">geniş temas kurar</text>
+
+  <!-- Sağ kart: 0,38 mm -->
+  <rect x="198" y="42" width="168" height="198" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text x="282" y="65" text-anchor="middle" font-weight="bold" fill="#991b1b">0,38 mm (%95)</text>
+
+  <!-- Sağ nozzle -->
+  <polygon points="254,86 310,86 302,120 262,120" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+  <!-- Sağ yuvarlak şerit (yükseklik 38 px = 0,38 mm) -->
+  <rect x="262" y="120" width="40" height="38" rx="19" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Sağ alt katman -->
+  <rect x="218" y="158" width="128" height="18" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Dar temas çizgisi -->
+  <line x1="278" y1="158" x2="286" y2="158" stroke="#dc2626" stroke-width="4"/>
+
+  <text x="282" y="204" text-anchor="middle" fill="#1e293b">Yuvarlak kalır,</text>
+  <text x="282" y="224" text-anchor="middle" fill="#991b1b" font-weight="bold">temas daralır</text>
+</svg>

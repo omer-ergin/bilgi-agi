@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230">
+  <title>Ad değere bağlanır, tipi değer taşır</title>
+  <desc>İlk satırda okuma adı int tipindeki 24 değerine bağlanır. İkinci satırda aynı okuma adı str tipindeki 24 metnine yeniden bağlanır.</desc>
+  <rect width="400" height="230" fill="#ffffff"/>
+
+  <!-- Üst durum: okuma = 24 -->
+  <text x="20" y="31" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#1e293b">okuma = 24</text>
+
+  <rect x="20" y="45" width="116" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="78" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#1d4ed8">okuma</text>
+
+  <line x1="136" y1="67" x2="196" y2="67" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="196,61 208,67 196,73" fill="#2563eb"/>
+
+  <rect x="210" y="41" width="170" height="52" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="252" y="73" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#166534">24</text>
+  <rect x="302" y="53" width="64" height="28" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="334" y="72" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#166534">int</text>
+
+  <!-- Ayırıcı -->
+  <line x1="20" y1="114" x2="380" y2="114" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Alt durum: okuma = "24" -->
+  <text x="20" y="140" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#1e293b">okuma = "24"</text>
+
+  <rect x="20" y="154" width="116" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="78" y="181" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#1d4ed8">okuma</text>
+
+  <line x1="136" y1="176" x2="196" y2="176" stroke="#d97706" stroke-width="2.5"/>
+  <polygon points="196,170 208,176 196,182" fill="#d97706"/>
+
+  <rect x="210" y="150" width="170" height="52" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="252" y="182" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#92400e">"24"</text>
+  <rect x="302" y="162" width="64" height="28" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="334" y="181" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#92400e">str</text>
+</svg>

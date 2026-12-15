@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280">
+  <title>Masaüstü bilgisayarın temel arka panel bağlantı noktaları</title>
+  <desc>Üst sırada soldan sağa USB (üst üste iki dar dikdörtgen yuva), HDMI (iki alt köşesi pahlı yassı yuva) ve Ethernet (üstte sekiz temas, altta kilit dili oyuğu olan kareye yakın yuva) yer alır. Alt sırada solda DisplayPort (tek köşesi pahlı yassı yuva) ve sağda üç yuvarlak ses jakı gösterilir.</desc>
+  <rect x="0" y="0" width="380" height="280" fill="#ffffff"/>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="190" y="26" text-anchor="middle" font-size="15" font-weight="bold">Arka panel bağlantı noktaları</text>
+
+    <rect x="16" y="40" width="348" height="224" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+    <!-- USB -->
+    <g fill="#334155">
+      <rect x="38" y="64" width="60" height="20" rx="2"/>
+      <rect x="38" y="92" width="60" height="20" rx="2"/>
+    </g>
+    <g fill="#cbd5e1">
+      <rect x="44" y="69" width="48" height="6"/>
+      <rect x="44" y="97" width="48" height="6"/>
+    </g>
+    <text x="68" y="138" text-anchor="middle" font-size="14" font-weight="bold">USB</text>
+
+    <!-- HDMI -->
+    <path d="M148 76H216V92L208 102H156L148 92Z" fill="#334155"/>
+    <rect x="158" y="84" width="48" height="5" fill="#cbd5e1"/>
+    <text x="182" y="138" text-anchor="middle" font-size="14" font-weight="bold">HDMI</text>
+
+    <!-- Ethernet -->
+    <path d="M268 62H326V108H308V117H286V108H268Z" fill="#334155"/>
+    <g fill="#ca8a04">
+      <rect x="274" y="66" width="3" height="10"/><rect x="280" y="66" width="3" height="10"/>
+      <rect x="286" y="66" width="3" height="10"/><rect x="292" y="66" width="3" height="10"/>
+      <rect x="298" y="66" width="3" height="10"/><rect x="304" y="66" width="3" height="10"/>
+      <rect x="310" y="66" width="3" height="10"/><rect x="316" y="66" width="3" height="10"/>
+    </g>
+    <text x="297" y="138" text-anchor="middle" font-size="14" font-weight="bold">Ethernet</text>
+
+    <!-- DisplayPort -->
+    <path d="M62 180H132V206H74L62 194Z" fill="#334155"/>
+    <rect x="74" y="189" width="48" height="5" fill="#cbd5e1"/>
+    <text x="97" y="236" text-anchor="middle" font-size="14" font-weight="bold">DisplayPort</text>
+
+    <!-- Ses jakları -->
+    <g fill="#334155">
+      <circle cx="216" cy="193" r="12"/>
+      <circle cx="256" cy="193" r="12"/>
+      <circle cx="296" cy="193" r="12"/>
+    </g>
+    <g fill="#f1f5f9">
+      <circle cx="216" cy="193" r="5"/>
+      <circle cx="256" cy="193" r="5"/>
+      <circle cx="296" cy="193" r="5"/>
+    </g>
+    <text x="256" y="236" text-anchor="middle" font-size="14" font-weight="bold">Ses jakı</text>
+  </g>
+</svg>

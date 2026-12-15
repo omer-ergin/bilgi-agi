@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" font-family="sans-serif" font-size="14">
+  <title>Düzensiz soğumada çarpılma ve kapalı kasada dengeli soğuma</title>
+  <desc>Üstte açık ortamda yandan esen hava akımı okları gösterilir; üst katmanlar hızlı soğuyup içe büzüldüğü için parçanın iki alt köşesi baskı tablasından yukarı kalkmıştır. Altta kapalı kasa çerçevesi hava akımını dışarıda tutar; parça baskı tablasına düz biçimde oturur.</desc>
+  <rect x="0" y="0" width="380" height="290" fill="#ffffff"/>
+  <defs>
+    <marker id="hava" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#2b6cb0"/>
+    </marker>
+    <marker id="cek" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#b83b18"/>
+    </marker>
+  </defs>
+
+  <!-- ÜST PANEL: AÇIK ORTAMDA ÇARPILMA -->
+  <rect x="14" y="14" width="352" height="126" rx="8" fill="#fff7f4" stroke="#e2b4a4" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#9c2c13" font-weight="bold">Açık ortam + hava akımı: köşe kalkar</text>
+
+  <!-- Hava akımı okları -->
+  <path d="M24 64 Q44 58 64 64" fill="none" stroke="#2b6cb0" stroke-width="2" marker-end="url(#hava)"/>
+  <path d="M24 84 Q44 78 64 84" fill="none" stroke="#2b6cb0" stroke-width="2" marker-end="url(#hava)"/>
+  <text x="24" y="106" fill="#2b6cb0">cereyan</text>
+
+  <!-- Büzülme okları -->
+  <line x1="126" y1="54" x2="162" y2="54" stroke="#b83b18" stroke-width="2" marker-end="url(#cek)"/>
+  <line x1="254" y1="54" x2="218" y2="54" stroke="#b83b18" stroke-width="2" marker-end="url(#cek)"/>
+
+  <!-- Çarpılmış parça -->
+  <path d="M104 92 Q132 106 164 106 L216 106 Q248 106 276 92 L276 62 Q248 72 216 72 L164 72 Q132 72 104 62 Z" fill="#e87a24" stroke="#222222" stroke-width="1.5"/>
+  <!-- Tabla -->
+  <rect x="92" y="106" width="196" height="12" fill="#7d8792" stroke="#222222" stroke-width="1.4"/>
+  <text x="296" y="102" fill="#9c2c13">boşluk</text>
+
+  <!-- ALT PANEL: KAPALI KASA -->
+  <rect x="14" y="152" width="352" height="124" rx="8" fill="#f3f8f4" stroke="#9ec4a7" stroke-width="1.5"/>
+  <text x="28" y="174" fill="#1e5c31" font-weight="bold">Kapalı kasa: ılık ve durgun hava</text>
+
+  <!-- Kasa kutusu -->
+  <rect x="82" y="188" width="216" height="74" rx="4" fill="#ffffff" stroke="#2f6f44" stroke-width="2.5"/>
+  <!-- Dışarıda kalan hava akımı -->
+  <path d="M24 214 H66" fill="none" stroke="#2b6cb0" stroke-width="2" marker-end="url(#hava)"/>
+  <line x1="72" y1="202" x2="72" y2="232" stroke="#2f6f44" stroke-width="2.5"/>
+  <!-- Düz oturan parça -->
+  <rect x="108" y="212" width="164" height="30" fill="#e87a24" stroke="#222222" stroke-width="1.5"/>
+  <!-- Tabla -->
+  <rect x="96" y="242" width="188" height="11" fill="#7d8792" stroke="#222222" stroke-width="1.4"/>
+  <text x="306" y="232" fill="#1e5c31">düz</text>
+  <text x="306" y="250" fill="#1e5c31">oturur</text>
+</svg>

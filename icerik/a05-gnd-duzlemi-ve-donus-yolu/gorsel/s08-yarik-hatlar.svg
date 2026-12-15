@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>GND düzlemi üzerinde üç dikey sinyal hattı ve yatay boşluk</title>
+  <desc>Gri GND düzleminin sol kenarından sağa doğru ortayı biraz geçen yatay beyaz bir boşluk ve üst katmanda soldan sağa Hat 1, Hat 2 ve Hat 3 adlı üç dikey turuncu sinyal izi.</desc>
+
+  <rect x="20" y="18" width="360" height="204" rx="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" />
+
+  <rect x="20" y="114" width="224" height="18" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+  <line x1="20" y1="123" x2="244" y2="123" stroke="#475569" stroke-width="2.5" />
+
+  <line x1="94" y1="54" x2="94" y2="96" stroke="#ea580c" stroke-width="4" />
+  <circle cx="94" cy="54" r="5" fill="#ea580c" />
+  <circle cx="94" cy="96" r="5" fill="#ea580c" />
+  <text x="94" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Hat 1</text>
+
+  <line x1="186" y1="54" x2="186" y2="196" stroke="#ea580c" stroke-width="4" />
+  <circle cx="186" cy="54" r="5" fill="#ea580c" />
+  <circle cx="186" cy="196" r="5" fill="#ea580c" />
+  <text x="186" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Hat 2</text>
+
+  <line x1="316" y1="54" x2="316" y2="196" stroke="#ea580c" stroke-width="4" />
+  <circle cx="316" cy="54" r="5" fill="#ea580c" />
+  <circle cx="316" cy="196" r="5" fill="#ea580c" />
+  <text x="316" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Hat 3</text>
+
+  <text x="36" y="204" font-family="sans-serif" font-size="14" fill="#334155">Gri alan: GND düzlemi</text>
+</svg>

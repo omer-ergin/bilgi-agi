@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <title>Üç nesne dosyasının sembol listeleri</title>
+  <desc>Bağlayıcıya verilen üç nesne dosyası: gorev.o (Tanımlı: main, gorev_baslat; Aranan: pil_yuzde, ekran_yaz), ekran.o (Tanımlı: ekran_yaz, son_okuma; Aranan: yok) ve pil.o (Tanımlı: pil_yuzde, son_okuma; Aranan: yok).</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Bağlayıcıya verilen .o dosyaları</text>
+
+  <rect x="16" y="42" width="368" height="80" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="30" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">gorev.o</text>
+  <text x="30" y="86" font-family="sans-serif" font-size="14" fill="#1e293b">Tanımlı: main, gorev_baslat</text>
+  <text x="30" y="108" font-family="sans-serif" font-size="14" fill="#1e293b">Aranan: pil_yuzde, ekran_yaz</text>
+
+  <rect x="16" y="134" width="368" height="80" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="30" y="156" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">ekran.o</text>
+  <text x="30" y="178" font-family="sans-serif" font-size="14" fill="#1e293b">Tanımlı: ekran_yaz, son_okuma</text>
+  <text x="30" y="200" font-family="sans-serif" font-size="14" fill="#1e293b">Aranan: yok</text>
+
+  <rect x="16" y="226" width="368" height="80" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="30" y="248" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">pil.o</text>
+  <text x="30" y="270" font-family="sans-serif" font-size="14" fill="#1e293b">Tanımlı: pil_yuzde, son_okuma</text>
+  <text x="30" y="292" font-family="sans-serif" font-size="14" fill="#1e293b">Aranan: yok</text>
+</svg>

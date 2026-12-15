@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282">
+  <rect width="400" height="282" fill="#ffffff" />
+  <title>ERC'den temiz geçmiş I2C sensör kartı şeması</title>
+  <desc>J1 konnektöründen gelen 5V ve GND netlerinde birer PWR_FLAG vardır. U1 regülatörünün NC pininde ve U2 sensörünün INT pininde mavi X bayrağı bulunur. U1 çıkışındaki 3V3 etiketi U2 üstündeki 3V3 etiketiyle eşleşir; U2 sağından I2C_SDA ve I2C_SCL etiketleri çıkar.</desc>
+
+  
+  <text x="31" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">J1</text>
+  <rect x="14" y="76" width="34" height="76" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <text x="31" y="101" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">1</text>
+  <text x="31" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">2</text>
+
+  
+  <line x1="48" y1="96" x2="128" y2="96" stroke="#15803d" stroke-width="2.5" />
+  <circle cx="88" cy="96" r="3.5" fill="#15803d" />
+  <line x1="88" y1="96" x2="88" y2="44" stroke="#15803d" stroke-width="2" />
+  <rect x="44" y="16" width="88" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8" />
+  <text x="88" y="35" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">PWR_FLAG</text>
+  <text x="64" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5V</text>
+
+  
+  <line x1="48" y1="132" x2="76" y2="132" stroke="#15803d" stroke-width="2.5" />
+  <line x1="76" y1="132" x2="76" y2="244" stroke="#15803d" stroke-width="2" />
+  <circle cx="76" cy="188" r="3.5" fill="#15803d" />
+  <line x1="76" y1="188" x2="100" y2="188" stroke="#15803d" stroke-width="2" />
+  <line x1="100" y1="188" x2="100" y2="202" stroke="#15803d" stroke-width="2" />
+  <polygon points="88,202 112,202 100,214" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="100" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+  <rect x="30" y="244" width="88" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8" />
+  <text x="74" y="263" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">PWR_FLAG</text>
+
+  
+  <text x="156" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">U1</text>
+  <rect x="128" y="76" width="56" height="94" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <text x="156" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">LDO</text>
+
+  
+  <line x1="112" y1="148" x2="128" y2="148" stroke="#991b1b" stroke-width="2.2" />
+  <line x1="106" y1="142" x2="118" y2="154" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="118" y1="142" x2="106" y2="154" stroke="#2563eb" stroke-width="2.5" />
+  <text x="142" y="153" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">4</text>
+
+  
+  <line x1="156" y1="170" x2="156" y2="202" stroke="#15803d" stroke-width="2" />
+  <polygon points="144,202 168,202 156,214" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="156" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+
+  
+  <line x1="184" y1="96" x2="208" y2="96" stroke="#15803d" stroke-width="2.5" />
+  <rect x="205" y="93" width="6" height="6" fill="#15803d" />
+  <text x="214" y="101" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">3V3</text>
+
+  
+  <rect x="254" y="84" width="54" height="96" fill="#fef9c3" stroke="#991b1b" stroke-width="2" />
+  <text x="281" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">U2</text>
+  <text x="281" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">I2C</text>
+
+  
+  <line x1="281" y1="84" x2="281" y2="54" stroke="#15803d" stroke-width="2.5" />
+  <rect x="278" y="51" width="6" height="6" fill="#15803d" />
+  <text x="281" y="44" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">3V3</text>
+
+  
+  <line x1="281" y1="180" x2="281" y2="202" stroke="#15803d" stroke-width="2" />
+  <polygon points="269,202 293,202 281,214" fill="none" stroke="#15803d" stroke-width="2" />
+  <text x="281" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+
+  
+  <line x1="308" y1="102" x2="324" y2="102" stroke="#15803d" stroke-width="2.5" />
+  <rect x="321" y="99" width="6" height="6" fill="#15803d" />
+  <text x="330" y="107" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">I2C_SDA</text>
+
+  <line x1="308" y1="134" x2="324" y2="134" stroke="#15803d" stroke-width="2.5" />
+  <rect x="321" y="131" width="6" height="6" fill="#15803d" />
+  <text x="330" y="139" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">I2C_SCL</text>
+
+  <line x1="308" y1="166" x2="324" y2="166" stroke="#991b1b" stroke-width="2.2" />
+  <line x1="318" y1="160" x2="330" y2="172" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="330" y1="160" x2="318" y2="172" stroke="#2563eb" stroke-width="2.5" />
+  <text x="338" y="171" font-family="sans-serif" font-size="14" fill="#475569">INT</text>
+
+  
+  <line x1="196" y1="252" x2="208" y2="264" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="208" y1="252" x2="196" y2="264" stroke="#2563eb" stroke-width="2.5" />
+  <text x="216" y="263" font-family="sans-serif" font-size="14" fill="#334155">= Kullanılmayan pin</text>
+</svg>

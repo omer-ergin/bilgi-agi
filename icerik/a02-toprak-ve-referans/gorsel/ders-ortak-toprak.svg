@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344">
+  <title>Ortak toprak olmadan ve ortak toprak kurulduğunda iki kart arasındaki sinyal bağlantısı</title>
+  <desc>Üst bölümde yalnız TX-RX teli bağlı iki kartın GND'leri ayrı olduğu için gerilim belirsizdir. Alt bölümde GND-GND teli eklenmiş, 5V hatları ayrı tutulmuş ve kapalı dönüş yolu ile kararlı 3,3 V referansı kurulmuştur.</desc>
+  <rect width="400" height="344" fill="#ffffff" />
+
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="14">
+    
+    <text x="16" y="26" fill="#b91c1c" font-weight="700">Ortak toprak yok: referans belirsiz</text>
+
+    <rect x="16" y="38" width="124" height="116" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="78" y="58" text-anchor="middle" fill="#0f172a" font-weight="700">Kart A</text>
+    <text x="78" y="76" text-anchor="middle" fill="#475569">12V adaptör</text>
+    <text x="130" y="100" text-anchor="end" fill="#0f172a">5V</text>
+    <text x="130" y="122" text-anchor="end" fill="#0f172a">TX</text>
+    <text x="130" y="144" text-anchor="end" fill="#0f172a">GND</text>
+
+    <rect x="260" y="38" width="124" height="116" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="322" y="58" text-anchor="middle" fill="#0f172a" font-weight="700">Kart B</text>
+    <text x="322" y="76" text-anchor="middle" fill="#475569">Pilli / USB</text>
+    <text x="270" y="100" text-anchor="start" fill="#0f172a">5V</text>
+    <text x="270" y="122" text-anchor="start" fill="#0f172a">RX</text>
+    <text x="270" y="144" text-anchor="start" fill="#0f172a">GND</text>
+
+    
+    <line x1="140" y1="118" x2="254" y2="118" stroke="#2563eb" stroke-width="2.5" />
+    <polygon points="260,118 250,113 250,123" fill="#2563eb" />
+    <text x="200" y="108" text-anchor="middle" fill="#b91c1c" font-weight="700">3,3 V → ?</text>
+
+    
+    <line x1="140" y1="140" x2="160" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3" />
+    <line x1="240" y1="140" x2="260" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3" />
+    <text x="200" y="145" text-anchor="middle" fill="#b91c1c">GND ayrı</text>
+
+    
+    <line x1="16" y1="168" x2="384" y2="168" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 5" />
+
+    
+    <text x="16" y="190" fill="#15803d" font-weight="700">Ortak toprak var: kapalı dönüş yolu</text>
+
+    <rect x="16" y="202" width="124" height="116" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="78" y="222" text-anchor="middle" fill="#0f172a" font-weight="700">Kart A</text>
+    <text x="78" y="240" text-anchor="middle" fill="#475569">12V adaptör</text>
+    <text x="130" y="262" text-anchor="end" fill="#0f172a">5V</text>
+    <text x="130" y="286" text-anchor="end" fill="#0f172a">TX</text>
+    <text x="130" y="308" text-anchor="end" fill="#0f172a">GND</text>
+
+    <rect x="260" y="202" width="124" height="116" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="322" y="222" text-anchor="middle" fill="#0f172a" font-weight="700">Kart B</text>
+    <text x="322" y="240" text-anchor="middle" fill="#475569">Pilli / USB</text>
+    <text x="270" y="262" text-anchor="start" fill="#0f172a">5V</text>
+    <text x="270" y="286" text-anchor="start" fill="#0f172a">RX</text>
+    <text x="270" y="308" text-anchor="start" fill="#0f172a">GND</text>
+
+    
+    <text x="200" y="256" text-anchor="middle" fill="#64748b">5V ayrı</text>
+
+    
+    <line x1="140" y1="282" x2="254" y2="282" stroke="#2563eb" stroke-width="2.5" />
+    <polygon points="260,282 250,277 250,287" fill="#2563eb" />
+    <text x="200" y="275" text-anchor="middle" fill="#15803d" font-weight="700">3,3 V</text>
+
+    
+    <line x1="146" y1="304" x2="260" y2="304" stroke="#15803d" stroke-width="2.5" />
+    <polygon points="140,304 150,299 150,309" fill="#15803d" />
+    <text x="200" y="330" text-anchor="middle" fill="#15803d">dönüş yolu</text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 304" width="400" height="304">
+  <rect width="400" height="304" fill="#ffffff"/>
+  <title>Şemadan BOM satırlarına gruplama</title>
+  <desc>Üstte şemadaki altı parça gösterilir: R1, R2 ve R3 normal 4,7 kΩ direnç; R4 ise DNP işaretli 4,7 kΩ direnç; C1 ve C2 ise 100 nF kondansatördür. Ortada Değer, Kılıf, MPN ve DNP ölçütleriyle gruplama adımı yer alır. Altta oluşan üç BOM satırı görünür: R1, R2, R3 için adet 3; R4 için ayrı satırda adet 1 ve DNP; C1, C2 için adet 2.</desc>
+
+  <!-- Üst kutu: Şemadaki parçalar -->
+  <rect x="14" y="14" width="372" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="37" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Şemadaki parçalar (6 adet)</text>
+
+  <!-- Sıra 1 -->
+  <rect x="26" y="48" width="108" height="30" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="80" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R1: 4,7kΩ</text>
+
+  <rect x="146" y="48" width="108" height="30" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="200" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R2: 4,7kΩ</text>
+
+  <rect x="266" y="48" width="108" height="30" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="320" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R3: 4,7kΩ</text>
+
+  <!-- Sıra 2 -->
+  <rect x="26" y="86" width="108" height="30" rx="5" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="80" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">R4 (DNP)</text>
+
+  <rect x="146" y="86" width="108" height="30" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="200" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">C1: 100nF</text>
+
+  <rect x="266" y="86" width="108" height="30" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="320" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">C2: 100nF</text>
+
+  <!-- Orta bağlantı ve gruplama etiketi -->
+  <line x1="200" y1="128" x2="200" y2="138" stroke="#475569" stroke-width="2"/>
+  <rect x="28" y="138" width="344" height="26" rx="13" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="200" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Grupla: Değer + Kılıf + MPN + DNP</text>
+  <line x1="200" y1="164" x2="200" y2="173" stroke="#475569" stroke-width="2"/>
+  <polygon points="194,170 206,170 200,177" fill="#475569"/>
+
+  <!-- Alt kutu: BOM satırları -->
+  <rect x="14" y="178" width="372" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="201" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">BOM satırları (toplam 6 adet)</text>
+
+  <rect x="26" y="210" width="348" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="36" y="227" font-family="sans-serif" font-size="14" fill="#0f172a">R1, R2, R3  |  4,7 kΩ  |  Adet: 3</text>
+
+  <rect x="26" y="238" width="348" height="24" rx="4" fill="#fff1f2" stroke="#dc2626" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="36" y="255" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">R4  |  4,7 kΩ  |  Adet: 1  |  DNP</text>
+
+  <rect x="26" y="266" width="348" height="24" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="36" y="283" font-family="sans-serif" font-size="14" fill="#1e3a8a">C1, C2  |  100 nF  |  Adet: 2</text>
+</svg>
+

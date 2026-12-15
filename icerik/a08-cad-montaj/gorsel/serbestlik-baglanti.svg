@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>Serbestlik dereceleri ve temel montaj bağlantıları</title>
+  <desc>Üstte 3 öteleme ve 3 dönme ile 6 serbestlik derecesine sahip serbest katı cisim; altta kilitli (0 serbest), döner (1 dönme) ve kayar (1 öteleme) bağlantılar.</desc>
+
+  
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+    <line x1="108" y1="86" x2="108" y2="26" stroke="#2563eb" stroke-width="2.5" />
+    <polygon points="108,20 103,31 113,31" fill="#2563eb" />
+    <line x1="108" y1="86" x2="174" y2="86" stroke="#2563eb" stroke-width="2.5" />
+    <polygon points="180,86 169,81 169,91" fill="#2563eb" />
+    <line x1="108" y1="86" x2="62" y2="128" stroke="#2563eb" stroke-width="2.5" />
+    <polygon points="57,132 68,129 61,121" fill="#2563eb" />
+
+    
+    <polygon points="90,74 114,62 134,74 110,86" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2" />
+    <polygon points="90,74 110,86 110,110 90,98" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2" />
+    <polygon points="110,86 134,74 134,98 110,110" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2" />
+
+    
+    <path d="M 94,42 A 16,7 0 1,1 122,42" fill="none" stroke="#d97706" stroke-width="2" />
+    <polygon points="124,44 117,37 125,36" fill="#d97706" />
+    <path d="M 154,72 A 7,15 0 1,1 154,100" fill="none" stroke="#d97706" stroke-width="2" />
+    <polygon points="152,102 158,95 159,103" fill="#d97706" />
+    <path d="M 67,104 A 13,10 0 0,0 85,123" fill="none" stroke="#d97706" stroke-width="2" />
+    <polygon points="88,124 81,118 82,126" fill="#d97706" />
+  </g>
+
+  <text x="118" y="31" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">Z</text>
+  <text x="184" y="91" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">X</text>
+  <text x="42" y="136" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">Y</text>
+
+  <text x="214" y="64" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Serbest katı cisim</text>
+  <text x="214" y="88" font-family="sans-serif" font-size="14" fill="#334155">3 öteleme + 3 dönme</text>
+  <text x="214" y="114" font-family="sans-serif" font-size="15" font-weight="700" fill="#2563eb">= 6 serbestlik</text>
+
+  <line x1="16" y1="154" x2="384" y2="154" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  
+  <rect x="16" y="170" width="114" height="124" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="73" y="194" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kilitli</text>
+  <rect x="52" y="210" width="42" height="22" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <line x1="65" y1="210" x2="65" y2="232" stroke="#334155" stroke-width="2" />
+  <line x1="81" y1="210" x2="81" y2="232" stroke="#334155" stroke-width="2" />
+  <text x="73" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">0 serbest</text>
+  <text x="73" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Kart, vida</text>
+
+  
+  <rect x="143" y="170" width="114" height="124" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="200" y="194" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Döner</text>
+  <circle cx="200" cy="221" r="6" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2" />
+  <path d="M 183,221 A 17,17 0 1,1 215,213" fill="none" stroke="#d97706" stroke-width="2.5" />
+  <polygon points="218,217 210,213 218,208" fill="#d97706" />
+  <text x="200" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">1 dönme</text>
+  <text x="200" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Menteşe</text>
+
+  
+  <rect x="270" y="170" width="114" height="124" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="327" y="194" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kayar</text>
+  <line x1="296" y1="221" x2="358" y2="221" stroke="#2563eb" stroke-width="2.5" />
+  <polygon points="290,221 300,215 300,227" fill="#2563eb" />
+  <polygon points="364,221 354,215 354,227" fill="#2563eb" />
+  <rect x="317" y="212" width="20" height="18" rx="2" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2" />
+  <text x="327" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">1 öteleme</text>
+  <text x="327" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Sürgü</text>
+</svg>

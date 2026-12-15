@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 235" width="400" height="235">
+  <title>2,4 GHz ortam tarama grafiği</title>
+  <desc>2,4 GHz kanal ekseninde 20 MHz genişliğinde iki yayın çizili: Ağ A kanal 1 merkezli olup kanal 3 noktasına kadar, Ağ B kanal 4 merkezli olup kanal 2 ile kanal 6 noktaları arasına yayılıyor. Eksende 1, 4, 6 ve 11 kanalları işaretli; kanal 6'nın sağında etkin yayın yok.</desc>
+  <rect x="0" y="0" width="400" height="235" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e293b">2,4 GHz tarama çıktısı (20 MHz)</text>
+
+  <polygon points="32,168 48,78 112,78 128,168" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="104,168 120,64 184,64 200,168" fill="#fef3c7" fill-opacity="0.72" stroke="#d97706" stroke-width="2.2"/>
+
+  <text x="72" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Ağ A</text>
+  <text x="154" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Ağ B</text>
+
+  <line x1="20" y1="168" x2="380" y2="168" stroke="#475569" stroke-width="1.6"/>
+  <line x1="80" y1="168" x2="80" y2="174" stroke="#475569" stroke-width="1.6"/>
+  <line x1="152" y1="168" x2="152" y2="174" stroke="#475569" stroke-width="1.6"/>
+  <line x1="200" y1="168" x2="200" y2="174" stroke="#475569" stroke-width="1.6"/>
+  <line x1="320" y1="168" x2="320" y2="174" stroke="#475569" stroke-width="1.6"/>
+
+  <text x="80" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">1</text>
+  <text x="152" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">4</text>
+  <text x="200" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">6</text>
+  <text x="320" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">11</text>
+
+  <text x="200" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">2,4 GHz kanal numarası</text>
+</svg>

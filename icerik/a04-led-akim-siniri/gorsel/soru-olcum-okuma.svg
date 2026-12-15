@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>LED devresinde DC gerilim ölçümü</title>
+  <desc>5,0 V besleme, 150 Ω seri direnç, LED ve GND hattından oluşan tek kollu devre; DC V modundaki multimetrenin kırmızı probu direnç ile LED arasına, siyah probu LED ile GND arasına bağlı ve ekranda 2,00 V görünüyor.</desc>
+
+  
+  <text x="95" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#1e293b">5,0 V</text>
+  <circle cx="95" cy="42" r="4" fill="#1e293b" />
+  <line x1="95" y1="46" x2="95" y2="66" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <rect x="83" y="66" width="24" height="54" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+  <text x="72" y="98" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">150 Ω</text>
+  <line x1="95" y1="120" x2="95" y2="148" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <polygon points="81,148 109,148 95,174" fill="#fef2f2" stroke="#1e293b" stroke-width="2" />
+  <line x1="81" y1="174" x2="109" y2="174" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="114" y1="152" x2="127" y2="163" stroke="#dc2626" stroke-width="1.8" />
+  <polygon points="131,166 122,164 127,158" fill="#dc2626" />
+  <line x1="114" y1="164" x2="127" y2="175" stroke="#dc2626" stroke-width="1.8" />
+  <polygon points="131,178 122,176 127,170" fill="#dc2626" />
+  <text x="72" y="166" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">LED</text>
+
+  
+  <line x1="95" y1="174" x2="95" y2="208" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="79" y1="208" x2="111" y2="208" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="84" y1="215" x2="106" y2="215" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="90" y1="222" x2="100" y2="222" stroke="#1e293b" stroke-width="2.2" />
+  <text x="95" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">GND</text>
+
+  
+  <circle cx="95" cy="134" r="4" fill="#dc2626" />
+  <line x1="95" y1="134" x2="212" y2="134" stroke="#dc2626" stroke-width="2.2" />
+  <text x="196" y="126" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+
+  <circle cx="95" cy="192" r="4" fill="#334155" />
+  <line x1="95" y1="192" x2="212" y2="192" stroke="#334155" stroke-width="2.2" />
+  <text x="196" y="184" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#334155">−</text>
+
+  
+  <rect x="212" y="102" width="168" height="114" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <rect x="226" y="116" width="140" height="48" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" />
+  <text x="296" y="147" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#065f46">2,00 V</text>
+  <text x="296" y="192" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">DC V ölçümü</text>
+</svg>

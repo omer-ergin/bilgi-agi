@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 232" font-family="sans-serif">
+  <title>Bakır ped ve bileşen bacağı kesiti</title>
+  <desc>Üstünde ince koyu bir yüzey tabakası bulunan bakır pede dikey bir bileşen bacağı değiyor. Lehim metali bakır pede yayılmak yerine bacağın etrafında yuvarlak bir damla hâlinde toplanmış ve yüzeyle dik açı yapıyor.</desc>
+  <rect width="380" height="232" fill="#ffffff"/>
+
+  <!-- Kart gövdesi -->
+  <rect x="40" y="170" width="300" height="18" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <!-- Bakır ped -->
+  <rect x="70" y="152" width="240" height="18" fill="#c87d3b" stroke="#7c4a1d" stroke-width="1"/>
+  <!-- Koyu yüzey tabakası -->
+  <rect x="70" y="145" width="240" height="7" fill="#334155"/>
+
+  <!-- Bileşen bacağı (alt kısım) -->
+  <rect x="180" y="30" width="20" height="115" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Bacakta toplanmış lehim damlası -->
+  <ellipse cx="190" cy="112" rx="36" ry="32" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+  <path d="M168,97 Q178,89 190,90" fill="none" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Bacağın üst kısmı damlanın üstünde net görünsün -->
+  <rect x="180" y="30" width="20" height="54" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Etiketler -->
+  <text x="18" y="54" font-size="14" fill="#1e293b">Bileşen bacağı</text>
+  <line x1="126" y1="50" x2="177" y2="50" stroke="#475569" stroke-width="1.2"/>
+
+  <text x="256" y="110" font-size="14" fill="#1e293b">Lehim</text>
+  <line x1="252" y1="106" x2="229" y2="108" stroke="#475569" stroke-width="1.2"/>
+
+  <text x="18" y="216" font-size="14" fill="#1e293b">Yüzey tabakası</text>
+  <line x1="88" y1="199" x2="88" y2="150" stroke="#334155" stroke-width="1.2"/>
+
+  <text x="362" y="216" font-size="14" text-anchor="end" fill="#1e293b">Bakır ped</text>
+  <line x1="296" y1="199" x2="296" y2="162" stroke="#7c4a1d" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <title>Harflendirilmiş işlemci blok şeması</title>
+  <desc>Solda RAM kutusu, sağda İşlemci çerçevesi içinde K, L, M, N ve P harfli beş kutu bulunur. RAM ile K arasında çift yönlü veri oku, K ile L arasında çift yönlü sayı oku vardır. M kutusu RAM'e adres gönderir, RAM'den komut alır ve K ile L kutularına kesikli kontrol okları uzatır. N kutusu M'ye adres gönderir. En alttaki P kutusunun veri yolu yoktur; kesikli vuruş okları gönderir.</desc>
+  <rect width="400" height="310" fill="#ffffff" />
+  <defs>
+    <marker id="ok-t-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="ok-t-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+    </marker>
+    <marker id="ok-t-gri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  
+  <rect x="14" y="48" width="54" height="214" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+  <text x="41" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#78350f">RAM</text>
+
+  
+  <rect x="130" y="12" width="256" height="286" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="144" y="34" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b">İşlemci</text>
+
+  
+  <rect x="146" y="50" width="80" height="52" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="186" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0c4a6e">K</text>
+
+  
+  <rect x="290" y="50" width="80" height="52" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="330" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0c4a6e">L</text>
+
+  
+  <rect x="146" y="144" width="80" height="52" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="186" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0c4a6e">M</text>
+
+  
+  <rect x="290" y="144" width="80" height="52" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="330" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0c4a6e">N</text>
+
+  
+  <rect x="218" y="232" width="80" height="48" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="258" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0c4a6e">P</text>
+
+  
+  <line x1="70" y1="76" x2="144" y2="76" stroke="#334155" stroke-width="2" marker-start="url(#ok-t-koyu)" marker-end="url(#ok-t-koyu)" />
+  <text x="107" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">veri</text>
+
+  
+  <line x1="228" y1="76" x2="288" y2="76" stroke="#334155" stroke-width="2" marker-start="url(#ok-t-koyu)" marker-end="url(#ok-t-koyu)" />
+  <text x="258" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">sayı</text>
+
+  
+  <line x1="146" y1="158" x2="70" y2="158" stroke="#334155" stroke-width="2" marker-end="url(#ok-t-koyu)" />
+  <text x="107" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">adres</text>
+
+  <line x1="68" y1="184" x2="144" y2="184" stroke="#334155" stroke-width="2" marker-end="url(#ok-t-koyu)" />
+  <text x="107" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">komut</text>
+
+  
+  <line x1="290" y1="170" x2="228" y2="170" stroke="#334155" stroke-width="2" marker-end="url(#ok-t-koyu)" />
+  <text x="258" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">adres</text>
+
+  
+  <line x1="186" y1="144" x2="186" y2="104" stroke="#059669" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#ok-t-yesil)" />
+  <line x1="226" y1="148" x2="294" y2="104" stroke="#059669" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#ok-t-yesil)" />
+  <text x="250" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#047857">kontrol</text>
+
+  
+  <path d="M 258 232 L 258 212 L 204 212 L 204 198" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#ok-t-gri)" />
+  <path d="M 258 212 L 316 212 L 316 198" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#ok-t-gri)" />
+  <text x="286" y="227" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">vuruş</text>
+</svg>

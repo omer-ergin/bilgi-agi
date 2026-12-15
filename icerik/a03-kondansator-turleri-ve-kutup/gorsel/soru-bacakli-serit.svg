@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="14">
+  <title>Yandan görülen bacaklı bir kondansatör</title>
+  <desc>Yandan çizilmiş koyu lacivert silindirik bir bacaklı kondansatör. Gövdenin sağ kenarında boydan boya açık gri dikey bir şerit var; alttan çıkan iki bacak aynı uzunlukta.</desc>
+  <rect width="380" height="260" fill="#ffffff"/>
+  <rect x="132" y="28" width="116" height="154" rx="10" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <path d="M214 29 H238 A9 9 0 0 1 247 38 V172 A9 9 0 0 1 238 181 H214 Z" fill="#d1d5db"/>
+  <line x1="162" y1="182" x2="162" y2="236" stroke="#1e293b" stroke-width="3"/>
+  <line x1="218" y1="182" x2="218" y2="236" stroke="#1e293b" stroke-width="3"/>
+</svg>

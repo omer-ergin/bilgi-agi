@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284" width="400" height="284" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Anakart x16 yuva şeması</title>
+  <desc id="d2">Üç adet x16 boyutlu PCIe yuvasını gösteren anakart şeması: YUVA-1 işlemciye bağlı ve 5.0 x4 etiketli (temas çubuğunun dörtte biri dolu); YUVA-2 işlemciye bağlı ve 4.0 x8 etiketli (temas çubuğunun yarısı dolu); YUVA-3 yonga setine bağlı ve 2.0 x16 etiketli (temas çubuğunun tamamı dolu).</desc>
+  <rect width="400" height="284" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827">Anakart x16 yuva şeması</text>
+
+  
+  <rect x="12" y="42" width="110" height="122" rx="8" fill="#e8f1fb" stroke="#1d5fa7" stroke-width="2" />
+  <text x="67" y="108" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a5f">İşlemci</text>
+
+  
+  <line x1="67" y1="164" x2="67" y2="196" stroke="#6b7280" stroke-width="3" />
+  <text x="76" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4b5563">ortak yol</text>
+
+  
+  <rect x="12" y="196" width="110" height="58" rx="8" fill="#fdf3e3" stroke="#b4690e" stroke-width="2" />
+  <text x="67" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7c4508">Yonga seti</text>
+
+  
+  <line x1="122" y1="69" x2="166" y2="69" stroke="#1d5fa7" stroke-width="2.5" />
+  <line x1="122" y1="137" x2="166" y2="137" stroke="#1d5fa7" stroke-width="3" />
+  <line x1="122" y1="225" x2="166" y2="225" stroke="#b4690e" stroke-width="3.5" />
+
+  
+  <rect x="166" y="42" width="220" height="54" rx="6" fill="#f8fafc" stroke="#1d5fa7" stroke-width="1.5" />
+  <text x="180" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">YUVA-1 (x16 boy)</text>
+  <rect x="180" y="72" width="28" height="10" rx="2" fill="#1d5fa7" />
+  <rect x="210" y="72" width="82" height="10" rx="2" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="3 2" stroke-width="1" />
+  <text x="302" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d5fa7">5.0 x4</text>
+
+  
+  <rect x="166" y="110" width="220" height="54" rx="6" fill="#f8fafc" stroke="#1d5fa7" stroke-width="1.5" />
+  <text x="180" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">YUVA-2 (x16 boy)</text>
+  <rect x="180" y="140" width="56" height="10" rx="2" fill="#1d5fa7" />
+  <rect x="238" y="140" width="54" height="10" rx="2" fill="#e5e7eb" stroke="#9ca3af" stroke-dasharray="3 2" stroke-width="1" />
+  <text x="302" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d5fa7">4.0 x8</text>
+
+  
+  <rect x="166" y="196" width="220" height="58" rx="6" fill="#fffbeb" stroke="#b4690e" stroke-width="1.5" />
+  <text x="180" y="216" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827">YUVA-3 (x16 boy)</text>
+  <rect x="180" y="226" width="112" height="10" rx="2" fill="#b4690e" />
+  <text x="302" y="236" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b4690e">2.0 x16</text>
+
+  
+  <text x="200" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#374151">Koyu bölüm: bağlı hat, soluk: boş temas</text>
+</svg>

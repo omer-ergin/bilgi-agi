@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150">
+  <rect x="0" y="0" width="400" height="150" fill="#ffffff" />
+  <title>Depodan getirilen kablo makarasının kılıf baskısı</title>
+  <desc>Gri bir Ethernet kablosu kılıfı üzerinde CAT6A U/UTP SOLID CCA yazısı baskılıdır.</desc>
+
+  <text x="200" y="34" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#475569">Makara üzerindeki kablo kılıfı</text>
+
+  <rect x="18" y="56" width="364" height="54" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
+  <rect x="22" y="61" width="356" height="10" rx="4" fill="#e2e8f0" />
+
+  <text x="200" y="92" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#0f172a">CAT6A  U/UTP  SOLID  CCA</text>
+</svg>

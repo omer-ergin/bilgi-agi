@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 390">
+  <title>NPN BJT ve N kanallı MOSFET sembollerinden uç bulma</title>
+  <desc>Üst kutuda NPN BJT sembolü: dik çizgiye gelen uç baz B, oksuz eğik kol kolektör C, oklu eğik kol emitör E. Alt kutuda N kanallı MOSFET sembolü: kanaldan boşlukla ayrılan çizgi gate G, orta oklu çizginin birleştiği uç kaynak S, öteki kanal ucu dren D.</desc>
+  <rect width="380" height="390" fill="#ffffff"/>
+
+  <rect x="14" y="14" width="352" height="172" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 112H90"/>
+    <path d="M90 84V140" stroke-width="3.2"/>
+    <path d="M90 98L126 74V54"/>
+    <path d="M90 126L126 150V170"/>
+  </g>
+  <path d="M121 147L107 144L113 135Z" fill="#0369a1"/>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="28" y="38" font-size="15" font-weight="bold">NPN BJT</text>
+    <text x="34" y="117" font-size="16" font-weight="bold">B</text>
+    <text x="134" y="64" font-size="16" font-weight="bold">C</text>
+    <text x="134" y="168" font-size="16" font-weight="bold">E</text>
+    <text x="166" y="72" font-size="14">C: kolektör (oksuz)</text>
+    <text x="166" y="117" font-size="14">B: baz (dik çizgi)</text>
+    <text x="166" y="162" font-size="14" fill="#0369a1" font-weight="bold">E: emitör (oklu kol)</text>
+  </g>
+
+  <rect x="14" y="202" width="352" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g fill="none" stroke="#c2410c" stroke-width="3" stroke-linecap="round">
+    <path d="M54 302H82M82 272V332"/>
+  </g>
+  <g fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 266V282M96 294V310M96 322V338"/>
+    <path d="M96 274H126V244M96 330H126V360"/>
+  </g>
+  <path d="M106 302H126V330" fill="none" stroke="#0369a1" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M98 302L109 296V308Z" fill="#0369a1"/>
+  <circle cx="126" cy="330" r="3" fill="#0369a1"/>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="28" y="226" font-size="15" font-weight="bold">N kanallı MOSFET</text>
+    <text x="34" y="307" font-size="16" font-weight="bold" fill="#9a3412">G</text>
+    <text x="134" y="258" font-size="16" font-weight="bold">D</text>
+    <text x="134" y="356" font-size="16" font-weight="bold">S</text>
+    <text x="166" y="264" font-size="14">D: dren (diğer uç)</text>
+    <text x="166" y="307" font-size="14" fill="#9a3412" font-weight="bold">G: gate (ayrık çizgi)</text>
+    <text x="166" y="350" font-size="14" fill="#0369a1" font-weight="bold">S: kaynak (okun ucu)</text>
+  </g>
+</svg>

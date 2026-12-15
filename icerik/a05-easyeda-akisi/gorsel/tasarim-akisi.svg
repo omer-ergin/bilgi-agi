@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <title>EasyEDA şemadan üretime tasarım akışı ve kontrol kapıları</title>
+  <desc>Beş adımlı dikey akış: 1. Şema ve kütüphane, 2. PCB'ye aktarma, 3. Çerçeve ve yollar, 4. DRC denetimi, 5. Gerber, BOM, PnP. Üçüncü adımdan birinci adıma dönen ok, parça değişikliğinde şemadan güncellenmesini gösterir. Üretici sınırı DRC kutusuna girer, beşinci adımdan Gerbv kontrolüne çıkar.</desc>
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1" />
+    </marker>
+  </defs>
+
+  
+  <rect x="18" y="18" width="194" height="38" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="115" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Şema + kütüphane</text>
+
+  <rect x="18" y="74" width="194" height="38" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="115" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">2. PCB'ye aktarma</text>
+
+  <rect x="18" y="130" width="194" height="38" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="115" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">3. Çerçeve + yollar</text>
+
+  <rect x="18" y="186" width="194" height="38" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2" />
+  <text x="115" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">4. DRC denetimi</text>
+
+  <rect x="18" y="242" width="194" height="38" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="2" />
+  <text x="115" y="266" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5. Gerber, BOM, PnP</text>
+
+  
+  <line x1="115" y1="56" x2="115" y2="71" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <line x1="115" y1="112" x2="115" y2="127" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <line x1="115" y1="168" x2="115" y2="183" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <line x1="115" y1="224" x2="115" y2="239" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  
+  <path d="M 212 149 L 236 149 L 236 37 L 216 37" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ok-mavi)" />
+  <rect x="246" y="64" width="138" height="58" rx="6" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5" />
+  <text x="315" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0c4a6e">Parça değişirse</text>
+  <text x="315" y="109" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0c4a6e">şemadan aktar</text>
+
+  
+  <rect x="246" y="186" width="138" height="38" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="315" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Üretici sınırı</text>
+  <line x1="246" y1="205" x2="216" y2="205" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  
+  <rect x="246" y="242" width="138" height="38" rx="6" fill="#ecfdf5" stroke="#15803d" stroke-width="1.5" />
+  <text x="315" y="266" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Gerbv kontrolü</text>
+  <line x1="212" y1="261" x2="242" y2="261" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+
+  <text x="200" y="305" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Tek doğru kaynak: şema</text>
+</svg>

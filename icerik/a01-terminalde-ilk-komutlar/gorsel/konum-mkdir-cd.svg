@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 480">
+  <title>mkdir klasör oluşturur, cd çalışma klasörünü taşır</title>
+  <desc>Üç adımlı klasör ağacı diyagramı. Birinci adımda mkdir deney_02 komutuyla veriler altında yeni deney_02 klasörü açılır, ancak Buradasın göstergesi veriler üzerinde kalır. İkinci adımda cd deney_02 ile gösterge deney_02 içine taşınır. Üçüncü adımda cd .. ile gösterge yeniden veriler klasörüne çıkar ve deney_02 klasörü yerinde kalır.</desc>
+  <rect width="380" height="480" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Adım 1 -->
+    <text x="18" y="34" font-size="15" font-weight="bold">1. mkdir deney_02</text>
+    <rect x="18" y="48" width="110" height="34" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+    <text x="34" y="70" font-family="monospace" font-size="15">veriler</text>
+    <path d="M 42 82 V 113 H 70" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="70" y="96" width="120" height="34" rx="6" fill="#f0f9ff" stroke="#0284c7" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="86" y="118" font-family="monospace" font-size="15">deney_02</text>
+    <path d="M 150 65 H 134" fill="none" stroke="#0369a1" stroke-width="2"/>
+    <polygon points="132,65 140,60 140,70" fill="#0369a1"/>
+    <rect x="150" y="50" width="120" height="30" rx="15" fill="#0369a1"/>
+    <text x="210" y="70" fill="#ffffff" font-weight="bold" text-anchor="middle">Buradasın</text>
+    <text x="202" y="118" fill="#0369a1">Yeni klasör açıldı</text>
+    <line x1="18" y1="148" x2="362" y2="148" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Adım 2 -->
+    <text x="18" y="178" font-size="15" font-weight="bold">2. cd deney_02</text>
+    <rect x="18" y="192" width="110" height="34" rx="6" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <text x="34" y="214" font-family="monospace" font-size="15">veriler</text>
+    <path d="M 42 226 V 257 H 70" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="70" y="240" width="120" height="34" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+    <text x="86" y="262" font-family="monospace" font-size="15">deney_02</text>
+    <path d="M 212 257 H 196" fill="none" stroke="#0369a1" stroke-width="2"/>
+    <polygon points="194,257 202,252 202,262" fill="#0369a1"/>
+    <rect x="212" y="242" width="120" height="30" rx="15" fill="#0369a1"/>
+    <text x="272" y="262" fill="#ffffff" font-weight="bold" text-anchor="middle">Buradasın</text>
+    <line x1="18" y1="292" x2="362" y2="292" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Adım 3 -->
+    <text x="18" y="322" font-size="15" font-weight="bold">3. cd ..</text>
+    <rect x="18" y="336" width="110" height="34" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+    <text x="34" y="358" font-family="monospace" font-size="15">veriler</text>
+    <path d="M 42 370 V 401 H 70" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="70" y="384" width="120" height="34" rx="6" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <text x="86" y="406" font-family="monospace" font-size="15">deney_02</text>
+    <path d="M 150 353 H 134" fill="none" stroke="#0369a1" stroke-width="2"/>
+    <polygon points="132,353 140,348 140,358" fill="#0369a1"/>
+    <rect x="150" y="338" width="120" height="30" rx="15" fill="#0369a1"/>
+    <text x="210" y="358" fill="#ffffff" font-weight="bold" text-anchor="middle">Buradasın</text>
+    <text x="202" y="406" fill="#475569">Klasör yerinde kalır</text>
+
+    <!-- Alt özet -->
+    <text x="18" y="454" fill="#334155" font-weight="bold">mkdir açar, cd taşır; cd .. üste çıkar.</text>
+  </g>
+</svg>

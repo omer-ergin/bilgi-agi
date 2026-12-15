@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 540" font-family="sans-serif" font-size="14">
+  <title>Yaygın THT ve SMD kılıfların üstten ve alttan görünüşü</title>
+  <desc>Altı yaygın kılıf kutular içinde gösterilir: DIP iki uzun kenarda delikli bacaklıdır; çip 0805 iki ucu metal kaplı dikdörtgen bloktur; SOT-23 bir kenarda 1 karşıda 2 bacaklıdır; SOIC iki uzun kenarda dışa kıvrık bacaklıdır; QFP dört kenarda dışa kıvrık bacaklıdır; QFN alttan görünüşte dört kenar içi düz pad'ler ve ortada kare termal pad taşır.</desc>
+  <rect width="380" height="540" fill="#ffffff"/>
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Yaygın kılıfların görünüşü</text>
+
+  <!-- 1: DIP -->
+  <rect x="16" y="44" width="168" height="150" rx="6" fill="#f8f9fa" stroke="#d0d7de"/>
+  <text x="100" y="68" text-anchor="middle" font-weight="bold" fill="#1a1a1a">DIP (THT)</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1">
+    <rect x="64" y="80" width="10" height="16"/><rect x="84" y="80" width="10" height="16"/>
+    <rect x="104" y="80" width="10" height="16"/><rect x="124" y="80" width="10" height="16"/>
+    <rect x="64" y="138" width="10" height="16"/><rect x="84" y="138" width="10" height="16"/>
+    <rect x="104" y="138" width="10" height="16"/><rect x="124" y="138" width="10" height="16"/>
+  </g>
+  <rect x="54" y="96" width="92" height="42" rx="3" fill="#2f343a"/>
+  <path d="M54 109 A8 8 0 0 1 54 125" fill="#f8f9fa"/>
+  <text x="100" y="178" text-anchor="middle" fill="#333333">2 kenar, 2,54 mm</text>
+
+  <!-- 2: 0805 -->
+  <rect x="196" y="44" width="168" height="150" rx="6" fill="#f8f9fa" stroke="#d0d7de"/>
+  <text x="280" y="68" text-anchor="middle" font-weight="bold" fill="#1a1a1a">Çip (ör. 0805)</text>
+  <rect x="236" y="99" width="18" height="36" fill="#9aa2ac" stroke="#333333" stroke-width="1"/>
+  <rect x="306" y="99" width="18" height="36" fill="#9aa2ac" stroke="#333333" stroke-width="1"/>
+  <rect x="252" y="99" width="56" height="36" fill="#2f343a"/>
+  <text x="280" y="178" text-anchor="middle" fill="#333333">2 uçlu SMD blok</text>
+
+  <!-- 3: SOT-23 -->
+  <rect x="16" y="206" width="168" height="150" rx="6" fill="#f8f9fa" stroke="#d0d7de"/>
+  <text x="100" y="230" text-anchor="middle" font-weight="bold" fill="#1a1a1a">SOT-23 (SMD)</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1">
+    <rect x="93" y="242" width="14" height="20"/>
+    <rect x="72" y="298" width="14" height="20"/>
+    <rect x="114" y="298" width="14" height="20"/>
+  </g>
+  <rect x="62" y="262" width="76" height="36" rx="2" fill="#2f343a"/>
+  <text x="100" y="340" text-anchor="middle" fill="#333333">1+2 (ya da 5-6)</text>
+
+  <!-- 4: SOIC -->
+  <rect x="196" y="206" width="168" height="150" rx="6" fill="#f8f9fa" stroke="#d0d7de"/>
+  <text x="280" y="230" text-anchor="middle" font-weight="bold" fill="#1a1a1a">SOIC (SMD)</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1">
+    <rect x="244" y="242" width="10" height="18"/><rect x="264" y="242" width="10" height="18"/>
+    <rect x="284" y="242" width="10" height="18"/><rect x="304" y="242" width="10" height="18"/>
+    <rect x="244" y="300" width="10" height="18"/><rect x="264" y="300" width="10" height="18"/>
+    <rect x="284" y="300" width="10" height="18"/><rect x="304" y="300" width="10" height="18"/>
+  </g>
+  <rect x="234" y="260" width="92" height="40" rx="2" fill="#2f343a"/>
+  <circle cx="244" cy="290" r="4" fill="#d0d7de"/>
+  <text x="280" y="340" text-anchor="middle" fill="#333333">2 kenar bacaklı</text>
+
+  <!-- 5: QFP -->
+  <rect x="16" y="368" width="168" height="156" rx="6" fill="#f8f9fa" stroke="#d0d7de"/>
+  <text x="100" y="392" text-anchor="middle" font-weight="bold" fill="#1a1a1a">QFP (SMD)</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1">
+    <rect x="76" y="402" width="7" height="14"/><rect x="90" y="402" width="7" height="14"/>
+    <rect x="103" y="402" width="7" height="14"/><rect x="117" y="402" width="7" height="14"/>
+    <rect x="76" y="476" width="7" height="14"/><rect x="90" y="476" width="7" height="14"/>
+    <rect x="103" y="476" width="7" height="14"/><rect x="117" y="476" width="7" height="14"/>
+    <rect x="56" y="422" width="14" height="7"/><rect x="56" y="436" width="14" height="7"/>
+    <rect x="56" y="449" width="14" height="7"/><rect x="56" y="463" width="14" height="7"/>
+    <rect x="130" y="422" width="14" height="7"/><rect x="130" y="436" width="14" height="7"/>
+    <rect x="130" y="449" width="14" height="7"/><rect x="130" y="463" width="14" height="7"/>
+  </g>
+  <rect x="70" y="416" width="60" height="60" rx="2" fill="#2f343a"/>
+  <circle cx="80" cy="466" r="4" fill="#d0d7de"/>
+  <text x="100" y="510" text-anchor="middle" fill="#333333">4 kenar bacaklı</text>
+
+  <!-- 6: QFN (alttan) -->
+  <rect x="196" y="368" width="168" height="156" rx="6" fill="#f8f9fa" stroke="#d0d7de"/>
+  <text x="280" y="392" text-anchor="middle" font-weight="bold" fill="#1a1a1a">QFN (alttan)</text>
+  <rect x="242" y="408" width="76" height="76" rx="2" fill="#2f343a"/>
+  <g fill="#b0b8c1">
+    <rect x="254" y="410" width="8" height="11"/><rect x="268" y="410" width="8" height="11"/>
+    <rect x="282" y="410" width="8" height="11"/><rect x="296" y="410" width="8" height="11"/>
+    <rect x="254" y="471" width="8" height="11"/><rect x="268" y="471" width="8" height="11"/>
+    <rect x="282" y="471" width="8" height="11"/><rect x="296" y="471" width="8" height="11"/>
+    <rect x="244" y="422" width="11" height="8"/><rect x="244" y="436" width="11" height="8"/>
+    <rect x="244" y="450" width="11" height="8"/><rect x="244" y="464" width="11" height="8"/>
+    <rect x="305" y="422" width="11" height="8"/><rect x="305" y="436" width="11" height="8"/>
+    <rect x="305" y="450" width="11" height="8"/><rect x="305" y="464" width="11" height="8"/>
+    <rect x="264" y="430" width="32" height="32"/>
+  </g>
+  <text x="280" y="510" text-anchor="middle" fill="#333333">Pad'ler altta</text>
+</svg>

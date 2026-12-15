@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 436">
+  <title>Masaüstü anakart yuvaları ve RAM modülü görünümü</title>
+  <desc>Üst bölümde masaüstü anakartın temel yuvaları gösterilir: sol üstte arka port bloğu, orta üstte mandallı kare CPU soketi, sağında dört uzun ince DIMM bellek yuvası, sağ kenarda çok pinli PSU güç girişi, alt kısımda uzun yatay harici GPU genişletme yuvası ve depolama bağlantısı. Alt bölümde ise üstünde sekiz bellek yongası, alt kenarında ortadan kaçık çentikli metal temas şeridi bulunan bir RAM modülü yer alır.</desc>
+  <rect x="0" y="0" width="380" height="436" fill="#ffffff"/>
+
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="190" y="24" text-anchor="middle" font-size="15" font-weight="bold">Anakart yuvaları ve RAM modülü</text>
+
+    <!-- Anakart gövdesi -->
+    <rect x="16" y="36" width="348" height="256" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+    <!-- Arka port bloğu -->
+    <rect x="26" y="48" width="32" height="96" rx="2" fill="#334155"/>
+    <text x="26" y="164" font-size="14" fill="#334155">Arka</text>
+    <text x="26" y="181" font-size="14" fill="#334155">portlar</text>
+
+    <!-- CPU soketi ve mandal -->
+    <rect x="94" y="50" width="82" height="82" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+    <rect x="106" y="62" width="58" height="58" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+    <g fill="#475569">
+      <circle cx="116" cy="72" r="2"/><circle cx="128" cy="72" r="2"/><circle cx="140" cy="72" r="2"/><circle cx="152" cy="72" r="2"/>
+      <circle cx="116" cy="84" r="2"/><circle cx="128" cy="84" r="2"/><circle cx="140" cy="84" r="2"/><circle cx="152" cy="84" r="2"/>
+      <circle cx="116" cy="96" r="2"/><circle cx="128" cy="96" r="2"/><circle cx="140" cy="96" r="2"/><circle cx="152" cy="96" r="2"/>
+      <circle cx="116" cy="108" r="2"/><circle cx="128" cy="108" r="2"/><circle cx="140" cy="108" r="2"/><circle cx="152" cy="108" r="2"/>
+    </g>
+    <path d="M87 56V138H98" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="135" y="156" text-anchor="middle" font-size="14" font-weight="bold">CPU soketi</text>
+
+    <!-- DIMM (RAM) yuvaları -->
+    <g fill="#0369a1">
+      <rect x="200" y="48" width="8" height="114" rx="1"/>
+      <rect x="215" y="48" width="8" height="114" rx="1"/>
+      <rect x="230" y="48" width="8" height="114" rx="1"/>
+      <rect x="245" y="48" width="8" height="114" rx="1"/>
+    </g>
+    <g fill="#ffffff">
+      <rect x="200" y="112" width="8" height="5"/>
+      <rect x="215" y="112" width="8" height="5"/>
+      <rect x="230" y="112" width="8" height="5"/>
+      <rect x="245" y="112" width="8" height="5"/>
+    </g>
+    <text x="226" y="184" text-anchor="middle" font-size="14" font-weight="bold" fill="#0369a1">DIMM (RAM)</text>
+
+    <!-- PSU güç girişi -->
+    <rect x="322" y="56" width="26" height="84" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+    <g fill="#047857">
+      <rect x="326" y="62" width="6" height="6"/><rect x="336" y="62" width="6" height="6"/>
+      <rect x="326" y="74" width="6" height="6"/><rect x="336" y="74" width="6" height="6"/>
+      <rect x="326" y="86" width="6" height="6"/><rect x="336" y="86" width="6" height="6"/>
+      <rect x="326" y="98" width="6" height="6"/><rect x="336" y="98" width="6" height="6"/>
+      <rect x="326" y="110" width="6" height="6"/><rect x="336" y="110" width="6" height="6"/>
+      <rect x="326" y="122" width="6" height="6"/><rect x="336" y="122" width="6" height="6"/>
+    </g>
+    <text x="352" y="160" text-anchor="end" font-size="14" font-weight="bold" fill="#047857">PSU</text>
+    <text x="352" y="177" text-anchor="end" font-size="14" fill="#047857">girişi</text>
+
+    <!-- Harici GPU genişletme yuvası -->
+    <rect x="48" y="218" width="212" height="16" rx="2" fill="#b45309"/>
+    <rect x="102" y="218" width="6" height="16" fill="#ffffff"/>
+    <text x="154" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#92400e">Harici GPU yuvası</text>
+
+    <!-- SSD bağlantısı -->
+    <rect x="288" y="218" width="58" height="16" rx="2" fill="#334155"/>
+    <text x="317" y="256" text-anchor="middle" font-size="14" font-weight="bold">SSD</text>
+
+    <!-- RAM modülü alt detay -->
+    <text x="190" y="320" text-anchor="middle" font-size="14" font-weight="bold">RAM modülü (çentikli temas kenarı)</text>
+    <path d="M24 336H356V378A7 7 0 0 0 356 392V412H208V400H198V412H24V392A7 7 0 0 0 24 378Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+    <g fill="#334155">
+      <rect x="36" y="348" width="30" height="36"/><rect x="74" y="348" width="30" height="36"/>
+      <rect x="112" y="348" width="30" height="36"/><rect x="150" y="348" width="30" height="36"/>
+      <rect x="194" y="348" width="30" height="36"/><rect x="232" y="348" width="30" height="36"/>
+      <rect x="270" y="348" width="30" height="36"/><rect x="308" y="348" width="30" height="36"/>
+    </g>
+    <g fill="#ca8a04">
+      <rect x="32" y="396" width="5" height="14"/><rect x="42" y="396" width="5" height="14"/><rect x="52" y="396" width="5" height="14"/><rect x="62" y="396" width="5" height="14"/>
+      <rect x="72" y="396" width="5" height="14"/><rect x="82" y="396" width="5" height="14"/><rect x="92" y="396" width="5" height="14"/><rect x="102" y="396" width="5" height="14"/>
+      <rect x="112" y="396" width="5" height="14"/><rect x="122" y="396" width="5" height="14"/><rect x="132" y="396" width="5" height="14"/><rect x="142" y="396" width="5" height="14"/>
+      <rect x="152" y="396" width="5" height="14"/><rect x="162" y="396" width="5" height="14"/><rect x="172" y="396" width="5" height="14"/><rect x="182" y="396" width="5" height="14"/>
+      <rect x="214" y="396" width="5" height="14"/><rect x="224" y="396" width="5" height="14"/><rect x="234" y="396" width="5" height="14"/><rect x="244" y="396" width="5" height="14"/>
+      <rect x="254" y="396" width="5" height="14"/><rect x="264" y="396" width="5" height="14"/><rect x="274" y="396" width="5" height="14"/><rect x="284" y="396" width="5" height="14"/>
+      <rect x="294" y="396" width="5" height="14"/><rect x="304" y="396" width="5" height="14"/><rect x="314" y="396" width="5" height="14"/><rect x="324" y="396" width="5" height="14"/>
+      <rect x="334" y="396" width="5" height="14"/><rect x="344" y="396" width="5" height="14"/>
+    </g>
+  </g>
+</svg>

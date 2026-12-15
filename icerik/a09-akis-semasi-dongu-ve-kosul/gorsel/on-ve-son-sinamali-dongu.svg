@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 412" font-family="sans-serif" font-size="14">
+  <title>Ön sınamalı ve son sınamalı döngü karşılaştırması</title>
+  <desc>Üst bölümde ön sınamalı döngüde akış önce koşul eşkenar dörtgenine girer; Evet oku adıma gidip tekrar koşula döner, Hayır oku doğrudan çıkışa gider. Alt bölümde son sınamalı döngüde akış önce adıma girer, sonra koşul sınanır; Evet oku adıma geri döner, Hayır oku çıkışa gider.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="412" fill="#ffffff"/>
+
+  <!-- Ust panel: On sinamali -->
+  <rect x="12" y="12" width="356" height="184" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="190" y="36" text-anchor="middle" font-weight="bold" fill="#0f172a">Ön sınamalı döngü (0 veya daha çok tur)</text>
+
+  <polygon points="114,78 172,112 114,146 56,112" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="114" y="117" text-anchor="middle" fill="#0f172a">Koşul?</text>
+
+  <rect x="226" y="92" width="104" height="40" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="278" y="117" text-anchor="middle" fill="#0f172a">Adım</text>
+
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <line x1="24" y1="112" x2="54" y2="112" marker-end="url(#ok)"/>
+    <line x1="172" y1="112" x2="224" y2="112" marker-end="url(#ok)"/>
+    <path d="M114,146 V174 H208" marker-end="url(#ok)"/>
+  </g>
+  <path d="M278,92 V60 H114 V76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <text x="198" y="104" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="150" y="166" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+  <text x="236" y="179" text-anchor="middle" fill="#0f172a">Çıkış</text>
+
+  <!-- Alt panel: Son sinamali -->
+  <rect x="12" y="208" width="356" height="192" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="190" y="232" text-anchor="middle" font-weight="bold" fill="#0f172a">Son sınamalı döngü (en az 1 tur)</text>
+
+  <rect x="52" y="296" width="96" height="40" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="100" y="321" text-anchor="middle" fill="#0f172a">Adım</text>
+
+  <polygon points="244,282 302,316 244,350 186,316" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="244" y="321" text-anchor="middle" fill="#0f172a">Koşul?</text>
+
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <line x1="22" y1="316" x2="50" y2="316" marker-end="url(#ok)"/>
+    <line x1="148" y1="316" x2="184" y2="316" marker-end="url(#ok)"/>
+    <path d="M244,350 V376 H302" marker-end="url(#ok)"/>
+  </g>
+  <path d="M244,282 V264 H100 V294" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <text x="172" y="258" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="272" y="368" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+  <text x="332" y="381" text-anchor="middle" fill="#0f172a">Çıkış</text>
+</svg>

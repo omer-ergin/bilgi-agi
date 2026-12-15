@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="226" viewBox="0 0 400 226">
+  <rect width="400" height="226" fill="#ffffff" />
+  <title>Sensör çıkışı osiloskop görüntüsü</title>
+  <desc>Gerilim 0 V ile 3,3 V arasında gösteriliyor. Sol yarıda akış düşükken dalga 0 V ve 3,3 V arasında dik basamaklarla inip çıkıyor ve üstte kısa süre kalıyor. Sağ yarıda akış yüksekken alt ve üst gerilim seviyeleri değişmeden kalıyor, yalnız üstte kalınan süre belirgin biçimde uzuyor.</desc>
+
+  <text x="142" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Akış düşük</text>
+  <text x="298" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Akış yüksek</text>
+
+  <line x1="64" y1="50" x2="376" y2="50" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4" />
+  <line x1="220" y1="36" x2="220" y2="182" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" />
+
+  <line x1="64" y1="42" x2="64" y2="182" stroke="#475569" stroke-width="1.5" />
+  <line x1="64" y1="182" x2="376" y2="182" stroke="#475569" stroke-width="1.5" />
+
+  <text x="58" y="55" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3,3 V</text>
+  <text x="58" y="187" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0 V</text>
+
+  <path d="M 68 178 L 76 178 L 78 50 L 96 50 L 98 178 L 150 178 L 152 50 L 170 50 L 172 178 L 230 178 L 232 50 L 284 50 L 286 178 L 304 178 L 306 50 L 358 50 L 360 178 L 372 178" fill="none" stroke="#0f172a" stroke-width="2.8" />
+  <text x="374" y="208" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Zaman →</text>
+</svg>

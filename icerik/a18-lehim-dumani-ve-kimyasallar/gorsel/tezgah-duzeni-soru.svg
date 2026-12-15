@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Lehim tezgâhı kurulum şeması</title>
+  <desc id="d3">Lehim tezgâhı şeması. Üst sol kutuda talimat 310 °C ve havya ayarı 310 °C yazıyor. Üst sağ kutuda oda penceresi açık belirtiliyor. Tezgâhta 60 mm çaplı oynar kollu emme ağzı lehim noktasından 190 mm uzakta duruyor ve duman lehim noktasından yukarı doğru yükseliyor.</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+
+  <defs>
+    <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="a-both" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect x="12" y="12" width="376" height="256" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Üst durum kutuları -->
+  <rect x="24" y="24" width="174" height="52" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="34" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Talimat: 310 °C</text>
+  <text x="34" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Havya: 310 °C</text>
+
+  <rect x="212" y="24" width="164" height="52" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="224" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Oda penceresi:</text>
+  <text x="224" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Açık</text>
+
+  <!-- Tezgâh çizgisi -->
+  <line x1="24" y1="214" x2="376" y2="214" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Kart ve lehim noktası -->
+  <rect x="34" y="204" width="84" height="10" rx="2" fill="#334155"/>
+  <circle cx="88" cy="202" r="5" fill="#d97706"/>
+  <line x1="28" y1="168" x2="72" y2="192" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <line x1="72" y1="192" x2="86" y2="201" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Yükselen duman (nötr gri) -->
+  <path d="M84,194 C78,170 90,148 84,122" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a-slate)"/>
+  <path d="M93,194 C99,170 87,148 93,122" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a-slate)"/>
+  <text x="108" y="144" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Duman</text>
+
+  <!-- Emme ağzı (uzak) -->
+  <polygon points="282,158 314,170 314,192 282,204" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="314" y="170" width="54" height="22" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <text x="268" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Emme ağzı</text>
+  <text x="268" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">çap: 60 mm</text>
+
+  <!-- Mesafe ölçüsü -->
+  <line x1="88" y1="220" x2="88" y2="238" stroke="#334155" stroke-width="1.4"/>
+  <line x1="282" y1="210" x2="282" y2="238" stroke="#334155" stroke-width="1.4"/>
+  <line x1="94" y1="230" x2="276" y2="230" stroke="#334155" stroke-width="1.6" marker-start="url(#a-both)" marker-end="url(#a-both)"/>
+  <text x="185" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Mesafe: 190 mm</text>
+</svg>

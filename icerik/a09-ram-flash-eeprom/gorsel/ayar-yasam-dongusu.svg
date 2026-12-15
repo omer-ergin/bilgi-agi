@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286">
+  <rect width="400" height="286" fill="#ffffff"/>
+  <title>Ayarın RAM ve Flash arasındaki yolculuğu</title>
+  <desc>Üstte uçucu RAM kutusu ve altta kalıcı Flash/NVS kutusu. Soldaki aşağı ok kaydetme ve nvs_commit ile ayarı Flash'a aktarır; sağdaki yukarı ok açılışta kayıtlı ayarı RAM'e geri yükler.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#1a202c">Ayarın RAM ve Flash yolculuğu</text>
+
+  <!-- RAM box -->
+  <rect x="16" y="42" width="368" height="72" rx="8" fill="#edf4fc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="30" y="68" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a365d">RAM (uçucu)</text>
+  <text x="30" y="94" font-family="sans-serif" font-size="14" fill="#2d3748">Çalışma kopyası: 37 °C</text>
+  <rect x="226" y="58" width="146" height="40" rx="6" fill="#fde8e8" stroke="#c53030" stroke-width="1.2"/>
+  <text x="299" y="83" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#9b2c2c">Kesintide gider</text>
+
+  <!-- Left down arrow: Kaydet + nvs_commit() -->
+  <line x1="46" y1="118" x2="46" y2="188" stroke="#b7791f" stroke-width="2.5"/>
+  <polygon points="39,184 53,184 46,196" fill="#b7791f"/>
+  <text x="62" y="148" font-family="sans-serif" font-size="14" font-weight="700" fill="#975a16">Kaydet +</text>
+  <text x="62" y="169" font-family="sans-serif" font-size="14" fill="#975a16">nvs_commit()</text>
+
+  <!-- Right up arrow: Açılışta geri oku -->
+  <line x1="354" y1="194" x2="354" y2="124" stroke="#2f855a" stroke-width="2.5"/>
+  <polygon points="347,128 361,128 354,116" fill="#2f855a"/>
+  <text x="338" y="148" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#276749">Açılışta</text>
+  <text x="338" y="169" text-anchor="end" font-family="sans-serif" font-size="14" fill="#276749">geri oku</text>
+
+  <!-- Flash/NVS box -->
+  <rect x="16" y="198" width="368" height="72" rx="8" fill="#fef7e6" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="30" y="224" font-family="sans-serif" font-size="15" font-weight="700" fill="#744210">Flash / NVS (kalıcı)</text>
+  <text x="30" y="250" font-family="sans-serif" font-size="14" fill="#2d3748">Kayıtlı hedef: 37 °C</text>
+  <rect x="226" y="214" width="146" height="40" rx="6" fill="#eaf7ef" stroke="#2f855a" stroke-width="1.2"/>
+  <text x="299" y="239" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#276749">Kesintide kalır</text>
+</svg>

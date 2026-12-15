@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+  <title>10 bacaklı entegre, üstten görünüm</title>
+  <desc>Yatay duran 10 bacaklı bir entegre üstten görünüyor: üst kenarda 5, alt kenarda 5 bacak sıralı; sağ kısa kenarın ortasında yarım ay biçimli oyuk bulunuyor. Bacaklarda numara yok.</desc>
+  <rect width="360" height="250" fill="#ffffff"/>
+  <g fill="#cbd5e1" stroke="#334155">
+    <rect x="88" y="61" width="14" height="24"/><rect x="128" y="61" width="14" height="24"/>
+    <rect x="168" y="61" width="14" height="24"/><rect x="208" y="61" width="14" height="24"/>
+    <rect x="248" y="61" width="14" height="24"/>
+    <rect x="88" y="165" width="14" height="24"/><rect x="128" y="165" width="14" height="24"/>
+    <rect x="168" y="165" width="14" height="24"/><rect x="208" y="165" width="14" height="24"/>
+    <rect x="248" y="165" width="14" height="24"/>
+  </g>
+  <rect x="65" y="85" width="230" height="80" rx="4" fill="#334155"/>
+  <path d="M295 111A14 14 0 0 0 295 139Z" fill="#ffffff"/>
+</svg>

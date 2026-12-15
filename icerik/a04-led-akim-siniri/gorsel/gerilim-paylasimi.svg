@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff"/>
+  <title>Seri LED devresinde gerilim paylaşımı ve ortak akım</title>
+  <desc>Solda Vs besleme, seri direnç R, LED ve GND hattından oluşan tek kollu devre ve ortak If akım yönü; sağda toplam Vs geriliminin dirençte kalan Vr = Vs − Vf ve LED uçlarındaki Vf olarak ikiye bölündüğünü gösteren dikey çubuk.</desc>
+
+  <!-- Sol taraf: Seri devre şeması -->
+  <text x="95" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Vs</text>
+  <circle cx="95" cy="42" r="4" fill="#1e293b"/>
+  <line x1="95" y1="46" x2="95" y2="68" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- Üst akım oku -->
+  <line x1="54" y1="54" x2="54" y2="82" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="54,88 49,78 59,78" fill="#dc2626"/>
+  <text x="42" y="75" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">If</text>
+
+  <!-- Seri direnç R -->
+  <rect x="83" y="68" width="24" height="56" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <text x="118" y="101" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">R</text>
+  <line x1="95" y1="124" x2="95" y2="150" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- LED sembolü -->
+  <polygon points="81,150 109,150 95,176" fill="#fef2f2" stroke="#1e293b" stroke-width="2"/>
+  <line x1="81" y1="176" x2="109" y2="176" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- Işık okları -->
+  <line x1="114" y1="154" x2="127" y2="165" stroke="#dc2626" stroke-width="1.8"/>
+  <polygon points="131,168 122,166 127,160" fill="#dc2626"/>
+  <line x1="114" y1="166" x2="127" y2="177" stroke="#dc2626" stroke-width="1.8"/>
+  <polygon points="131,180 122,178 127,172" fill="#dc2626"/>
+  <text x="137" y="172" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">LED</text>
+
+  <!-- Alt akım oku -->
+  <line x1="54" y1="178" x2="54" y2="202" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="54,208 49,198 59,198" fill="#dc2626"/>
+  <text x="42" y="198" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">If</text>
+
+  <!-- GND hattı -->
+  <line x1="95" y1="176" x2="95" y2="212" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="79" y1="212" x2="111" y2="212" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="84" y1="219" x2="106" y2="219" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="90" y1="226" x2="100" y2="226" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="95" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">GND</text>
+
+  <!-- Sağ taraf: Gerilim paylaşımı çubuğu -->
+  <text x="308" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Gerilim paylaşımı</text>
+
+  <!-- Toplam Vs ayracı -->
+  <path d="M 228 48 L 220 48 L 220 212 L 228 212" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <text x="212" y="135" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Vs</text>
+
+  <!-- Direnç gerilimi bloğu -->
+  <rect x="234" y="48" width="148" height="96" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="308" y="86" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">Dirençte kalan</text>
+  <text x="308" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">Vr = Vs − Vf</text>
+
+  <!-- LED gerilimi bloğu -->
+  <rect x="234" y="148" width="148" height="64" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="308" y="175" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#991b1b">LED uçları</text>
+  <text x="308" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="bold" fill="#7f1d1d">Vf</text>
+
+  <!-- Alt özet -->
+  <text x="308" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#334155">Tek yol → aynı If</text>
+</svg>
+

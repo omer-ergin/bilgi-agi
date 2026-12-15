@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+  <title>Ayrışmış dallarda push reddi ve pull sonrası birleştirme</title>
+  <desc>Üst bölümde C1 ortak atasından ayrılan C2 (origin sunucu) ve C3 (yerel main) dalları gösterilir; bu durumda git push reddedilir. Alt bölümde git pull sonrası C2 ve C3, M birleştirme commit'inde birleşir; ardından git push ile C3 ve M sunucuya gönderilir.</desc>
+  <rect width="400" height="284" fill="#ffffff" />
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">1. Ayrışma: git push reddedilir</text>
+
+  <line x1="72" y1="80" x2="138" y2="63" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+  <line x1="72" y1="88" x2="138" y2="105" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+
+  <circle cx="56" cy="84" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="56" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C1</text>
+  <text x="56" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">ortak ata</text>
+
+  <circle cx="158" cy="58" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <text x="158" y="63" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">C2</text>
+  <text x="184" y="63" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">origin (sunucu)</text>
+
+  <circle cx="158" cy="110" r="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="158" y="115" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">C3</text>
+  <text x="184" y="115" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">yerel main</text>
+
+  <line x1="16" y1="142" x2="384" y2="142" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="16" y="168" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">2. git pull, ardından git push</text>
+
+  <line x1="72" y1="219" x2="127" y2="203" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+  <line x1="72" y1="229" x2="127" y2="245" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+  <line x1="162" y1="203" x2="219" y2="219" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+  <line x1="162" y1="245" x2="219" y2="229" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+
+  <circle cx="56" cy="224" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="56" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C1</text>
+
+  <circle cx="146" cy="198" r="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <text x="146" y="203" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">C2</text>
+
+  <circle cx="146" cy="250" r="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="146" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">C3</text>
+
+  <circle cx="238" cy="224" r="16" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <text x="238" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">M</text>
+
+  <text x="264" y="218" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">main ve origin</text>
+  <text x="264" y="238" font-family="sans-serif" font-size="14" fill="#475569">C3 ile M gider</text>
+</svg>

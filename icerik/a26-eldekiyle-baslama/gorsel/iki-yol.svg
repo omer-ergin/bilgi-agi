@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 430" width="380" height="430" role="img" aria-labelledby="svg-title svg-desc">
+  <rect width="380" height="430" fill="#ffffff"/>
+  <title id="svg-title">Klasik plan ile eldekiyle yol alma karşılaştırması</title>
+  <desc id="svg-desc">Üst kutuda hedeften başlayan klasik planın üç adımı (sabit hedef ve kazanç tahmini, bütçe ve onay bekleme, büyük kurulum ve belirsiz getiri), alt kutuda eldekiyle yol almanın dört adımlı döngüsü (eldeki imkânı say, kayıp sınırını belirle, en küçük adımı dene, sürpriz ve taahhütle büyüt) gösterilir.</desc>
+
+  <!-- Panel 1: Klasik plan -->
+  <rect x="14" y="14" width="352" height="172" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569">Klasik plan (hedeften)</text>
+
+  <rect x="28" y="50" width="324" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="190" y="71" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">1. Sabit hedef ve kazanç tahmini</text>
+
+  <line x1="190" y1="82" x2="190" y2="90" stroke="#94a3b8" stroke-width="1.8"/>
+  <polygon points="185,88 195,88 190,94" fill="#94a3b8"/>
+
+  <rect x="28" y="94" width="324" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="190" y="115" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">2. Bütçe ve onay bekle</text>
+
+  <line x1="190" y1="126" x2="190" y2="134" stroke="#94a3b8" stroke-width="1.8"/>
+  <polygon points="185,132 195,132 190,138" fill="#94a3b8"/>
+
+  <rect x="28" y="138" width="324" height="32" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="190" y="159" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">3. Büyük kurulum, belirsiz getiri</text>
+
+  <!-- Panel 2: Eldekiyle yol alma -->
+  <rect x="14" y="200" width="352" height="216" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="28" y="224" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Eldekiyle yol alma (eldekinden)</text>
+
+  <rect x="28" y="236" width="290" height="32" rx="6" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="173" y="257" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#0f172a">1. Eldeki imkânı say</text>
+
+  <line x1="173" y1="268" x2="173" y2="276" stroke="#0d9488" stroke-width="1.8"/>
+  <polygon points="168,274 178,274 173,280" fill="#0d9488"/>
+
+  <rect x="28" y="280" width="290" height="32" rx="6" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="173" y="301" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#0f172a">2. Kayıp sınırını belirle</text>
+
+  <line x1="173" y1="312" x2="173" y2="320" stroke="#0d9488" stroke-width="1.8"/>
+  <polygon points="168,318 178,318 173,324" fill="#0d9488"/>
+
+  <rect x="28" y="324" width="290" height="32" rx="6" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="173" y="345" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#0f172a">3. En küçük adımı dene</text>
+
+  <line x1="173" y1="356" x2="173" y2="364" stroke="#0d9488" stroke-width="1.8"/>
+  <polygon points="168,362 178,362 173,368" fill="#0d9488"/>
+
+  <rect x="28" y="368" width="290" height="32" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="173" y="389" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#134e4a">4. Sürpriz ve taahhütle büyüt</text>
+
+  <!-- Geri besleme döngüsü -->
+  <path d="M 318 384 L 344 384 L 344 252 L 324 252" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="325,247 325,257 318,252" fill="#0d9488"/>
+</svg>

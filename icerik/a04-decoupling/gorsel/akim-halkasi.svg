@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <title>Decoupling kısa akım halkası ve uzun besleme yolu</title>
+  <desc>Solda LDO ve 10 mikrofarad bulk kondansatör, ortada bobin simgeli uzun 3V3 izi, sağda 100 nanofarad kondansatör ve U1 entegresi yer alır. Kısa kesikli kırmızı halka ani akımın 100 nanofarad ile U1 arasında döndüğünü, mavi ok ise uzun iz üzerinden yavaş dolumu gösterir.</desc>
+  <rect x="0" y="0" width="400" height="264" fill="#ffffff"/>
+
+  <!-- LDO kutusu -->
+  <rect x="16" y="56" width="60" height="52" rx="4" fill="#e8f0fe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="46" y="87" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#1e293b" text-anchor="middle">LDO</text>
+
+  <!-- 3V3 üst hattı ve uzun iz (bobin) -->
+  <line x1="76" y1="68" x2="146" y2="68" stroke="#334155" stroke-width="2.5"/>
+  <path d="M 146 68 Q 154 52 162 68 Q 170 52 178 68 Q 186 52 194 68 Q 202 52 210 68" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <line x1="210" y1="68" x2="314" y2="68" stroke="#334155" stroke-width="2.5"/>
+  <text x="178" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155" text-anchor="middle">Uzun iz (L)</text>
+
+  <!-- GND alt hattı -->
+  <line x1="46" y1="108" x2="46" y2="176" stroke="#334155" stroke-width="2.5"/>
+  <line x1="46" y1="176" x2="314" y2="176" stroke="#334155" stroke-width="2.5"/>
+  <text x="178" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569" text-anchor="middle">GND</text>
+
+  <!-- 10 uF Bulk kondansatör -->
+  <line x1="108" y1="68" x2="108" y2="114" stroke="#334155" stroke-width="2"/>
+  <line x1="94" y1="114" x2="122" y2="114" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="94" y1="126" x2="122" y2="126" stroke="#1d4ed8" stroke-width="3"/>
+  <line x1="108" y1="126" x2="108" y2="176" stroke="#334155" stroke-width="2"/>
+  <circle cx="108" cy="68" r="3.5" fill="#334155"/>
+  <circle cx="108" cy="176" r="3.5" fill="#334155"/>
+  <text x="108" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8" text-anchor="middle">10 µF</text>
+
+  <!-- 100 nF Decoupling kondansatör -->
+  <line x1="256" y1="68" x2="256" y2="114" stroke="#334155" stroke-width="2"/>
+  <line x1="244" y1="114" x2="268" y2="114" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="244" y1="126" x2="268" y2="126" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="256" y1="126" x2="256" y2="176" stroke="#334155" stroke-width="2"/>
+  <circle cx="256" cy="68" r="3.5" fill="#334155"/>
+  <circle cx="256" cy="176" r="3.5" fill="#334155"/>
+  <text x="256" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c" text-anchor="middle">100 nF</text>
+
+  <!-- U1 entegresi -->
+  <rect x="314" y="54" width="70" height="134" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="349" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">U1</text>
+  <text x="336" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155" text-anchor="middle">VDD</text>
+  <text x="336" y="179" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155" text-anchor="middle">GND</text>
+
+  <!-- Mavi yavaş dolum oku -->
+  <line x1="136" y1="88" x2="220" y2="88" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="220,82 232,88 220,94" fill="#1d4ed8"/>
+
+  <!-- Kırmızı kesikli kısa ani darbe halkası -->
+  <rect x="270" y="78" width="34" height="88" rx="6" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <polygon points="292,72 304,78 292,84" fill="#b91c1c"/>
+  <polygon points="282,160 270,166 282,172" fill="#b91c1c"/>
+
+  <!-- Lejant -->
+  <line x1="20" y1="224" x2="54" y2="224" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="64" y="229" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Ani darbe: kısa halka (100 nF–U1)</text>
+  <line x1="20" y1="248" x2="54" y2="248" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="64" y="253" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Yavaş dolum: uzun iz (LDO + 10 µF)</text>
+</svg>
+

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <rect x="0" y="0" width="400" height="256" fill="#ffffff" />
+  <title>Ekranda kayan kare dalga</title>
+  <desc>8x4 bölmeli osiloskop ızgarasında 0 V çizgisi alttan 1. çizgidedir. 0 V ile onun 1,65 bölme üstü arasında gidip gelen kare dalganın yatayda kaymış üç kopyası üst üste çizilmiş. Sağ kenardaki kırmızı seviye oku ve kesik çizgi 0 V çizgisinin 2,5 bölme üstünde, dalganın tamamen üzerinde duruyor. Alt çubukta CH1 2V/d, SRC:CH1, AUTO·TRIG? yazılı.</desc>
+
+  
+  <rect x="48" y="46" width="288" height="160" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="84" y1="46" x2="84" y2="206" />
+    <line x1="120" y1="46" x2="120" y2="206" />
+    <line x1="156" y1="46" x2="156" y2="206" />
+    <line x1="192" y1="46" x2="192" y2="206" />
+    <line x1="228" y1="46" x2="228" y2="206" />
+    <line x1="264" y1="46" x2="264" y2="206" />
+    <line x1="300" y1="46" x2="300" y2="206" />
+    <line x1="48" y1="86" x2="336" y2="86" />
+    <line x1="48" y1="126" x2="336" y2="126" />
+    <line x1="48" y1="166" x2="336" y2="166" />
+  </g>
+
+  
+  <text x="14" y="171" font-family="sans-serif" font-size="14" fill="#334155">0V</text>
+  <polygon points="38,160 47,166 38,172" fill="#334155" />
+
+  
+  <text x="192" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">T</text>
+  <polygon points="185,35 199,35 192,45" fill="#c2410c" />
+
+  
+  <line x1="48" y1="66" x2="336" y2="66" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,4" />
+  <polygon points="338,66 352,59 352,73" fill="#dc2626" />
+
+  
+  <polyline points="48,166 78,166 78,100 150,100 150,166 222,166 222,100 294,100 294,166 336,166" fill="none" stroke="#1d4ed8" stroke-width="2.2" opacity="0.25" />
+  <polyline points="48,166 96,166 96,100 168,100 168,166 240,166 240,100 312,100 312,166 336,166" fill="none" stroke="#1d4ed8" stroke-width="2.2" opacity="0.5" />
+  <polyline points="48,166 114,166 114,100 186,100 186,166 258,166 258,100 330,100 330,166 336,166" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+
+  
+  <rect x="48" y="214" width="288" height="28" rx="4" fill="#1e293b" />
+  <text x="192" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fbbf24">CH1 2V/d  SRC:CH1  AUTO·TRIG?</text>
+</svg>

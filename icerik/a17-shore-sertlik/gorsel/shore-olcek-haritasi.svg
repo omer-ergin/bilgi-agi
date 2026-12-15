@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292">
+  <title>Shore 00, Shore A ve Shore D ölçeklerinin aralıkları ve örtüşmesi</title>
+  <desc>Yumuşaktan serte uzanan eksende Shore 00 en solda, Shore A ortada ve Shore D en sağda yer alıyor. Her ölçeğin 10–90 arası koyu renkle güvenilir bölge, 0–10 ve 90–100 uçları açık renkle gösterilmiş ve ölçekler kenarlarında örtüşüyor.</desc>
+  <rect width="400" height="292" fill="#ffffff" />
+
+  
+  <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">Yumuşak</text>
+  <line x1="92" y1="21" x2="334" y2="21" stroke="#64748b" stroke-width="1.8" />
+  <polygon points="332,16 342,21 332,26" fill="#64748b" />
+  <text x="384" y="26" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">Sert</text>
+
+  
+  <text x="20" y="54" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Shore 00</text>
+  <rect x="20" y="62" width="16" height="26" fill="#dbeafe" />
+  <rect x="36" y="62" width="128" height="26" fill="#2563eb" />
+  <rect x="164" y="62" width="16" height="26" fill="#dbeafe" />
+  <rect x="20" y="62" width="160" height="26" fill="none" stroke="#1d4ed8" stroke-width="1.2" />
+  <text x="100" y="80" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">10–90</text>
+  <text x="20" y="104" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="180" y="104" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">100</text>
+
+  
+  <text x="120" y="126" font-family="sans-serif" font-size="14" font-weight="700" fill="#047857">Shore A</text>
+  <rect x="120" y="134" width="16" height="26" fill="#d1fae5" />
+  <rect x="136" y="134" width="128" height="26" fill="#059669" />
+  <rect x="264" y="134" width="16" height="26" fill="#d1fae5" />
+  <rect x="120" y="134" width="160" height="26" fill="none" stroke="#047857" stroke-width="1.2" />
+  <text x="200" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">10–90</text>
+  <text x="120" y="176" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="280" y="176" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">100</text>
+
+  
+  <text x="220" y="198" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">Shore D</text>
+  <rect x="220" y="206" width="16" height="26" fill="#ffedd5" />
+  <rect x="236" y="206" width="128" height="26" fill="#ea580c" />
+  <rect x="364" y="206" width="16" height="26" fill="#ffedd5" />
+  <rect x="220" y="206" width="160" height="26" fill="none" stroke="#c2410c" stroke-width="1.2" />
+  <text x="300" y="224" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">10–90</text>
+  <text x="220" y="248" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="380" y="248" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">100</text>
+
+  
+  <rect x="20" y="263" width="16" height="14" rx="2" fill="#475569" />
+  <text x="42" y="275" font-family="sans-serif" font-size="14" fill="#334155">Güvenilir: 10–90</text>
+  <rect x="210" y="263" width="16" height="14" rx="2" fill="#cbd5e1" />
+  <text x="232" y="275" font-family="sans-serif" font-size="14" fill="#334155">Uç: &lt;10, &gt;90</text>
+</svg>

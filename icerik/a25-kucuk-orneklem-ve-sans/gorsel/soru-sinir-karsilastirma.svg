@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 214" width="400" height="214">
+  <rect width="400" height="214" fill="#ffffff" />
+  <title>Üç sıfır-hata testinin üst sınır aralıkları</title>
+  <desc>Sıfır hatayla biten üç testin yüzde 0'dan başlayan yatay üst sınır çubukları gösterilir. Yatay eksen yüzde 0'dan yüzde 15'e üçer puan aralıkla işaretlidir. Test K çubuğu yüzde 15 çizgisinde, Test L çubuğu yüzde 6 çizgisinde, Test M çubuğu yüzde 3 çizgisinde biter.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">Üç testin %95 üst sınır aralıkları</text>
+
+  
+  <line x1="146" y1="44" x2="146" y2="156" stroke="#dee2e6" stroke-width="1" />
+  <line x1="200" y1="44" x2="200" y2="156" stroke="#dee2e6" stroke-width="1" />
+  <line x1="254" y1="44" x2="254" y2="156" stroke="#dee2e6" stroke-width="1" />
+  <line x1="308" y1="44" x2="308" y2="156" stroke="#dee2e6" stroke-width="1" />
+  <line x1="362" y1="44" x2="362" y2="156" stroke="#dee2e6" stroke-width="1" />
+
+  
+  <line x1="92" y1="44" x2="92" y2="156" stroke="#495057" stroke-width="1.5" />
+  <line x1="92" y1="156" x2="374" y2="156" stroke="#495057" stroke-width="1.5" />
+
+  
+  <text x="80" y="67" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#212529">Test K</text>
+  <rect x="92" y="50" width="270" height="22" fill="#74c0fc" />
+  <line x1="362" y1="50" x2="362" y2="72" stroke="#1864ab" stroke-width="3" />
+
+  
+  <text x="80" y="103" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#212529">Test L</text>
+  <rect x="92" y="86" width="108" height="22" fill="#74c0fc" />
+  <line x1="200" y1="86" x2="200" y2="108" stroke="#1864ab" stroke-width="3" />
+
+  
+  <text x="80" y="139" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#212529">Test M</text>
+  <rect x="92" y="122" width="54" height="22" fill="#74c0fc" />
+  <line x1="146" y1="122" x2="146" y2="144" stroke="#1864ab" stroke-width="3" />
+
+  
+  <text x="92" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#495057">%0</text>
+  <text x="146" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#495057">%3</text>
+  <text x="200" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#495057">%6</text>
+  <text x="254" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#495057">%9</text>
+  <text x="308" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#495057">%12</text>
+  <text x="362" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#495057">%15</text>
+  <text x="227" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#343a40">Üst sınır (%)</text>
+</svg>

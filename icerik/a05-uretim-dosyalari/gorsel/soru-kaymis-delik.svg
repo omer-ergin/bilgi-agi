@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif" font-size="14">
+  <title>Gerber görüntüleyici ön izlemesi</title>
+  <desc>Üstte dört sembol açıklaması bulunur: turuncu daire bakır ped, kesikli siyah çizgi kart profili, mavi daire drill deliği, yeşil halka baskı yazısı. Altta tam kapalı kesikli siyah profil dikdörtgeni içinde sol kenarda dikey dizili dört turuncu bakır ped, yanlarında yeşil J1 yazısı ve sağ köşelerde iki yeşil baskı halkası vardır. Altı mavi drill deliği işaretinin tamamı ilgili pedlerin ve yeşil halkaların aynı miktarda sağ üstünde, merkezden kaymış konumdadır.</desc>
+  <rect width="380" height="300" fill="#ffffff"/>
+
+  <!-- Açıklama kutusu -->
+  <rect x="14" y="14" width="352" height="62" rx="6" fill="#f7f7f7" stroke="#cccccc" stroke-width="1"/>
+  <circle cx="32" cy="31" r="7" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <text x="46" y="36" fill="#222222">Bakır ped</text>
+  <line x1="186" y1="31" x2="214" y2="31" stroke="#111111" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="222" y="36" fill="#222222">Profil (kesim)</text>
+
+  <circle cx="32" cy="57" r="5.5" fill="#1b66c9"/>
+  <circle cx="32" cy="57" r="1.5" fill="#ffffff"/>
+  <text x="46" y="62" fill="#222222">Drill deliği</text>
+  <circle cx="200" cy="57" r="7" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+  <text x="222" y="62" fill="#222222">Baskı yazısı</text>
+
+  <!-- Kart profili -->
+  <rect x="36" y="96" width="308" height="184" fill="#fafafa" stroke="#111111" stroke-width="2" stroke-dasharray="7 4"/>
+
+  <!-- Sol konnektör pedleri ve baskı çerçevesi -->
+  <rect x="64" y="114" width="38" height="148" fill="none" stroke="#2d8a4e" stroke-width="1.6"/>
+  <text x="112" y="194" fill="#2d8a4e" font-weight="bold">J1</text>
+
+  <circle cx="83" cy="134" r="11" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="83" cy="170" r="11" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="83" cy="206" r="11" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+  <circle cx="83" cy="242" r="11" fill="#d97724" stroke="#8a440c" stroke-width="1.2"/>
+
+  <!-- Sağ köşe baskı daireleri -->
+  <circle cx="294" cy="136" r="14" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+  <circle cx="294" cy="240" r="14" fill="none" stroke="#2d8a4e" stroke-width="2"/>
+
+  <!-- Eşit miktarda (+18, -14) kaymış drill işaretleri -->
+  <circle cx="101" cy="120" r="5" fill="#1b66c9"/>
+  <circle cx="101" cy="120" r="1.4" fill="#ffffff"/>
+  <circle cx="101" cy="156" r="5" fill="#1b66c9"/>
+  <circle cx="101" cy="156" r="1.4" fill="#ffffff"/>
+  <circle cx="101" cy="192" r="5" fill="#1b66c9"/>
+  <circle cx="101" cy="192" r="1.4" fill="#ffffff"/>
+  <circle cx="101" cy="228" r="5" fill="#1b66c9"/>
+  <circle cx="101" cy="228" r="1.4" fill="#ffffff"/>
+
+  <circle cx="312" cy="122" r="7.5" fill="#1b66c9"/>
+  <circle cx="312" cy="122" r="1.8" fill="#ffffff"/>
+  <circle cx="312" cy="226" r="7.5" fill="#1b66c9"/>
+  <circle cx="312" cy="226" r="1.8" fill="#ffffff"/>
+</svg>

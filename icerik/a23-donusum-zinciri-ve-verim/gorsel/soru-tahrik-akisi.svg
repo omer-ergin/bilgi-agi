@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" role="img">
+  <title>Üç adımlı tahrik hattı güç akışı</title>
+  <desc>200 W girişli üç adımlı tahrik hattı şeması: Güç kaynağı çıkışı 160 W ve ısı kaybı 40 W; Sürücü çıkışı 144 W ve ısı kaybı 16 W; Motor çıkışı 108 W ve ısı kaybı 36 W.</desc>
+  <rect width="400" height="364" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Tahrik hattı güç akışı</text>
+
+  
+  <rect x="16" y="44" width="212" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="122" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Giriş gücü: 200 W</text>
+
+  
+  <line x1="122" y1="78" x2="122" y2="96" stroke="#334155" stroke-width="2" />
+  <polygon points="116,95 128,95 122,103" fill="#334155" />
+
+  
+  <rect x="16" y="104" width="212" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="122" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Güç kaynağı</text>
+  <text x="122" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Çıkış: 160 W</text>
+  <rect x="26" y="150" width="192" height="6" rx="3" fill="#cbd5e1" />
+  <rect x="26" y="150" width="154" height="6" rx="3" fill="#2563eb" />
+
+  <line x1="228" y1="133" x2="252" y2="133" stroke="#ea580c" stroke-width="2" />
+  <polygon points="251,127 251,139 259,133" fill="#ea580c" />
+  <rect x="260" y="110" width="124" height="46" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" />
+  <text x="322" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Isı kaybı</text>
+  <text x="322" y="147" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">40 W</text>
+
+  
+  <line x1="122" y1="162" x2="122" y2="180" stroke="#334155" stroke-width="2" />
+  <polygon points="116,179 128,179 122,187" fill="#334155" />
+
+  
+  <rect x="16" y="188" width="212" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="122" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sürücü</text>
+  <text x="122" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Çıkış: 144 W</text>
+  <rect x="26" y="234" width="192" height="6" rx="3" fill="#cbd5e1" />
+  <rect x="26" y="234" width="138" height="6" rx="3" fill="#2563eb" />
+
+  <line x1="228" y1="217" x2="252" y2="217" stroke="#ea580c" stroke-width="2" />
+  <polygon points="251,211 251,223 259,217" fill="#ea580c" />
+  <rect x="260" y="194" width="124" height="46" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" />
+  <text x="322" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Isı kaybı</text>
+  <text x="322" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">16 W</text>
+
+  
+  <line x1="122" y1="246" x2="122" y2="264" stroke="#334155" stroke-width="2" />
+  <polygon points="116,263 128,263 122,271" fill="#334155" />
+
+  
+  <rect x="16" y="272" width="212" height="58" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5" />
+  <text x="122" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Motor</text>
+  <text x="122" y="310" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Çıkış: 108 W</text>
+  <rect x="26" y="318" width="192" height="6" rx="3" fill="#cbd5e1" />
+  <rect x="26" y="318" width="104" height="6" rx="3" fill="#15803d" />
+
+  <line x1="228" y1="301" x2="252" y2="301" stroke="#ea580c" stroke-width="2" />
+  <polygon points="251,295 251,307 259,301" fill="#ea580c" />
+  <rect x="260" y="278" width="124" height="46" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" />
+  <text x="322" y="297" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Isı kaybı</text>
+  <text x="322" y="315" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">36 W</text>
+
+  <text x="200" y="350" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Sürekli rejim güç değerleri</text>
+</svg>

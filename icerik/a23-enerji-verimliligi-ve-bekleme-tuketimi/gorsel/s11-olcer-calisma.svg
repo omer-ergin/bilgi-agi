@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190">
+  <title>Çalışan cihazın enerji ölçer ekranı</title>
+  <desc>Priz tipi enerji ölçer ekranında Şebeke gerilimi 230 V, Gerçek güç 90 W ve Görünür güç 150 VA değerleri okunuyor.</desc>
+  <rect x="0" y="0" width="380" height="190" fill="#ffffff" />
+
+  <rect x="20" y="16" width="340" height="158" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+  <text x="190" y="38" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">PRİZ TİPİ ENERJİ ÖLÇER</text>
+
+  <rect x="38" y="48" width="304" height="112" rx="6" fill="#ecfccb" stroke="#4d7c0f" stroke-width="2" />
+  <line x1="38" y1="98" x2="342" y2="98" stroke="#84cc16" stroke-width="1.5" />
+  <line x1="190" y1="98" x2="190" y2="160" stroke="#84cc16" stroke-width="1.5" />
+
+  <text x="190" y="79" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a2e05">Şebeke gerilimi: 230 V</text>
+
+  <text x="114" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#3f6212">GERÇEK GÜÇ</text>
+  <text x="114" y="148" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1a2e05">90 W</text>
+
+  <text x="266" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#3f6212">GÖRÜNÜR GÜÇ</text>
+  <text x="266" y="148" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1a2e05">150 VA</text>
+</svg>

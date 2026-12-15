@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif" font-size="15">
+  <title>Klasör ağacında konum ve hedef dosya</title>
+  <desc>C: sürücü kökünden inen ağaçta staj klasörü, onun içinde motor klasörü bulunur. motor klasörünün altında iki klasör vardır: kayitlar klasöründe tork_deney.csv dosyası yer alır; yazilim klasörünün altında ise derleme klasörü bulunur. derleme klasörü mevcut konum olarak işaretlenmiştir ve içinde motor_fw.hex dosyası durur.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+  <rect x="12" y="12" width="376" height="296" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none">
+    <path d="M34 50 V73 H52"/>
+    <path d="M64 86 V109 H82"/>
+    <path d="M94 122 V145 H112 M94 145 V215 H112"/>
+    <path d="M124 158 V179 H142"/>
+    <path d="M124 228 V251 H142"/>
+    <path d="M154 266 V285 H172"/>
+  </g>
+  <rect x="140" y="236" width="234" height="30" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2"/>
+  <g fill="#1d4ed8" font-weight="bold">
+    <text x="26" y="42">C:\</text>
+    <text x="56" y="78">staj\</text>
+    <text x="86" y="114">motor\</text>
+    <text x="116" y="150">kayitlar\</text>
+    <text x="116" y="220">yazilim\</text>
+    <text x="146" y="256">derleme\<tspan dx="12" fill="#b45309" font-size="14">← buradasın</tspan></text>
+  </g>
+  <g fill="#1e293b">
+    <text x="146" y="184" font-weight="bold">tork_deney.csv</text>
+    <text x="176" y="290">motor_fw.hex</text>
+  </g>
+</svg>

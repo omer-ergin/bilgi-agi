@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 388" width="400" height="388" role="img" aria-labelledby="t1 d1">
+  <title id="t1">74HC00 datasheet'inde iki farklı tablonun karşılaştırılması</title>
+  <desc id="d1">Üst kutuda 6.1 Absolute Maximum Ratings tablosu altında VCC için -0,5 V ile 7 V arası dayanma sınırı ve dipnotu, alt kutuda 6.3 Recommended Operating Conditions altında VCC için 2 V, 5 V ve 6 V çalışma değerleri ile koşula bağlı VIH değerleri gösterilir.</desc>
+  <rect width="400" height="388" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Aynı sembol (VCC), iki farklı tablo</text>
+
+  <!-- Box 1: 6.1 Absolute Maximum Ratings -->
+  <rect x="16" y="46" width="368" height="140" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <path d="M24 46 H376 Q384 46 384 54 V78 H16 V54 Q16 46 24 46 Z" fill="#fee2e2"/>
+  <text x="28" y="67" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#991b1b">6.1 Absolute Maximum Ratings</text>
+
+  <text x="28" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">VCC</text>
+  <text x="86" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">MIN: -0,5 V</text>
+  <text x="204" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">MAX: 7 V</text>
+
+  <line x1="28" y1="118" x2="372" y2="118" stroke="#fecaca" stroke-width="1"/>
+  <text x="28" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#7f1d1d">(1) Stress ratings only.</text>
+  <text x="28" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#991b1b">Dipnot: Çalışma değil, dayanma sınırı.</text>
+
+  <!-- Box 2: 6.3 Recommended Operating Conditions -->
+  <rect x="16" y="204" width="368" height="168" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <path d="M24 204 H376 Q384 204 384 212 V236 H16 V212 Q16 204 24 204 Z" fill="#dcfce7"/>
+  <text x="28" y="225" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#166534">6.3 Recommended Operating Conditions</text>
+
+  <text x="28" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">VCC</text>
+  <text x="86" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">MIN 2 V</text>
+  <text x="172" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d">NOM 5 V</text>
+  <text x="266" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">MAX 6 V</text>
+
+  <line x1="28" y1="276" x2="372" y2="276" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="28" y="299" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">VIH (giriş "1" eşiği) — koşula bağlı:</text>
+  <text x="28" y="324" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">• VCC = 4,5 V iken: MIN 3,15 V</text>
+  <text x="28" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1f2937">• VCC = 6 V iken: MIN 4,2 V</text>
+</svg>

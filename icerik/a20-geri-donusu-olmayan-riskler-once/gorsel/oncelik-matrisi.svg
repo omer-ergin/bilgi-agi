@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-labelledby="matris-baslik matris-aciklama">
+  <title id="matris-baslik">Şiddet ve geri alınabilirlik eksenlerine göre öncelik matrisi</title>
+  <desc id="matris-aciklama">Dikey eksende olası zararın şiddeti yukarı doğru artar, yatay eksende solda geri alınabilir, sağda geri alınamaz işlemler yer alır. Sağ üstteki yüksek şiddetli ve geri alınamaz riskler en önce kilitlenir; sol alttaki düşük şiddetli ve geri alınabilir kozmetik kusurlar bekleyebilir.</desc>
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff"/>
+
+  <!-- Baslik -->
+  <text x="216" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#1a202c">İki Eksenli Risk Önceliği</text>
+
+  <!-- Dikey eksen -->
+  <line x1="36" y1="254" x2="36" y2="54" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="36,46 31,58 41,58" fill="#4a5568"/>
+  <text x="19" y="154" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#2d3748" transform="rotate(-90 19 154)">ŞİDDET ARTAR</text>
+
+  <!-- Sol ust: Yuksek siddet, geri alinabilir -->
+  <rect x="50" y="48" width="164" height="100" rx="8" fill="#fef6e4" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="132" y="76" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#975a16">2. HIZLA DÜZELT</text>
+  <text x="132" y="102" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">Etkisi büyük ama</text>
+  <text x="132" y="124" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">geri dönüşü var</text>
+
+  <!-- Sag ust: Yuksek siddet, geri alinamaz -->
+  <rect x="222" y="48" width="164" height="100" rx="8" fill="#fdecec" stroke="#c53030" stroke-width="2"/>
+  <text x="304" y="76" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#9b1c1c">1. ÖNCE KİLİTLE</text>
+  <text x="304" y="102" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">Güvenlik, yanma,</text>
+  <text x="304" y="124" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">tek kopya veri</text>
+
+  <!-- Sol alt: Dusuk siddet, geri alinabilir -->
+  <rect x="50" y="156" width="164" height="100" rx="8" fill="#edf7f1" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="132" y="184" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#22543d">4. BEKLEYEBİLİR</text>
+  <text x="132" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">Kozmetik hata,</text>
+  <text x="132" y="232" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">görünüm düzeltme</text>
+
+  <!-- Sag alt: Dusuk siddet, geri alinamaz -->
+  <rect x="222" y="156" width="164" height="100" rx="8" fill="#eef4fb" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="304" y="184" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#2c5282">3. ÖNCE KOPYALA</text>
+  <text x="304" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">Küçük iş ama</text>
+  <text x="304" y="232" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#2d3748">geri alması zor</text>
+
+  <!-- Yatay eksen -->
+  <line x1="54" y1="274" x2="376" y2="274" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="384,274 372,269 372,279" fill="#4a5568"/>
+  <text x="132" y="300" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#2d3748">Geri alınabilir</text>
+  <text x="304" y="300" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#9b1c1c">Geri alınamaz</text>
+</svg>

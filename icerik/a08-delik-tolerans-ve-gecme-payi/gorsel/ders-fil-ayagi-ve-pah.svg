@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 235">
+  <rect width="400" height="235" fill="#ffffff" />
+  <title>Fil ayağı taşması ve alt pah ile çözümü</title>
+  <desc>Solda pahsız tabanda ilk katman dışa ve deliğin içine taşarak alt ağzı daraltır; sağda alt kenarlara verilen pah, taşmanın pah boşluğunda kalmasını sağlar.</desc>
+
+  <line x1="200" y1="16" x2="200" y2="220" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="104" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Pahsız taban</text>
+  <text x="296" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Alt ağızda pah</text>
+
+  
+  <text x="104" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Delik</text>
+  <rect x="42" y="68" width="38" height="88" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <rect x="128" y="68" width="38" height="88" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <rect x="32" y="156" width="58" height="14" rx="2" fill="#fdba74" stroke="#c2410c" stroke-width="2" />
+  <rect x="118" y="156" width="58" height="14" rx="2" fill="#fdba74" stroke="#c2410c" stroke-width="2" />
+  <line x1="80" y1="60" x2="80" y2="170" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="128" y1="60" x2="128" y2="170" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="20" y1="170" x2="188" y2="170" stroke="#475569" stroke-width="3" />
+  <text x="104" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#c2410c">Alt ağız daralır</text>
+  <text x="104" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Dış kenar taşar</text>
+
+  
+  <text x="296" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Delik</text>
+  <polygon points="234,68 272,68 272,144 260,156 246,156 234,144" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <polygon points="320,68 358,68 358,144 346,156 332,156 320,144" fill="#cbd5e1" stroke="#334155" stroke-width="2" />
+  <rect x="240" y="156" width="26" height="14" rx="2" fill="#86efac" stroke="#15803d" stroke-width="2" />
+  <rect x="326" y="156" width="26" height="14" rx="2" fill="#86efac" stroke="#15803d" stroke-width="2" />
+  <line x1="272" y1="60" x2="272" y2="170" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="320" y1="60" x2="320" y2="170" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="212" y1="170" x2="380" y2="170" stroke="#475569" stroke-width="3" />
+  <text x="296" y="194" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f766e">Taşma pah içinde kalır</text>
+  <text x="296" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Alt ağız daralmaz</text>
+</svg>

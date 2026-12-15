@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" width="400" height="322" role="img" aria-labelledby="t4 d4">
+  <title id="t4">Bekleme akımı ve ortam sıcaklığı grafiği</title>
+  <desc id="d4">Dikey eksende Standby Current (µA) 0 ile 60 arasında, yatay eksende Ambient Temperature (°C) 25, 50 ve 75 değerleriyle yer alır. Grafik üstünde Disable-clock mode yazar. VDD = 1.8 V düz eğrisi 25 °C'de 10, 50 °C'de 20 ve 75 °C'de 35 değerinden; VDD = 3.3 V kesikli eğrisi 25 °C'de 20, 50 °C'de 40 ve 75 °C'de 60 değerinden geçer.</desc>
+  <rect width="400" height="322" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Figure 7 — Standby Current vs Temp.</text>
+
+  <!-- Axis unit and mode label (neutral styling) -->
+  <text x="20" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Standby Current (µA)</text>
+  <text x="380" y="54" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">Disable-clock mode</text>
+
+  <!-- Gridlines: y from 74 (60) to 230 (0) -> height 156, 20 units = 52 px -->
+  <line x1="68" y1="74" x2="368" y2="74" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="68" y1="126" x2="368" y2="126" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="68" y1="178" x2="368" y2="178" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="218" y1="74" x2="218" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="368" y1="74" x2="368" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Axes -->
+  <line x1="68" y1="74" x2="68" y2="230" stroke="#334155" stroke-width="1.5"/>
+  <line x1="68" y1="230" x2="368" y2="230" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Y ticks -->
+  <text x="58" y="79" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">60</text>
+  <text x="58" y="131" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="58" y="183" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="58" y="235" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">0</text>
+
+  <!-- X ticks -->
+  <text x="68" y="252" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">25</text>
+  <text x="218" y="252" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">50</text>
+  <text x="368" y="252" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">75</text>
+
+  <text x="218" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Ambient Temperature (°C)</text>
+
+  <!-- Curves: y = 230 - (val/60)*156 -->
+  <!-- VDD = 3.3 V (dashed): 25°C -> 20 (y=178), 50°C -> 40 (y=126), 75°C -> 60 (y=74) -->
+  <polyline points="68,178 218,126 368,74" fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="7,4"/>
+  <circle cx="68" cy="178" r="4" fill="#475569"/>
+  <circle cx="218" cy="126" r="4" fill="#475569"/>
+  <circle cx="368" cy="74" r="4" fill="#475569"/>
+
+  <!-- VDD = 1.8 V (solid): 25°C -> 10 (y=204), 50°C -> 20 (y=178), 75°C -> 35 (y=139) -->
+  <polyline points="68,204 218,178 368,139" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+  <circle cx="68" cy="204" r="4" fill="#1e3a8a"/>
+  <circle cx="218" cy="178" r="4" fill="#1e3a8a"/>
+  <circle cx="368" cy="139" r="4" fill="#1e3a8a"/>
+
+  <!-- Legend -->
+  <line x1="46" y1="300" x2="76" y2="300" stroke="#1e3a8a" stroke-width="2.5"/>
+  <text x="84" y="305" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b">VDD = 1.8 V</text>
+
+  <line x1="212" y1="300" x2="242" y2="300" stroke="#475569" stroke-width="2.5" stroke-dasharray="7,4"/>
+  <text x="250" y="305" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b">VDD = 3.3 V</text>
+</svg>

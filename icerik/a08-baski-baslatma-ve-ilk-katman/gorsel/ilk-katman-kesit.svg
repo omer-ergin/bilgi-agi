@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#ffffff" />
+  <title>İlk katman yükseklik karşılaştırması: fazla uzak, doğru ayar ve fazla yakın</title>
+  <desc>Üç satırda üstten görünüş ve büyütülmüş kesit karşılaştırılır: fazla uzakta yuvarlak aralıklı çizgiler, doğru ayarda yassı ve boşluksuz kaynamış çizgiler, fazla yakında çok ince yarı saydam çizgiler ve aralarında kabarık sırtlar yer alır.</desc>
+
+  <text x="200" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#1e293b">İlk katman: üstten görünüş ve kesit</text>
+  <text x="90" y="47" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#475569">Üstten</text>
+  <text x="274" y="47" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#475569">Büyütülmüş kesit</text>
+
+  
+  <rect x="14" y="56" width="372" height="102" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="77" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">1. Fazla uzak (durdur)</text>
+  
+  <rect x="28" y="88" width="124" height="58" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" />
+  <rect x="34" y="94" width="112" height="6" rx="3" fill="#2563eb" />
+  <rect x="34" y="105" width="112" height="6" rx="3" fill="#2563eb" />
+  <rect x="34" y="116" width="112" height="6" rx="3" fill="#2563eb" />
+  <rect x="34" y="127" width="112" height="6" rx="3" fill="#2563eb" />
+  <rect x="34" y="138" width="112" height="5" rx="2.5" fill="#2563eb" />
+  
+  <rect x="176" y="132" width="196" height="14" fill="#94a3b8" />
+  <polygon points="318,74 342,74 334,104 326,104" fill="#d97706" stroke="#92400e" stroke-width="1.2" />
+  <circle cx="204" cy="124" r="7.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <circle cx="229" cy="124" r="7.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <circle cx="254" cy="124" r="7.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <circle cx="279" cy="124" r="7.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <circle cx="304" cy="124" r="7.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+
+  
+  <rect x="14" y="168" width="372" height="102" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="189" font-family="sans-serif" font-size="14" font-weight="700" fill="#15803d">2. Doğru ayar (sürdür)</text>
+  
+  <rect x="28" y="200" width="124" height="58" rx="3" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5" />
+  <line x1="30" y1="212" x2="150" y2="212" stroke="#60a5fa" stroke-width="1" />
+  <line x1="30" y1="224" x2="150" y2="224" stroke="#60a5fa" stroke-width="1" />
+  <line x1="30" y1="236" x2="150" y2="236" stroke="#60a5fa" stroke-width="1" />
+  <line x1="30" y1="248" x2="150" y2="248" stroke="#60a5fa" stroke-width="1" />
+  
+  <rect x="176" y="244" width="196" height="14" fill="#94a3b8" />
+  <polygon points="318,200 342,200 334,230 326,230" fill="#d97706" stroke="#92400e" stroke-width="1.2" />
+  <rect x="192" y="230" width="26" height="14" rx="5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <rect x="218" y="230" width="26" height="14" rx="5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <rect x="244" y="230" width="26" height="14" rx="5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <rect x="270" y="230" width="26" height="14" rx="5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+  <rect x="296" y="230" width="26" height="14" rx="5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2" />
+
+  
+  <rect x="14" y="280" width="372" height="104" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="301" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">3. Fazla yakın (durdur)</text>
+  
+  <rect x="28" y="312" width="124" height="58" rx="3" fill="#dbeafe" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="30" y1="324" x2="150" y2="324" stroke="#1e40af" stroke-width="2.5" />
+  <line x1="30" y1="336" x2="150" y2="336" stroke="#1e40af" stroke-width="2.5" />
+  <line x1="30" y1="348" x2="150" y2="348" stroke="#1e40af" stroke-width="2.5" />
+  <line x1="30" y1="360" x2="150" y2="360" stroke="#1e40af" stroke-width="2.5" />
+  
+  <rect x="176" y="356" width="196" height="14" fill="#94a3b8" />
+  <polygon points="322,320 346,320 338,350 330,350" fill="#d97706" stroke="#92400e" stroke-width="1.2" />
+  <path d="M 192 356 L 192 351 L 214 351 L 218 338 L 222 351 L 244 351 L 248 338 L 252 351 L 274 351 L 278 338 L 282 351 L 304 351 L 308 338 L 312 351 L 326 351 L 326 356 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+</svg>

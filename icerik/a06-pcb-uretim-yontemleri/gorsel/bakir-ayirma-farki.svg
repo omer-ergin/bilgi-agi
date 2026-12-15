@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 284" role="img" aria-labelledby="t1 d1">
+  <rect x="0" y="0" width="380" height="284" fill="#ffffff"/>
+  <title id="t1">Asitle aşındırma ve izolasyon frezeleme yüzey farkı</title>
+  <desc id="d1">Üst şemada asitle aşındırma sonrası yalnız bakır iz ve iki pad kalır, çevreleri açık FR-4 yüzeydir. Alt şemada izolasyon frezeleme sonrası iz ve pad çevresinde dar FR-4 oluğu bulunur, kalan alan bakır adaları olarak durur.</desc>
+
+  <!-- Üst panel: Asitle aşındırma -->
+  <text x="20" y="30" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1e293b">Asitle aşındırma (etching)</text>
+  <rect x="20" y="42" width="340" height="68" rx="6" fill="#d4e4bc" stroke="#4d7c0f" stroke-width="1.5"/>
+  <rect x="85" y="70" width="210" height="12" fill="#d97706"/>
+  <circle cx="85" cy="76" r="16" fill="#d97706" stroke="#92400e" stroke-width="1"/>
+  <circle cx="295" cy="76" r="16" fill="#d97706" stroke="#92400e" stroke-width="1"/>
+  <rect x="97" y="71" width="186" height="10" fill="#d97706"/>
+  <circle cx="85" cy="76" r="5" fill="#ffffff"/>
+  <circle cx="295" cy="76" r="5" fill="#ffffff"/>
+  <text x="20" y="130" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#334155">Açıkta kalan tüm bakır erir; yalnız iz kalır.</text>
+
+  <!-- Ayırıcı -->
+  <line x1="20" y1="146" x2="360" y2="146" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Alt panel: İzolasyon frezeleme -->
+  <text x="20" y="172" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1e293b">İzolasyon frezeleme (isolation milling)</text>
+  <rect x="20" y="184" width="340" height="68" rx="6" fill="#eab366" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Freze oluğu (FR-4) -->
+  <rect x="85" y="207" width="210" height="22" fill="#d4e4bc"/>
+  <circle cx="85" cy="218" r="22" fill="#d4e4bc"/>
+  <circle cx="295" cy="218" r="22" fill="#d4e4bc"/>
+  <!-- Bakır iz ve pad -->
+  <rect x="85" y="212" width="210" height="12" fill="#d97706"/>
+  <circle cx="85" cy="218" r="16" fill="#d97706" stroke="#92400e" stroke-width="1"/>
+  <circle cx="295" cy="218" r="16" fill="#d97706" stroke="#92400e" stroke-width="1"/>
+  <rect x="97" y="213" width="186" height="10" fill="#d97706"/>
+  <circle cx="85" cy="218" r="5" fill="#ffffff"/>
+  <circle cx="295" cy="218" r="5" fill="#ffffff"/>
+  <text x="20" y="272" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#334155">Yalnız iz çevresi oyulur; bakır adaları kalır.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 222" font-family="sans-serif" font-size="14">
+  <title>İkilikten onaltılığa dönüşümde sağdan ve soldan gruplama karşılaştırması</title>
+  <desc>0b1101011 sayısı iki satırda karşılaştırılır. Üstteki doğru kutuda sağdan dörderli gruplanıp sola sıfır eklenir: 0110 ve 1011, sonuç 0x6B (107). Alttaki yanlış kutuda soldan gruplanır: 1101 ve 011 eksik kalır, basamak ağırlıkları kayar.</desc>
+  <rect width="384" height="222" fill="#ffffff"/>
+  <text x="192" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a1a">0b1101011 → onaltılık (hex)</text>
+
+  <rect x="16" y="42" width="352" height="74" rx="8" fill="#edf7f1" stroke="#1d6f42" stroke-width="2"/>
+  <text x="28" y="64" font-size="14" font-weight="bold" fill="#1d6f42">Doğru: sağdan grupla, sola 0 ekle</text>
+  <text x="28" y="98" font-size="16" fill="#1a1a1a"><tspan fill="#1d6f42" font-weight="bold">0</tspan>110  |  1011  →  <tspan fill="#1d6f42" font-weight="bold">0x6B (107)</tspan></text>
+
+  <rect x="16" y="130" width="352" height="74" rx="8" fill="#fef2f2" stroke="#b42318" stroke-width="2"/>
+  <text x="28" y="152" font-size="14" font-weight="bold" fill="#b42318">Yanlış: soldan gruplamak ağırlığı kaydırır</text>
+  <text x="28" y="186" font-size="16" fill="#1a1a1a">1101  |  011<tspan fill="#b42318" font-weight="bold">?</tspan>  →  <tspan fill="#b42318" font-weight="bold">değer bozulur</tspan></text>
+</svg>

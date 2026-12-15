@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <rect x="0" y="0" width="400" height="360" fill="#ffffff"/>
+  <title>Düşük ve yüksek sıcaklıkta aday token olasılık dağılımı</title>
+  <desc>Aynı bağlam için dört aday token'ın örnek olasılıkları. Düşük sıcaklıkta dağılım sivrilir: kablo yüzde 81, ayar yüzde 13, sürüm yüzde 4, yetki yüzde 2. Yüksek sıcaklıkta dağılım yayılır: kablo yüzde 46, ayar yüzde 25, sürüm yüzde 17, yetki yüzde 12.</desc>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Aynı adaylar, iki farklı sıcaklık</text>
+  <text x="20" y="48" font-family="sans-serif" font-size="14" fill="#475569">Bağlam: "Bağlantı hatası nedeni:" (örnek)</text>
+
+  <rect x="16" y="62" width="368" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="86" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Düşük sıcaklık: dağılım sivrilir</text>
+
+  <text x="30" y="112" font-family="sans-serif" font-size="14" fill="#0f172a">kablo</text>
+  <rect x="96" y="99" width="175" height="15" rx="3" fill="#2563eb"/>
+  <text x="326" y="112" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">%81</text>
+
+  <text x="30" y="136" font-family="sans-serif" font-size="14" fill="#0f172a">ayar</text>
+  <rect x="96" y="123" width="28" height="15" rx="3" fill="#60a5fa"/>
+  <text x="326" y="136" font-family="sans-serif" font-size="14" fill="#334155">%13</text>
+
+  <text x="30" y="160" font-family="sans-serif" font-size="14" fill="#0f172a">sürüm</text>
+  <rect x="96" y="147" width="9" height="15" rx="3" fill="#93c5fd"/>
+  <text x="326" y="160" font-family="sans-serif" font-size="14" fill="#334155">%4</text>
+
+  <text x="30" y="184" font-family="sans-serif" font-size="14" fill="#0f172a">yetki</text>
+  <rect x="96" y="171" width="4" height="15" rx="3" fill="#bfdbfe"/>
+  <text x="326" y="184" font-family="sans-serif" font-size="14" fill="#334155">%2</text>
+
+  <rect x="16" y="210" width="368" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="234" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Yüksek sıcaklık: dağılım yayılır</text>
+
+  <text x="30" y="260" font-family="sans-serif" font-size="14" fill="#0f172a">kablo</text>
+  <rect x="96" y="247" width="99" height="15" rx="3" fill="#ea580c"/>
+  <text x="326" y="260" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">%46</text>
+
+  <text x="30" y="284" font-family="sans-serif" font-size="14" fill="#0f172a">ayar</text>
+  <rect x="96" y="271" width="54" height="15" rx="3" fill="#fb923c"/>
+  <text x="326" y="284" font-family="sans-serif" font-size="14" fill="#334155">%25</text>
+
+  <text x="30" y="308" font-family="sans-serif" font-size="14" fill="#0f172a">sürüm</text>
+  <rect x="96" y="295" width="37" height="15" rx="3" fill="#fdba74"/>
+  <text x="326" y="308" font-family="sans-serif" font-size="14" fill="#334155">%17</text>
+
+  <text x="30" y="332" font-family="sans-serif" font-size="14" fill="#0f172a">yetki</text>
+  <rect x="96" y="319" width="26" height="15" rx="3" fill="#fed7aa"/>
+  <text x="326" y="332" font-family="sans-serif" font-size="14" fill="#334155">%12</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420">
+  <rect width="400" height="420" fill="#ffffff" />
+  <title>systemctl komutlarının şimdi ve açılış eksenleri</title>
+  <desc>İki eksenli durum tablosu: yatay eksende enable ve disable komutları disabled ile enabled arasında geçiş yapar; dikey eksende start ve stop komutları inactive ile active arasında geçiş yapar. Altta enable --now komutunun iki ekseni tek adımda değiştirdiği gösterilir.</desc>
+
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Şimdi ile açılış iki ayrı eksendir</text>
+
+  <text x="95" y="79" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">disabled</text>
+  <text x="305" y="79" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">enabled</text>
+
+  <text x="200" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">enable</text>
+  <line x1="146" y1="68" x2="250" y2="68" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)" />
+  <line x1="254" y1="80" x2="150" y2="80" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)" />
+  <text x="200" y="99" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">disable</text>
+
+  <rect x="18" y="114" width="174" height="92" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="105" y="139" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">inactive</text>
+  <text x="105" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Şimdi: durur</text>
+  <text x="105" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Açılış: kalkmaz</text>
+
+  <rect x="208" y="114" width="174" height="92" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="295" y="139" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">inactive</text>
+  <text x="295" y="162" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Şimdi: durur</text>
+  <text x="295" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">Açılış: kalkar</text>
+
+  <line x1="95" y1="210" x2="95" y2="254" stroke="#15803d" stroke-width="2" marker-end="url(#arr-green)" />
+  <text x="85" y="238" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">start</text>
+  <line x1="115" y1="258" x2="115" y2="214" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr-red)" />
+  <text x="125" y="238" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">stop</text>
+
+  <line x1="285" y1="210" x2="285" y2="254" stroke="#15803d" stroke-width="2" marker-end="url(#arr-green)" />
+  <text x="275" y="238" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">start</text>
+  <line x1="305" y1="258" x2="305" y2="214" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr-red)" />
+  <text x="315" y="238" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">stop</text>
+
+  <rect x="18" y="262" width="174" height="92" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="105" y="287" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">active</text>
+  <text x="105" y="310" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Şimdi: çalışır</text>
+  <text x="105" y="333" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Açılış: kalkmaz</text>
+
+  <rect x="208" y="262" width="174" height="92" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="295" y="287" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">active</text>
+  <text x="295" y="310" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Şimdi: çalışır</text>
+  <text x="295" y="333" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">Açılış: kalkar</text>
+
+  <rect x="18" y="368" width="364" height="36" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="200" y="391" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#065f46">enable --now → hem enable hem start</text>
+</svg>

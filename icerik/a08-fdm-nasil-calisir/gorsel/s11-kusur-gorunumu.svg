@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" font-family="sans-serif" font-size="14">
+  <title>Baskı tablası üzerindeki parçanın yandan görünüşü</title>
+  <desc>Gri yatay baskı tablası üzerinde düz tabanlı turuncu bir plastik parçanın yandan çizimi. Parçanın orta ve sağ alt yüzeyi tablaya tam otururken, sol alt ucu yukarı doğru kıvrılarak tabladan ayrılmış ve altında kama biçimli açık bir boşluk oluşmuştur.</desc>
+  <rect x="0" y="0" width="380" height="210" fill="#ffffff"/>
+
+  <!-- Baskı tablası -->
+  <rect x="24" y="148" width="332" height="16" fill="#7d8792" stroke="#222222" stroke-width="1.6"/>
+  <text x="28" y="186" fill="#333333">Baskı tablası</text>
+
+  <!-- Sol köşesi kalkmış plastik parça -->
+  <path d="M58 114 Q104 146 160 148 L320 148 L320 72 L160 72 Q104 72 58 46 Z" fill="#e87a24" stroke="#222222" stroke-width="1.8"/>
+
+  <!-- Eşit aralıklı düzgün katman çizgileri -->
+  <path d="M58 63 Q104 88 160 88 L320 88" fill="none" stroke="#b5520d" stroke-width="1.2"/>
+  <path d="M58 80 Q104 106 160 106 L320 106" fill="none" stroke="#b5520d" stroke-width="1.2"/>
+  <path d="M58 97 Q104 126 160 126 L320 126" fill="none" stroke="#b5520d" stroke-width="1.2"/>
+
+  <text x="274" y="58" fill="#333333">Parça</text>
+</svg>

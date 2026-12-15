@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff"/>
+  <title>Ortak proje kanalı ekran görüntüsü</title>
+  <desc>Üst başlığı '#uretim-destek (ortak kanal)' olan sohbet ekranında beş düz mesaj alt alta sıralıdır. Saat 10.12'de Kişi A 'Fikstür mengenesi nerede?', 10.14'te Kişi B 'Kart yazılımı hangi sürüm?', 10.15'te Kişi C 'v1.4 yüklü.', 10.16'da Kişi D '2. rafta duruyor.', 10.18'de Kişi E 'Bunu az önce değiştirdik.' yazmıştır. Mesajların hiçbiri girintili alt dal içinde değildir.</desc>
+
+  <!-- Pencere çerçevesi -->
+  <rect x="14" y="14" width="372" height="236" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+
+  <!-- Üst çubuk -->
+  <rect x="14" y="14" width="372" height="38" rx="10" fill="#1e293b"/>
+  <rect x="14" y="36" width="372" height="16" fill="#1e293b"/>
+  <text x="28" y="39" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">#uretim-destek (ortak kanal)</text>
+
+  <!-- Mesaj 1 -->
+  <rect x="26" y="64" width="348" height="28" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="83" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#0f172a">10.12  A: Fikstür mengenesi nerede?</text>
+
+  <!-- Mesaj 2 -->
+  <rect x="26" y="100" width="348" height="28" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#0f172a">10.14  B: Kart yazılımı hangi sürüm?</text>
+
+  <!-- Mesaj 3 -->
+  <rect x="26" y="136" width="348" height="28" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="155" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">10.15  C: v1.4 yüklü.</text>
+
+  <!-- Mesaj 4 -->
+  <rect x="26" y="172" width="348" height="28" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">10.16  D: 2. rafta duruyor.</text>
+
+  <!-- Mesaj 5 -->
+  <rect x="26" y="208" width="348" height="28" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="36" y="227" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#334155">10.18  E: Bunu az önce değiştirdik.</text>
+</svg>

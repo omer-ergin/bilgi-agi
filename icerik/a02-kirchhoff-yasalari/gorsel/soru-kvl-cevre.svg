@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230">
+  <rect x="0" y="0" width="400" height="230" fill="#ffffff" />
+  <title>İki kaynaklı kapalı çevre şeması</title>
+  <desc>Dikdörtgen kapalı çevrenin sol kenarında altta eksi, üstte artı kutuplu 12 V kaynak; üst kenarında R1 direnci; sağ kenarında üstte artı, altta eksi kutuplu 3 V kaynak; alt kenarında R2 direnci bulunur. Üst ve alt kenarlarda saat yönünde I akım okları, ortada saat yönünde dolaşma oku çizilidir.</desc>
+
+  
+  <polyline points="95,104 95,45 175,45" fill="none" stroke="#1e293b" stroke-width="2.5" />
+  <polyline points="245,45 305,45 305,104" fill="none" stroke="#1e293b" stroke-width="2.5" />
+  <polyline points="305,120 305,185 225,185" fill="none" stroke="#1e293b" stroke-width="2.5" />
+  <polyline points="155,185 95,185 95,120" fill="none" stroke="#1e293b" stroke-width="2.5" />
+
+  
+  <line x1="78" y1="104" x2="112" y2="104" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="86" y1="120" x2="104" y2="120" stroke="#1e293b" stroke-width="4.5" />
+  <text x="72" y="106" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">+</text>
+  <text x="72" y="128" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">−</text>
+  <text x="54" y="117" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">12 V</text>
+
+  
+  <line x1="288" y1="104" x2="322" y2="104" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="296" y1="120" x2="314" y2="120" stroke="#1e293b" stroke-width="4.5" />
+  <text x="328" y="106" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">+</text>
+  <text x="328" y="128" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">−</text>
+  <text x="346" y="117" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">3 V</text>
+
+  
+  <rect x="175" y="33" width="70" height="24" rx="4" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="210" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">R1</text>
+
+  
+  <rect x="155" y="173" width="70" height="24" rx="4" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="190" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">R2</text>
+
+  
+  <polygon points="142,45 129,39 129,51" fill="#1d4ed8" />
+  <text x="135" y="31" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">I</text>
+
+  <polygon points="258,185 271,179 271,191" fill="#1d4ed8" />
+  <text x="265" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">I</text>
+
+  
+  <path d="M 180 108 A 24 24 0 1 1 204 134" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
+  <polygon points="196,135 209,128 208,141" fill="#475569" />
+  <text x="200" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Dolaşma yönü</text>
+</svg>

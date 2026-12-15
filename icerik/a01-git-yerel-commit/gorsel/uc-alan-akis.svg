@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344" width="400" height="344">
+  <rect x="0" y="0" width="400" height="344" fill="#ffffff" />
+  <title>Git yerel commit üç alanı ve diff komutları</title>
+  <desc>Çalışma klasöründen hazırlık alanına git add sensor.c ile geçişi, hazırlık alanından yerel depoya git commit ile geçişi ve iki alan arasındaki git diff ile git diff --staged farklarını gösteren şema.</desc>
+  <defs>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0f766e" />
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+  </defs>
+
+  <rect x="16" y="16" width="224" height="100" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="28" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Çalışma klasörü</text>
+  <text x="28" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f766e">sensor.c (değişti)</text>
+  <text x="28" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">notlar.md (yarım)</text>
+  <text x="28" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">build/ (.gitignore)</text>
+
+  <line x1="50" y1="116" x2="50" y2="152" stroke="#0f766e" stroke-width="2" marker-end="url(#ok-yesil)" />
+  <text x="62" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">git add sensor.c</text>
+
+  <rect x="16" y="156" width="224" height="66" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.5" />
+  <text x="28" y="179" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#064e3b">Hazırlık alanı (staging)</text>
+  <text x="28" y="204" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#065f46">sensor.c (hazır)</text>
+
+  <line x1="50" y1="222" x2="50" y2="258" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)" />
+  <text x="62" y="246" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">git commit</text>
+
+  <rect x="16" y="262" width="224" height="66" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="28" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Yerel depo (.git)</text>
+  <text x="28" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">Yeni commit: sensor.c</text>
+
+  <path d="M 246 66 L 258 66 L 258 178 L 246 178" fill="none" stroke="#b45309" stroke-width="1.5" />
+  <text x="268" y="118" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">git diff</text>
+  <text x="268" y="138" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(hazırlanmamış)</text>
+
+  <path d="M 246 200 L 258 200 L 258 295 L 246 295" fill="none" stroke="#0f766e" stroke-width="1.5" />
+  <text x="268" y="242" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">git diff</text>
+  <text x="268" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">--staged</text>
+  <text x="268" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(paketteki)</text>
+</svg>

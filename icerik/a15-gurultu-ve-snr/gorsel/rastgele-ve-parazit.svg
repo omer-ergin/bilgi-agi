@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>Rastgele gürültü ve düzenli parazit karşılaştırması</title>
+  <desc>Üst kutuda ortalama etrafında düzensiz ve tekrarsız biçimde sıçrayan rastgele gürültü, alt kutuda ise aynı ortalama etrafında eşit aralıklarla tekrarlayan düzenli parazit dalgası gösterilir.</desc>
+
+  
+  <rect x="16" y="14" width="368" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="36" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Rastgele gürültü (düzensiz titreşim)</text>
+  <line x1="28" y1="82" x2="372" y2="82" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4" />
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="30,78 44,96 58,68 72,88 86,60 100,92 114,76 128,104 142,72 156,84 170,64 184,94 198,80 212,62 226,98 240,74 254,90 268,66 282,86 296,102 310,70 324,92 338,76 352,64 366,88" />
+
+  
+  <rect x="16" y="138" width="368" height="112" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="160" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">Düzenli parazit (tekrarlayan dalga)</text>
+  <line x1="28" y1="206" x2="372" y2="206" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5,4" />
+  <path fill="none" stroke="#b45309" stroke-width="2.2" d="M 32 206 C 46 174, 60 174, 74 206 C 88 238, 102 238, 116 206 C 130 174, 144 174, 158 206 C 172 238, 186 238, 200 206 C 214 174, 228 174, 242 206 C 256 238, 270 238, 284 206 C 298 174, 312 174, 326 206 C 340 238, 354 238, 368 206" />
+</svg>

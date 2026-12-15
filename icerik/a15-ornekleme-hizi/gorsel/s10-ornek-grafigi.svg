@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 204" width="400" height="204">
+  <rect width="400" height="204" fill="#ffffff" />
+  <title>Zaman ekseninde örneklenmiş sinyal grafiği</title>
+  <desc>0 ile 40 ms arasındaki yatay zaman ekseninde 20 ms periyotlu kesikli gri bir dalga ve 0, 5, 10, 15, 20, 25, 30, 35, 40 ms anlarında işaretlenmiş mavi örnek noktaları.</desc>
+
+  
+  <line x1="20" y1="22" x2="46" y2="22" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3" />
+  <text x="54" y="27" font-family="sans-serif" font-size="14" fill="#334155">Analog sinyal</text>
+  <circle cx="176" cy="22" r="5" fill="#0284c7" />
+  <text x="188" y="27" font-family="sans-serif" font-size="14" fill="#334155">Alınan örnek</text>
+
+  
+  <line x1="24" y1="52" x2="24" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="52" x2="64" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="104" y1="52" x2="104" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="144" y1="52" x2="144" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="184" y1="52" x2="184" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="224" y1="52" x2="224" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="264" y1="52" x2="264" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="304" y1="52" x2="304" y2="156" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="344" y1="52" x2="344" y2="156" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="24" y1="104" x2="344" y2="104" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="24" y1="156" x2="344" y2="156" stroke="#334155" stroke-width="1.5" />
+
+  
+  <polyline points="24,104 32,90.4 40,78.1 48,68.4 56,62.2 64,60 72,62.2 80,68.4 88,78.1 96,90.4 104,104 112,117.6 120,129.9 128,139.6 136,145.8 144,148 152,145.8 160,139.6 168,129.9 176,117.6 184,104 192,90.4 200,78.1 208,68.4 216,62.2 224,60 232,62.2 240,68.4 248,78.1 256,90.4 264,104 272,117.6 280,129.9 288,139.6 296,145.8 304,148 312,145.8 320,139.6 328,129.9 336,117.6 344,104" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4" />
+
+  
+  <line x1="64" y1="104" x2="64" y2="60" stroke="#0284c7" stroke-width="2" />
+  <line x1="144" y1="104" x2="144" y2="148" stroke="#0284c7" stroke-width="2" />
+  <line x1="224" y1="104" x2="224" y2="60" stroke="#0284c7" stroke-width="2" />
+  <line x1="304" y1="104" x2="304" y2="148" stroke="#0284c7" stroke-width="2" />
+
+  <circle cx="24" cy="104" r="5" fill="#0284c7" />
+  <circle cx="64" cy="60" r="5" fill="#0284c7" />
+  <circle cx="104" cy="104" r="5" fill="#0284c7" />
+  <circle cx="144" cy="148" r="5" fill="#0284c7" />
+  <circle cx="184" cy="104" r="5" fill="#0284c7" />
+  <circle cx="224" cy="60" r="5" fill="#0284c7" />
+  <circle cx="264" cy="104" r="5" fill="#0284c7" />
+  <circle cx="304" cy="148" r="5" fill="#0284c7" />
+  <circle cx="344" cy="104" r="5" fill="#0284c7" />
+
+  
+  <text x="24" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="64" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">5</text>
+  <text x="104" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="144" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">15</text>
+  <text x="184" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="224" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">25</text>
+  <text x="264" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">30</text>
+  <text x="304" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">35</text>
+  <text x="344" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="384" y="180" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">ms</text>
+</svg>

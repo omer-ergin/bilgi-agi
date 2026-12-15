@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="342" viewBox="0 0 400 342">
+  <rect width="400" height="342" fill="#ffffff" />
+  <title>Osiloskopta üç temel dalga biçimi</title>
+  <desc>Üç kutuda sırasıyla ara değerlerden yumuşakça kayan analog sinyal, tek başına tür belirtmeyen düz çizgi ve iki sabit seviye arasında darbe genişliği değişen dijital kare dalga gösterilir.</desc>
+
+  <rect x="14" y="14" width="372" height="96" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="26" y="35" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Ara değerlerden kayıyor → Analog</text>
+  <line x1="64" y1="48" x2="64" y2="98" stroke="#64748b" stroke-width="1.2" />
+  <line x1="64" y1="98" x2="366" y2="98" stroke="#64748b" stroke-width="1.2" />
+  <text x="58" y="56" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">3,3 V</text>
+  <text x="58" y="100" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0 V</text>
+  <path d="M 68 90 C 130 88, 180 78, 240 66 C 290 56, 330 52, 362 52" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+
+  <rect x="14" y="122" width="372" height="96" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="26" y="143" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2. Düz çizgi → Büyüklüğü değiştir</text>
+  <line x1="64" y1="156" x2="64" y2="206" stroke="#64748b" stroke-width="1.2" />
+  <line x1="64" y1="206" x2="366" y2="206" stroke="#64748b" stroke-width="1.2" />
+  <text x="58" y="164" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">3,3 V</text>
+  <text x="58" y="208" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0 V</text>
+  <line x1="68" y1="181" x2="362" y2="181" stroke="#475569" stroke-width="2.5" />
+
+  <rect x="14" y="230" width="372" height="98" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="26" y="251" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3. Süre değişen iki seviye → Dijital</text>
+  <line x1="64" y1="264" x2="64" y2="314" stroke="#64748b" stroke-width="1.2" />
+  <line x1="64" y1="314" x2="366" y2="314" stroke="#64748b" stroke-width="1.2" />
+  <text x="58" y="272" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">3,3 V</text>
+  <text x="58" y="316" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0 V</text>
+  <path d="M 68 310 L 76 310 L 78 268 L 98 268 L 100 310 L 170 310 L 172 268 L 214 268 L 216 310 L 264 310 L 266 268 L 332 268 L 334 310 L 362 310" fill="none" stroke="#0f172a" stroke-width="2.5" />
+</svg>

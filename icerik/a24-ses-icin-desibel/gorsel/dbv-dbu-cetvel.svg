@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Aynı volt ekseninde dBV ve dBu ölçeklerinin karşılaştırması</title>
+  <desc>Ortak bir logaritmik V RMS ekseninde üstte dBV değerleri (−10 dBV = 0,316 V ve 0 dBV = 1,00 V), altta dBu değerleri (0 dBu = 0,775 V ve +4 dBu = 1,23 V) hizalanır. 0 dBu ile 0 dBV arasında yaklaşık 2,2 dB kayma, −10 dBV ile +4 dBu arasında yaklaşık 11,8 dB gerçek fark bulunur.</desc>
+
+  
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Aynı volt ekseninde dBV ve dBu</text>
+
+  
+  <line x1="24" y1="118" x2="376" y2="118" stroke="#334155" stroke-width="2.5" />
+
+  
+  
+  <text x="68" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">−10 dBV</text>
+  <text x="68" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0,316 V</text>
+  <line x1="68" y1="82" x2="68" y2="118" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="68" cy="118" r="4.5" fill="#1d4ed8" />
+
+  
+  <text x="288" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">0 dBV</text>
+  <text x="288" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">1,00 V</text>
+  <line x1="288" y1="82" x2="288" y2="118" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="288" cy="118" r="4.5" fill="#1d4ed8" />
+
+  
+  
+  <line x1="239" y1="118" x2="239" y2="152" stroke="#c2410c" stroke-width="2" />
+  <circle cx="239" cy="118" r="4.5" fill="#c2410c" />
+  <text x="239" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c2410c">0 dBu</text>
+  <text x="239" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0,775 V</text>
+
+  
+  <line x1="327" y1="118" x2="327" y2="152" stroke="#c2410c" stroke-width="2" />
+  <circle cx="327" cy="118" r="4.5" fill="#c2410c" />
+  <text x="330" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c2410c">+4 dBu</text>
+  <text x="330" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">1,23 V</text>
+
+  
+  <line x1="241" y1="104" x2="286" y2="104" stroke="#0f766e" stroke-width="1.8" />
+  <line x1="241" y1="99" x2="241" y2="109" stroke="#0f766e" stroke-width="1.8" />
+  <line x1="286" y1="99" x2="286" y2="109" stroke="#0f766e" stroke-width="1.8" />
+  <text x="220" y="109" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">≈ 2,2 dB</text>
+
+  
+  <line x1="68" y1="210" x2="327" y2="210" stroke="#0f172a" stroke-width="1.8" />
+  <line x1="68" y1="204" x2="68" y2="216" stroke="#0f172a" stroke-width="1.8" />
+  <line x1="327" y1="204" x2="327" y2="216" stroke="#0f172a" stroke-width="1.8" />
+  <text x="200" y="234" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Gerçek fark ≈ 11,8 dB (14 dB değil)</text>
+</svg>

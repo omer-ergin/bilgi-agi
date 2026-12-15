@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <rect x="0" y="0" width="400" height="340" fill="#ffffff"/>
+  <title>Akım ölçümünde seri ve paralel bağlantı farkı</title>
+  <desc>Üst kutuda multimetre kaynağın artı hattı açılarak yükle seri bağlanmış ve akım aletin içinden geçiyor. Alt kutuda multimetre kaynak uçlarına paralel bağlanmış ve yükü atlayarak kısa devre oluşturuyor.</desc>
+
+  <!-- Üst panel: Doğru seri bağlantı -->
+  <rect x="12" y="12" width="376" height="152" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="sans-serif" font-size="15" font-weight="700" fill="#166534">DOĞRU: Devreyi aç, seri bağla</text>
+
+  <!-- Devre telleri (seri) -->
+  <polyline points="62,88 62,68 172,68" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <polyline points="208,68 336,68 336,88" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <polyline points="336,130 336,148 62,148 62,130" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- Akım yönü okları -->
+  <polygon points="122,68 112,63 112,73" fill="#15803d"/>
+  <polygon points="274,68 264,63 264,73" fill="#15803d"/>
+
+  <!-- Kaynak ve yük kutuları -->
+  <rect x="34" y="88" width="56" height="42" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="62" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">5 V</text>
+  <text x="44" y="82" font-family="sans-serif" font-size="14" font-weight="700" fill="#dc2626">+</text>
+  <text x="44" y="144" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">−</text>
+
+  <rect x="306" y="88" width="60" height="42" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="336" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Yük</text>
+
+  <!-- Seri multimetre -->
+  <circle cx="190" cy="68" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+  <text x="190" y="74" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532d">A</text>
+
+  <text x="198" y="118" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">Akım aletin içinden geçer</text>
+
+  <!-- Alt panel: Yanlış paralel bağlantı -->
+  <rect x="12" y="176" width="376" height="152" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="28" y="200" font-family="sans-serif" font-size="15" font-weight="700" fill="#991b1b">YANLIŞ: Kaynağa paralel bağlama</text>
+
+  <!-- Devre telleri (paralel) -->
+  <polyline points="62,246 62,224 336,224 336,246" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <polyline points="336,288 336,308 62,308 62,288" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- Paralel kısa devre yolu -->
+  <line x1="168" y1="224" x2="168" y2="248" stroke="#dc2626" stroke-width="2.6"/>
+  <line x1="168" y1="284" x2="168" y2="308" stroke="#dc2626" stroke-width="2.6"/>
+  <circle cx="168" cy="224" r="4" fill="#dc2626"/>
+  <circle cx="168" cy="308" r="4" fill="#dc2626"/>
+  <polygon points="168,243 163,233 173,233" fill="#dc2626"/>
+
+  <!-- Kaynak ve yük kutuları -->
+  <rect x="34" y="246" width="56" height="42" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="62" y="272" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">5 V</text>
+  <text x="44" y="240" font-family="sans-serif" font-size="14" font-weight="700" fill="#dc2626">+</text>
+  <text x="44" y="303" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">−</text>
+
+  <rect x="306" y="246" width="60" height="42" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="336" y="272" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Yük</text>
+
+  <!-- Paralel multimetre -->
+  <circle cx="168" cy="266" r="18" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.2"/>
+  <text x="168" y="272" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#7f1d1d">A</text>
+
+  <text x="246" y="261" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#991b1b">Kısa devre!</text>
+  <text x="246" y="281" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Sigorta atar</text>
+</svg>
+

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268">
+  <title>Güç ve süre çarpımının grafikte alan olarak gösterimi</title>
+  <desc>Yatay eksende süre, dikey eksende güç bulunan aynı ölçekli iki dikdörtgen. Sıcak hava istasyonu 120 W ve 1 saat ile 120 Wh, ağ cihazı 20 W ve 8 saat ile 160 Wh alan kaplar.</desc>
+  <rect width="400" height="268" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Enerji = Güç × Süre (taralı alan)</text>
+
+  <text x="14" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Güç (W)</text>
+
+  
+  <line x1="54" y1="80" x2="100" y2="80" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3" />
+  <line x1="54" y1="180" x2="156" y2="180" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3" />
+
+  
+  <line x1="54" y1="62" x2="54" y2="200" stroke="#334155" stroke-width="2" />
+  <line x1="54" y1="200" x2="372" y2="200" stroke="#334155" stroke-width="2" />
+
+  
+  <line x1="49" y1="80" x2="54" y2="80" stroke="#334155" stroke-width="2" />
+  <text x="45" y="85" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">120</text>
+  <line x1="49" y1="180" x2="54" y2="180" stroke="#334155" stroke-width="2" />
+  <text x="45" y="185" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="45" y="205" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <rect x="76" y="80" width="24" height="120" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <text x="110" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Sıcak hava</text>
+  <text x="110" y="106" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">120 W × 1 sa</text>
+  <text x="110" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">= 120 Wh</text>
+  <text x="88" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1 sa</text>
+
+  
+  <rect x="156" y="180" width="192" height="20" fill="#ccfbf1" stroke="#0d9488" stroke-width="2" />
+  <text x="268" y="132" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Ağ cihazı</text>
+  <text x="268" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">20 W × 8 sa</text>
+  <text x="268" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">= 160 Wh</text>
+  <text x="252" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">8 saat</text>
+
+  
+  <text x="200" y="250" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Aynı ölçekte büyük alan = daha çok enerji</text>
+</svg>

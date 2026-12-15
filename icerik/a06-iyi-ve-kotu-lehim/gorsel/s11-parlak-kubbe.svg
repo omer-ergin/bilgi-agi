@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 252">
+  <title>İşaretli parlak bağlantının kesit çizimi</title>
+  <desc>Yan yana iki bağlantının kesiti; aralarındaki yeşil kart yüzeyi açık. Soldaki okla işaretli bağlantıda yüzeyin parlak olduğu not edilmiş; lehim dışbükey bir kubbe oluşturarak bacağın üst kısmını ve pad geçişini tamamen örtüyor. Sağdaki komşu bağlantıda ise iki yanda içbükey lehim yayılması görünüyor.</desc>
+  <rect width="400" height="252" fill="#ffffff"/>
+  <g stroke-width="2" stroke-linejoin="round">
+    <rect x="18" y="128" width="364" height="20" fill="#dcfce7" stroke="#334155"/>
+    <!-- Soldaki incelenen bağlantı -->
+    <rect x="52" y="120" width="44" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="120" y="120" width="44" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="97" y="120" width="22" height="42" fill="#f8fafc" stroke="#334155"/>
+    <path d="M52 120 C40 42 176 42 164 120 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+    <!-- Parlak yüzey çağrısı -->
+    <line x1="146" y1="68" x2="184" y2="38" stroke="#334155" stroke-width="1.5"/>
+    <!-- Sağdaki komşu bağlantı -->
+    <rect x="236" y="120" width="44" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="304" y="120" width="44" height="8" fill="#d97706" stroke="#78350f"/>
+    <rect x="281" y="48" width="22" height="114" fill="#f8fafc" stroke="#334155"/>
+    <path d="M238 120 Q275 118 281 74 V120 Z M346 120 Q309 118 303 74 V120 Z" fill="#93c5fd" stroke="#1e3a8a"/>
+  </g>
+  <text x="190" y="36" font-family="sans-serif" font-size="14" fill="#0f172a">parlak yüzey</text>
+  <!-- İşaret oku -->
+  <g stroke="#0f172a" stroke-width="2.2" fill="#0f172a">
+    <line x1="108" y1="184" x2="108" y2="170"/>
+    <polygon points="102,172 108,162 114,172"/>
+  </g>
+  <text x="108" y="200" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">incelenen</text>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <rect x="18" y="224" width="16" height="12" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.5"/>
+    <text x="40" y="235">lehim</text>
+    <rect x="102" y="226" width="16" height="8" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+    <text x="124" y="235">pad</text>
+    <rect x="178" y="222" width="10" height="16" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <text x="194" y="235">bacak</text>
+    <rect x="262" y="224" width="16" height="12" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+    <text x="284" y="235">kart</text>
+  </g>
+</svg>

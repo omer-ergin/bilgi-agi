@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 452" font-family="sans-serif" font-size="14">
+  <title>Üretim paketindeki dört dosya ailesi</title>
+  <desc>Üretim paketi iki aşamaya ayrılır. Birinci aşama olan çıplak kart üretiminde Gerber dosyaları katman desenlerini ve kart profilini, drill dosyası ise delik konumunu, çapını ve kaplama türünü taşır; bunlar çıplak PCB üretimini sağlar. İkinci aşama olan bileşen dizgisinde BOM hangi parçanın kaç adet takılacağını, CPL yani pick-and-place dosyası ise her parçanın konumunu, açısını ve yüzünü verir. İki liste ortak parça referansı ile eşleşerek dizilmiş kartı oluşturur.</desc>
+  <rect width="380" height="452" fill="#ffffff"/>
+
+  <!-- 1. Çıplak kart üretimi -->
+  <rect x="14" y="14" width="352" height="158" rx="8" fill="#f5f8fc" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#1f5fa8" font-size="15" font-weight="bold">1. Çıplak kart üretimi</text>
+
+  <rect x="28" y="50" width="324" height="50" rx="6" fill="#ffffff" stroke="#b8cbe0" stroke-width="1.2"/>
+  <text x="42" y="70" fill="#111111" font-weight="bold">Gerber</text>
+  <text x="42" y="90" fill="#333333">Her katman ayrı desen + kart profili</text>
+
+  <rect x="28" y="108" width="324" height="50" rx="6" fill="#ffffff" stroke="#b8cbe0" stroke-width="1.2"/>
+  <text x="42" y="128" fill="#111111" font-weight="bold">drill dosyası</text>
+  <text x="42" y="148" fill="#333333">Delik konumu, çapı ve kaplama türü</text>
+
+  <!-- Ok 1 -->
+  <line x1="190" y1="172" x2="190" y2="198" stroke="#1f5fa8" stroke-width="2"/>
+  <polygon points="184,194 196,194 190,204" fill="#1f5fa8"/>
+  <text x="204" y="193" fill="#1f5fa8" font-weight="bold">Çıplak PCB</text>
+
+  <!-- 2. Bileşen dizgisi -->
+  <rect x="14" y="206" width="352" height="188" rx="8" fill="#fdf8f3" stroke="#b35c1e" stroke-width="1.5"/>
+  <text x="28" y="230" fill="#b35c1e" font-size="15" font-weight="bold">2. Bileşen dizgisi (isteğe bağlı)</text>
+
+  <rect x="28" y="242" width="324" height="50" rx="6" fill="#ffffff" stroke="#e2c6ae" stroke-width="1.2"/>
+  <text x="42" y="262" fill="#111111" font-weight="bold">BOM (malzeme listesi)</text>
+  <text x="42" y="282" fill="#333333">Hangi parça? (C2, C5 → 1 µF)</text>
+
+  <rect x="28" y="300" width="324" height="50" rx="6" fill="#ffffff" stroke="#e2c6ae" stroke-width="1.2"/>
+  <text x="42" y="320" fill="#111111" font-weight="bold">CPL (pick-and-place)</text>
+  <text x="42" y="340" fill="#333333">Nereye, açı, yüz? (C2 → X, Y, 0°)</text>
+
+  <text x="190" y="378" text-anchor="middle" fill="#8a4212" font-weight="bold">Ortak anahtar: parça referansı (C2)</text>
+
+  <!-- Ok 2 -->
+  <line x1="190" y1="394" x2="190" y2="414" stroke="#333333" stroke-width="2"/>
+  <polygon points="184,410 196,410 190,420" fill="#333333"/>
+  <text x="190" y="436" text-anchor="middle" fill="#111111" font-weight="bold">Dizilmiş kart</text>
+</svg>

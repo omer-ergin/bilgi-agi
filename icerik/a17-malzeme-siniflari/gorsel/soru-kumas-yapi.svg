@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" font-family="sans-serif">
+  <title>Kumaş yapı şeması</title>
+  <desc>Yakın plan kumaş şeması: kavisli ilmekler yan yana dizilmiş ve her sıradaki ilmek bir üst sıranın ilmeğinin içinden geçerek sütunlar oluşturuyor; dik açıyla altlı üstlü kesişen düz iplikler bulunmuyor.</desc>
+  <rect width="360" height="200" fill="#ffffff"/>
+  <rect x="18" y="16" width="324" height="168" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Row 1 (base y=90, apex y=42) -->
+    <path stroke="#2c7a7b" stroke-width="7" d="M40 90 C40 26 86 26 86 90 C86 102 94 102 94 90 C94 26 140 26 140 90 C140 102 148 102 148 90 C148 26 194 26 194 90 C194 102 202 102 202 90 C202 26 248 26 248 90 C248 102 256 102 256 90 C256 26 302 26 302 90 C302 102 316 102 316 90"/>
+    <!-- Row 2 halo + stroke (base y=126, apex y=78 -> clearly interlocks inside Row 1) -->
+    <path stroke="#f8fafc" stroke-width="11" d="M40 126 C40 62 86 62 86 126 C86 138 94 138 94 126 C94 62 140 62 140 126 C140 138 148 138 148 126 C148 62 194 62 194 126 C194 138 202 138 202 126 C202 62 248 62 248 126 C248 138 256 138 256 126 C256 62 302 62 302 126 C302 138 316 138 316 126"/>
+    <path stroke="#3182ce" stroke-width="7" d="M40 126 C40 62 86 62 86 126 C86 138 94 138 94 126 C94 62 140 62 140 126 C140 138 148 138 148 126 C148 62 194 62 194 126 C194 138 202 138 202 126 C202 62 248 62 248 126 C248 138 256 138 256 126 C256 62 302 62 302 126 C302 138 316 138 316 126"/>
+    <!-- Row 3 halo + stroke (base y=162, apex y=114 -> clearly interlocks inside Row 2) -->
+    <path stroke="#f8fafc" stroke-width="11" d="M40 162 C40 98 86 98 86 162 C86 174 94 174 94 162 C94 98 140 98 140 162 C140 174 148 174 148 162 C148 98 194 98 194 162 C194 174 202 174 202 162 C202 98 248 98 248 162 C248 174 256 174 256 162 C256 98 302 98 302 162 C302 174 316 174 316 162"/>
+    <path stroke="#2c7a7b" stroke-width="7" d="M40 162 C40 98 86 98 86 162 C86 174 94 174 94 162 C94 98 140 98 140 162 C140 174 148 174 148 162 C148 98 194 98 194 162 C194 174 202 174 202 162 C202 98 248 98 248 162 C248 174 256 174 256 162 C256 98 302 98 302 162 C302 174 316 174 316 162"/>
+  </g>
+</svg>

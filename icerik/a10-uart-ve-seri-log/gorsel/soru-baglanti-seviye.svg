@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>ESP32 ile dış modül arasında kurulan UART bağlantısı</title>
+  <desc>Solda 3,3 V ESP32, sağda 5 V Modül yer alıyor. ESP32 TX pini Modül RX pinine, Modül TX pini doğrudan ESP32 RX pinine bağlı. İki kartın GND pinleri birbirine bağlı ve arada başka bir devre elemanı yok.</desc>
+
+  <rect x="16" y="22" width="124" height="176" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="78" y="46" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">ESP32</text>
+  <text x="78" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">3,3 V</text>
+  <text x="124" y="104" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">TX</text>
+  <text x="124" y="140" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">RX</text>
+  <text x="124" y="176" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">GND</text>
+
+  <rect x="260" y="22" width="124" height="176" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="322" y="46" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Modül</text>
+  <text x="322" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">5 V</text>
+  <text x="276" y="104" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">TX</text>
+  <text x="276" y="140" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">RX</text>
+  <text x="276" y="176" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">GND</text>
+
+  <polyline points="140,99 172,99 228,135 250,135" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <polygon points="260,135 248,129 248,141" fill="#1d4ed8" />
+
+  <polyline points="260,99 228,99 172,135 150,135" fill="none" stroke="#c2410c" stroke-width="2.5" />
+  <polygon points="140,135 152,129 152,141" fill="#c2410c" />
+
+  <line x1="140" y1="171" x2="260" y2="171" stroke="#0f172a" stroke-width="3" />
+
+  <circle cx="140" cy="99" r="4" fill="#1d4ed8" />
+  <circle cx="140" cy="135" r="4" fill="#c2410c" />
+  <circle cx="140" cy="171" r="4" fill="#0f172a" />
+
+  <circle cx="260" cy="99" r="4" fill="#c2410c" />
+  <circle cx="260" cy="135" r="4" fill="#1d4ed8" />
+  <circle cx="260" cy="171" r="4" fill="#0f172a" />
+</svg>

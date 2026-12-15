@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 264">
+  <title>Tekrarsız unutma eğrisi ile aralıklı tekrarın karşılaştırılması</title>
+  <desc>Geçen zaman ekseninde iki çizgi: kesikli gri çizgi tekrarsız unutma eğrisini gösterir; ilk günlerde hızla düşer, sonra yavaşlar. Düz yeşil çizgi aralıklı tekrarı gösterir; her geri çağırma noktasında hatırlama yeniden yükselir, sonraki düşüş daha yavaş ilerler ve tekrar aralıkları (1. ara, 2. ara, 3. ara) giderek uzar.</desc>
+  <rect x="0" y="0" width="380" height="264" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Açıklama -->
+    <line x1="16" y1="19" x2="38" y2="19" stroke="#0f766e" stroke-width="3"/>
+    <text x="46" y="24">Aralıklı tekrar</text>
+    <line x1="184" y1="19" x2="206" y2="19" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <text x="214" y="24">Tekrarsız unutma</text>
+
+    <!-- Eksen etiketleri ve çizgileri -->
+    <text x="16" y="54" font-weight="bold" fill="#334155">Hatırlama</text>
+    <path d="M40 198V66M35 73L40 66L45 73" fill="none" stroke="#475569" stroke-width="1.5"/>
+    <path d="M40 198H362M355 193L362 198L355 203" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+    <!-- Tekrar noktaları için dikey kılavuzlar -->
+    <g stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3">
+      <line x1="96" y1="146" x2="96" y2="198"/>
+      <line x1="192" y1="132" x2="192" y2="198"/>
+      <line x1="332" y1="118" x2="332" y2="198"/>
+    </g>
+
+    <!-- Tekrarsız unutma eğrisi -->
+    <path d="M40 78C66 146 110 174 175 184C240 192 300 193 354 194" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+    <!-- Aralıklı tekrar eğrisi -->
+    <path d="M40 78Q64 128 96 146V82Q138 118 192 132V82Q256 108 332 118V82Q345 86 356 90" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+
+    <!-- Başlangıç ve geri çağırma noktaları -->
+    <circle cx="40" cy="78" r="4.5" fill="#334155"/>
+    <circle cx="96" cy="82" r="5" fill="#0f766e"/>
+    <circle cx="192" cy="82" r="5" fill="#0f766e"/>
+    <circle cx="332" cy="82" r="5" fill="#0f766e"/>
+
+    <!-- Aralık işaretleri -->
+    <g stroke="#475569" stroke-width="1.5">
+      <line x1="40" y1="194" x2="40" y2="203"/>
+      <line x1="96" y1="194" x2="96" y2="203"/>
+      <line x1="192" y1="194" x2="192" y2="203"/>
+      <line x1="332" y1="194" x2="332" y2="203"/>
+    </g>
+    <g text-anchor="middle" fill="#0f766e">
+      <text x="68" y="221">1. ara</text>
+      <text x="144" y="221">2. ara</text>
+      <text x="262" y="221">3. ara</text>
+    </g>
+
+    <text x="362" y="248" text-anchor="end" font-weight="bold" fill="#334155">Geçen zaman</text>
+  </g>
+</svg>

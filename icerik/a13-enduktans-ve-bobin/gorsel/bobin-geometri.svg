@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <title>Bobinin endüktansını belirleyen fiziksel ölçüler ve çekirdek</title>
+  <desc>Silindirik bir çekirdek üzerine sarılmış altı turlu bobinde sarım sayısı N, çap d, sargı boyu l ve çekirdek geçirgenliği µ gösterilmiş; altta dört kutuda her değişimin endüktansa etkisi özetlenmiştir.</desc>
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+
+  
+  <rect x="108" y="56" width="194" height="56" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="2" />
+
+  
+  <path d="M 136 56 C 142 36, 152 36, 154 56 L 146 112 C 144 124, 134 124, 132 112" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 162 56 C 168 36, 178 36, 180 56 L 172 112 C 170 124, 160 124, 158 112" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 188 56 C 194 36, 204 36, 206 56 L 198 112 C 196 124, 186 124, 184 112" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 214 56 C 220 36, 230 36, 232 56 L 224 112 C 222 124, 212 124, 210 112" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 240 56 C 246 36, 256 36, 258 56 L 250 112 C 248 124, 238 124, 236 112" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 266 56 C 272 36, 282 36, 284 56 L 276 112 C 274 124, 264 124, 262 112" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round" />
+
+  
+  <text x="206" y="28" font-family="sans-serif" font-size="14" font-weight="700" fill="#92400e" text-anchor="middle">N (sarım sayısı)</text>
+
+  
+  <line x1="88" y1="56" x2="88" y2="112" stroke="#0f172a" stroke-width="1.5" />
+  <line x1="82" y1="56" x2="94" y2="56" stroke="#0f172a" stroke-width="1.5" />
+  <line x1="82" y1="112" x2="94" y2="112" stroke="#0f172a" stroke-width="1.5" />
+  <text x="76" y="80" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">d</text>
+  <text x="76" y="98" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">(çap)</text>
+
+  
+  <text x="314" y="80" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155" text-anchor="start">Çekirdek</text>
+  <text x="314" y="98" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="start">(µ)</text>
+
+  
+  <line x1="132" y1="136" x2="284" y2="136" stroke="#0f172a" stroke-width="1.5" />
+  <line x1="132" y1="130" x2="132" y2="142" stroke="#0f172a" stroke-width="1.5" />
+  <line x1="284" y1="130" x2="284" y2="142" stroke="#0f172a" stroke-width="1.5" />
+  <text x="208" y="156" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">l (sargı boyu)</text>
+
+  
+  <rect x="18" y="174" width="176" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="106" y="195" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">N 2 kat → L 4 kat</text>
+
+  <rect x="206" y="174" width="176" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="294" y="195" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">d 2 kat → A 4 kat</text>
+
+  <rect x="18" y="214" width="176" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="106" y="235" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">l artar → L azalır</text>
+
+  <rect x="206" y="214" width="176" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="294" y="235" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">Ferrit → L çok artar</text>
+</svg>

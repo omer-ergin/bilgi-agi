@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 414">
+  <title>Sera otomasyonu ortam ve bağlantı şeması</title>
+  <desc>Üç ortamı gösteren şema. Üstteki not aşağı okların dağıtım, sağa okların yazma ve komut bağlantısı olduğunu belirtir. Sol sütunda yukarıdan aşağıya Geliştirme PC, Test sunucusu, Canlı sunucu ve kesik okla bağlı Önceki sürüm kutuları yer alır; dağıtım okları Geliştirme PC kutusundan Test sunucusuna, oradan Canlı sunucuya iner ve Canlı sunucudan Önceki sürüme geri alma oku uzanır. Sağ sütunda Yapay veri, Lab sensörü, Canlı veri ve Saha cihazı kutuları bulunur. Sağa oklar Geliştirme PC kutusunu Yapay veriye, Test sunucusunu hem Lab sensörüne hem Canlı veriye, Canlı sunucuyu ise Canlı veriye ve Saha cihazına bağlar.</desc>
+  <rect width="380" height="414" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="190" y="24" text-anchor="middle" font-size="14" fill="#475569">Aşağı ok: dağıtım · Sağa ok: yazma / komut</text>
+
+    <rect x="18" y="42" width="140" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="88" y="70" text-anchor="middle" font-size="14" font-weight="bold">Geliştirme PC</text>
+
+    <path d="M88 88 V142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+    <text x="98" y="120" font-size="14" fill="#334155">dağıtım</text>
+
+    <rect x="18" y="148" width="140" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="88" y="176" text-anchor="middle" font-size="14" font-weight="bold">Test sunucusu</text>
+
+    <path d="M88 194 V248" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+    <text x="98" y="226" font-size="14" fill="#334155">dağıtım</text>
+
+    <rect x="18" y="254" width="140" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="88" y="282" text-anchor="middle" font-size="14" font-weight="bold">Canlı sunucu</text>
+
+    <path d="M88 300 V342" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ok)"/>
+    <text x="98" y="326" font-size="14" fill="#334155">geri alma</text>
+
+    <rect x="18" y="348" width="140" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.8" stroke-dasharray="5 3"/>
+    <text x="88" y="375" text-anchor="middle" font-size="14">Önceki sürüm</text>
+
+    <rect x="224" y="42" width="138" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="293" y="70" text-anchor="middle" font-size="14">Yapay veri</text>
+    <path d="M158 65 H218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+    <rect x="224" y="148" width="138" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="293" y="176" text-anchor="middle" font-size="14">Lab sensörü</text>
+    <path d="M158 164 H218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+    <rect x="224" y="254" width="138" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="293" y="282" text-anchor="middle" font-size="14">Canlı veri</text>
+    <path d="M158 180 H192 V266 H218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+    <path d="M158 277 H218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+    <rect x="224" y="348" width="138" height="44" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="293" y="375" text-anchor="middle" font-size="14">Saha cihazı</text>
+    <path d="M158 290 H192 V370 H218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  </g>
+</svg>

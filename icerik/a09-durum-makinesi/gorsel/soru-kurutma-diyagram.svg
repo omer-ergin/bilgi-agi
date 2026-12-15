@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <title>Kurutma kabini durum diyagramı</title>
+  <desc>Üç kutulu durum diyagramı: başlangıç oku KAPALI kutusuna girer. KAPALI kutusundan ISITMA kutusuna baslat / ısıtıcı aç, ISITMA kutusundan TUTMA kutusuna hedef_isi / saat başlat, ISITMA kutusundan KAPALI kutusuna iptal / ısıtıcı kapat, TUTMA kutusundan KAPALI kutusuna sure_doldu / ısıtıcı kapat okları çizilidir.</desc>
+  <rect width="400" height="310" fill="#ffffff" />
+  <defs>
+    <marker id="ok2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <circle cx="16" cy="90" r="5" fill="#1e293b" />
+  <line x1="21" y1="90" x2="40" y2="90" stroke="#334155" stroke-width="2" marker-end="url(#ok2)" />
+
+  
+  <rect x="42" y="68" width="114" height="44" rx="10" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+  <text x="99" y="95" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">KAPALI</text>
+
+  <rect x="244" y="68" width="114" height="44" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
+  <text x="301" y="95" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#7f1d1d">ISITMA</text>
+
+  <rect x="143" y="240" width="114" height="44" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+  <text x="200" y="267" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#78350f">TUTMA</text>
+
+  
+  <path d="M 142 68 Q 200 38 258 68" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok2)" />
+  <text x="200" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">baslat / ısıtıcı aç</text>
+
+  
+  <path d="M 258 112 Q 200 142 142 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok2)" />
+  <text x="200" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">iptal / ısıtıcı kapat</text>
+
+  
+  <path d="M 310 112 C 314 172 292 222 259 254" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok2)" />
+  <text x="306" y="180" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">hedef_isi /</text>
+  <text x="306" y="198" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">saat başlat</text>
+
+  
+  <path d="M 141 258 C 76 232 68 172 86 114" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok2)" />
+  <text x="96" y="186" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">sure_doldu /</text>
+  <text x="96" y="204" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">ısıtıcı kapat</text>
+</svg>

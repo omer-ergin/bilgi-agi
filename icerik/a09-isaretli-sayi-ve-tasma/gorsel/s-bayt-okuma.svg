@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 144" width="400" height="144">
+  <rect width="400" height="144" fill="#ffffff"/>
+  <title>Bellekteki 8 bitlik kayıt</title>
+  <desc>Soldan sağa b7'den b0'a sıralanan sekiz bit hücresi sırasıyla 1, 0, 0, 0, 0, 1, 0 ve 1 değerlerini göstermektedir.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Bellekteki 8 bitlik kayıt</text>
+
+  <text x="42" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b7</text>
+  <text x="87" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b6</text>
+  <text x="132" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b5</text>
+  <text x="177" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b4</text>
+  <text x="222" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b3</text>
+  <text x="267" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b2</text>
+  <text x="312" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b1</text>
+  <text x="357" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">b0</text>
+
+  <rect x="20" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="65" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="110" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="155" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="200" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="245" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="290" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <rect x="335" y="64" width="44" height="46" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="42" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="87" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">0</text>
+  <text x="132" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">0</text>
+  <text x="177" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">0</text>
+  <text x="222" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">0</text>
+  <text x="267" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="312" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">0</text>
+  <text x="357" y="94" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#0f172a">1</text>
+
+  <text x="20" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Sol: b7 (en anlamlı bit)</text>
+  <text x="379" y="132" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Sağ: b0</text>
+</svg>

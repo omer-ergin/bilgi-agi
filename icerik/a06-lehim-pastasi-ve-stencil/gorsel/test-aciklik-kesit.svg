@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 232" width="400" height="232" font-family="system-ui, -apple-system, sans-serif">
+  <title>Baskı sonrası stencil ve ped kesit görünümü</title>
+  <desc>Yandan kesit çiziminde yeşil kart yüzeyi üzerinde üç bakır ped ve bunların üstünde yukarı doğru kaldırılmış metal bir stencil yer alıyor. Orta pedin üstündeki açıklığın iki yan duvarına gri pasta kütleleri yapışmış durumda; alttaki orta bakır pedin üzerinde ise açıklık yüksekliğinden belirgin biçimde alçak ve düzensiz bir gri pasta katmanı kalmış, yanlardaki komşu pedlere taşma yok.</desc>
+  <rect width="400" height="232" fill="#ffffff" />
+
+  
+  <text x="200" y="26" font-size="14" text-anchor="middle" fill="#334155">Kaldırma yönü</text>
+  <line x1="200" y1="54" x2="200" y2="38" stroke="#334155" stroke-width="2" />
+  <polygon points="195,41 200,32 205,41" fill="#334155" />
+
+  
+  <rect x="34" y="60" width="136" height="58" fill="#475569" />
+  <rect x="230" y="60" width="136" height="58" fill="#475569" />
+  <text x="102" y="94" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">Stencil</text>
+
+  
+  <polygon points="170,60 190,60 186,88 179,106 170,118" fill="#94a3b8" />
+  <polygon points="230,60 210,60 214,88 221,106 230,118" fill="#94a3b8" />
+
+  
+  <rect x="34" y="186" width="332" height="28" fill="#2e7d32" />
+  <rect x="74" y="176" width="60" height="10" fill="#d97706" />
+  <rect x="170" y="176" width="60" height="10" fill="#d97706" />
+  <rect x="266" y="176" width="60" height="10" fill="#d97706" />
+
+  
+  <polygon points="176,176 184,160 200,164 216,158 224,176" fill="#94a3b8" />
+
+  
+  <line x1="224" y1="86" x2="262" y2="140" stroke="#475569" stroke-width="1.5" />
+  <line x1="218" y1="166" x2="262" y2="146" stroke="#475569" stroke-width="1.5" />
+  <text x="270" y="148" font-size="14" fill="#1e293b">Pasta</text>
+
+  <text x="104" y="164" font-size="14" text-anchor="middle" fill="#92400e">Bakır ped</text>
+  <text x="68" y="205" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">PCB</text>
+</svg>

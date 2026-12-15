@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310">
+  <rect width="380" height="310" fill="#ffffff"/>
+  <title>Dil modelinin bir sonraki token'ı tahmin döngüsü</title>
+  <desc>Üç adımlı dikey akış diyagramı. Birinci kutuda mevcut metin olarak "Gerilim sınırı aşılırsa " yazılı. Ok aşağıda ikinci kutuya iniyor; burada örnek aday token olasılıkları çubuklarla gösteriliyor: devre yüzde 62, sigorta yüzde 24, ölçüm yüzde 8, diğer adaylar yüzde 6. Ok üçüncü kutuya iniyor; seçilen "devre" token'ı metnin sonuna ekleniyor ve sağdaki dönüş oku yeni metni tekrar birinci kutuya bağlıyor.</desc>
+
+  <defs>
+    <marker id="ok-gri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#475569"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <!-- Adım 1 -->
+    <rect x="16" y="16" width="292" height="58" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <text x="28" y="37" font-weight="bold" fill="#475569">1. Mevcut metin (girdi)</text>
+    <text x="28" y="60" font-size="15">"Gerilim sınırı aşılırsa "</text>
+
+    <!-- Ok 1 -> 2 -->
+    <line x1="162" y1="74" x2="162" y2="94" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)"/>
+
+    <!-- Adım 2 -->
+    <rect x="16" y="98" width="292" height="114" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <text x="28" y="119" font-weight="bold" fill="#475569">2. Aday olasılıkları (örnek)</text>
+
+    <text x="28" y="144" font-weight="bold" fill="#1d4ed8">devre</text>
+    <rect x="96" y="131" width="136" height="16" rx="3" fill="#2563eb"/>
+    <text x="240" y="144" font-weight="bold" fill="#1d4ed8">%62</text>
+
+    <text x="28" y="169" fill="#334155">sigorta</text>
+    <rect x="96" y="156" width="54" height="16" rx="3" fill="#94a3b8"/>
+    <text x="158" y="169" fill="#334155">%24</text>
+
+    <text x="28" y="194" fill="#334155">ölçüm</text>
+    <rect x="96" y="181" width="20" height="16" rx="3" fill="#cbd5e1"/>
+    <text x="124" y="194" fill="#334155">%8</text>
+    <text x="196" y="194" fill="#64748b">diğer %6</text>
+
+    <!-- Ok 2 -> 3 -->
+    <line x1="162" y1="212" x2="162" y2="232" stroke="#475569" stroke-width="2" marker-end="url(#ok-gri)"/>
+
+    <!-- Adım 3 -->
+    <rect x="16" y="236" width="292" height="58" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="28" y="257" font-weight="bold" fill="#1d4ed8">3. Seçilen token sona eklenir</text>
+    <text x="28" y="280" font-size="15">"Gerilim sınırı aşılırsa <tspan font-weight="bold" fill="#1d4ed8">devre</tspan>"</text>
+
+    <!-- Döngü oku -->
+    <path d="M308 265 L344 265 L344 45 L312 45" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#ok-mavi)"/>
+    <rect x="316" y="140" width="56" height="28" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+    <text x="344" y="159" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Döngü</text>
+  </g>
+</svg>

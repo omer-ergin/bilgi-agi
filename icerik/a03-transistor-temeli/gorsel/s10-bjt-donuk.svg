@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>Yönü değiştirilmiş BJT sembolü</title>
+  <desc>Sağdaki dik çizgiye M ucu bağlı. Sol yukarı uzanan eğik K kolunda dışa doğru bakan bir ok var; sol aşağı uzanan eğik L kolunda ok yok.</desc>
+  <rect width="320" height="220" fill="#ffffff"/>
+  <g fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 70V150" stroke-width="3.6"/>
+    <path d="M190 110H246"/>
+    <path d="M190 92L134 56H86"/>
+    <path d="M190 128L134 164H86"/>
+  </g>
+  <path d="M146 64L161 67L155 77Z" fill="#0f172a"/>
+  <g font-family="sans-serif" font-size="18" font-weight="bold" fill="#0f172a">
+    <text x="64" y="62">K</text>
+    <text x="64" y="170">L</text>
+    <text x="258" y="116">M</text>
+  </g>
+</svg>

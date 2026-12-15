@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" font-family="sans-serif">
+  <title>İki uçtan vidalı PLA köprü parçası</title>
+  <desc>İki uçtaki destek direğine vidalanmış yatay bir PLA köprü parçasının yandan çizimi. Kesikli çizgi köprünün ilk düz konumunu gösterir. Dolu çizilen köprü parçası iki destek arasında kırılmadan aşağı doğru kavislenerek sarkmıştır; yüzeyde çatlak ya da kopuk parça yoktur.</desc>
+  <rect width="380" height="230" fill="#ffffff"/>
+
+  <!-- Taban ve destek ayakları -->
+  <rect x="28" y="182" width="324" height="16" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+  <rect x="52" y="96" width="36" height="86" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+  <rect x="292" y="96" width="36" height="86" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- Kesikli ilk düz konum -->
+  <rect x="52" y="78" width="276" height="18" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- Aşağı kavislenerek sarkmış köprü -->
+  <path d="M52 78 L88 78 Q190 152 292 78 L328 78 L328 96 L292 96 Q190 170 88 96 L52 96 Z" fill="#d97706" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Vida başları -->
+  <rect x="63" y="68" width="14" height="10" fill="#334155"/>
+  <rect x="67" y="78" width="6" height="28" fill="#334155"/>
+  <rect x="303" y="68" width="14" height="10" fill="#334155"/>
+  <rect x="307" y="78" width="6" height="28" fill="#334155"/>
+
+  <!-- Nötr etiket -->
+  <line x1="190" y1="52" x2="190" y2="75" stroke="#334155" stroke-width="1.2"/>
+  <text x="190" y="44" text-anchor="middle" font-size="14" fill="#1f2937">ilk düz konum</text>
+</svg>

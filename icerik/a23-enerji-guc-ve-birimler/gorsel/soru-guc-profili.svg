@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <title>Ölçülen güç–süre profili</title>
+  <desc>Yatay eksende 0'dan 5 saate kadar süre, dikey eksende 0'dan 200 W'a kadar güç bulunan basamaklı grafik. Çizgi 0 ile 2 saat arasında 200 W düzeyinde, 2 ile 5 saat arasında 50 W düzeyinde yatay ilerliyor; eğrinin altındaki alan taralı.</desc>
+  <rect width="400" height="280" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Ölçülen güç–süre profili</text>
+  <text x="14" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Güç (W)</text>
+
+  
+  <line x1="58" y1="64" x2="358" y2="64" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="58" y1="104" x2="358" y2="104" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="58" y1="144" x2="358" y2="144" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="58" y1="184" x2="358" y2="184" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="118" y1="64" x2="118" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="178" y1="64" x2="178" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="238" y1="64" x2="238" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="298" y1="64" x2="298" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="358" y1="64" x2="358" y2="224" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <polygon points="58,224 58,64 178,64 178,184 358,184 358,224" fill="#dbeafe" />
+  <line x1="178" y1="184" x2="178" y2="224" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="4,3" />
+  <polyline points="58,64 178,64 178,184 358,184" fill="none" stroke="#2563eb" stroke-width="3" />
+
+  
+  <line x1="58" y1="58" x2="58" y2="224" stroke="#334155" stroke-width="2" />
+  <line x1="58" y1="224" x2="370" y2="224" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="50" y="69" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">200</text>
+  <text x="50" y="109" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">150</text>
+  <text x="50" y="149" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="50" y="189" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">50</text>
+  <text x="50" y="229" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <text x="58" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <line x1="118" y1="224" x2="118" y2="229" stroke="#334155" stroke-width="2" />
+  <text x="118" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1</text>
+  <line x1="178" y1="224" x2="178" y2="229" stroke="#334155" stroke-width="2" />
+  <text x="178" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2</text>
+  <line x1="238" y1="224" x2="238" y2="229" stroke="#334155" stroke-width="2" />
+  <text x="238" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">3</text>
+  <line x1="298" y1="224" x2="298" y2="229" stroke="#334155" stroke-width="2" />
+  <text x="298" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4</text>
+  <line x1="358" y1="224" x2="358" y2="229" stroke="#334155" stroke-width="2" />
+  <text x="358" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">5</text>
+  <text x="208" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Süre (saat)</text>
+</svg>

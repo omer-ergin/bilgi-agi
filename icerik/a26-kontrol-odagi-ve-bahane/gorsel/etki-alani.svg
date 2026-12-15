@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344" width="400" height="344" role="img" aria-labelledby="baslik aciklama">
+  <rect width="400" height="344" fill="#ffffff"/>
+  <title id="baslik">İlgi alanı ve etki alanı</title>
+  <desc id="aciklama">İç içe iki elips: dıştaki kesikli halka seni etkileyen ama doğrudan değiştiremediğin ilgi alanını (tedarik, müşteri kararı, arıza), içteki mavi alan ise doğrudan değiştirebildiğin etki alanını (erken sipariş, ön kontrol, yedek plan, erken haber) gösterir.</desc>
+
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Aynı aksaklıkta iki çember</text>
+
+  <!-- Dış elips: İlgi alanı -->
+  <ellipse cx="200" cy="176" rx="182" ry="128" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="200" y="80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#334155">İlgi alanı</text>
+  <text x="200" y="101" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Seni etkiler, değiştiremezsin</text>
+  <text x="200" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#64748b">Tedarik · Müşteri kararı · Arıza</text>
+
+  <!-- İç elips: Etki alanı -->
+  <ellipse cx="200" cy="216" rx="146" ry="76" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="200" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">Etki alanı</text>
+  <text x="200" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e3a8a">Doğrudan değiştirebilirsin</text>
+  <text x="200" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1e40af">Erken sipariş · Ön kontrol</text>
+  <text x="200" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1e40af">Yedek plan · Erken haber</text>
+
+  <text x="200" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Dış etkeni yaz, emeği iç daireye ver</text>
+</svg>

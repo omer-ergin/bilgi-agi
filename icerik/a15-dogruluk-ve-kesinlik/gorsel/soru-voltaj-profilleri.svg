@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 285" width="400" height="285">
+  <rect x="0" y="0" width="400" height="285" fill="#ffffff"/>
+  <title>Üç voltmetrenin 10,0 V referans okumaları</title>
+  <desc>8,0 V ile 12,0 V arasındaki ölçekte 10,0 V çizgisi referans olarak işaretli. Üç voltmetrenin gösterge adımı 0,1 V. A cihazının beş okuması 11,1 ile 11,3 V arasında toplanmış. B cihazının beş okuması 9,2 ile 10,8 V arasına yayılmış. C cihazının beş okuması 8,3 ile 9,5 V arasına yayılmış.</desc>
+
+  <!-- Üst bilgiler -->
+  <text x="20" y="24" font-family="sans-serif" font-size="14" fill="#4b5563">Adım: 0,1 V</text>
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#dc2626">Referans: 10,0 V</text>
+  <line x1="200" y1="32" x2="200" y2="246" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+
+  <!-- Cihaz A (8,0 V = 40 px; 1,0 V = 80 px) -->
+  <text x="18" y="84" font-family="sans-serif" font-size="16" font-weight="700" fill="#111827">A</text>
+  <line x1="40" y1="78" x2="360" y2="78" stroke="#9ca3af" stroke-width="2"/>
+  <!-- 11,1 (288), 11,2 (296 x3), 11,3 (304) -->
+  <circle cx="288" cy="78" r="4.5" fill="#2563eb"/>
+  <circle cx="296" cy="78" r="4.5" fill="#2563eb"/>
+  <circle cx="296" cy="67" r="4.5" fill="#2563eb"/>
+  <circle cx="296" cy="56" r="4.5" fill="#2563eb"/>
+  <circle cx="304" cy="78" r="4.5" fill="#2563eb"/>
+
+  <!-- Cihaz B -->
+  <text x="18" y="152" font-family="sans-serif" font-size="16" font-weight="700" fill="#111827">B</text>
+  <line x1="40" y1="146" x2="360" y2="146" stroke="#9ca3af" stroke-width="2"/>
+  <!-- 9,2 (136), 9,6 (168), 10,0 (200), 10,4 (232), 10,8 (264) -->
+  <circle cx="136" cy="146" r="4.5" fill="#2563eb"/>
+  <circle cx="168" cy="146" r="4.5" fill="#2563eb"/>
+  <circle cx="200" cy="146" r="4.5" fill="#2563eb"/>
+  <circle cx="232" cy="146" r="4.5" fill="#2563eb"/>
+  <circle cx="264" cy="146" r="4.5" fill="#2563eb"/>
+
+  <!-- Cihaz C -->
+  <text x="18" y="220" font-family="sans-serif" font-size="16" font-weight="700" fill="#111827">C</text>
+  <line x1="40" y1="214" x2="360" y2="214" stroke="#9ca3af" stroke-width="2"/>
+  <!-- 8,3 (64), 8,6 (88), 8,9 (112), 9,2 (136), 9,5 (160) -->
+  <circle cx="64" cy="214" r="4.5" fill="#2563eb"/>
+  <circle cx="88" cy="214" r="4.5" fill="#2563eb"/>
+  <circle cx="112" cy="214" r="4.5" fill="#2563eb"/>
+  <circle cx="136" cy="214" r="4.5" fill="#2563eb"/>
+  <circle cx="160" cy="214" r="4.5" fill="#2563eb"/>
+
+  <!-- Alt ölçek ekseni -->
+  <line x1="40" y1="246" x2="360" y2="246" stroke="#374151" stroke-width="1.5"/>
+  <line x1="40" y1="240" x2="40" y2="252" stroke="#374151" stroke-width="1.5"/>
+  <line x1="120" y1="240" x2="120" y2="252" stroke="#374151" stroke-width="1.5"/>
+  <line x1="200" y1="240" x2="200" y2="252" stroke="#374151" stroke-width="1.5"/>
+  <line x1="280" y1="240" x2="280" y2="252" stroke="#374151" stroke-width="1.5"/>
+  <line x1="360" y1="240" x2="360" y2="252" stroke="#374151" stroke-width="1.5"/>
+  <text x="40" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">8,0</text>
+  <text x="120" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">9,0</text>
+  <text x="200" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10,0</text>
+  <text x="280" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">11,0</text>
+  <text x="358" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">12,0 V</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="330" viewBox="0 0 400 330">
+  <rect width="400" height="330" fill="#ffffff" />
+  <title>Analog ve dijital sinyal gerilim karşılaştırması</title>
+  <desc>Üstte sürekli değerler alan ve küçük gürültüyle değeri kayan bir analog eğri, altta ise yüksek, tanımsız ve düşük gerilim aralıkları gösterilen iki seviyeli dijital dalga yer alır.</desc>
+
+  <text x="16" y="30" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Analog: sürekli değer</text>
+  <line x1="58" y1="42" x2="58" y2="134" stroke="#64748b" stroke-width="1.5" />
+  <line x1="58" y1="134" x2="382" y2="134" stroke="#64748b" stroke-width="1.5" />
+  <text x="52" y="51" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3,3 V</text>
+  <text x="52" y="138" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0 V</text>
+  <path d="M 62 118 C 98 114, 128 66, 178 62 C 208 60, 224 74, 238 64 C 248 56, 258 72, 268 62 C 278 54, 290 68, 316 72 C 344 76, 360 56, 376 52" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <line x1="258" y1="75" x2="258" y2="105" stroke="#b45309" stroke-width="1.5" stroke-dasharray="3 2" />
+  <text x="188" y="122" font-family="sans-serif" font-size="14" fill="#b45309">Gürültü değeri kaydırır</text>
+
+  <line x1="16" y1="154" x2="384" y2="154" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="16" y="180" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Dijital: geçerli gerilim aralıkları</text>
+  <rect x="58" y="192" width="324" height="32" fill="#dcfce7" />
+  <rect x="58" y="224" width="324" height="36" fill="#fef3c7" />
+  <rect x="58" y="260" width="324" height="32" fill="#dbeafe" />
+  <line x1="58" y1="192" x2="58" y2="292" stroke="#64748b" stroke-width="1.5" />
+  <line x1="58" y1="292" x2="382" y2="292" stroke="#64748b" stroke-width="1.5" />
+  <text x="52" y="205" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3,3 V</text>
+  <text x="52" y="295" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0 V</text>
+
+  <text x="286" y="213" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Yüksek</text>
+  <text x="286" y="247" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Tanımsız</text>
+  <text x="286" y="281" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Düşük</text>
+
+  <path d="M 62 280 L 90 280 L 96 275 L 103 283 L 110 278 L 124 280 L 130 204 L 154 204 L 161 213 L 169 206 L 177 214 L 185 205 L 204 204 L 210 280 L 270 280" fill="none" stroke="#0f172a" stroke-width="2.5" />
+  <text x="58" y="314" font-family="sans-serif" font-size="14" fill="#475569">Aralık içindeki sapma seviyeyi bozmaz</text>
+</svg>

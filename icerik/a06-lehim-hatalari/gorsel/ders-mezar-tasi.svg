@@ -1,38 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" font-family="sans-serif">
-  <title>Mezar taşı etkisinin oluşumu, yandan görünüş</title>
-  <desc>Kart yüzeyinde iki pad. Soldaki küçük pad'de lehim erimiş ve kondansatörün sol ucunu sarıp çekiyor. Sağdaki pad geniş bakır alana bağlı; üstündeki pasta noktalı, henüz erimemiş. Kondansatör sol ucunun üstünde dönmüş, sağ ucu havada.</desc>
-  <rect width="400" height="250" fill="#ffffff"/>
-  <defs>
-    <pattern id="nokta" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect width="6" height="6" fill="#ffffff"/>
-      <circle cx="3" cy="3" r="1.4" fill="#334155"/>
-    </pattern>
-  </defs>
-  <!-- kart -->
-  <rect x="10" y="170" width="380" height="22" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-  <!-- sol pad -->
-  <rect x="58" y="163" width="52" height="7" fill="#d97706" stroke="#334155" stroke-width="1.5"/>
-  <!-- sağ pad ve geniş bakır alan -->
-  <rect x="236" y="163" width="154" height="7" fill="#d97706" stroke="#334155" stroke-width="1.5"/>
-  <!-- erimemiş pasta -->
-  <rect x="244" y="151" width="40" height="12" rx="3" fill="url(#nokta)" stroke="#334155" stroke-width="1.5"/>
-  <!-- kondansatör, sol alt köşesi üstünde dönmüş -->
-  <g transform="rotate(-35 100 164)" stroke="#334155" stroke-width="2">
-    <rect x="100" y="130" width="150" height="34" fill="#ffffff"/>
-    <rect x="100" y="130" width="22" height="34" fill="#9aa0a6"/>
-    <rect x="228" y="130" width="22" height="34" fill="#9aa0a6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Mezar taşı etkisi: iki pad arasında ısınma farkı</title>
+  <desc>Yandan kesit şeması: ince yola bağlı sol pad önce erimiş, sıvı lehim kondansatörün sol ucunu kendine çekiyor. Geniş bakır alana tam bağlı sağ pad ısıyı bakıra kaçırdığı için pastası hâlâ katı ve parça sol ucun üstünde yukarı kalkmış.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Mezar taşı: eşitsiz erime</text>
+
+  
+  <rect x="20" y="176" width="360" height="22" rx="3" fill="#2e7d32" />
+
+  
+  <rect x="20" y="172" width="52" height="4" fill="#d99b26" />
+  <rect x="72" y="168" width="58" height="8" rx="1" fill="#d99b26" stroke="#92400e" stroke-width="1" />
+
+  
+  <path d="M 74 168 Q 84 146 106 148 Q 124 152 128 168 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.5" />
+
+  
+  <g transform="translate(102, 158) rotate(-55)">
+    <rect x="-12" y="-13" width="84" height="26" rx="3" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+    <rect x="-12" y="-13" width="16" height="26" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+    <rect x="56" y="-13" width="16" height="26" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
   </g>
-  <!-- erimiş lehim filetosu -->
-  <path d="M58 163 Q64 148 81 137 L100 163 Z" fill="#9aa0a6" stroke="#334155" stroke-width="1.5"/>
-  <g font-size="14" fill="#0f172a">
-    <text x="12" y="24">erimiş lehim</text>
-    <text x="12" y="42">ucu kendine çeker</text>
-    <line x1="60" y1="48" x2="72" y2="138" stroke="#334155" stroke-width="1.5"/>
-    <text x="250" y="110">pasta henüz</text>
-    <text x="250" y="128">erimedi</text>
-    <line x1="264" y1="133" x2="264" y2="150" stroke="#334155" stroke-width="1.5"/>
-    <text x="236" y="212">geniş bakır alan</text>
-    <text x="236" y="230">ısıyı çekiyor</text>
-    <text x="40" y="212">önce ısınan pad</text>
-  </g>
+
+  
+  <path d="M 52 118 Q 62 138 78 148" fill="none" stroke="#2563eb" stroke-width="2.5" />
+  <polygon points="82,150 71,150 76,141" fill="#2563eb" />
+  <text x="20" y="110" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Çeker</text>
+
+  
+  <rect x="212" y="168" width="58" height="8" rx="1" fill="#d99b26" stroke="#92400e" stroke-width="1" />
+  <rect x="270" y="165" width="110" height="11" fill="#d99b26" stroke="#92400e" stroke-width="1" />
+
+  
+  <rect x="220" y="157" width="42" height="11" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2" />
+
+  
+  <line x1="278" y1="150" x2="312" y2="150" stroke="#ea580c" stroke-width="2.5" />
+  <polygon points="318,150 309,145 309,155" fill="#ea580c" />
+  <line x1="326" y1="150" x2="360" y2="150" stroke="#ea580c" stroke-width="2.5" />
+  <polygon points="366,150 357,145 357,155" fill="#ea580c" />
+  <text x="322" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Isı kaçar</text>
+
+  
+  <text x="100" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">İnce yol</text>
+  <text x="100" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Önce erir</text>
+
+  <text x="290" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Geniş bakır alan</text>
+  <text x="290" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Geç erir</text>
 </svg>

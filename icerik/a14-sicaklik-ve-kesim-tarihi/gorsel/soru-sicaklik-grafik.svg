@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <rect x="0" y="0" width="400" height="360" fill="#ffffff"/>
+  <title>İki çalıştırmadaki aday token olasılıkları</title>
+  <desc>Aynı istem için iki ayrı durumda dört aday token'ın olasılık dağılımları. Durum A: hız yüzde 41, güç yüzde 25, süre yüzde 19, kütle yüzde 15. Durum B: hız yüzde 79, güç yüzde 13, süre yüzde 6, kütle yüzde 2.</desc>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Aynı istem, iki farklı çalıştırma</text>
+  <text x="20" y="48" font-family="sans-serif" font-size="14" fill="#475569">Sıradaki token için dört adayın olasılıkları</text>
+
+  <rect x="16" y="62" width="368" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="86" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Durum A</text>
+
+  <text x="30" y="112" font-family="sans-serif" font-size="14" fill="#0f172a">hız</text>
+  <rect x="96" y="99" width="89" height="15" rx="3" fill="#2563eb"/>
+  <text x="326" y="112" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">%41</text>
+
+  <text x="30" y="136" font-family="sans-serif" font-size="14" fill="#0f172a">güç</text>
+  <rect x="96" y="123" width="54" height="15" rx="3" fill="#3b82f6"/>
+  <text x="326" y="136" font-family="sans-serif" font-size="14" fill="#334155">%25</text>
+
+  <text x="30" y="160" font-family="sans-serif" font-size="14" fill="#0f172a">süre</text>
+  <rect x="96" y="147" width="41" height="15" rx="3" fill="#60a5fa"/>
+  <text x="326" y="160" font-family="sans-serif" font-size="14" fill="#334155">%19</text>
+
+  <text x="30" y="184" font-family="sans-serif" font-size="14" fill="#0f172a">kütle</text>
+  <rect x="96" y="171" width="32" height="15" rx="3" fill="#93c5fd"/>
+  <text x="326" y="184" font-family="sans-serif" font-size="14" fill="#334155">%15</text>
+
+  <rect x="16" y="210" width="368" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="234" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Durum B</text>
+
+  <text x="30" y="260" font-family="sans-serif" font-size="14" fill="#0f172a">hız</text>
+  <rect x="96" y="247" width="171" height="15" rx="3" fill="#2563eb"/>
+  <text x="326" y="260" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">%79</text>
+
+  <text x="30" y="284" font-family="sans-serif" font-size="14" fill="#0f172a">güç</text>
+  <rect x="96" y="271" width="28" height="15" rx="3" fill="#3b82f6"/>
+  <text x="326" y="284" font-family="sans-serif" font-size="14" fill="#334155">%13</text>
+
+  <text x="30" y="308" font-family="sans-serif" font-size="14" fill="#0f172a">süre</text>
+  <rect x="96" y="295" width="13" height="15" rx="3" fill="#60a5fa"/>
+  <text x="326" y="308" font-family="sans-serif" font-size="14" fill="#334155">%6</text>
+
+  <text x="30" y="332" font-family="sans-serif" font-size="14" fill="#0f172a">kütle</text>
+  <rect x="96" y="319" width="4" height="15" rx="3" fill="#93c5fd"/>
+  <text x="326" y="332" font-family="sans-serif" font-size="14" fill="#334155">%2</text>
+</svg>

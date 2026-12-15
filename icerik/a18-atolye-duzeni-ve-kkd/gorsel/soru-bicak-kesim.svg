@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="14">
+  <title>Maket bıçağı kesim düzeneği şeması</title>
+  <desc>Üstten görünüm. Çalışan alt kenarda durur. Önünde kesim altlığı ve altlığın üstünde dikdörtgen bir parça vardır. Maket bıçağı kesim yönünü gösteren ok, çalışandan uzağa doğru yukarı yönelir. Okun hemen önünde, kesim hattı üzerinde destek eli yer alır.</desc>
+  <rect x="0" y="0" width="380" height="260" fill="#ffffff"/>
+
+  <!-- Kesim altlığı -->
+  <rect x="34" y="24" width="312" height="164" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="48" y="46" fill="#475569">Kesim altlığı</text>
+
+  <!-- İş parçası -->
+  <rect x="110" y="76" width="160" height="86" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="122" y="150" fill="#334155">Parça</text>
+
+  <!-- Destek eli (okun tam önünde, kesim hattında) -->
+  <rect x="164" y="48" width="52" height="28" rx="11" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <text x="226" y="67" fill="#92400e" font-weight="bold">Destek eli</text>
+
+  <!-- Kesim oku (yukarı / çalışandan uzağa) -->
+  <line x1="190" y1="154" x2="190" y2="92" stroke="#1e293b" stroke-width="3.5"/>
+  <polygon points="190,80 182,95 198,95" fill="#1e293b"/>
+  <text x="204" y="128" fill="#1e293b" font-weight="bold">Kesim yönü</text>
+
+  <!-- Çalışan -->
+  <rect x="126" y="206" width="128" height="34" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="190" y="228" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Çalışan</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 430" font-family="sans-serif" font-size="14">
+  <title>Kare entegre, üstten ve yandan görünüş</title>
+  <desc>Üst bölümde üstten görünüşte kare koyu gövdenin dört kenarının tamamından altışar ince metal bacak dışa doğru uzanır. Alt bölümde yandan görünüşte bu bacaklar aşağı kıvrılıp uçları kartın üst yüzündeki bakır pad'lere oturur; kartta delik yoktur.</desc>
+  <rect width="380" height="430" fill="#ffffff"/>
+
+  <!-- Üstten görünüş -->
+  <text x="190" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Üstten görünüş</text>
+  <g fill="#8c959f" stroke="#333333" stroke-width="1">
+    <!-- Üst 6 bacak -->
+    <rect x="132" y="50" width="9" height="24"/><rect x="153" y="50" width="9" height="24"/>
+    <rect x="174" y="50" width="9" height="24"/><rect x="195" y="50" width="9" height="24"/>
+    <rect x="216" y="50" width="9" height="24"/><rect x="237" y="50" width="9" height="24"/>
+    <!-- Alt 6 bacak -->
+    <rect x="132" y="218" width="9" height="24"/><rect x="153" y="218" width="9" height="24"/>
+    <rect x="174" y="218" width="9" height="24"/><rect x="195" y="218" width="9" height="24"/>
+    <rect x="216" y="218" width="9" height="24"/><rect x="237" y="218" width="9" height="24"/>
+    <!-- Sol 6 bacak -->
+    <rect x="94" y="88" width="24" height="9"/><rect x="94" y="109" width="24" height="9"/>
+    <rect x="94" y="130" width="24" height="9"/><rect x="94" y="151" width="24" height="9"/>
+    <rect x="94" y="172" width="24" height="9"/><rect x="94" y="193" width="24" height="9"/>
+    <!-- Sağ 6 bacak -->
+    <rect x="262" y="88" width="24" height="9"/><rect x="262" y="109" width="24" height="9"/>
+    <rect x="262" y="130" width="24" height="9"/><rect x="262" y="151" width="24" height="9"/>
+    <rect x="262" y="172" width="24" height="9"/><rect x="262" y="193" width="24" height="9"/>
+  </g>
+  <rect x="118" y="74" width="144" height="144" rx="3" fill="#2f343a"/>
+  <circle cx="136" cy="200" r="6" fill="#d0d7de"/>
+
+  <line x1="24" y1="264" x2="356" y2="264" stroke="#e2e2e2" stroke-width="1"/>
+
+  <!-- Yandan görünüş -->
+  <text x="190" y="292" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Yandan görünüş</text>
+  <rect x="24" y="376" width="332" height="28" fill="#dce8d8" stroke="#2d4a2d" stroke-width="1.5"/>
+  <rect x="122" y="330" width="136" height="28" rx="2" fill="#2f343a"/>
+  <rect x="84" y="370" width="28" height="6" fill="#c87a24"/>
+  <rect x="268" y="370" width="28" height="6" fill="#c87a24"/>
+  <path d="M122 344 H110 V372 H90" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M258 344 H270 V372 H290" fill="none" stroke="#7d8590" stroke-width="4" stroke-linejoin="round"/>
+</svg>

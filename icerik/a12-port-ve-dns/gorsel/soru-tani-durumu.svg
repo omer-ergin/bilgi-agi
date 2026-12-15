@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 456">
+  <title>kart.example.com:9000 bağlantısı için gözlem şeması</title>
+  <desc>İstemci kart.example.com:9000 adresine bağlanmak istiyor. Üstte DNS sunucusuna yapılan kart.example.com sorgusu kayıt bulunamadı sonucuyla dönüyor. Altta 203.0.113.70 adresli sunucuya giden ok yankı yanıtı var olarak işaretli. Sunucu içindeki 22 SSH, 80 HTTP ve 9000 kutularından 9000 kutusu dinliyor durumunda.</desc>
+  <rect width="380" height="456" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#334155"/>
+    </marker>
+    <marker id="okred" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#b91c1c"/>
+    </marker>
+    <marker id="okgreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">
+    <!-- DNS sunucusu -->
+    <rect x="20" y="18" width="164" height="48" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="102" y="47" text-anchor="middle" font-size="15" font-weight="600">DNS sunucusu</text>
+
+    <path d="M62 174 V72" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#ok)"/>
+    <path d="M134 66 V168" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#okred)"/>
+
+    <text x="156" y="102" fill="#334155">kart.example.com?</text>
+    <text x="156" y="126" font-weight="600" fill="#b91c1c">× Kayıt bulunamadı</text>
+
+    <!-- İstemci -->
+    <rect x="20" y="174" width="216" height="58" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="128" y="198" text-anchor="middle" font-size="15" font-weight="600">İstemci</text>
+    <text x="128" y="220" text-anchor="middle" fill="#334155">kart.example.com:9000</text>
+
+    <!-- IP yolu -->
+    <path d="M62 232 V304" stroke="#15803d" stroke-width="2" fill="none" marker-end="url(#okgreen)"/>
+    <text x="80" y="262" fill="#334155">203.0.113.70</text>
+    <text x="80" y="284" font-weight="600" fill="#15803d">✓ Yankı yanıtı var</text>
+
+    <!-- Sunucu -->
+    <rect x="20" y="310" width="340" height="128" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="36" y="338" font-size="15" font-weight="600">Sunucu · 203.0.113.70</text>
+
+    <rect x="34" y="358" width="94" height="60" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <text x="81" y="383" text-anchor="middle" font-weight="600">22</text>
+    <text x="81" y="404" text-anchor="middle" fill="#475569">SSH</text>
+
+    <rect x="143" y="358" width="94" height="60" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <text x="190" y="383" text-anchor="middle" font-weight="600">80</text>
+    <text x="190" y="404" text-anchor="middle" fill="#475569">HTTP</text>
+
+    <rect x="252" y="358" width="94" height="60" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="2.5"/>
+    <text x="299" y="383" text-anchor="middle" font-weight="600" fill="#15803d">9000</text>
+    <text x="299" y="404" text-anchor="middle" fill="#15803d">dinliyor</text>
+  </g>
+</svg>

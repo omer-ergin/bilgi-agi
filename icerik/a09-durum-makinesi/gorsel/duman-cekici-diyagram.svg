@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <title>Duman çekici durum diyagramı</title>
+  <desc>Üç durumlu duman çekici diyagramı: başlangıç oku BEKLEME kutusuna girer. BEKLEME ile CALISMA arasında basış / fan aç, CALISMA ile TEMIZLEME arasında basış / süre başlat, TEMIZLEME ile CALISMA arasında basış, TEMIZLEME ile BEKLEME arasında 10 s doldu / fan kapat geçiş okları vardır.</desc>
+  <rect width="400" height="310" fill="#ffffff" />
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <circle cx="16" cy="88" r="5" fill="#1e293b" />
+  <line x1="21" y1="88" x2="40" y2="88" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+
+  
+  <rect x="42" y="66" width="118" height="44" rx="10" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+  <text x="101" y="93" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">BEKLEME</text>
+
+  <rect x="232" y="66" width="116" height="44" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2" />
+  <text x="290" y="93" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">CALISMA</text>
+
+  <rect x="128" y="242" width="144" height="44" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+  <text x="200" y="269" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#78350f">TEMIZLEME</text>
+
+  
+  <path d="M 142 66 Q 196 38 250 66" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+  <text x="196" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">basış / fan aç</text>
+
+  
+  <path d="M 294 110 C 304 166 294 214 274 248" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+  <text x="306" y="170" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">basış /</text>
+  <text x="306" y="188" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">süre başlat</text>
+
+  
+  <path d="M 230 242 C 234 186 248 148 268 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+  <text x="232" y="176" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">basış</text>
+
+  
+  <path d="M 128 258 C 72 228 66 168 86 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+  <text x="88" y="174" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">10 s doldu /</text>
+  <text x="88" y="192" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1e293b">fan kapat</text>
+</svg>

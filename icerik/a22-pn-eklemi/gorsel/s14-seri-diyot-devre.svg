@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 232" width="400" height="232" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="232" fill="#ffffff" />
+  <title>İki diyotlu seri devre şeması</title>
+  <desc>Solda üst ucu artı, alt ucu eksi olan 12 V kaynak; üst kolda üçgeni sağa, dik çizgisi sağa bakan D1 diyotu; sağda Yük kutusu; alt kolda üçgeni sağa, dik çizgisi sağa bakan D2 diyotu.</desc>
+
+  
+  <line x1="100" y1="58" x2="100" y2="104" stroke="#0f172a" stroke-width="3" />
+  <line x1="82" y1="104" x2="118" y2="104" stroke="#0f172a" stroke-width="3" />
+  <line x1="90" y1="120" x2="110" y2="120" stroke="#0f172a" stroke-width="5" />
+  <line x1="100" y1="120" x2="100" y2="172" stroke="#0f172a" stroke-width="3" />
+
+  <text x="68" y="102" font-size="18" font-weight="700" text-anchor="middle" fill="#dc2626">+</text>
+  <text x="68" y="134" font-size="18" font-weight="700" text-anchor="middle" fill="#1d4ed8">−</text>
+  <text x="20" y="118" font-size="15" font-weight="700" fill="#0f172a">12 V</text>
+
+  
+  <line x1="100" y1="58" x2="190" y2="58" stroke="#0f172a" stroke-width="3" />
+  <polygon points="190,42 190,74 220,58" fill="#0f172a" />
+  <line x1="220" y1="40" x2="220" y2="76" stroke="#0f172a" stroke-width="4" />
+  <line x1="220" y1="58" x2="316" y2="58" stroke="#0f172a" stroke-width="3" />
+  <text x="205" y="30" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">D1</text>
+
+  
+  <line x1="316" y1="58" x2="316" y2="82" stroke="#0f172a" stroke-width="3" />
+  <rect x="284" y="82" width="64" height="66" rx="4" fill="#f1f5f9" stroke="#0f172a" stroke-width="2.5" />
+  <text x="316" y="120" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">Yük</text>
+  <line x1="316" y1="148" x2="316" y2="172" stroke="#0f172a" stroke-width="3" />
+
+  
+  <line x1="100" y1="172" x2="190" y2="172" stroke="#0f172a" stroke-width="3" />
+  <polygon points="190,156 190,188 220,172" fill="#0f172a" />
+  <line x1="220" y1="154" x2="220" y2="190" stroke="#0f172a" stroke-width="4" />
+  <line x1="220" y1="172" x2="316" y2="172" stroke="#0f172a" stroke-width="3" />
+  <text x="205" y="214" font-size="15" font-weight="700" text-anchor="middle" fill="#0f172a">D2</text>
+</svg>

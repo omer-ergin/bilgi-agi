@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 314" width="400" height="314">
+  <title>Boru ve çıktı yönlendirme akış kanalları</title>
+  <desc>Komutların standart çıktı (stdout) ve standart hata (stderr) kanallarının boru (|) ile yönlendirme (&gt;, &gt;&gt;, 2&gt;) işlemlerindeki akışı.</desc>
+  <rect width="400" height="314" fill="#ffffff" />
+
+  <defs>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Boru: komut1 | komut2</text>
+
+  <rect x="16" y="42" width="82" height="46" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="57" y="70" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#1e3a8a">komut1</text>
+
+  <line x1="98" y1="55" x2="242" y2="55" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ok-yesil)" />
+  <text x="171" y="47" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">stdout |</text>
+
+  <rect x="248" y="36" width="136" height="38" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="316" y="60" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#14532d">komut2</text>
+
+  <polyline points="98,74 116,74 116,103 242,103" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ok-kirmizi)" />
+  <text x="179" y="95" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">stderr</text>
+
+  <rect x="248" y="84" width="136" height="38" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="316" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7f1d1d">ekran</text>
+
+  <line x1="16" y1="138" x2="384" y2="138" stroke="#cbd5e1" stroke-width="1" />
+
+  <text x="16" y="160" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Yönlendirme: dosyaya yazma</text>
+
+  <rect x="16" y="180" width="82" height="46" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="57" y="208" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#1e3a8a">komut</text>
+
+  <line x1="98" y1="191" x2="242" y2="191" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ok-yesil)" />
+  <text x="171" y="183" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">stdout &gt;, &gt;&gt;</text>
+
+  <rect x="248" y="172" width="136" height="38" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="316" y="196" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#14532d">cikti.txt</text>
+
+  <polyline points="98,212 116,212 116,239 242,239" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ok-kirmizi)" />
+  <text x="180" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">stderr 2&gt;</text>
+
+  <rect x="248" y="220" width="136" height="38" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="316" y="244" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#7f1d1d">hata.txt</text>
+
+  <rect x="16" y="270" width="368" height="28" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="200" y="289" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">&gt; sıfırlar   •   &gt;&gt; sonuna ekler</text>
+</svg>

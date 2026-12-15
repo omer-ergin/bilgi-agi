@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356" font-family="sans-serif">
+  <title>Karttaki 5V, 3V3, VBAT rayları ve GND referansı</title>
+  <desc>USB 5 V girişinden çıkan 5V rayı hem 5V pinine hem regülatöre gider. Regülatör 5 V gerilimi 3,3 V değerine düşürerek 3V3 rayını üretir; bu ray hem 3V3 pinini hem ESP32 yongasını besler. Alt bölümde pilli kartlardaki değişken VBAT rayı ve 0 V referansı olan GND simgesi gösterilir.</desc>
+  <rect width="400" height="356" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <!-- Ana bloklar -->
+  <rect x="20" y="18" width="166" height="44" rx="8" fill="#eef2ff" stroke="#1e293b" stroke-width="2"/>
+  <text x="103" y="46" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">USB 5 V</text>
+
+  <rect x="20" y="116" width="166" height="48" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="103" y="137" text-anchor="middle" font-size="15" font-weight="700" fill="#78350f">Regülatör</text>
+  <text x="103" y="156" text-anchor="middle" font-size="14" fill="#92400e">5 V → 3,3 V</text>
+
+  <rect x="20" y="216" width="166" height="44" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="103" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">ESP32 (3,3 V)</text>
+
+  <!-- Dikey akış çizgileri -->
+  <line x1="103" y1="62" x2="103" y2="112" stroke="#1e293b" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="103" y1="164" x2="103" y2="212" stroke="#1e293b" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- 5V rayı -->
+  <circle cx="103" cy="88" r="4" fill="#1d4ed8"/>
+  <line x1="103" y1="88" x2="278" y2="88" stroke="#1d4ed8" stroke-width="3"/>
+  <circle cx="284" cy="88" r="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="122" y="80" font-size="14" font-weight="700" fill="#1d4ed8">5V rayı</text>
+  <text x="298" y="93" font-size="14" fill="#0f172a">5V pini</text>
+
+  <!-- 3V3 rayı -->
+  <circle cx="103" cy="190" r="4" fill="#047857"/>
+  <line x1="103" y1="190" x2="278" y2="190" stroke="#047857" stroke-width="3"/>
+  <circle cx="284" cy="190" r="6" fill="#ffffff" stroke="#047857" stroke-width="2.5"/>
+  <text x="122" y="182" font-size="14" font-weight="700" fill="#047857">3V3 rayı</text>
+  <text x="298" y="195" font-size="14" fill="#0f172a">3V3 pini</text>
+
+  <!-- Ayırıcı -->
+  <line x1="20" y1="276" x2="380" y2="276" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- VBAT bölümü -->
+  <rect x="20" y="292" width="102" height="42" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="71" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">Li-ion (+)</text>
+  <line x1="122" y1="313" x2="226" y2="313" stroke="#c2410c" stroke-width="3"/>
+  <circle cx="232" cy="313" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="174" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#c2410c">VBAT rayı</text>
+  <text x="174" y="335" text-anchor="middle" font-size="14" fill="#7c2d12">değişken</text>
+
+  <!-- GND simgesi -->
+  <g stroke="#334155" stroke-width="2.5" stroke-linecap="round">
+    <line x1="324" y1="290" x2="324" y2="306"/>
+    <line x1="306" y1="306" x2="342" y2="306"/>
+    <line x1="312" y1="313" x2="336" y2="313"/>
+    <line x1="318" y1="320" x2="330" y2="320"/>
+  </g>
+  <text x="324" y="340" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">GND (0 V)</text>
+</svg>

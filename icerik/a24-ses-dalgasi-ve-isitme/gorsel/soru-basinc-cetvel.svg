@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" font-family="system-ui, -apple-system, sans-serif">
+  <title>Konuma göre ses basıncı grafiği</title>
+  <desc>Yatay ekseni 0 ile 1,2 metre arasında 0,2 m aralıklarla işaretli bir basınç grafiği. Eğri, ortalama basınç çizgisinin üzerinde 0,2 m, 0,6 m ve 1,0 m noktalarında tepe yapıyor; 0,4 m ve 0,8 m noktalarında en alt noktaya iniyor.</desc>
+  <rect width="400" height="224" fill="#ffffff" />
+
+  <text x="20" y="26" font-size="14" font-weight="600" fill="#1e293b">Ses basıncı</text>
+
+  
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="48" y1="42" x2="48" y2="158" />
+    <line x1="100" y1="42" x2="100" y2="158" />
+    <line x1="152" y1="42" x2="152" y2="158" />
+    <line x1="204" y1="42" x2="204" y2="158" />
+    <line x1="256" y1="42" x2="256" y2="158" />
+    <line x1="308" y1="42" x2="308" y2="158" />
+    <line x1="360" y1="42" x2="360" y2="158" />
+  </g>
+
+  
+  <line x1="48" y1="40" x2="48" y2="162" stroke="#334155" stroke-width="1.6" />
+  <line x1="48" y1="96" x2="372" y2="96" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4" />
+  <line x1="48" y1="162" x2="372" y2="162" stroke="#334155" stroke-width="1.6" />
+
+  
+  <text x="28" y="57" text-anchor="middle" font-size="15" font-weight="600" fill="#334155">+</text>
+  <text x="28" y="101" text-anchor="middle" font-size="14" fill="#334155">0</text>
+  <text x="28" y="145" text-anchor="middle" font-size="15" font-weight="600" fill="#334155">−</text>
+
+  
+  <path d="M 48 140 C 67 140, 81 52, 100 52 C 119 52, 133 140, 152 140 C 171 140, 185 52, 204 52 C 223 52, 237 140, 256 140 C 275 140, 289 52, 308 52 C 327 52, 341 140, 360 140" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+
+  
+  <circle cx="100" cy="52" r="4" fill="#1d4ed8" />
+  <circle cx="204" cy="52" r="4" fill="#1d4ed8" />
+  <circle cx="308" cy="52" r="4" fill="#1d4ed8" />
+
+  
+  <g stroke="#334155" stroke-width="1.4">
+    <line x1="48" y1="162" x2="48" y2="168" />
+    <line x1="100" y1="162" x2="100" y2="168" />
+    <line x1="152" y1="162" x2="152" y2="168" />
+    <line x1="204" y1="162" x2="204" y2="168" />
+    <line x1="256" y1="162" x2="256" y2="168" />
+    <line x1="308" y1="162" x2="308" y2="168" />
+    <line x1="360" y1="162" x2="360" y2="168" />
+  </g>
+  <g font-size="14" fill="#1e293b" text-anchor="middle">
+    <text x="48" y="185">0</text>
+    <text x="100" y="185">0,2</text>
+    <text x="152" y="185">0,4</text>
+    <text x="204" y="185">0,6</text>
+    <text x="256" y="185">0,8</text>
+    <text x="308" y="185">1,0</text>
+    <text x="360" y="185">1,2</text>
+  </g>
+
+  <text x="204" y="209" text-anchor="middle" font-size="14" font-weight="600" fill="#1e293b">Konum (m)</text>
+</svg>

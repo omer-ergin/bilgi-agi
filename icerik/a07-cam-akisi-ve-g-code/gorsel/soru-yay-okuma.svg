@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <title>Üstten görünüşte yay içeren XY takım yolu</title>
+  <desc>Üstten +Z görünüşlü XY takım yolu diyagramı (G21 G90). Yol (50, 35) noktasından sola doğru (30, 35) noktasına düz gider, buradan merkezi (30, 20) olan çeyrek yayla (15, 20) noktasına döner, ardından aşağı doğru (15, 5) noktasına düz iner.</desc>
+  <rect width="400" height="280" fill="#ffffff" />
+  <defs>
+    <marker id="ok-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <marker id="ok-y" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369a1" />
+    </marker>
+  </defs>
+
+  <text x="18" y="24" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Üstten görünüş (+Z) — G21 G90</text>
+
+  <line x1="60" y1="236" x2="354" y2="236" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok-e)" />
+  <line x1="60" y1="236" x2="60" y2="42" stroke="#64748b" stroke-width="1.5" marker-end="url(#ok-e)" />
+  <text x="364" y="241" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">+X</text>
+  <text x="34" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">+Y</text>
+
+  <circle cx="60" cy="236" r="4" fill="#475569" />
+  <text x="60" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">(0, 0)</text>
+
+  <line x1="310" y1="61" x2="210" y2="61" stroke="#0369a1" stroke-width="3" />
+  <line x1="264" y1="61" x2="256" y2="61" stroke="#0369a1" stroke-width="2.5" marker-end="url(#ok-y)" />
+
+  <path d="M 210 61 A 75 75 0 0 0 135 136" fill="none" stroke="#0369a1" stroke-width="3" />
+  <path d="M 160 80 L 154 86" fill="none" stroke="#0369a1" stroke-width="2.5" marker-end="url(#ok-y)" />
+
+  <line x1="135" y1="136" x2="135" y2="211" stroke="#0369a1" stroke-width="3" />
+  <line x1="135" y1="170" x2="135" y2="178" stroke="#0369a1" stroke-width="2.5" marker-end="url(#ok-y)" />
+
+  <line x1="210" y1="61" x2="210" y2="132" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3" />
+  <path d="M 205 131 L 215 141 M 215 131 L 205 141" stroke="#b45309" stroke-width="2" />
+  <text x="222" y="141" font-family="sans-serif" font-size="14" fill="#b45309">Merkez (30, 20)</text>
+
+  <circle cx="310" cy="61" r="4.5" fill="#0f172a" />
+  <text x="318" y="66" font-family="sans-serif" font-size="14" fill="#0f172a">(50, 35)</text>
+
+  <circle cx="210" cy="61" r="4.5" fill="#0f172a" />
+  <text x="210" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">(30, 35)</text>
+
+  <circle cx="135" cy="136" r="4.5" fill="#0f172a" />
+  <text x="124" y="141" text-anchor="end" font-family="sans-serif" font-size="14" fill="#0f172a">(15, 20)</text>
+
+  <circle cx="135" cy="211" r="4.5" fill="#0f172a" />
+  <text x="147" y="216" font-family="sans-serif" font-size="14" fill="#0f172a">(15, 5)</text>
+</svg>

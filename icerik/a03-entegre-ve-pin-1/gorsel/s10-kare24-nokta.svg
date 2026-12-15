@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <title>24 bacaklı kare entegre, üstten görünüm</title>
+  <desc>Dört kenarının her birinde 6 bacak bulunan 24 bacaklı kare bir entegre üstten görünüyor; gövdenin sol alt köşesinde beyaz bir nokta var. Bacaklarda numara yok.</desc>
+  <rect width="360" height="360" fill="#ffffff"/>
+  <g fill="#cbd5e1" stroke="#334155">
+    <!-- Sol kenar -->
+    <rect x="58" y="104" width="26" height="12"/><rect x="58" y="132" width="26" height="12"/>
+    <rect x="58" y="160" width="26" height="12"/><rect x="58" y="188" width="26" height="12"/>
+    <rect x="58" y="216" width="26" height="12"/><rect x="58" y="244" width="26" height="12"/>
+    <!-- Sağ kenar -->
+    <rect x="276" y="104" width="26" height="12"/><rect x="276" y="132" width="26" height="12"/>
+    <rect x="276" y="160" width="26" height="12"/><rect x="276" y="188" width="26" height="12"/>
+    <rect x="276" y="216" width="26" height="12"/><rect x="276" y="244" width="26" height="12"/>
+    <!-- Üst kenar -->
+    <rect x="104" y="58" width="12" height="26"/><rect x="132" y="58" width="12" height="26"/>
+    <rect x="160" y="58" width="12" height="26"/><rect x="188" y="58" width="12" height="26"/>
+    <rect x="216" y="58" width="12" height="26"/><rect x="244" y="58" width="12" height="26"/>
+    <!-- Alt kenar -->
+    <rect x="104" y="276" width="12" height="26"/><rect x="132" y="276" width="12" height="26"/>
+    <rect x="160" y="276" width="12" height="26"/><rect x="188" y="276" width="12" height="26"/>
+    <rect x="216" y="276" width="12" height="26"/><rect x="244" y="276" width="12" height="26"/>
+  </g>
+  <rect x="84" y="84" width="192" height="192" rx="4" fill="#334155"/>
+  <circle cx="106" cy="254" r="7" fill="#ffffff"/>
+</svg>

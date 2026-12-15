@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 444" width="400" height="444" role="img" aria-labelledby="title-urun desc-urun">
+  <title id="title-urun">Tek üründe altı fikri mülkiyet katmanı</title>
+  <desc id="desc-urun">Kablosuz bir motor sensörünün altı farklı bileşeninin patent, faydalı model, endüstriyel tasarım, marka, telif hakkı ve ticari sır ile nasıl korunduğunu ve sürelerini gösteren özet kartlar.</desc>
+  <rect width="400" height="444" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#111827">Tek üründe altı koruma katmanı</text>
+  <text x="200" y="49" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4b5563">Örnek: kablosuz motor sensörü</text>
+
+  <g font-family="sans-serif" font-size="14">
+    <rect x="16" y="64" width="368" height="54" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1" />
+    <rect x="16" y="64" width="6" height="54" rx="3" fill="#2563eb" />
+    <text x="34" y="86" font-weight="700" fill="#1e3a8a">Patent</text>
+    <text x="370" y="86" text-anchor="end" font-weight="700" fill="#1d4ed8">20 yıl</text>
+    <text x="34" y="106" fill="#1f2937">Aletsiz manyetik kilit mekanizması</text>
+
+    <rect x="16" y="126" width="368" height="54" rx="6" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1" />
+    <rect x="16" y="126" width="6" height="54" rx="3" fill="#0d9488" />
+    <text x="34" y="148" font-weight="700" fill="#115e59">Faydalı model</text>
+    <text x="370" y="148" text-anchor="end" font-weight="700" fill="#0f766e">10 yıl</text>
+    <text x="34" y="168" fill="#1f2937">Daha basit teknik düzen (usul hariç)</text>
+
+    <rect x="16" y="188" width="368" height="54" rx="6" fill="#fdf4ff" stroke="#f0abfc" stroke-width="1" />
+    <rect x="16" y="188" width="6" height="54" rx="3" fill="#a21caf" />
+    <text x="34" y="210" font-weight="700" fill="#701a75">Endüstriyel tasarım</text>
+    <text x="370" y="210" text-anchor="end" font-weight="700" fill="#86198f">5–25 yıl</text>
+    <text x="34" y="230" fill="#1f2937">Altıgen eğimli alüminyum gövde biçimi</text>
+
+    <rect x="16" y="250" width="368" height="54" rx="6" fill="#fff7ed" stroke="#fed7aa" stroke-width="1" />
+    <rect x="16" y="250" width="6" height="54" rx="3" fill="#ea580c" />
+    <text x="34" y="272" font-weight="700" fill="#9a3412">Marka</text>
+    <text x="370" y="272" text-anchor="end" font-weight="700" fill="#c2410c">10 yıl (yenilenir)</text>
+    <text x="34" y="292" fill="#1f2937">Ürünün adı ve kapaktaki amblem</text>
+
+    <rect x="16" y="312" width="368" height="54" rx="6" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1" />
+    <rect x="16" y="312" width="6" height="54" rx="3" fill="#7c3aed" />
+    <text x="34" y="334" font-weight="700" fill="#4c1d95">Telif hakkı</text>
+    <text x="370" y="334" text-anchor="end" font-weight="700" fill="#6d28d9">Ölüm + 70 yıl</text>
+    <text x="34" y="354" fill="#1f2937">Gömülü kaynak kod ve çizim dosyaları</text>
+
+    <rect x="16" y="374" width="368" height="54" rx="6" fill="#fefce8" stroke="#fde047" stroke-width="1" />
+    <rect x="16" y="374" width="6" height="54" rx="3" fill="#ca8a04" />
+    <text x="34" y="396" font-weight="700" fill="#713f12">Ticari sır</text>
+    <text x="370" y="396" text-anchor="end" font-weight="700" fill="#a16207">Sır kaldıkça</text>
+    <text x="34" y="416" fill="#1f2937">Fabrikadaki kalibrasyon katsayı tablosu</text>
+  </g>
+</svg>

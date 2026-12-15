@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 550" font-family="sans-serif" font-size="15">
+  <title>Bilgisayardan mikrodenetleyiciye iki USB yolu</title>
+  <desc>Üst bölümde ayrı USB-seri dönüştürücü çipli yol gösterilir: bilgisayar çipe özel sürücüyle USB kablosu üzerinden CP210x, FT232 veya CH340 dönüştürücü çipe, oradan seri hatla mikrodenetleyiciye bağlanır. Alt bölümde dahili USB birimli yol gösterilir: bilgisayar doğrudan USB ile nRF52840 gibi dahili USB CDC birimli mikrodenetleyiciye yerleşik sürücüyle bağlanır.</desc>
+  <rect width="380" height="550" fill="#ffffff"/>
+
+  <text x="16" y="30" font-size="15" font-weight="bold" fill="#1e293b">Yol 1: Ayrı çip (ör. çoğu ESP32)</text>
+
+  <rect x="40" y="46" width="300" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="190" y="70" text-anchor="middle" font-weight="bold" fill="#1e293b">Bilgisayar</text>
+  <text x="190" y="91" text-anchor="middle" font-size="14" fill="#1d4ed8">çipe özel sürücü → COM port</text>
+
+  <polygon points="185,112 195,112 190,104" fill="#334155"/>
+  <line x1="190" y1="110" x2="190" y2="134" stroke="#334155" stroke-width="2"/>
+  <polygon points="185,132 195,132 190,140" fill="#334155"/>
+  <text x="204" y="126" font-size="14" fill="#334155">USB kablosu</text>
+
+  <rect x="40" y="142" width="300" height="56" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="190" y="166" text-anchor="middle" font-weight="bold" fill="#1d4ed8">USB-seri dönüştürücü çip</text>
+  <text x="190" y="187" text-anchor="middle" font-size="14" fill="#475569">CP210x, FT232, CH340</text>
+
+  <polygon points="185,208 195,208 190,200" fill="#334155"/>
+  <line x1="190" y1="206" x2="190" y2="230" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="185,228 195,228 190,236" fill="#334155"/>
+  <text x="204" y="222" font-size="14" fill="#334155">seri hat</text>
+
+  <rect x="40" y="238" width="300" height="44" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="190" y="265" text-anchor="middle" font-weight="bold" fill="#1e293b">Mikrodenetleyici</text>
+
+  <line x1="16" y1="304" x2="364" y2="304" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="16" y="332" font-size="15" font-weight="bold" fill="#1e293b">Yol 2: Dahili USB (ör. nRF52840)</text>
+
+  <rect x="40" y="348" width="300" height="56" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="190" y="372" text-anchor="middle" font-weight="bold" fill="#1e293b">Bilgisayar</text>
+  <text x="190" y="393" text-anchor="middle" font-size="14" fill="#0f766e">yerleşik sürücü → COM port</text>
+
+  <polygon points="185,414 195,414 190,406" fill="#334155"/>
+  <line x1="190" y1="412" x2="190" y2="442" stroke="#334155" stroke-width="2"/>
+  <polygon points="185,440 195,440 190,448" fill="#334155"/>
+  <text x="204" y="431" font-size="14" fill="#334155">doğrudan USB</text>
+
+  <rect x="40" y="450" width="300" height="56" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="190" y="474" text-anchor="middle" font-weight="bold" fill="#0f766e">Mikrodenetleyici</text>
+  <text x="190" y="495" text-anchor="middle" font-size="14" fill="#475569">dahili USB birimi (USB CDC)</text>
+
+  <text x="16" y="534" font-size="14" fill="#475569">Sürücü hazırsa iki yolda da COM port açılır.</text>
+</svg>

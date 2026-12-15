@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Teknik grafikte eksen birimi, ölçüm koşulu ve eğri seçimi</title>
+  <desc id="d2">Kurgusal bir akım-frekans grafiği. Dikey eksende Current (µA) birimi, sağ üstte Sleep mode TA = 25 °C ölçüm koşulu, içeride VCC = 3.3 V ve VCC = 5.0 V için iki ayrı eğri yer alır.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Grafikte sayıdan önce üç kontrol</text>
+
+  <!-- Highlight badges: Unit and Condition -->
+  <rect x="16" y="40" width="132" height="26" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="82" y="58" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#92400e">Current (µA)</text>
+
+  <rect x="164" y="40" width="220" height="26" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="274" y="58" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e40af">Sleep mode, TA = 25 °C</text>
+
+  <!-- Gridlines -->
+  <line x1="66" y1="78" x2="374" y2="78" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="66" y1="130" x2="374" y2="130" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="66" y1="182" x2="374" y2="182" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="168" y1="78" x2="168" y2="234" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="271" y1="78" x2="271" y2="234" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="374" y1="78" x2="374" y2="234" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Axes -->
+  <line x1="66" y1="78" x2="66" y2="234" stroke="#374151" stroke-width="1.5"/>
+  <line x1="66" y1="234" x2="374" y2="234" stroke="#374151" stroke-width="1.5"/>
+
+  <!-- Y-axis ticks -->
+  <text x="56" y="83" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">60</text>
+  <text x="56" y="135" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">40</text>
+  <text x="56" y="187" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">20</text>
+  <text x="56" y="239" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">0</text>
+
+  <!-- X-axis ticks -->
+  <text x="66" y="255" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">10</text>
+  <text x="168" y="255" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">20</text>
+  <text x="271" y="255" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">30</text>
+  <text x="374" y="255" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">40</text>
+
+  <text x="220" y="277" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#374151">Clock Frequency (kHz)</text>
+
+  <!-- Curves -->
+  <!-- VCC = 5.0 V (dashed amber) -->
+  <polyline points="66,187 168,161 271,130 374,94" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="7,4"/>
+  <!-- VCC = 3.3 V (solid blue) -->
+  <polyline points="66,208 168,192 271,172 374,148" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+
+  <!-- Legend -->
+  <line x1="48" y1="299" x2="78" y2="299" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="86" y="304" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937">VCC = 3.3 V</text>
+
+  <line x1="210" y1="299" x2="240" y2="299" stroke="#d97706" stroke-width="2.5" stroke-dasharray="7,4"/>
+  <text x="248" y="304" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937">VCC = 5.0 V</text>
+</svg>

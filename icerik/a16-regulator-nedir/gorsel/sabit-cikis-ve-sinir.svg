@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" font-family="sans-serif">
+  <title>Regülatörün giriş aralığı içinde ve dışında çıkışı</title>
+  <desc>Yatay eksen zaman, dikey eksen gerilim. Giriş gerilimi başlangıçta 9 V ile 6,4 V arasında inip çıkarken çıkış gerilimi 5 V düzeyinde düz kalır. Giriş 5,5 V alt sınırının altına inince çıkış da düşmeye başlar.</desc>
+  <rect width="380" height="250" fill="#ffffff"/>
+  <rect x="250" y="42" width="110" height="164" fill="#fef3c7" opacity="0.5"/>
+  <line x1="250" y1="42" x2="250" y2="206" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="52" y1="118" x2="360" y2="118" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="52" y1="206" x2="364" y2="206" stroke="#334155" stroke-width="1.8"/>
+  <line x1="52" y1="206" x2="52" y2="38" stroke="#334155" stroke-width="1.8"/>
+  <line x1="47" y1="126" x2="52" y2="126" stroke="#334155" stroke-width="1.5"/>
+  <line x1="47" y1="46" x2="52" y2="46" stroke="#334155" stroke-width="1.5"/>
+  <text x="43" y="211" font-size="14" text-anchor="end" fill="#334155">0</text>
+  <text x="43" y="131" font-size="14" text-anchor="end" fill="#334155">5</text>
+  <text x="43" y="51" font-size="14" text-anchor="end" fill="#334155">10</text>
+  <text x="16" y="26" font-size="14" font-weight="bold" fill="#334155">Gerilim (V)</text>
+  <text x="362" y="232" font-size="14" text-anchor="end" fill="#334155">Zaman</text>
+  <polyline points="52,62 94,80 134,66 176,94 216,104 250,118 296,130 356,142" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <polyline points="52,126 250,126 296,138 356,152" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <text x="140" y="50" font-size="14" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Giriş</text>
+  <text x="305" y="64" font-size="14" font-weight="bold" text-anchor="middle" fill="#b45309">Alt sınır</text>
+  <text x="305" y="82" font-size="14" text-anchor="middle" fill="#b45309">5,5 V</text>
+  <line x1="305" y1="88" x2="305" y2="112" stroke="#b45309" stroke-width="1.5"/>
+  <text x="150" y="156" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f766e">Çıkış: 5 V (sabit)</text>
+  <text x="305" y="186" font-size="14" font-weight="bold" text-anchor="middle" fill="#9a3412">Çıkış düşer</text>
+</svg>

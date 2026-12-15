@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <title>Osiloskop ekranında iki periyotluk kare dalga görünümü</title>
+  <desc>Osiloskop ekranında CH1 10x ve 1 kHz etiketleri altında iki periyotluk kare dalga çizili. Yükselen kenarların köşeleri belirgin biçimde yuvarlanmış ve dalga tepe düzeyine yavaşça ulaşıyor; düşen kenarlar da tabana kavisli iniyor.</desc>
+  <rect width="400" height="200" fill="#ffffff" />
+  <rect x="16" y="16" width="368" height="168" rx="8" fill="#0f172a" stroke="#334155" stroke-width="2" />
+
+  
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="62" y1="16" x2="62" y2="184" />
+    <line x1="108" y1="16" x2="108" y2="184" />
+    <line x1="154" y1="16" x2="154" y2="184" />
+    <line x1="246" y1="16" x2="246" y2="184" />
+    <line x1="292" y1="16" x2="292" y2="184" />
+    <line x1="338" y1="16" x2="338" y2="184" />
+    <line x1="16" y1="58" x2="384" y2="58" />
+    <line x1="16" y1="142" x2="384" y2="142" />
+  </g>
+  <line x1="200" y1="16" x2="200" y2="184" stroke="#334155" stroke-width="1.2" />
+  <line x1="16" y1="100" x2="384" y2="100" stroke="#334155" stroke-width="1.2" />
+
+  
+  <text x="30" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">CH1 10x</text>
+  <text x="370" y="36" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#cbd5e1">1 kHz</text>
+
+  
+  <path d="M 24 146 L 54 146 C 60 92 84 72 126 72 L 134 72 C 140 126 164 146 206 146 L 214 146 C 220 92 244 72 286 72 L 294 72 C 300 126 324 146 366 146 L 376 146" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

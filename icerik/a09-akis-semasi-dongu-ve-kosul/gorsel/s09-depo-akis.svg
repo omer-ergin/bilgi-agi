@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 484" font-family="sans-serif" font-size="14">
+  <title>Depo seviyesi karar akış şeması</title>
+  <desc>Başla şeklinden Seviyeyi oku paralelkenarına ve seviye küçüktür 80 karar kutusuna inilir. Bu kararın Evet oku sol alttaki Pompayı aç adımına, Hayır oku ise seviye küçüktür 20 karar kutusuna gider. İkinci kararın Evet oku Uyarı yak adımına, Hayır oku Bekle adımına gider. Üç çıktı adımı altta Bitir şeklinde birleşir.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="400" height="484" fill="#ffffff"/>
+
+  <rect x="94" y="14" width="112" height="34" rx="17" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="150" y="36" text-anchor="middle" font-weight="bold" fill="#0f172a">BAŞLA</text>
+
+  <polygon points="72,106 84,68 228,68 216,106" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="150" y="92" text-anchor="middle" fill="#0f172a">Seviyeyi oku</text>
+
+  <!-- Birinci karar -->
+  <polygon points="150,126 228,164 150,202 72,164" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="150" y="169" text-anchor="middle" fill="#0f172a">seviye &lt; 80 ?</text>
+
+  <!-- Ikinci karar -->
+  <polygon points="248,212 324,250 248,288 172,250" fill="#fef9c3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="248" y="255" text-anchor="middle" fill="#0f172a">seviye &lt; 20 ?</text>
+
+  <!-- Ciktilar -->
+  <polygon points="14,386 24,344 120,344 110,386" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="67" y="362" text-anchor="middle" fill="#0f172a">Pompayı</text>
+  <text x="67" y="380" text-anchor="middle" fill="#0f172a">aç</text>
+
+  <polygon points="144,386 154,344 250,344 240,386" fill="#f3e8ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="197" y="362" text-anchor="middle" fill="#0f172a">Uyarı</text>
+  <text x="197" y="380" text-anchor="middle" fill="#0f172a">yak</text>
+
+  <rect x="296" y="344" width="92" height="42" rx="4" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="342" y="370" text-anchor="middle" fill="#0f172a">Bekle</text>
+
+  <!-- Bitir -->
+  <rect x="144" y="432" width="106" height="36" rx="18" fill="#fee2e2" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="197" y="455" text-anchor="middle" font-weight="bold" fill="#0f172a">BİTİR</text>
+
+  <!-- Oklar -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <line x1="150" y1="48" x2="150" y2="66" marker-end="url(#ok)"/>
+    <line x1="150" y1="106" x2="150" y2="124" marker-end="url(#ok)"/>
+    <path d="M72,164 H67 V342" marker-end="url(#ok)"/>
+    <path d="M228,164 H248 V210" marker-end="url(#ok)"/>
+    <path d="M248,288 V316 H197 V342" marker-end="url(#ok)"/>
+    <path d="M324,250 H342 V342" marker-end="url(#ok)"/>
+    <path d="M67,386 V412 H342 V386"/>
+    <line x1="197" y1="386" x2="197" y2="430" marker-end="url(#ok)"/>
+  </g>
+
+  <!-- Etiketler -->
+  <text x="44" y="248" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="260" y="156" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+  <text x="226" y="306" text-anchor="middle" font-weight="bold" fill="#15803d">Evet</text>
+  <text x="352" y="240" text-anchor="middle" font-weight="bold" fill="#b91c1c">Hayır</text>
+</svg>

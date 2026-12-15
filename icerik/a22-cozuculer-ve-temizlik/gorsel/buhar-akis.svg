@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Ağır çözücü buharının tezgâhta yayılması ve alevin geri dönmesi</title>
+  <desc id="d2">Tezgâhın solundaki açık çözücü şişesinden çıkan havadan ağır buhar aşağı çökerek hem tezgâh altına iner hem de masa yüzeyi boyunca sağdaki sıcak havya ucuna doğru akar. Kıvılcımdan doğan alev bu buhar yolunu izleyerek şişeye geri döner.</desc>
+  <rect width="400" height="250" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L10,5 L0,9 Z" fill="#1565c0"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L10,5 L0,9 Z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <text x="200" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#212121">Ağır çözücü buharı yüzeyde yürür</text>
+
+  <!-- Tezgah yuzeyi ve ayaklari -->
+  <rect x="46" y="168" width="336" height="14" rx="2" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/>
+  <rect x="68" y="182" width="10" height="54" fill="#6d4c41"/>
+  <rect x="352" y="182" width="10" height="54" fill="#6d4c41"/>
+
+  <!-- Acik cozucu sisesi -->
+  <text x="87" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1565c0">Açık şişe</text>
+  <rect x="78" y="88" width="18" height="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <rect x="66" y="102" width="42" height="66" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <rect x="68" y="130" width="38" height="36" rx="3" fill="#90caf9" fill-opacity="0.7"/>
+
+  <!-- Sicak havya ucu ve kivilcim -->
+  <text x="310" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#c62828">Sıcak uç / kıvılcım</text>
+  <line x1="366" y1="104" x2="326" y2="140" stroke="#455a64" stroke-width="10" stroke-linecap="round"/>
+  <line x1="326" y1="140" x2="306" y2="156" stroke="#ef6c00" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="300,158 292,144 303,149 306,136 312,148 322,146 314,158" fill="#ff9800"/>
+  <polygon points="302,158 298,150 305,152 307,145 310,153 315,152 310,158" fill="#ffeb3b"/>
+
+  <!-- Agir buhar akisi (yuzey boyunca saga) -->
+  <path d="M98,90 C118,92 114,160 134,160 L290,160" fill="none" stroke="#90caf9" stroke-width="12" stroke-linecap="round" opacity="0.45"/>
+  <path d="M98,90 C118,92 114,160 134,160 L286,160" fill="none" stroke="#1565c0" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Agir buharin sol kenardan tezgah altina cokmesi -->
+  <path d="M76,90 C50,92 26,144 26,184 C26,204 42,212 60,212" fill="none" stroke="#90caf9" stroke-width="9" stroke-linecap="round" opacity="0.4"/>
+  <path d="M76,90 C50,92 26,144 26,184 C26,204 42,212 58,212" fill="none" stroke="#1565c0" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Alevin siseye geri donusu -->
+  <line x1="292" y1="116" x2="114" y2="116" stroke="#c62828" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrowRed)"/>
+  <text x="204" y="106" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#c62828">Alev şişeye döner</text>
+  <text x="204" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0d47a1">Buhar yüzeyde akar</text>
+
+  <!-- Tezgah alti etiketi -->
+  <text x="210" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#37474f">Ağır buhar tezgâh altına çöker</text>
+</svg>

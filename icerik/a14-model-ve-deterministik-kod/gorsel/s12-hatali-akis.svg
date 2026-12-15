@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 326" width="400" height="326" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect x="0" y="0" width="400" height="326" fill="#ffffff" />
+  <title>Donanım yazılımı açılış süresi test akışı şeması</title>
+  <desc>İki şeritli iş akışı şeması. Sol şerit Deterministik kod içinde iki kutu var: 1. Kaydı oku (süre: ms), buradan okla 2. Birim çevir (ms → s). 2. kutudan sağ şeritteki Dil modeli içine bir ok geçer. Dil modeli şeridinde iki kutu var: 3. Eşik kontrolü (&gt; 0,5 s ayır), buradan okla 4. Kalan notları özetle. Hem 2. kutudan hem 4. kutudan en alttaki Test raporu kutusuna ok iner.</desc>
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b6cb0" />
+    </marker>
+    <marker id="ok-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="172" height="230" rx="10" fill="#eef5ff" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="100" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Deterministik kod</text>
+
+  <rect x="26" y="54" width="148" height="48" rx="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.2" />
+  <text x="100" y="74" text-anchor="middle" font-size="14" fill="#0f172a">1. Kaydı oku</text>
+  <text x="100" y="93" text-anchor="middle" font-size="14" fill="#334155">(süre: ms)</text>
+
+  <line x1="100" y1="102" x2="100" y2="114" stroke="#2b6cb0" stroke-width="1.8" marker-end="url(#ok-mavi)" />
+
+  <rect x="26" y="118" width="148" height="48" rx="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.2" />
+  <text x="100" y="138" text-anchor="middle" font-size="14" fill="#0f172a">2. Birim çevir</text>
+  <text x="100" y="157" text-anchor="middle" font-size="14" fill="#334155">(ms → s)</text>
+
+  <line x1="200" y1="14" x2="200" y2="244" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" />
+
+  <rect x="214" y="14" width="172" height="230" rx="10" fill="#fff8eb" stroke="#b45309" stroke-width="1.5" />
+  <text x="300" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Dil modeli</text>
+
+  <rect x="226" y="118" width="148" height="48" rx="7" fill="#ffffff" stroke="#b45309" stroke-width="1.2" />
+  <text x="300" y="138" text-anchor="middle" font-size="14" fill="#0f172a">3. Eşik kontrolü</text>
+  <text x="300" y="157" text-anchor="middle" font-size="14" fill="#334155">(&gt; 0,5 s ayır)</text>
+
+  <line x1="300" y1="166" x2="300" y2="178" stroke="#b45309" stroke-width="1.8" marker-end="url(#ok-amber)" />
+
+  <rect x="226" y="182" width="148" height="48" rx="7" fill="#ffffff" stroke="#b45309" stroke-width="1.2" />
+  <text x="300" y="202" text-anchor="middle" font-size="14" fill="#0f172a">4. Kalan notları</text>
+  <text x="300" y="221" text-anchor="middle" font-size="14" fill="#0f172a">özetle</text>
+
+  <line x1="174" y1="142" x2="222" y2="142" stroke="#334155" stroke-width="1.8" marker-end="url(#ok-koyu)" />
+
+  <line x1="100" y1="166" x2="100" y2="264" stroke="#2b6cb0" stroke-width="1.8" marker-end="url(#ok-mavi)" />
+  <line x1="300" y1="230" x2="300" y2="264" stroke="#b45309" stroke-width="1.8" marker-end="url(#ok-amber)" />
+
+  <rect x="14" y="268" width="372" height="44" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="200" y="295" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Test raporu</text>
+</svg>

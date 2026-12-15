@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160">
+  <rect width="400" height="160" fill="#ffffff" />
+  <title>CNC freze konum ekranı okuması</title>
+  <desc>CNC konum ekranında milimetre cinsinden iki satır görünüyor. Üstteki Makine satırında X 142,0, Y 68,0 ve Z -41,0 yazıyor. Alttaki İş satırında X 18,0, Y 12,0 ve Z -2,5 yazıyor.</desc>
+
+  <rect x="16" y="16" width="368" height="128" rx="10" fill="#0f172a" stroke="#334155" stroke-width="2" />
+  <text x="34" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#94a3b8">CNC Konum Ekranı (mm)</text>
+  <line x1="34" y1="56" x2="366" y2="56" stroke="#334155" stroke-width="1.5" />
+
+  <text x="34" y="88" font-family="monospace" font-size="15" fill="#fca5a5">Makine  X 142,0  Y 68,0  Z -41,0</text>
+  <text x="34" y="122" font-family="monospace" font-size="15" fill="#93c5fd">İş      X  18,0  Y 12,0  Z  -2,5</text>
+</svg>

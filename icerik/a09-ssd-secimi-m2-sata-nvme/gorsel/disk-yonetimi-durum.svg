@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Windows Disk Yönetimi ekranında başlatılmamış yeni disk</title>
+  <desc>Disk Yönetimi penceresinde iki satır yer alır: Disk 0 Çevrimiçi durumda ve C: (NTFS) Sistem 512 GB olarak görünür; Disk 1 Başlatılmadı ve 1000 GB Ayrılmamış olarak görünür.</desc>
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+
+  <rect x="16" y="16" width="368" height="188" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <rect x="16" y="16" width="368" height="34" rx="6" fill="#1e293b" />
+  <rect x="16" y="40" width="368" height="10" fill="#1e293b" />
+  <text x="30" y="39" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Disk Yönetimi</text>
+
+  <rect x="28" y="62" width="116" height="56" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2" />
+  <text x="40" y="84" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Disk 0</text>
+  <text x="40" y="106" font-family="sans-serif" font-size="14" fill="#334155">Çevrimiçi</text>
+
+  <rect x="152" y="62" width="220" height="56" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+  <rect x="152" y="62" width="220" height="10" rx="2" fill="#2563eb" />
+  <text x="164" y="92" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">C: (NTFS) — Sistem</text>
+  <text x="164" y="110" font-family="sans-serif" font-size="14" fill="#1e40af">512 GB · Sağlam</text>
+
+  <rect x="28" y="132" width="116" height="56" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5" />
+  <text x="40" y="154" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Disk 1</text>
+  <text x="40" y="176" font-family="sans-serif" font-size="14" fill="#9a3412">Başlatılmadı</text>
+
+  <rect x="152" y="132" width="220" height="56" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" />
+  <rect x="152" y="132" width="220" height="10" rx="2" fill="#111827" />
+  <text x="164" y="162" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Ayrılmamış</text>
+  <text x="164" y="180" font-family="sans-serif" font-size="14" fill="#374151">1000 GB · Yeni disk</text>
+</svg>

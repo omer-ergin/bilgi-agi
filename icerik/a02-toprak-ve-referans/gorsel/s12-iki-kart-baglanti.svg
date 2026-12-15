@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <title>İki kart arasındaki kablo bağlantıları</title>
+  <desc>Solda 12V adaptörle beslenen sensör kartı, sağda bilgisayar USB'sinden beslenen kaydedici. Her iki kartta 5V, TX, RX ve GND pinleri var. Soldaki TX sağdaki RX'e, soldaki GND sağdaki GND'ye ve soldaki 5V sağdaki 5V'a kablo ile bağlı.</desc>
+  <rect width="400" height="220" fill="#ffffff" />
+
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="14">
+    
+    <rect x="16" y="18" width="134" height="184" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="83" y="40" text-anchor="middle" fill="#0f172a" font-weight="700">Sensör kartı</text>
+    <text x="83" y="58" text-anchor="middle" fill="#475569">(12V adaptör)</text>
+    <text x="138" y="94" text-anchor="end" fill="#0f172a">5V</text>
+    <text x="138" y="124" text-anchor="end" fill="#0f172a">TX</text>
+    <text x="138" y="154" text-anchor="end" fill="#0f172a">RX</text>
+    <text x="138" y="184" text-anchor="end" fill="#0f172a">GND</text>
+
+    
+    <rect x="250" y="18" width="134" height="184" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+    <text x="317" y="40" text-anchor="middle" fill="#0f172a" font-weight="700">Kaydedici</text>
+    <text x="317" y="58" text-anchor="middle" fill="#475569">(PC USB)</text>
+    <text x="262" y="94" text-anchor="start" fill="#0f172a">5V</text>
+    <text x="262" y="124" text-anchor="start" fill="#0f172a">TX</text>
+    <text x="262" y="154" text-anchor="start" fill="#0f172a">RX</text>
+    <text x="262" y="184" text-anchor="start" fill="#0f172a">GND</text>
+
+    
+    <circle cx="150" cy="90" r="3.5" fill="#1e293b" />
+    <circle cx="150" cy="120" r="3.5" fill="#1e293b" />
+    <circle cx="150" cy="150" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+    <circle cx="150" cy="180" r="3.5" fill="#1e293b" />
+
+    <circle cx="250" cy="90" r="3.5" fill="#1e293b" />
+    <circle cx="250" cy="120" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+    <circle cx="250" cy="150" r="3.5" fill="#1e293b" />
+    <circle cx="250" cy="180" r="3.5" fill="#1e293b" />
+
+    
+    <line x1="150" y1="90" x2="250" y2="90" stroke="#1e293b" stroke-width="2.5" />
+    <line x1="150" y1="120" x2="244" y2="148" stroke="#1e293b" stroke-width="2.5" />
+    <polygon points="248,149 238,141 236,150" fill="#1e293b" />
+    <line x1="150" y1="180" x2="250" y2="180" stroke="#1e293b" stroke-width="2.5" />
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 214" font-family="sans-serif">
+  <title>Tek Ethernet bağlantısında 100 m uzunluk bütçesi</title>
+  <desc>Solda cihaz, sağda ağ anahtarı. İki uçta mavi çizgiyle gösterilen yama kabloları ve ortada duvar prizleri arasında yeşil çizgiyle gösterilen kalıcı hat yer alıyor. Kalıcı hat en çok 90 m, iki yama kablosunun toplamı en çok 10 m ve bağlantının tamamı en çok 100 m olarak işaretlenmiş.</desc>
+  <rect width="380" height="214" fill="#ffffff"/>
+
+  <text x="190" y="26" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">Tek Ethernet hattında 100 m bütçesi</text>
+
+  <!-- Kalıcı hat üst etiketi -->
+  <text x="185" y="54" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f766e">Kalıcı hat ≤ 90 m</text>
+  <line x1="126" y1="64" x2="244" y2="64" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="126" y1="60" x2="126" y2="70" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="244" y1="60" x2="244" y2="70" stroke="#0f766e" stroke-width="1.5"/>
+
+  <!-- Cihaz kutusu -->
+  <rect x="14" y="76" width="64" height="36" rx="5" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="46" y="99" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Cihaz</text>
+
+  <!-- Sol yama kablosu -->
+  <line x1="78" y1="94" x2="118" y2="94" stroke="#2563eb" stroke-width="4"/>
+
+  <!-- Sol priz -->
+  <rect x="118" y="84" width="10" height="20" rx="2" fill="#334155"/>
+
+  <!-- Kalıcı hat -->
+  <line x1="128" y1="94" x2="242" y2="94" stroke="#0f766e" stroke-width="5"/>
+
+  <!-- Sağ priz -->
+  <rect x="242" y="84" width="10" height="20" rx="2" fill="#334155"/>
+
+  <!-- Sağ yama kablosu -->
+  <line x1="252" y1="94" x2="292" y2="94" stroke="#2563eb" stroke-width="4"/>
+
+  <!-- Ağ anahtarı kutusu -->
+  <rect x="292" y="76" width="74" height="36" rx="5" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="329" y="99" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Anahtar</text>
+
+  <!-- Yama kabloları alt göstergesi -->
+  <line x1="98" y1="100" x2="98" y2="126" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <line x1="272" y1="100" x2="272" y2="126" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <line x1="98" y1="126" x2="272" y2="126" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="185" y="146" font-size="14" font-weight="bold" text-anchor="middle" fill="#1d4ed8">İki yama toplam ≤ 10 m</text>
+
+  <!-- Toplam 100 m göstergesi -->
+  <line x1="78" y1="168" x2="292" y2="168" stroke="#0f172a" stroke-width="2"/>
+  <line x1="78" y1="162" x2="78" y2="174" stroke="#0f172a" stroke-width="2"/>
+  <line x1="292" y1="162" x2="292" y2="174" stroke="#0f172a" stroke-width="2"/>
+  <text x="190" y="194" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">Toplam bağlantı ≤ 100 m (Cat5e ve Cat6)</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Nemli ortamdaki cıvata montaj kesiti</title>
+  <desc>Alüminyum bir plakaya geçirilen paslanmaz çelik cıvatanın kesiti. Cıvata başı ile plaka üst yüzeyi arasında plastik pul yer alıyor; ancak delik içinde burç bulunmuyor ve cıvatanın dişli gövdesi alüminyum plaka duvarına doğrudan temas ediyor. Plaka üstünde ve cıvata çevresinde ince bir nem filmi çizilmiş.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Nemli ortamdaki montaj kesiti</text>
+
+  
+  <rect x="16" y="42" width="212" height="162" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <rect x="34" y="110" width="176" height="54" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5" />
+
+  
+  <path d="M 48 110 Q 122 82 196 110 Z" fill="#38bdf8" fill-opacity="0.45" stroke="#0284c7" stroke-width="1.5" />
+
+  
+  <rect x="86" y="100" width="72" height="10" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" />
+
+  
+  <rect x="94" y="76" width="56" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="110" y="100" width="24" height="86" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <line x1="110" y1="118" x2="134" y2="118" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="110" y1="128" x2="134" y2="128" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="110" y1="138" x2="134" y2="138" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="110" y1="148" x2="134" y2="148" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="110" y1="158" x2="134" y2="158" stroke="#94a3b8" stroke-width="1.5" />
+
+  
+  <rect x="242" y="72" width="14" height="14" fill="#475569" stroke="#1e293b" stroke-width="1" />
+  <text x="264" y="84" font-family="sans-serif" font-size="14" fill="#1e293b">Çelik cıvata</text>
+
+  <rect x="242" y="102" width="14" height="14" fill="#f59e0b" stroke="#b45309" stroke-width="1" />
+  <text x="264" y="114" font-family="sans-serif" font-size="14" fill="#1e293b">Plastik pul</text>
+
+  <rect x="242" y="132" width="14" height="14" fill="#38bdf8" fill-opacity="0.6" stroke="#0284c7" stroke-width="1" />
+  <text x="264" y="144" font-family="sans-serif" font-size="14" fill="#1e293b">Nem filmi</text>
+
+  <rect x="242" y="162" width="14" height="14" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+  <text x="264" y="174" font-family="sans-serif" font-size="14" fill="#1e293b">Alüminyum</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" font-family="sans-serif">
+  <title>Polimerlerde ısı ve esneklik eksenleri</title>
+  <desc>İkiye ikilik matris. Sütunlar ısı davranışını (Isıda erir; Kürlenir, erimez), satırlar mekanik davranışı (Sert; Esnek) gösterir. Sert ve ısıda erir: Termoplastik (PLA, ABS, PETG, kutu, kapak). Sert ve erimez: Termoset (FR-4, epoksi, devre kartı). Esnek ve ısıda erir: Termoplastik elastomer (TPU, 3B baskı). Esnek ve erimez: Kürlü elastomer (Silikon conta).</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+
+  <text x="166" y="34" font-size="14" font-weight="700" text-anchor="middle" fill="#1e293b">Isıda erir</text>
+  <text x="316" y="34" font-size="14" font-weight="700" text-anchor="middle" fill="#1e293b">Kürlenir, erimez</text>
+
+  <text x="48" y="109" font-size="14" font-weight="700" text-anchor="middle" fill="#1e293b">Sert</text>
+  <text x="48" y="219" font-size="14" font-weight="700" text-anchor="middle" fill="#1e293b">Esnek</text>
+
+  <rect x="96" y="54" width="140" height="100" rx="8" fill="#eaf3fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="166" y="86" font-size="15" font-weight="700" text-anchor="middle" fill="#1a365d">Termoplastik</text>
+  <text x="166" y="111" font-size="14" text-anchor="middle" fill="#2d3748">PLA, ABS, PETG</text>
+  <text x="166" y="135" font-size="14" text-anchor="middle" fill="#4a5568">kutu, kapak</text>
+
+  <rect x="246" y="54" width="140" height="100" rx="8" fill="#fdf2e9" stroke="#c05621" stroke-width="2"/>
+  <text x="316" y="86" font-size="15" font-weight="700" text-anchor="middle" fill="#7b341e">Termoset</text>
+  <text x="316" y="111" font-size="14" text-anchor="middle" fill="#2d3748">FR-4, epoksi</text>
+  <text x="316" y="135" font-size="14" text-anchor="middle" fill="#4a5568">devre kartı</text>
+
+  <rect x="96" y="164" width="140" height="100" rx="8" fill="#e6f7f1" stroke="#2c7a7b" stroke-width="2"/>
+  <text x="166" y="192" font-size="14" font-weight="700" text-anchor="middle" fill="#234e52">Termoplastik</text>
+  <text x="166" y="210" font-size="14" font-weight="700" text-anchor="middle" fill="#234e52">elastomer</text>
+  <text x="166" y="238" font-size="14" text-anchor="middle" fill="#2d3748">TPU (3B baskı)</text>
+
+  <rect x="246" y="164" width="140" height="100" rx="8" fill="#f3eefc" stroke="#6b46c1" stroke-width="2"/>
+  <text x="316" y="192" font-size="14" font-weight="700" text-anchor="middle" fill="#44337a">Kürlü</text>
+  <text x="316" y="210" font-size="14" font-weight="700" text-anchor="middle" fill="#44337a">elastomer</text>
+  <text x="316" y="238" font-size="14" text-anchor="middle" fill="#2d3748">Silikon conta</text>
+</svg>

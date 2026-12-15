@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380" role="img" aria-labelledby="title-okuma desc-okuma">
+  <title id="title-okuma">Derleme logu ve Python yığın izinde okuma yönü</title>
+  <desc id="desc-okuma">Derleme logunda alttaki özet satırından yukarı çıkılarak ilk error satırı bulunur. Python yığın izinde ise önce en alttaki hata türü ve mesajı okunur, sonra yukarı çıkılarak kendi proje dosyasının geçtiği satıra gidilir.</desc>
+  <rect width="380" height="380" fill="#ffffff"/>
+
+  <text x="190" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">İki çıktıda bakılacak ilk satır</text>
+
+  <!-- Üst panel: Derleme logu -->
+  <rect x="16" y="44" width="348" height="148" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Derleme logu (C / make)</text>
+  <text x="352" y="68" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Yukarı çık ↑</text>
+
+  <text x="28" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">warning: risk bildirimi (önce geç)</text>
+
+  <rect x="24" y="104" width="332" height="28" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="34" y="123" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">1. Adım: ilk error: satırında dur</text>
+
+  <text x="28" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">sonraki error: (çoğu yankı hata)</text>
+  <text x="28" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">make: Error 1 (yalnız sonuç özeti)</text>
+
+  <!-- Alt panel: Python yığın izi -->
+  <rect x="16" y="206" width="348" height="158" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="230" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Python yığın izi</text>
+  <text x="352" y="230" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">En alttan yukarı ↑</text>
+
+  <text x="28" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Traceback (her çöküşte sabit başlık)</text>
+
+  <rect x="24" y="266" width="332" height="28" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="34" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e40af">2. Adım: kendi dosyanın çağrı satırı</text>
+
+  <text x="28" y="314" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">standart kütüphane çağrı satırı</text>
+
+  <rect x="24" y="326" width="332" height="28" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="34" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">1. Adım: asıl hata türü ve açıklaması</text>
+</svg>

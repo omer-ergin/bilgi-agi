@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 368" font-family="sans-serif" font-size="14">
+  <title>Standart panonun tek öğe tutma davranışı</title>
+  <desc>İlk kopyalamada hata kodu panoya gider. İkinci kopyalamada dosya adı panodaki hata kodunun yerine geçer. Ardından yapıştırılınca yalnızca en son kopyalanan dosya adı çıkar. Altta Windows pano geçmişi notu bulunur.</desc>
+  <rect width="380" height="368" fill="#ffffff"/>
+
+  <text x="20" y="30" font-size="15" font-weight="bold" fill="#1f2937">Standart pano yalnız son öğeyi tutar</text>
+
+  <!-- Adım 1 -->
+  <rect x="20" y="46" width="146" height="58" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="34" y="69" font-size="14" font-weight="bold" fill="#1f2937">1. Ctrl+C</text>
+  <text x="34" y="89" font-family="monospace" font-size="14" fill="#b91c1c">ERR_PORT_BUSY</text>
+
+  <line x1="170" y1="75" x2="194" y2="75" stroke="#374151" stroke-width="2"/>
+  <polygon points="194,70 202,75 194,80" fill="#374151"/>
+
+  <rect x="204" y="46" width="156" height="58" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="218" y="69" font-size="14" font-weight="bold" fill="#92400e">Pano:</text>
+  <text x="218" y="89" font-family="monospace" font-size="14" fill="#b91c1c">ERR_PORT_BUSY</text>
+
+  <!-- Adım 2 -->
+  <rect x="20" y="122" width="146" height="58" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="34" y="145" font-size="14" font-weight="bold" fill="#1f2937">2. Ctrl+C</text>
+  <text x="34" y="165" font-family="monospace" font-size="14" fill="#1d4ed8">olcum_test.py</text>
+
+  <line x1="170" y1="151" x2="194" y2="151" stroke="#374151" stroke-width="2"/>
+  <polygon points="194,146 202,151 194,156" fill="#374151"/>
+
+  <rect x="204" y="122" width="156" height="58" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="218" y="145" font-size="14" font-weight="bold" fill="#92400e">Pano (değişti):</text>
+  <text x="218" y="165" font-family="monospace" font-size="14" fill="#1d4ed8">olcum_test.py</text>
+
+  <text x="20" y="204" font-size="14" fill="#6b7280">İlk kopya panodan düştü; birleştirilmez.</text>
+
+  <!-- Adım 3 -->
+  <rect x="20" y="222" width="146" height="52" rx="6" fill="#ecfdf5" stroke="#1f6f50" stroke-width="1.5"/>
+  <text x="34" y="253" font-size="14" font-weight="bold" fill="#14533b">3. Ctrl+V</text>
+
+  <line x1="170" y1="248" x2="194" y2="248" stroke="#1f6f50" stroke-width="2"/>
+  <polygon points="194,243 202,248 194,253" fill="#1f6f50"/>
+
+  <rect x="204" y="222" width="156" height="52" rx="6" fill="#ecfdf5" stroke="#1f6f50" stroke-width="1.5"/>
+  <text x="218" y="253" font-family="monospace" font-size="14" fill="#1d4ed8">olcum_test.py</text>
+
+  <!-- Win+V notu -->
+  <rect x="20" y="292" width="340" height="58" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="34" y="315" font-size="14" font-weight="bold" fill="#334155">Windows Win+V:</text>
+  <text x="34" y="335" font-size="14" fill="#475569">Geçmiş açıksa eski öğeler listede kalır.</text>
+</svg>

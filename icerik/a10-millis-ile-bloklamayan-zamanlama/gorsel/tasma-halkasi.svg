@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 276" width="400" height="276" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="276" fill="#ffffff" />
+  <title>32 bitlik işaretsiz sayaç taşma halkası</title>
+  <desc>Üst noktasında 0 bulunan 32 bitlik sayaç halkası. onceki sıfırdan 196 ms önce sol üstte, simdi ise sıfırdan 304 ms sonra sağ üstte yer alır. Saat yönündeki mavi yay sıfır geçişiyle birlikte toplam 500 ms süreyi gösterir.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">32 bit sayaç halkası (0 → 2³² − 1)</text>
+
+  
+  <circle cx="200" cy="148" r="76" fill="none" stroke="#cbd5e1" stroke-width="8" />
+
+  
+  <path d="M 142 99 A 76 76 0 0 1 273 128" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round" />
+
+  
+  <line x1="200" y1="62" x2="200" y2="82" stroke="#0f172a" stroke-width="2.5" />
+  <text x="200" y="54" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">0</text>
+
+  
+  <circle cx="142" cy="99" r="6" fill="#0f766e" />
+  <text x="126" y="94" text-anchor="end" font-size="14" font-weight="700" fill="#0f766e">onceki</text>
+  <text x="126" y="112" text-anchor="end" font-size="14" fill="#334155">0'dan 196 ms</text>
+  <text x="126" y="130" text-anchor="end" font-size="14" fill="#334155">önce</text>
+
+  
+  <circle cx="273" cy="128" r="6" fill="#2563eb" />
+  <text x="288" y="122" text-anchor="start" font-size="14" font-weight="700" fill="#2563eb">simdi</text>
+  <text x="288" y="140" text-anchor="start" font-size="14" fill="#334155">304 ms</text>
+
+  
+  <text x="200" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">simdi − onceki</text>
+  <text x="200" y="164" text-anchor="middle" font-size="14" fill="#1d4ed8">196 + 304 = 500</text>
+
+  
+  <text x="200" y="254" text-anchor="middle" font-size="14" fill="#475569">Sıfırı geçse de geçen süre doğru çıkar</text>
+</svg>

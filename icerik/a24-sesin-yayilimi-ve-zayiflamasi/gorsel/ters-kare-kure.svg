@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <title>Ters kare yasası: mesafe arttıkça büyüyen alan ve 6 dB düşüş</title>
+  <desc>Nokta kaynaktan r, 2r ve 4r uzaklıklarında aynı ses enerjisinin sırasıyla 1 kat, 4 kat ve 16 kat alana dağılması; ses basınç düzeyinin L, L eksi 6 dB ve L eksi 12 dB olarak azalması.</desc>
+  <rect width="400" height="240" fill="#ffffff"/>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Aynı enerji büyüyen alana dağılır</text>
+
+  <!-- Koni ışınları -->
+  <line x1="46" y1="124" x2="362" y2="68" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="46" y1="124" x2="362" y2="180" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Nokta kaynak -->
+  <circle cx="46" cy="124" r="7" fill="#c2410c"/>
+  <text x="46" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Kaynak</text>
+
+  <!-- r konumu: 1x1 alan -->
+  <rect x="108" y="114" width="16" height="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="116" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">r</text>
+  <text x="116" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">1× alan</text>
+  <text x="116" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">L</text>
+
+  <!-- 2r konumu: 2x2 alan -->
+  <rect x="190" y="102" width="32" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="206" y1="102" x2="206" y2="146" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="190" y1="124" x2="222" y2="124" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="206" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2r</text>
+  <text x="206" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">4× alan</text>
+  <text x="206" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">L − 6 dB</text>
+
+  <!-- 4r konumu: 4x4 alan -->
+  <rect x="296" y="80" width="60" height="88" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="311" y1="80" x2="311" y2="168" stroke="#1d4ed8" stroke-width="1"/>
+  <line x1="326" y1="80" x2="326" y2="168" stroke="#1d4ed8" stroke-width="1"/>
+  <line x1="341" y1="80" x2="341" y2="168" stroke="#1d4ed8" stroke-width="1"/>
+  <line x1="296" y1="102" x2="356" y2="102" stroke="#1d4ed8" stroke-width="1"/>
+  <line x1="296" y1="124" x2="356" y2="124" stroke="#1d4ed8" stroke-width="1"/>
+  <line x1="296" y1="146" x2="356" y2="146" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="326" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">4r</text>
+  <text x="326" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">16× alan</text>
+  <text x="326" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">L − 12 dB</text>
+</svg>
+

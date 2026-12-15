@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292" width="400" height="292">
+  <title>Değişken güç profilinde toplam enerji hesabı</title>
+  <desc>4 saatlik çalışmada ilk 1 saatte 300 W (300 Wh), sonraki 3 saatte 100 W (300 Wh) çekiliyor; toplam 600 Wh. Sürekli 300 W varsayıldığında 1 200 Wh ile gerçeğin iki katı elde ediliyor.</desc>
+  <rect width="400" height="292" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Değişken güçte enerji: alanların toplamı</text>
+  <text x="14" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Güç (W)</text>
+
+  
+  <line x1="58" y1="116" x2="346" y2="116" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="58" y1="166" x2="346" y2="166" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <rect x="130" y="66" width="216" height="100" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="238" y="108" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Sabit 300 W sanılırsa</text>
+  <text x="238" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">1 200 Wh çıkar (2 kat)</text>
+
+  
+  <rect x="58" y="66" width="72" height="150" fill="#fed7aa" stroke="#ea580c" stroke-width="2" />
+  <text x="94" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9a3412">300 Wh</text>
+
+  
+  <rect x="130" y="166" width="216" height="50" fill="#ccfbf1" stroke="#0d9488" stroke-width="2" />
+  <text x="238" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">100 W × 3 sa = 300 Wh</text>
+
+  
+  <line x1="58" y1="60" x2="58" y2="216" stroke="#334155" stroke-width="2" />
+  <line x1="58" y1="216" x2="362" y2="216" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="50" y="71" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">300</text>
+  <text x="50" y="121" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">200</text>
+  <text x="50" y="171" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="50" y="221" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <text x="58" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <line x1="130" y1="216" x2="130" y2="221" stroke="#334155" stroke-width="2" />
+  <text x="130" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1</text>
+  <line x1="202" y1="216" x2="202" y2="221" stroke="#334155" stroke-width="2" />
+  <text x="202" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2</text>
+  <line x1="274" y1="216" x2="274" y2="221" stroke="#334155" stroke-width="2" />
+  <text x="274" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">3</text>
+  <line x1="346" y1="216" x2="346" y2="221" stroke="#334155" stroke-width="2" />
+  <text x="346" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="202" y="256" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Süre (saat)</text>
+
+  
+  <text x="200" y="278" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Gerçek toplam: 300 + 300 = 600 Wh</text>
+</svg>

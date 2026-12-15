@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 244" width="400" height="244">
+  <rect x="0" y="0" width="400" height="244" fill="#ffffff" />
+  <title>03 ve E8 baytlarının big-endian ve little-endian ağırlık hesabı</title>
+  <desc>Gelen iki bayt 03 (onluk 3) ve E8 (onluk 232). Big-endian kutusunda 3×256+232 = 1000 (0x03E8), little-endian kutusunda 232×256+3 = 59 395 (0xE803) gösterilir.</desc>
+
+  <text x="200" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Gelen iki bayt: 03 (3) ve E8 (232)</text>
+
+  <rect x="18" y="48" width="364" height="82" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="34" y="72" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Big-endian (ilk bayt × 256)</text>
+  <text x="34" y="98" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">3 × 256 + 232 = 1000</text>
+  <text x="34" y="120" font-family="system-ui, sans-serif" font-size="14" fill="#334155">Hex: 0x03E8</text>
+
+  <rect x="18" y="146" width="364" height="82" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" />
+  <text x="34" y="170" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#9a3412">Little-endian (ikinci bayt × 256)</text>
+  <text x="34" y="196" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">232 × 256 + 3 = 59 395</text>
+  <text x="34" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#334155">Hex: 0xE803</text>
+</svg>

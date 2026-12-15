@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282" font-family="system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="400" height="282" fill="#ffffff" />
+  <title>Diyotun eklem, sembol ve gövde hizalaması</title>
+  <desc>Üç satırda sırasıyla p-n eklemi, diyot devre sembolü ve katot bantlı fiziksel diyot gövdesi hizalanmış olarak gösterilir; sol uç anot, sağ uç katottur.</desc>
+
+  
+  <text x="155" y="28" font-size="15" font-weight="700" text-anchor="middle" fill="#1d4ed8">Anot (p)</text>
+  <text x="245" y="28" font-size="15" font-weight="700" text-anchor="middle" fill="#b45309">Katot (n)</text>
+
+  
+  <text x="16" y="69" font-size="14" font-weight="600" fill="#475569">Eklem</text>
+  <line x1="84" y1="64" x2="110" y2="64" stroke="#0f172a" stroke-width="3" />
+  <rect x="110" y="46" width="90" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+  <rect x="200" y="46" width="90" height="36" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <line x1="290" y1="64" x2="316" y2="64" stroke="#0f172a" stroke-width="3" />
+  <text x="155" y="70" font-size="17" font-weight="700" text-anchor="middle" fill="#1e3a8a">p</text>
+  <text x="245" y="70" font-size="17" font-weight="700" text-anchor="middle" fill="#92400e">n</text>
+
+  
+  <text x="16" y="140" font-size="14" font-weight="600" fill="#475569">Sembol</text>
+  <line x1="84" y1="135" x2="178" y2="135" stroke="#0f172a" stroke-width="3" />
+  <polygon points="178,115 178,155 218,135" fill="#0f172a" />
+  <line x1="218" y1="113" x2="218" y2="157" stroke="#0f172a" stroke-width="4" />
+  <line x1="218" y1="135" x2="316" y2="135" stroke="#0f172a" stroke-width="3" />
+  <text x="328" y="140" font-size="14" font-weight="600" fill="#b45309">Çizgi</text>
+  <text x="200" y="178" font-size="14" font-weight="600" text-anchor="middle" fill="#15803d">İleri akım yönü →</text>
+
+  
+  <text x="16" y="229" font-size="14" font-weight="600" fill="#475569">Gövde</text>
+  <line x1="84" y1="224" x2="124" y2="224" stroke="#64748b" stroke-width="4" />
+  <rect x="124" y="204" width="152" height="40" rx="6" fill="#1e293b" />
+  <rect x="242" y="204" width="18" height="40" fill="#e2e8f0" />
+  <line x1="276" y1="224" x2="316" y2="224" stroke="#64748b" stroke-width="4" />
+  <text x="251" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#b45309">Katot bandı</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="256" viewBox="0 0 400 256">
+  <rect x="0" y="0" width="400" height="256" fill="#ffffff" />
+  <title>Osiloskop ekranında kare dalga genlik okuması</title>
+  <desc>10 yatay ve 8 düşey bölmeli osiloskop ızgarasında bir kare dalga. Alt düzey en alt kenarın 1 bölme üzerinde, üst düzey ise en alt kenarın 6 bölme üzerinde uzanıyor. Altta CH1 0,5 V/div ve 500 µs/div yazılı.</desc>
+
+  <rect x="20" y="20" width="360" height="176" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="56" y1="20" x2="56" y2="196" />
+    <line x1="92" y1="20" x2="92" y2="196" />
+    <line x1="128" y1="20" x2="128" y2="196" />
+    <line x1="164" y1="20" x2="164" y2="196" />
+    <line x1="236" y1="20" x2="236" y2="196" />
+    <line x1="272" y1="20" x2="272" y2="196" />
+    <line x1="308" y1="20" x2="308" y2="196" />
+    <line x1="344" y1="20" x2="344" y2="196" />
+  </g>
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="20" y1="42" x2="380" y2="42" />
+    <line x1="20" y1="64" x2="380" y2="64" />
+    <line x1="20" y1="86" x2="380" y2="86" />
+    <line x1="20" y1="130" x2="380" y2="130" />
+    <line x1="20" y1="152" x2="380" y2="152" />
+    <line x1="20" y1="174" x2="380" y2="174" />
+  </g>
+
+  
+  <line x1="200" y1="20" x2="200" y2="196" stroke="#64748b" stroke-width="1.2" />
+  <line x1="20" y1="108" x2="380" y2="108" stroke="#64748b" stroke-width="1.2" />
+
+  
+  <polyline fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="miter" points="20,174 56,174 56,64 128,64 128,174 200,174 200,64 272,64 272,174 344,174 344,64 380,64" />
+
+  
+  <rect x="20" y="210" width="172" height="32" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2" />
+  <text x="106" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">CH1 0,5 V/div</text>
+
+  <rect x="208" y="210" width="172" height="32" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" />
+  <text x="294" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">500 µs/div</text>
+</svg>

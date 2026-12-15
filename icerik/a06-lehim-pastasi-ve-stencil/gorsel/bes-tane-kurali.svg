@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256" font-family="system-ui, -apple-system, sans-serif">
+  <title>200 mikrometre açıklıkta Type 3 ve Type 4 için beş tane kuralı</title>
+  <desc>200 mikrometre genişliğindeki bir stencil açıklığında en büyük tanesi 45 mikrometre olan Type 3 tozdan beş tanesi yan yana 225 mikrometre yer kapladığı için sığmaz. En büyük tanesi 38 mikrometre olan Type 4 tozdan beş tanesi 190 mikrometre yer kaplayarak açıklığa rahatça sığar.</desc>
+  <rect width="400" height="256" fill="#ffffff" />
+
+  <text x="200" y="28" font-size="15" font-weight="700" text-anchor="middle" fill="#1e293b">200 µm açıklıkta beş tane kuralı</text>
+
+  
+  <text x="18" y="76" font-size="14" font-weight="700" fill="#1e293b">Type 3</text>
+  <text x="18" y="96" font-size="14" fill="#475569">≤ 45 µm</text>
+
+  
+  <rect x="96" y="56" width="24" height="54" fill="#475569" />
+  <rect x="280" y="56" width="24" height="54" fill="#475569" />
+
+  
+  <circle cx="140" cy="88" r="17" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <circle cx="176" cy="88" r="17" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <circle cx="212" cy="88" r="17" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <circle cx="248" cy="88" r="17" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <circle cx="272" cy="64" r="17" fill="#fecaca" stroke="#dc2626" stroke-width="2" />
+
+  <text x="314" y="76" font-size="14" font-weight="700" fill="#b91c1c">225 µm</text>
+  <text x="314" y="96" font-size="14" fill="#b91c1c">Sığmaz</text>
+
+  
+  <line x1="18" y1="128" x2="382" y2="128" stroke="#e2e8f0" stroke-width="1.5" />
+
+  
+  <text x="18" y="168" font-size="14" font-weight="700" fill="#1e293b">Type 4</text>
+  <text x="18" y="188" font-size="14" fill="#475569">≤ 38 µm</text>
+
+  
+  <rect x="96" y="148" width="24" height="54" fill="#475569" />
+  <rect x="280" y="148" width="24" height="54" fill="#475569" />
+
+  
+  <circle cx="140" cy="175" r="14.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <circle cx="170" cy="175" r="14.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <circle cx="200" cy="175" r="14.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <circle cx="230" cy="175" r="14.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <circle cx="260" cy="175" r="14.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+
+  <text x="314" y="168" font-size="14" font-weight="700" fill="#0f766e">190 µm</text>
+  <text x="314" y="188" font-size="14" fill="#0f766e">Sığar</text>
+
+  
+  <line x1="120" y1="210" x2="120" y2="226" stroke="#64748b" stroke-width="1.5" />
+  <line x1="280" y1="210" x2="280" y2="226" stroke="#64748b" stroke-width="1.5" />
+  <line x1="120" y1="218" x2="280" y2="218" stroke="#64748b" stroke-width="1.5" />
+  <text x="200" y="240" font-size="14" font-weight="700" text-anchor="middle" fill="#334155">Açıklık: 200 µm</text>
+</svg>

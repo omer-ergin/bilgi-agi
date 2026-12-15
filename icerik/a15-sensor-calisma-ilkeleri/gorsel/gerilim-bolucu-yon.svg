@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" role="img">
+  <title>Gerilim bölücüde sensör yerleşimi ve çıkış yönü</title>
+  <desc>Solda sensör alt kolda (GND tarafında) ve sabit direnç üst kolda; sensör direnci düşünce ADC gerilimi düşer. Sağda sensör üst kolda (besleme tarafında) ve sabit direnç alt kolda; sensör direnci düşünce ADC gerilimi artar.</desc>
+  <rect width="400" height="270" fill="#ffffff" />
+
+  
+  <rect x="12" y="12" width="182" height="246" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="103" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sensör altta</text>
+
+  <text x="64" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">V_giriş</text>
+  <circle cx="64" cy="65" r="3" fill="#334155" />
+  <line x1="64" y1="68" x2="64" y2="76" stroke="#334155" stroke-width="2" />
+
+  
+  <rect x="50" y="76" width="28" height="44" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <text x="86" y="103" font-family="sans-serif" font-size="14" fill="#334155">R_sabit</text>
+
+  
+  <line x1="64" y1="120" x2="64" y2="148" stroke="#334155" stroke-width="2" />
+  <circle cx="64" cy="134" r="3.5" fill="#1d4ed8" />
+  <line x1="64" y1="134" x2="112" y2="134" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="112" cy="134" r="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="120" y="139" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">V_ADC</text>
+
+  
+  <rect x="50" y="148" width="28" height="44" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <text x="86" y="175" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Sensör</text>
+
+  
+  <line x1="64" y1="192" x2="64" y2="206" stroke="#334155" stroke-width="2" />
+  <line x1="50" y1="206" x2="78" y2="206" stroke="#334155" stroke-width="2" />
+  <line x1="55" y1="211" x2="73" y2="211" stroke="#334155" stroke-width="2" />
+  <line x1="60" y1="216" x2="68" y2="216" stroke="#334155" stroke-width="2" />
+  <text x="86" y="213" font-family="sans-serif" font-size="14" fill="#475569">GND</text>
+
+  <text x="103" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">R düşerse → V düşer</text>
+
+  
+  <rect x="206" y="12" width="182" height="246" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="297" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sensör üstte</text>
+
+  <text x="258" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">V_giriş</text>
+  <circle cx="258" cy="65" r="3" fill="#334155" />
+  <line x1="258" y1="68" x2="258" y2="76" stroke="#334155" stroke-width="2" />
+
+  
+  <rect x="244" y="76" width="28" height="44" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <text x="280" y="103" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Sensör</text>
+
+  
+  <line x1="258" y1="120" x2="258" y2="148" stroke="#334155" stroke-width="2" />
+  <circle cx="258" cy="134" r="3.5" fill="#1d4ed8" />
+  <line x1="258" y1="134" x2="306" y2="134" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="306" cy="134" r="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="314" y="139" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">V_ADC</text>
+
+  
+  <rect x="244" y="148" width="28" height="44" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+  <text x="280" y="175" font-family="sans-serif" font-size="14" fill="#334155">R_sabit</text>
+
+  
+  <line x1="258" y1="192" x2="258" y2="206" stroke="#334155" stroke-width="2" />
+  <line x1="244" y1="206" x2="272" y2="206" stroke="#334155" stroke-width="2" />
+  <line x1="249" y1="211" x2="267" y2="211" stroke="#334155" stroke-width="2" />
+  <line x1="254" y1="216" x2="262" y2="216" stroke="#334155" stroke-width="2" />
+  <text x="280" y="213" font-family="sans-serif" font-size="14" fill="#475569">GND</text>
+
+  <text x="297" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">R düşerse → V artar</text>
+</svg>

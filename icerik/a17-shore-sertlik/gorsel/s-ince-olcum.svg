@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190">
+  <title>Tezgâh üzerinde ince bir parçanın Shore A ölçümü</title>
+  <desc>Çelik tezgâh üzerine konmuş 2,5 mm kalınlığındaki parçaya dik bastırılan bir Shore A ölçerin kesit çizimi; ölçer ekranında 68 yazıyor.</desc>
+  <rect width="360" height="190" fill="#ffffff" />
+
+  
+  <rect x="98" y="16" width="100" height="74" rx="8" fill="#334155" />
+  <rect x="112" y="26" width="72" height="32" rx="4" fill="#ffffff" />
+  <text x="148" y="48" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f172a">68</text>
+  <text x="148" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">Shore A</text>
+
+  
+  <rect x="82" y="90" width="132" height="12" rx="2" fill="#475569" />
+  <rect x="40" y="102" width="216" height="24" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+  <polygon points="144,102 152,102 150,118 146,118" fill="#0f172a" />
+  <text x="52" y="119" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Numune</text>
+
+  
+  <line x1="268" y1="102" x2="268" y2="126" stroke="#0f172a" stroke-width="1.5" />
+  <line x1="263" y1="102" x2="273" y2="102" stroke="#0f172a" stroke-width="1.5" />
+  <line x1="263" y1="126" x2="273" y2="126" stroke="#0f172a" stroke-width="1.5" />
+  <text x="278" y="119" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">2,5 mm</text>
+
+  
+  <rect x="24" y="126" width="312" height="36" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5" />
+  <text x="180" y="149" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">Çelik tezgâh</text>
+</svg>

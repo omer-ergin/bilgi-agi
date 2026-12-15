@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 318" width="400" height="318">
+  <rect width="400" height="318" fill="#ffffff" />
+  <title>Kart üst görünümü ve BOM kesiti</title>
+  <desc>Üstte dört bileşen yerini gösteren yeşil bir kart görünümü yer alır: D1 ve L1 pedlerinin üzerinde bileşen gövdesi takılı, D2 ve R7 pedleri ise boştur. Altta üç satırlık BOM kesiti bulunur: birinci satırda D1, D2 (2) | LED | MPN-L2; ikinci satırda R7 (1) | 1 kΩ | MPN-R7 | DNP; üçüncü satırda L1 (1) | 10 µH | MPN-B4 yazmaktadır.</desc>
+
+  
+  <rect x="14" y="14" width="372" height="136" rx="8" fill="#1e5631" stroke="#143d22" stroke-width="1.5" />
+  <text x="28" y="37" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Kart üst görünümü</text>
+
+  
+  <rect x="32" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="82" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="46" y="57" width="38" height="28" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <circle cx="65" cy="71" r="7" fill="#f59e0b" />
+  <text x="65" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">D1</text>
+  <text x="65" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#bbf7d0">Takılı</text>
+
+  
+  <rect x="122" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="172" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="118" y="48" width="74" height="46" rx="4" fill="none" stroke="#fde68a" stroke-width="1.5" stroke-dasharray="4,3" />
+  <text x="155" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">D2</text>
+  <text x="155" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fde68a">Boş</text>
+
+  
+  <rect x="212" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="262" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="208" y="48" width="74" height="46" rx="4" fill="none" stroke="#fde68a" stroke-width="1.5" stroke-dasharray="4,3" />
+  <text x="245" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">R7</text>
+  <text x="245" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fde68a">Boş</text>
+
+  
+  <rect x="302" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="352" y="54" width="16" height="34" rx="2" fill="#cbd5e1" />
+  <rect x="316" y="57" width="38" height="28" rx="3" fill="#334155" stroke="#94a3b8" stroke-width="1" />
+  <text x="335" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">L1</text>
+  <text x="335" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#bbf7d0">Takılı</text>
+
+  
+  <rect x="14" y="164" width="372" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="187" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">BOM kesiti (parantez içi adet)</text>
+
+  <rect x="26" y="198" width="348" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1" />
+  <text x="36" y="217" font-family="sans-serif" font-size="14" fill="#0f172a">D1, D2 (2) | LED | MPN-L2</text>
+
+  <rect x="26" y="232" width="348" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1" />
+  <text x="36" y="251" font-family="sans-serif" font-size="14" fill="#0f172a">R7 (1) | 1 kΩ | MPN-R7 | DNP</text>
+
+  <rect x="26" y="266" width="348" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1" />
+  <text x="36" y="285" font-family="sans-serif" font-size="14" fill="#0f172a">L1 (1) | 10 µH | MPN-B4</text>
+</svg>

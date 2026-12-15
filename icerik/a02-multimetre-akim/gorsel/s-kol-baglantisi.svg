@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect x="0" y="0" width="400" height="240" fill="#ffffff" />
+  <title>İki kollu devrede multimetre bağlantısı</title>
+  <desc>9 V kaynağın artı ucundan çıkan hat bir düğümde iki kola ayrılıyor. Üst kolda Kol 1 yükü kesintisiz devam ediyor. Alt kolda Kol 2 yükü ile dönüş hattı arasına A kademesindeki multimetre yerleştirilmiş; alt notta probların A ve COM soketlerinde olduğu yazıyor.</desc>
+
+  
+  <polyline points="50,88 50,44 206,44" fill="none" stroke="#1e293b" stroke-width="2.2" />
+  <polyline points="282,44 356,44 356,192 50,192 50,152" fill="none" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <polyline points="140,44 140,128 168,128" fill="none" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="238" y1="128" x2="272" y2="128" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="312" y1="128" x2="356" y2="128" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <circle cx="140" cy="44" r="4" fill="#1e293b" />
+  <circle cx="356" cy="128" r="4" fill="#1e293b" />
+
+  
+  <rect x="22" y="88" width="56" height="64" rx="5" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="50" y="125" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">9 V</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="14" font-weight="700" fill="#dc2626">+</text>
+  <text x="32" y="172" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">−</text>
+
+  
+  <rect x="206" y="26" width="76" height="36" rx="4" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="244" y="49" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kol 1</text>
+
+  
+  <rect x="168" y="110" width="70" height="36" rx="4" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="203" y="133" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kol 2</text>
+
+  
+  <circle cx="292" cy="128" r="20" fill="#dcfce7" stroke="#15803d" stroke-width="2.2" />
+  <text x="292" y="134" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532d">A</text>
+
+  
+  <text x="200" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Kadran: A · Problar: A ve COM</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#ffffff"/>
+  <title>Trafoda birincil, ikincil sargı ve ortak manyetik akı yolu</title>
+  <desc>Kapalı çekirdeğin sol kolunda 6 sarımlı birincil sargı, sağ kolunda 3 sarımlı ikincil sargı yer alır. İki sargı arasında tel bağlantısı yoktur; kesikli oklar değişen manyetik akının çekirdek içinde dolaşarak her iki sargıdan geçtiğini gösterir.</desc>
+
+  <text x="86" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Birincil (Np)</text>
+  <text x="314" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">İkincil (Ns)</text>
+
+  <rect x="108" y="46" width="184" height="144" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <rect x="148" y="82" width="104" height="72" rx="4" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+
+  <rect x="128" y="64" width="144" height="108" rx="6" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <polygon points="196,58 208,64 196,70" fill="#0f766e"/>
+  <polygon points="204,166 192,172 204,178" fill="#0f766e"/>
+
+  <g fill="none" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round">
+    <path d="M 52 84 L 106 84"/>
+    <path d="M 52 144 L 106 144"/>
+    <path d="M 104 84 Q 128 79 152 84"/>
+    <path d="M 104 96 Q 128 91 152 96"/>
+    <path d="M 104 108 Q 128 103 152 108"/>
+    <path d="M 104 120 Q 128 115 152 120"/>
+    <path d="M 104 132 Q 128 127 152 132"/>
+    <path d="M 104 144 Q 128 139 152 144"/>
+  </g>
+  <circle cx="52" cy="84" r="3.5" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="52" cy="144" r="3.5" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="30" y="119" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">Vp</text>
+
+  <g fill="none" stroke="#c2410c" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 294 94 L 348 94"/>
+    <path d="M 294 134 L 348 134"/>
+    <path d="M 248 94 Q 272 89 296 94"/>
+    <path d="M 248 114 Q 272 109 296 114"/>
+    <path d="M 248 134 Q 272 129 296 134"/>
+  </g>
+  <circle cx="348" cy="94" r="3.5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <circle cx="348" cy="134" r="3.5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <text x="370" y="119" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">Vs</text>
+
+  <text x="200" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Tel yolu</text>
+  <text x="200" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">yok</text>
+
+  <text x="200" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Ortak değişen manyetik akı (Φ)</text>
+  <text x="200" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Her sarım aynı akı değişimini görür</text>
+</svg>
+

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 396" font-family="sans-serif" font-size="14">
+  <title>Aynı 3,3 V sınıfındaki iki alıcının farklı giriş eşikleri</title>
+  <desc>Dikey gerilim ekseni 0 V ile 3,6 V arasını gösterir. Alıcı A sabit eşiklidir: LOW 0–0,8 V, garanti yok 0,8–2,0 V, HIGH 2,0–3,6 V. Alıcı B beslemeyle ölçeklenir (VDDIO = 3,3 V): LOW 0–0,66 V, garanti yok 0,66–2,31 V, HIGH 2,31–3,3 V, 3,3 V üstü üst sınır aşımı. 2,15 V yatay kesikli çizgisi Alıcı A'da HIGH, Alıcı B'de garanti yok bölgesine düşer.</desc>
+  <rect width="380" height="396" fill="#ffffff"/>
+  <text x="190" y="24" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="bold">Aynı 2,15 V sinyal, iki 3,3 V alıcı</text>
+  <!-- Dikey eksen (0 V = y346, 84 px/V) -->
+  <line x1="58" y1="346" x2="58" y2="40" stroke="#334155" stroke-width="2"/>
+  <g text-anchor="end" fill="#1e293b" font-size="14">
+    <text x="52" y="351">0 V</text>
+    <text x="52" y="284">0,8 V</text>
+    <text x="52" y="183">2,0 V</text>
+    <text x="52" y="74">3,3 V</text>
+    <text x="52" y="49">3,6 V</text>
+  </g>
+  <!-- Alıcı A (sabit eşik: VIL 0,8 V, VIH 2,0 V, üst 3,6 V) -->
+  <rect x="68" y="279" width="104" height="67" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="68" y="178" width="104" height="101" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="68" y="44" width="104" height="134" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="120" y="317" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">LOW</text>
+  <text x="120" y="233" text-anchor="middle" fill="#374151" font-size="14">Garanti yok</text>
+  <text x="120" y="114" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">HIGH</text>
+  <text x="120" y="368" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="bold">Alıcı A</text>
+  <text x="120" y="386" text-anchor="middle" fill="#475569" font-size="14">VIH: 2,0 V</text>
+  <!-- Alıcı B (ölçekli eşik: VIL 0,66 V, VIH 2,31 V, üst 3,3 V) -->
+  <rect x="192" y="291" width="104" height="55" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="192" y="152" width="104" height="139" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="192" y="69" width="104" height="83" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="192" y="44" width="104" height="25" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="244" y="323" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="bold">LOW</text>
+  <text x="244" y="233" text-anchor="middle" fill="#374151" font-size="14">Garanti yok</text>
+  <text x="244" y="114" text-anchor="middle" fill="#14532d" font-size="14" font-weight="bold">HIGH</text>
+  <text x="244" y="368" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="bold">Alıcı B</text>
+  <text x="244" y="386" text-anchor="middle" fill="#475569" font-size="14">VIH: 2,31 V</text>
+  <!-- 2,15 V sinyal çizgisi -->
+  <line x1="58" y1="165" x2="304" y2="165" stroke="#b45309" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="120" cy="165" r="4.5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="244" cy="165" r="4.5" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="310" y="170" fill="#b45309" font-size="14" font-weight="bold">2,15 V</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 492" font-family="sans-serif" font-size="14">
+  <title>Kutuplu kondansatörlerde yön işaretleri</title>
+  <desc>Üç panel halinde kutuplu kondansatörlerin yön işaretleri. Birinci panelde bacaklı elektrolitik: gövdedeki turuncu şerit eksi ucu gösterir, sıfır parçada o taraftaki bacak daha kısadır. İkinci panelde üstten SMD elektrolitik: metal tenekenin üstündeki koyu yarım daire eksi ucu gösterir. Üçüncü panelde üstten SMD tantal: sarı gövdenin ucundaki mavi şerit artı ucu gösterir, elektrolitiğin tersidir.</desc>
+  <rect width="380" height="492" fill="#ffffff"/>
+
+  <!-- Panel 1: Bacaklı elektrolitik -->
+  <rect x="12" y="12" width="356" height="144" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="26" y="36" font-size="15" font-weight="bold" fill="#1e293b">1. Bacaklı elektrolitik (yandan)</text>
+  <rect x="40" y="50" width="76" height="64" rx="7" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <path d="M47 51 H63 V113 H47 A6 6 0 0 1 41 107 V57 A6 6 0 0 1 47 51 Z" fill="#c2410c"/>
+  <text x="52" y="89" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">−</text>
+  <line x1="56" y1="114" x2="56" y2="132" stroke="#1e293b" stroke-width="3"/>
+  <line x1="98" y1="114" x2="98" y2="144" stroke="#1e293b" stroke-width="3"/>
+  <text x="140" y="76" font-size="15" font-weight="bold" fill="#c2410c">Şerit: EKSİ (−)</text>
+  <text x="140" y="100" fill="#334155">Sıfır parçada şeritli</text>
+  <text x="140" y="120" fill="#334155">taraftaki bacak kısadır.</text>
+
+  <!-- Panel 2: SMD elektrolitik -->
+  <rect x="12" y="166" width="356" height="140" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="26" y="190" font-size="15" font-weight="bold" fill="#1e293b">2. SMD elektrolitik (üstten)</text>
+  <rect x="41" y="208" width="74" height="74" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <circle cx="78" cy="245" r="29" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <path d="M49 245 A29 29 0 0 1 107 245 Z" fill="#c2410c"/>
+  <text x="78" y="236" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">−</text>
+  <text x="140" y="228" font-size="15" font-weight="bold" fill="#c2410c">Koyu yarım daire:</text>
+  <text x="140" y="248" font-size="15" font-weight="bold" fill="#c2410c">EKSİ (−) uç</text>
+  <text x="140" y="274" fill="#334155">Metal tenekenin tepesinde.</text>
+
+  <!-- Panel 3: SMD tantal -->
+  <rect x="12" y="316" width="356" height="140" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="26" y="340" font-size="15" font-weight="bold" fill="#1e3a8a">3. SMD tantal (üstten)</text>
+  <rect x="28" y="376" width="12" height="32" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <rect x="116" y="376" width="12" height="32" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <rect x="38" y="364" width="80" height="56" rx="5" fill="#facc15" stroke="#1e293b" stroke-width="2"/>
+  <rect x="42" y="365" width="20" height="54" fill="#1d4ed8"/>
+  <text x="52" y="399" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">+</text>
+  <text x="142" y="382" font-size="15" font-weight="bold" fill="#1d4ed8">Şerit: ARTI (+)</text>
+  <text x="142" y="406" fill="#1e293b">Elektrolitiğin tam tersi.</text>
+  <text x="142" y="426" fill="#334155">Şeritli uç (+) pede gelir.</text>
+
+  <text x="190" y="478" text-anchor="middle" font-size="14" fill="#475569">Önce aileyi tanı, şeridi ona göre oku</text>
+</svg>

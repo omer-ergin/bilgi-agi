@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 336" width="400" height="336">
+  <rect x="0" y="0" width="400" height="336" fill="#ffffff" />
+  <title>Sistem alanı ile proje sanal ortamı arasındaki sınır</title>
+  <desc>Üstte apt ve dpkg tarafından izlenen sistem alanı, altta pip ile yönetilen yalıtılmış proje sanal ortamı, ortada ise sudo pip komutunun bu sınırı aşarak sistem Python'unu bozma riski gösterilir.</desc>
+
+  <rect x="20" y="16" width="360" height="112" rx="10" fill="#eef4fb" stroke="#1d4ed8" stroke-width="2" />
+  <text x="36" y="42" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">Sistem alanı (apt + dpkg)</text>
+  <text x="36" y="66" font-family="sans-serif" font-size="14" fill="#1e293b">• Sistem araçları ve sistem Python'u</text>
+  <text x="36" y="88" font-family="sans-serif" font-size="14" fill="#1e293b">• Tüm dosyalar apt kaydında izlenir</text>
+  <text x="36" y="110" font-family="monospace" font-size="14" fill="#334155">Yol: /usr/lib/python3/...</text>
+
+  <rect x="20" y="140" width="360" height="54" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4" />
+  <text x="200" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">✕ sudo pip bu sınırı aşar</text>
+  <text x="200" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Sistem Python'u ve araçları bozulabilir</text>
+
+  <rect x="20" y="208" width="360" height="112" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="2" />
+  <text x="36" y="234" font-family="sans-serif" font-size="15" font-weight="bold" fill="#065f46">Proje alanı (.venv + pip)</text>
+  <text x="36" y="258" font-family="sans-serif" font-size="14" fill="#1e293b">• Projenin kendi Python kütüphaneleri</text>
+  <text x="36" y="280" font-family="sans-serif" font-size="14" fill="#1e293b">• Sistemden yalıtılır, sudo gerekmez</text>
+  <text x="36" y="302" font-family="monospace" font-size="14" fill="#334155">Yol: .../proje/.venv/...</text>
+</svg>

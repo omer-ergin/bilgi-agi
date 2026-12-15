@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 150" font-family="sans-serif" font-size="14">
+  <title>8 bitlik kayıt şeması</title>
+  <desc>Üst satırda soldan sağa 7, 6, 5, 4, 3, 2, 1, 0 bit numaraları yer alır. Alt satırdaki sekiz kutuda soldan sağa sırasıyla 1, 1, 0, 0, 0, 1, 0, 1 bitleri bulunur. En soldaki bit MSB, en sağdaki bit LSB olarak işaretlenmiştir.</desc>
+  <rect width="384" height="150" fill="#ffffff"/>
+  <text x="21" y="26" font-size="14" fill="#555555">bit numarası</text>
+  <g text-anchor="middle" font-size="15" fill="#222222">
+    <text x="41" y="52">7</text>
+    <text x="84" y="52">6</text>
+    <text x="127" y="52">5</text>
+    <text x="170" y="52">4</text>
+    <text x="213" y="52">3</text>
+    <text x="256" y="52">2</text>
+    <text x="299" y="52">1</text>
+    <text x="342" y="52">0</text>
+  </g>
+  <g fill="#f8f9fa" stroke="#333333" stroke-width="2">
+    <rect x="21" y="60" width="40" height="48" rx="4"/>
+    <rect x="64" y="60" width="40" height="48" rx="4"/>
+    <rect x="107" y="60" width="40" height="48" rx="4"/>
+    <rect x="150" y="60" width="40" height="48" rx="4"/>
+    <rect x="193" y="60" width="40" height="48" rx="4"/>
+    <rect x="236" y="60" width="40" height="48" rx="4"/>
+    <rect x="279" y="60" width="40" height="48" rx="4"/>
+    <rect x="322" y="60" width="40" height="48" rx="4"/>
+  </g>
+  <g text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a1a">
+    <text x="41" y="92">1</text>
+    <text x="84" y="92">1</text>
+    <text x="127" y="92">0</text>
+    <text x="170" y="92">0</text>
+    <text x="213" y="92">0</text>
+    <text x="256" y="92">1</text>
+    <text x="299" y="92">0</text>
+    <text x="342" y="92">1</text>
+  </g>
+  <g text-anchor="middle" font-size="14" fill="#555555" font-weight="bold">
+    <text x="41" y="132">MSB</text>
+    <text x="342" y="132">LSB</text>
+  </g>
+</svg>

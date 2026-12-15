@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 560" font-family="sans-serif" font-size="14">
+  <title>Diyot ve LED katot işaretleri</title>
+  <desc>Üç kartta katot işaretleri. Üstte şema sembolleri: diyot ve ışık oklu LED sembolünde üçgenin ucundaki dikey çizgi katottur, ileri akım anottan katoda gider. Ortada silindirik diyot: gövdedeki açık gri şerit katot tarafıdır. Altta bacaklı 5 mm LED yandan ve üstten görünüşü: kısa bacak ve tabandaki düz kesik katot, uzun bacak anottur.</desc>
+  <rect width="380" height="560" fill="#ffffff"/>
+
+  <!-- Kart 1: Şema sembolleri -->
+  <rect x="12" y="12" width="356" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="36" font-size="15" font-weight="bold" fill="#0f172a">Şema sembolleri</text>
+
+  <!-- Diyot sembolü -->
+  <line x1="36" y1="88" x2="72" y2="88" stroke="#1e293b" stroke-width="2.2"/>
+  <polygon points="72,68 72,108 106,88" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="106" y1="68" x2="106" y2="108" stroke="#b91c1c" stroke-width="4"/>
+  <line x1="106" y1="88" x2="146" y2="88" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="64" y="130" text-anchor="middle" font-size="14" fill="#1e293b">anot</text>
+  <text x="126" y="130" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">katot</text>
+
+  <!-- LED sembolü -->
+  <line x1="204" y1="88" x2="240" y2="88" stroke="#1e293b" stroke-width="2.2"/>
+  <polygon points="240,68 240,108 274,88" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="274" y1="68" x2="274" y2="108" stroke="#b91c1c" stroke-width="4"/>
+  <line x1="274" y1="88" x2="314" y2="88" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Işık okları -->
+  <line x1="258" y1="66" x2="274" y2="50" stroke="#b91c1c" stroke-width="2"/>
+  <polygon points="269,48 277,47 275,55" fill="#b91c1c"/>
+  <line x1="274" y1="70" x2="290" y2="54" stroke="#b91c1c" stroke-width="2"/>
+  <polygon points="285,52 293,51 291,59" fill="#b91c1c"/>
+  <text x="274" y="130" text-anchor="middle" font-size="14" fill="#334155">LED (ışık okları)</text>
+
+  <!-- İleri akım yönü -->
+  <line x1="76" y1="154" x2="120" y2="154" stroke="#334155" stroke-width="2"/>
+  <polygon points="120,149 130,154 120,159" fill="#334155"/>
+  <text x="138" y="159" font-size="14" fill="#334155">ileri akım: anottan katoda</text>
+
+  <!-- Kart 2: Silindirik diyot -->
+  <rect x="12" y="188" width="356" height="126" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="212" font-size="15" font-weight="bold" fill="#0f172a">Silindirik diyot</text>
+  <line x1="56" y1="252" x2="122" y2="252" stroke="#64748b" stroke-width="3"/>
+  <rect x="122" y="234" width="136" height="36" rx="6" fill="#334155"/>
+  <rect x="226" y="234" width="16" height="36" fill="#e2e8f0"/>
+  <line x1="258" y1="252" x2="324" y2="252" stroke="#64748b" stroke-width="3"/>
+  <text x="112" y="296" text-anchor="middle" font-size="14" fill="#1e293b">anot (işaretsiz)</text>
+  <text x="256" y="296" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">katot (şerit)</text>
+
+  <!-- Kart 3: 5 mm THT LED -->
+  <rect x="12" y="328" width="356" height="220" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="26" y="352" font-size="15" font-weight="bold" fill="#0f172a">Bacaklı (THT) 5 mm LED</text>
+
+  <!-- Yandan görünüş -->
+  <text x="106" y="376" text-anchor="middle" font-size="14" fill="#475569">yandan</text>
+  <line x1="92" y1="454" x2="92" y2="518" stroke="#64748b" stroke-width="3"/>
+  <line x1="120" y1="454" x2="120" y2="490" stroke="#64748b" stroke-width="3"/>
+  <path d="M74,442 L74,412 A32,32 0 0 1 138,412 L138,442 Z" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <path d="M138,442 L138,454 L70,454 Q64,454 64,448 L64,448 Q64,442 70,442 Z" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="138" y1="440" x2="138" y2="456" stroke="#b91c1c" stroke-width="4"/>
+
+  <text x="52" y="502" text-anchor="middle" font-size="14" fill="#1e293b">anot</text>
+  <text x="52" y="520" text-anchor="middle" font-size="14" fill="#475569">(uzun)</text>
+  <text x="164" y="486" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">katot</text>
+  <text x="164" y="504" text-anchor="middle" font-size="14" fill="#b91c1c">(kısa)</text>
+
+  <!-- Üstten görünüş -->
+  <text x="284" y="376" text-anchor="middle" font-size="14" fill="#475569">üstten</text>
+  <path d="M316,415.5 A38,38 0 1 0 316,456.5 Z" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="316" y1="415.5" x2="316" y2="456.5" stroke="#b91c1c" stroke-width="4"/>
+  <circle cx="284" cy="436" r="26" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="284" y="504" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">düz kesik = katot</text>
+</svg>

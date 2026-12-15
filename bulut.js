@@ -96,9 +96,6 @@ const METIN = {
   bildirKisa: 'Birkaç kelimeyle ne gördüğünü yaz.',
   bildirTamam: 'Teşekkürler, bildirimin iletildi.',
   bildirHesapsiz: 'Bildirim için giriş yapmalısın.',
-  gorevYaptim: 'Görevi yaptım',
-  gorevNotYer: 'İstersen bir satır not: ne yaptın, ne gördün?',
-  gorevTamam: (tarih, not) => `Görevi ${tarih} tarihinde yaptın.${not ? ` Notun: ${not}` : ''}`,
   bekleyen: n => `${n} kayıt gönderilemedi; bağlantı gelince kendiliğinden gider.`,
   simdiDene: 'Şimdi dene',
   // İnternetsiz kullanım bölümü (#internetsiz). {menu} ve {paylas} satır içinde simgeye döner.
@@ -196,7 +193,6 @@ const METIN = {
   hesapSilOnay: ad => `Silmek geri alınamaz. Onaylamak için kullanıcı adını yaz: ${ad}`,
   hesapSilDugme: 'Kalıcı olarak sil',
   hesapSilYanlis: 'Kullanıcı adı eşleşmedi.',
-  gorev: 'Pratik görev',
   testBilgi: (n, g) => `${n} soru · ${g} doğru geçer · her cevaptan sonra açıklama gelir`,
   soruNo: (i, n) => `Soru ${i} / ${n}`,
   cevapla: 'Cevapla',
@@ -239,7 +235,7 @@ const METIN = {
   suzgecKaldir: ad => `${ad}: süzgeci kaldır`,
   webglYok: 'Tarayıcın 3B çizimi desteklemiyor.',
   yuklenemedi: '3B görünüm yüklenemedi; internet bağlantını kontrol et.',
-  tur: { kavram: 'Kavram', beceri: 'Beceri', arac: 'Araç', gorev: 'Görev' },
+  tur: { kavram: 'Kavram', beceri: 'Beceri', arac: 'Araç' },
   katman: { temel: 'temel', uygulayici: 'uygulayıcı', uzman: 'uzman' },
   guvenlik: { dikkat: 'Güvenlik: dikkat', gozetim: 'Güvenlik: gözetim altında' },
   sure: dk => (dk < 60 ? `${dk} dk` : `${Math.floor(dk / 60)} sa${dk % 60 ? ` ${dk % 60} dk` : ''}`),
@@ -1857,28 +1853,6 @@ function bildirimDugmesi(d, soru = null) {
   return kap;
 }
 
-// Pratik görev kaydı: öğrencinin kendi beyanı (olay: gorev_tamam). Dersin tamamlanması yine teste bağlıdır.
-function gorevKaydi(d) {
-  const kap = el('div', 'bildir');
-  const ciz = () => {
-    const k = Ilerleme.gorevler()[d.id];
-    if (k) { kap.replaceChildren(el('p', 'sayfa-bilgi', METIN.gorevTamam(tarihMetni(k.tarih), k.not))); return; }
-    const f = el('form', 'bildir-form');
-    const not = el('input');
-    Object.assign(not, { type: 'text', maxLength: 300, placeholder: METIN.gorevNotYer });
-    not.setAttribute('aria-label', METIN.gorevNotYer);
-    const gonder = el('button', 'dugme birincil', METIN.gorevYaptim);
-    gonder.type = 'submit';
-    const eylem = el('div', 'bildir-eylem');
-    eylem.append(gonder);
-    f.append(not, eylem);
-    f.addEventListener('submit', ev => { ev.preventDefault(); Ilerleme.gorevYaz(d.id, not.value.trim()); ciz(); });
-    kap.replaceChildren(f);
-  };
-  ciz();
-  return kap;
-}
-
 const SAYFA_MOD = new Set(['yol', 'profil', 'tekrar', 'internetsiz']); // düğüme bağlı olmayan sayfalar
 
 async function sayfaAc(mod, d = null) {
@@ -1961,12 +1935,6 @@ function dersCiz(d, c) {
   ders.innerHTML = c.ders_html; // derlemede üretilen güvenli HTML (bkz. bölüm başı)
   ders.querySelector('h1')?.remove(); // ad sayfa başlığında
   parcalar.push(ders);
-  if (c.gorev_html) {
-    const gorev = el('article', 'ders gorev');
-    gorev.innerHTML = c.gorev_html;
-    gorev.querySelector('h1')?.remove();
-    parcalar.push(el('h2', 'gorev-baslik', METIN.gorev), gorev, gorevKaydi(d));
-  }
   // Dar ekranda geniş tablo sayfayı değil kendi kutusunu kaydırsın.
   for (const p of parcalar) p.querySelectorAll?.('table').forEach(t => { const k = el('div', 'tablo'); t.replaceWith(k); k.append(t); });
   const son = el('div', 'sayfa-eylem');

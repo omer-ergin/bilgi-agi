@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 324" width="400" height="324" role="img" aria-labelledby="t1 d1">
+  <title id="t1">İşletim sistemi katmanları: kullanıcı kipi, çekirdek kipi ve donanım</title>
+  <desc id="d1">Üstte kullanıcı kipinde kendi özel bellek alanlarına sahip iki uygulama kutusu, ortada kip sınırının altında çekirdek kipinde çekirdek, dosya sistemi ve sürücüler, en altta işlemci, RAM, disk ve USB donanım kutuları bulunur.</desc>
+  <rect x="0" y="0" width="400" height="324" fill="#ffffff"/>
+
+  <!-- Kullanıcı kipi -->
+  <rect x="14" y="14" width="372" height="96" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Kullanıcı kipi (yalıtılmış alan)</text>
+
+  <rect x="28" y="46" width="164" height="50" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="110" y="67" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Kod düzenleyici</text>
+  <text x="110" y="87" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Özel bellek</text>
+
+  <rect x="208" y="46" width="164" height="50" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="290" y="67" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Simülatör</text>
+  <text x="290" y="87" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Özel bellek</text>
+
+  <!-- Kip sınırı -->
+  <line x1="14" y1="128" x2="386" y2="128" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="136" y="116" width="128" height="24" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="200" y="133" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Kip sınırı</text>
+
+  <!-- Çekirdek kipi -->
+  <rect x="14" y="146" width="372" height="102" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="28" y="167" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Çekirdek kipi (işletim sistemi)</text>
+
+  <rect x="28" y="179" width="108" height="54" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="82" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Çekirdek</text>
+  <text x="82" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">süreç, RAM</text>
+
+  <rect x="146" y="179" width="108" height="54" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="200" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Dosya</text>
+  <text x="200" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">sistemi</text>
+
+  <rect x="264" y="179" width="108" height="54" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="318" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sürücüler</text>
+  <text x="318" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">(birçoğu)</text>
+
+  <!-- Bağlantı çizgileri -->
+  <line x1="110" y1="110" x2="110" y2="146" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="290" y1="110" x2="290" y2="146" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="82" y1="248" x2="82" y2="268" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="200" y1="248" x2="200" y2="268" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="318" y1="248" x2="318" y2="268" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Donanım -->
+  <rect x="16" y="268" width="84" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="58" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">İşlemci</text>
+
+  <rect x="110" y="268" width="84" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="152" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">RAM</text>
+
+  <rect x="204" y="268" width="84" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="246" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Disk</text>
+
+  <rect x="298" y="268" width="86" height="40" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="341" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">USB</text>
+</svg>

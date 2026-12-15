@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" width="400" height="228">
+  <rect width="400" height="228" fill="#ffffff" />
+  <title>Örnek ataması ile sınıf değişkeninin gölgelenmesi</title>
+  <desc>Batarya sınıfında ust_limit 12.6 değerindedir. b1.ust_limit = 12.4 ataması b1 üzerinde kendi değişkenini oluşturur. b2 örneğinde ust_limit olmadığı için arama sınıftaki 12.6 değerine gider.</desc>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">b1.ust_limit = 12.4 sonrası durum</text>
+
+  <rect x="96" y="44" width="208" height="56" rx="8" fill="#edf2f7" stroke="#4a5568" stroke-width="1.5" />
+  <text x="114" y="67" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a202c">Batarya (sınıf)</text>
+  <text x="114" y="88" font-family="monospace" font-size="14" fill="#2d3748">ust_limit = 12.6</text>
+
+  <rect x="14" y="138" width="178" height="76" rx="8" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.8" />
+  <text x="28" y="160" font-family="sans-serif" font-size="14" font-weight="700" fill="#2b6cb0">b1 (örnek)</text>
+  <text x="28" y="181" font-family="monospace" font-size="14" fill="#1a202c">ust_limit = 12.4</text>
+  <text x="28" y="202" font-family="sans-serif" font-size="14" fill="#2b6cb0">Kendinden okur</text>
+
+  <rect x="208" y="138" width="178" height="76" rx="8" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="222" y="160" font-family="sans-serif" font-size="14" font-weight="700" fill="#2d3748">b2 (örnek)</text>
+  <text x="222" y="181" font-family="sans-serif" font-size="14" fill="#4a5568">ust_limit yok</text>
+  <text x="222" y="202" font-family="sans-serif" font-size="14" fill="#4a5568">Sınıftan 12.6 okur</text>
+
+  <line x1="296" y1="138" x2="258" y2="104" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="5 3" />
+  <polygon points="254,100 264,103 257,111" fill="#4a5568" />
+</svg>

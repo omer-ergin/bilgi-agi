@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="256" viewBox="0 0 400 256">
+  <rect x="0" y="0" width="400" height="256" fill="#ffffff" />
+  <title>Osiloskop ekranında yatayda çok sayıda salınımın bitişik göründüğü iz</title>
+  <desc>10 yatay ve 8 düşey bölmeli osiloskop ızgarasında düşeyde yaklaşık 5 bölme yüksekliğinde, yatayda ise onlarca salınımın yan yana bitişik durup yoğun bir şerit oluşturduğu bir iz görünüyor. Altta CH1 1 V/div ve 10 ms/div yazılı.</desc>
+
+  <rect x="20" y="20" width="360" height="176" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="56" y1="20" x2="56" y2="196" />
+    <line x1="92" y1="20" x2="92" y2="196" />
+    <line x1="128" y1="20" x2="128" y2="196" />
+    <line x1="164" y1="20" x2="164" y2="196" />
+    <line x1="236" y1="20" x2="236" y2="196" />
+    <line x1="272" y1="20" x2="272" y2="196" />
+    <line x1="308" y1="20" x2="308" y2="196" />
+    <line x1="344" y1="20" x2="344" y2="196" />
+  </g>
+
+  
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="20" y1="42" x2="380" y2="42" />
+    <line x1="20" y1="64" x2="380" y2="64" />
+    <line x1="20" y1="86" x2="380" y2="86" />
+    <line x1="20" y1="130" x2="380" y2="130" />
+    <line x1="20" y1="152" x2="380" y2="152" />
+    <line x1="20" y1="174" x2="380" y2="174" />
+  </g>
+
+  
+  <line x1="200" y1="20" x2="200" y2="196" stroke="#64748b" stroke-width="1.2" />
+  <line x1="20" y1="108" x2="380" y2="108" stroke="#64748b" stroke-width="1.2" />
+
+  
+  <polyline fill="none" stroke="#0284c7" stroke-width="1.7" stroke-linejoin="round" points="20,163 25,53 30,163 35,53 40,163 45,53 50,163 55,53 60,163 65,53 70,163 75,53 80,163 85,53 90,163 95,53 100,163 105,53 110,163 115,53 120,163 125,53 130,163 135,53 140,163 145,53 150,163 155,53 160,163 165,53 170,163 175,53 180,163 185,53 190,163 195,53 200,163 205,53 210,163 215,53 220,163 225,53 230,163 235,53 240,163 245,53 250,163 255,53 260,163 265,53 270,163 275,53 280,163 285,53 290,163 295,53 300,163 305,53 310,163 315,53 320,163 325,53 330,163 335,53 340,163 345,53 350,163 355,53 360,163 365,53 370,163 375,53 380,163" />
+
+  
+  <rect x="20" y="210" width="172" height="32" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2" />
+  <text x="106" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">CH1 1 V/div</text>
+
+  <rect x="208" y="210" width="172" height="32" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" />
+  <text x="294" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">10 ms/div</text>
+</svg>

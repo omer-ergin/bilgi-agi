@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 236" font-family="sans-serif" font-size="16">
+  <title>Aynı burcun iki farklı 3B yüzey görünümü</title>
+  <desc>İki kutu yan yana, A ve B harfleriyle etiketli. A etiketli sol çizimde ortası delikli silindirik halkanın dış ve iç çevresi çokgen kenarlı, üst yüzeyi ve dış yan duvarı düz üçgenlere bölünmüş. B etiketli sağ çizimde aynı halkanın dış ve iç çevresi pürüzsüz eğri, üst düzlemi tek parça ve yan duvarları kesintisiz gölgeli.</desc>
+  <rect x="0" y="0" width="380" height="236" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="disDuvar" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#94a3b8"/>
+      <stop offset="0.35" stop-color="#e2e8f0"/>
+      <stop offset="0.75" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="icDuvar" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="0.55" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Kutu A: Çokgen ve üçgenli görünüm -->
+  <rect x="10" y="10" width="174" height="216" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="22" y="20" width="28" height="26" rx="4" fill="#e2e8f0"/>
+  <text x="36" y="39" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">A</text>
+
+  <!-- A burcu (merkez 97,94; dış rx=54 ry=28; iç rx=24 ry=12.5; yükseklik 64) -->
+  <!-- Dış yan duvar (ön 6 dilim, 12-gen açıları 0..180 derece) -->
+  <polygon points="151,94 143.8,108 124,118.2 97,122 70,118.2 50.2,108 43,94 43,158 50.2,172 70,182.2 97,186 124,182.2 143.8,172 151,158" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Dış yan duvarda dikey kenarlar ve üçgen köşegenleri -->
+  <g stroke="#475569" stroke-width="1" fill="none">
+    <path d="M50.2 108 V172 M70 118.2 V182.2 M97 122 V186 M124 118.2 V182.2 M143.8 108 V172"/>
+    <path d="M43 94 L50.2 172 M50.2 108 L70 182.2 M70 118.2 L97 186 M97 122 L124 182.2 M124 118.2 L143.8 172 M143.8 108 L151 158"/>
+  </g>
+  <!-- Üst 12-gen halka -->
+  <polygon points="151,94 143.8,108 124,118.2 97,122 70,118.2 50.2,108 43,94 50.2,80 70,69.8 97,66 124,69.8 143.8,80" fill="#f1f5f9" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Üst halkada üçgenleme çizgileri (dış 12-gen -> iç 12-gen) -->
+  <g stroke="#64748b" stroke-width="1" fill="none">
+    <path d="M151 94 L121 94 M143.8 108 L117.8 100.2 M124 118.2 L109 104.8 M97 122 L97 106.5 M70 118.2 L85 104.8 M50.2 108 L76.2 100.2"/>
+    <path d="M43 94 L73 94 M50.2 80 L76.2 87.8 M70 69.8 L85 83.2 M97 66 L97 81.5 M124 69.8 L109 83.2 M143.8 80 L117.8 87.8"/>
+    <path d="M151 94 L117.8 100.2 M143.8 108 L109 104.8 M124 118.2 L97 106.5 M97 122 L85 104.8 M70 118.2 L76.2 100.2 M50.2 108 L73 94"/>
+    <path d="M43 94 L76.2 87.8 M50.2 80 L85 83.2 M70 69.8 L97 81.5 M97 66 L109 83.2 M124 69.8 L117.8 87.8 M143.8 80 L121 94"/>
+  </g>
+  <!-- İç 12-gen delik -->
+  <polygon points="121,94 117.8,100.2 109,104.8 97,106.5 85,104.8 76.2,100.2 73,94 76.2,87.8 85,83.2 97,81.5 109,83.2 117.8,87.8" fill="#94a3b8" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+  <g stroke="#475569" stroke-width="1" fill="none">
+    <path d="M85 83.2 V104.8 M97 81.5 V106.5 M109 83.2 V104.8"/>
+  </g>
+
+  <!-- Kutu B: Pürüzsüz görünüm -->
+  <rect x="196" y="10" width="174" height="216" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="208" y="20" width="28" height="26" rx="4" fill="#e2e8f0"/>
+  <text x="222" y="39" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">B</text>
+
+  <!-- B burcu (merkez 283,94; dış rx=54 ry=28; iç rx=24 ry=12.5; yükseklik 64) -->
+  <path d="M229 94 V158 A54 28 0 0 0 337 158 V94 Z" fill="url(#disDuvar)" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="283" cy="94" rx="54" ry="28" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="283" cy="94" rx="24" ry="12.5" fill="url(#icDuvar)" stroke="#334155" stroke-width="2"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 232" font-family="sans-serif" font-size="14">
+  <title>İki BLE kartının farklı ortam ve mesafede RSSI ölçümleri</title>
+  <desc>İki satırlı ölçüm çizimi. Üst satırda Kart A ile telefon arasında bir metal levha ve 50 cm mesafe vardır; okunan değer −82 dBm'dir. Alt satırda Kart B ile telefon arasında engel yoktur ve mesafe 150 cm'dir; okunan değer −62 dBm'dir.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="232" fill="#ffffff"/>
+
+  <!-- Üst satır: Kart A (50 cm, metal levha) -->
+  <text x="116" y="24" text-anchor="middle" fill="#475569" font-weight="bold">metal levha</text>
+  <rect x="18" y="46" width="76" height="36" rx="6" fill="#eff6ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="69" text-anchor="middle" font-weight="bold" fill="#0f172a">Kart A</text>
+
+  <rect x="112" y="34" width="8" height="60" rx="2" fill="#64748b"/>
+
+  <line x1="128" y1="64" x2="214" y2="64" stroke="#334155" stroke-width="1.5" marker-start="url(#ok)" marker-end="url(#ok)"/>
+  <text x="171" y="54" text-anchor="middle" fill="#1e293b">50 cm</text>
+
+  <rect x="220" y="39" width="32" height="50" rx="5" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="236" y="106" text-anchor="middle" fill="#475569">telefon</text>
+
+  <rect x="264" y="48" width="100" height="32" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="314" y="69" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">−82 dBm</text>
+
+  <!-- Ayırıcı -->
+  <line x1="18" y1="120" x2="362" y2="120" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Alt satır: Kart B (150 cm, açık) -->
+  <rect x="18" y="154" width="76" height="36" rx="6" fill="#eff6ff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="177" text-anchor="middle" font-weight="bold" fill="#0f172a">Kart B</text>
+
+  <line x1="102" y1="172" x2="214" y2="172" stroke="#334155" stroke-width="1.5" marker-start="url(#ok)" marker-end="url(#ok)"/>
+  <text x="158" y="160" text-anchor="middle" fill="#1e293b">150 cm (açık)</text>
+
+  <rect x="220" y="147" width="32" height="50" rx="5" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="236" y="214" text-anchor="middle" fill="#475569">telefon</text>
+
+  <rect x="264" y="156" width="100" height="32" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="314" y="177" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">−62 dBm</text>
+</svg>

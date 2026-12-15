@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Dört dirençli devre şeması</title>
+  <desc>Sol üstteki A ucundan B düğümüne R1 bağlıdır. B düğümünden aşağı inen R4, alt kattaki C hattına bağlanır. Yine B düğümünden sağa giden R2, başka hiçbir bağlantının bulunmadığı D köşe düğümünde R3 ile birleşir. R3 buradan aşağı inip C hattına bağlanır.</desc>
+  <rect width="400" height="220" fill="#ffffff" />
+
+  
+  <line x1="36" y1="54" x2="74" y2="54" stroke="#334155" stroke-width="2.2" />
+  <line x1="142" y1="54" x2="224" y2="54" stroke="#334155" stroke-width="2.2" />
+  <line x1="292" y1="54" x2="338" y2="54" stroke="#334155" stroke-width="2.2" />
+
+  
+  <line x1="184" y1="54" x2="184" y2="92" stroke="#334155" stroke-width="2.2" />
+  <line x1="184" y1="146" x2="184" y2="184" stroke="#334155" stroke-width="2.2" />
+
+  
+  <line x1="338" y1="54" x2="338" y2="92" stroke="#334155" stroke-width="2.2" />
+  <line x1="338" y1="146" x2="338" y2="184" stroke="#334155" stroke-width="2.2" />
+
+  
+  <line x1="36" y1="184" x2="338" y2="184" stroke="#334155" stroke-width="2.2" />
+
+  
+  <rect x="74" y="40" width="68" height="28" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="108" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">R1</text>
+
+  <rect x="224" y="40" width="68" height="28" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="258" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">R2</text>
+
+  <rect x="158" y="92" width="52" height="54" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="184" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">R4</text>
+
+  <rect x="312" y="92" width="52" height="54" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="338" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">R3</text>
+
+  
+  <circle cx="36" cy="54" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <circle cx="36" cy="184" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <circle cx="184" cy="54" r="4.5" fill="#1e293b" />
+  <circle cx="184" cy="184" r="4.5" fill="#1e293b" />
+  <circle cx="338" cy="54" r="4" fill="#1e293b" />
+
+  
+  <text x="36" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">A</text>
+  <text x="184" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">B</text>
+  <text x="358" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">D</text>
+  <text x="36" y="206" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">C</text>
+</svg>

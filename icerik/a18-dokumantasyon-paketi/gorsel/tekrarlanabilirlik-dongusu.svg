@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#ffffff" />
+  <title>Tekrarlanabilirlik sınaması döngüsü</title>
+  <desc>Dört adımlı belge sınama akışı: 1. Projeyi görmemiş Okur 1'i seç, 2. Sus, izle ve takılmaları not al, 3. Eksikleri belgelere işle, 4. Yeni bir Okur 2 ile tekrarla (Okur 1 artık cevapları biliyor).</desc>
+
+  <rect x="24" y="18" width="352" height="50" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="200" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#1e3a8a">1. Projeyi görmemiş Okur 1'i seç</text>
+
+  <line x1="200" y1="68" x2="200" y2="82" stroke="#64748b" stroke-width="2" />
+  <polygon points="194,80 206,80 200,89" fill="#64748b" />
+
+  <rect x="24" y="90" width="352" height="50" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" />
+  <text x="200" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#713f12">2. Sus, izle ve takılmaları not al</text>
+
+  <line x1="200" y1="140" x2="200" y2="154" stroke="#64748b" stroke-width="2" />
+  <polygon points="194,152 206,152 200,161" fill="#64748b" />
+
+  <rect x="24" y="162" width="352" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="192" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#0f172a">3. Eksikleri belgelere işle</text>
+
+  <line x1="200" y1="212" x2="200" y2="226" stroke="#64748b" stroke-width="2" />
+  <polygon points="194,224 206,224 200,233" fill="#64748b" />
+
+  <rect x="24" y="234" width="352" height="68" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2" />
+  <text x="200" y="262" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#065f46">4. Yeni bir Okur 2 ile tekrarla</text>
+  <text x="200" y="286" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#047857">(Okur 1 artık cevapları biliyor)</text>
+</svg>

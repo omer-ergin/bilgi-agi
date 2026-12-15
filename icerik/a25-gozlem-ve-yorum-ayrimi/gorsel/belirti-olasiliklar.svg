@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 356" width="380" height="356" role="img">
+  <rect width="380" height="356" fill="#ffffff"/>
+  <title>Tek belirtiden birden çok olası nedene</title>
+  <desc>Durum LED'inin sönük olması tek bir belirtidir. Bu belirti besleme yokluğu, ters ya da arızalı LED veya yazılımın pini sürmemesi gibi üç farklı nedenden doğabilir. Olasılıkları birbirinden yeni bir gözlem ayırır.</desc>
+
+  <!-- Üst kutu: Gözlem (Belirti) -->
+  <rect x="20" y="16" width="340" height="58" rx="8" fill="#eef5ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="190" y="39" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">GÖZLEM (BELİRTİ)</text>
+  <text x="190" y="61" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">Durum LED'i sönük</text>
+
+  <!-- Dal başlığı -->
+  <text x="68" y="99" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#9a3412">Olası nedenler (çıkarımlar)</text>
+
+  <!-- Dikey gövde ve dallar -->
+  <line x1="40" y1="74" x2="40" y2="244" stroke="#64748b" stroke-width="2"/>
+
+  <line x1="40" y1="132" x2="62" y2="132" stroke="#64748b" stroke-width="2"/>
+  <polygon points="62,127 68,132 62,137" fill="#64748b"/>
+
+  <line x1="40" y1="188" x2="62" y2="188" stroke="#64748b" stroke-width="2"/>
+  <polygon points="62,183 68,188 62,193" fill="#64748b"/>
+
+  <line x1="40" y1="244" x2="62" y2="244" stroke="#64748b" stroke-width="2"/>
+  <polygon points="62,239 68,244 62,249" fill="#64748b"/>
+
+  <!-- Olasılık kutuları (kesikli kenarlık: henüz sınanmadı) -->
+  <rect x="68" y="112" width="292" height="40" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="84" y="137" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#111827">1. Karta besleme gelmiyor</text>
+
+  <rect x="68" y="168" width="292" height="40" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="84" y="193" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#111827">2. LED ters veya arızalı</text>
+
+  <rect x="68" y="224" width="292" height="40" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="84" y="249" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#111827">3. Yazılım pini sürmüyor</text>
+
+  <!-- Aşağı ok -->
+  <line x1="190" y1="264" x2="190" y2="278" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="185,277 190,284 195,277" fill="#16a34a"/>
+
+  <!-- Alt kutu: Ayırıcı kural -->
+  <rect x="20" y="284" width="340" height="56" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="190" y="307" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#166534">Tek belirti tek nedeni kanıtlamaz</text>
+  <text x="190" y="328" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#111827">Olasılıkları yeni gözlem ayırır</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 312" width="400" height="312">
+  <rect x="0" y="0" width="400" height="312" fill="#ffffff" />
+  <title>try ve except akış diyagramı</title>
+  <desc>Üstteki try bloğu üç dala ayrılır: hata çıkmazsa except atlanır ve program sonraki satırdan sürer; hata türü eşleşirse except çalışır ve program sonraki satırdan sürer; hata türü eşleşmezse istisna yukarı geçer ve yakalayan yoksa program durur.</desc>
+
+  <rect x="110" y="16" width="180" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="200" y="43" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">try bloğu çalışır</text>
+
+  <line x1="200" y1="60" x2="200" y2="74" stroke="#475569" stroke-width="2" />
+  <line x1="72" y1="74" x2="328" y2="74" stroke="#475569" stroke-width="2" />
+  <line x1="72" y1="74" x2="72" y2="85" stroke="#475569" stroke-width="2" />
+  <polygon points="67,83 77,83 72,91" fill="#475569" />
+  <line x1="200" y1="74" x2="200" y2="85" stroke="#475569" stroke-width="2" />
+  <polygon points="195,83 205,83 200,91" fill="#475569" />
+  <line x1="328" y1="74" x2="328" y2="85" stroke="#475569" stroke-width="2" />
+  <polygon points="323,83 333,83 328,91" fill="#475569" />
+
+  <rect x="14" y="92" width="116" height="50" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="72" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#065f46">Hata</text>
+  <text x="72" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#065f46">çıkmadı</text>
+
+  <rect x="142" y="92" width="116" height="50" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="200" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#92400e">Tür</text>
+  <text x="200" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#92400e">eşleşti</text>
+
+  <rect x="270" y="92" width="116" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="328" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Tür</text>
+  <text x="328" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#991b1b">eşleşmedi</text>
+
+  <line x1="72" y1="142" x2="72" y2="162" stroke="#475569" stroke-width="2" />
+  <polygon points="67,160 77,160 72,168" fill="#475569" />
+  <line x1="200" y1="142" x2="200" y2="162" stroke="#475569" stroke-width="2" />
+  <polygon points="195,160 205,160 200,168" fill="#475569" />
+  <line x1="328" y1="142" x2="328" y2="162" stroke="#475569" stroke-width="2" />
+  <polygon points="323,160 333,160 328,168" fill="#475569" />
+
+  <rect x="14" y="169" width="116" height="50" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2" />
+  <text x="72" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#14532d">except</text>
+  <text x="72" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#14532d">atlanır</text>
+
+  <rect x="142" y="169" width="116" height="50" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2" />
+  <text x="200" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#713f12">except</text>
+  <text x="200" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#713f12">çalışır</text>
+
+  <rect x="270" y="169" width="116" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="328" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7f1d1d">Yukarı</text>
+  <text x="328" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7f1d1d">geçer</text>
+
+  <line x1="72" y1="219" x2="72" y2="239" stroke="#475569" stroke-width="2" />
+  <polygon points="67,237 77,237 72,245" fill="#475569" />
+  <line x1="200" y1="219" x2="200" y2="239" stroke="#475569" stroke-width="2" />
+  <polygon points="195,237 205,237 200,245" fill="#475569" />
+  <line x1="328" y1="219" x2="328" y2="239" stroke="#dc2626" stroke-width="2" />
+  <polygon points="323,237 333,237 328,245" fill="#dc2626" />
+
+  <rect x="14" y="246" width="244" height="50" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2" />
+  <text x="136" y="276" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sonraki satırdan sürer</text>
+
+  <rect x="270" y="246" width="116" height="50" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+  <text x="328" y="268" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Yakalayan</text>
+  <text x="328" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#991b1b">yoksa durur</text>
+</svg>

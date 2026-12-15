@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 278" width="400" height="278" role="img" aria-labelledby="svg-title svg-desc">
+  <rect width="400" height="278" fill="#ffffff"/>
+  <title id="svg-title">Gün gün anlatım ile sonuç önce akışının karşılaştırması</title>
+  <desc id="svg-desc">Üst şeritte gün gün anlatım araştırma ve denemelerle başlar; konuşma ortada kesildiğinde sonuç bölümü duyulmadan kalır. Alt şeritte sonuç önce akışı sorun ve sonucu başa alır; konuşma aynı noktada kesilse bile dinleyici ana mesajı duymuş olur.</desc>
+
+  <!-- Kesinti etiketi -->
+  <rect x="124" y="12" width="200" height="26" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="224" y="30" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">Konuşma burada kesilirse</text>
+
+  <!-- Üst şerit: Gün gün anlatım -->
+  <text x="16" y="62" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Gün gün anlatım</text>
+
+  <rect x="16" y="72" width="96" height="42" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="64" y="98" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Araştırma</text>
+
+  <rect x="118" y="72" width="98" height="42" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="167" y="98" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Denemeler</text>
+
+  <rect x="232" y="72" width="152" height="42" rx="6" fill="#fef2f2" stroke="#f87171" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="308" y="98" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#991b1b">Sonuç (duyulmadı)</text>
+
+  <text x="16" y="135" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#991b1b">Yalnız süreç duyulur.</text>
+
+  <!-- Ayırıcı -->
+  <line x1="16" y1="154" x2="214" y2="154" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="234" y1="154" x2="384" y2="154" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Alt şerit: Sonuç önce akışı -->
+  <text x="16" y="180" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sonuç önce akışı</text>
+
+  <rect x="16" y="190" width="200" height="42" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="116" y="216" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#115e59">Sorun + Sonuç</text>
+
+  <rect x="232" y="190" width="73" height="42" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="268" y="216" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Yöntem</text>
+
+  <rect x="311" y="190" width="73" height="42" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="347" y="216" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" fill="#1e293b">Sıradaki</text>
+
+  <text x="16" y="255" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f766e">Ana mesaj yine de duyulur.</text>
+
+  <!-- Kesinti çizgisi -->
+  <line x1="224" y1="38" x2="224" y2="240" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 426" font-family="sans-serif" font-size="14">
+  <title>Üç temel kondansatör ailesinin görünüşü</title>
+  <desc>Üç kart halinde seramik, alüminyum elektrolitik ve tantal kondansatörlerin bacaklı ve yüzey montajlı görünüşleri. Üstte seramik (kutupsuz): bacaklı 104 kodlu sarı disk ve yazısız kahverengi SMD blok. Ortada alüminyum elektrolitik (kutuplu): yan şeritli bacaklı silindir ve üstü yarım koyu metal SMD teneke. Altta tantal (kutuplu): bir ucunda şerit bulunan sarı SMD dikdörtgen blok ve artı işaretli bacaklı damla gövde.</desc>
+  <rect width="380" height="426" fill="#ffffff"/>
+
+  <!-- Kart 1: Seramik -->
+  <rect x="12" y="12" width="356" height="128" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="36" font-size="15" font-weight="bold" fill="#1e293b">Seramik — kutupsuz</text>
+  <!-- Bacaklı disk -->
+  <circle cx="105" cy="74" r="22" fill="#e69f00" stroke="#334155" stroke-width="2"/>
+  <text x="105" y="79" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">104</text>
+  <line x1="96" y1="96" x2="96" y2="112" stroke="#334155" stroke-width="2.5"/>
+  <line x1="114" y1="96" x2="114" y2="112" stroke="#334155" stroke-width="2.5"/>
+  <text x="105" y="130" text-anchor="middle" fill="#334155">Bacaklı (kodlu)</text>
+  <!-- SMD seramik -->
+  <rect x="236" y="60" width="68" height="30" rx="2" fill="#9c6644" stroke="#334155" stroke-width="2"/>
+  <rect x="236" y="60" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <rect x="290" y="60" width="14" height="30" rx="1" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <text x="270" y="130" text-anchor="middle" fill="#334155">SMD (yazısız)</text>
+
+  <!-- Kart 2: Alüminyum elektrolitik -->
+  <rect x="12" y="150" width="356" height="128" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="174" font-size="15" font-weight="bold" fill="#1e293b">Alüminyum elektrolitik — kutuplu</text>
+  <!-- Bacaklı silindir -->
+  <rect x="81" y="186" width="48" height="46" rx="5" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <path d="M86 187 H95 V231 H86 A4 4 0 0 1 82 227 V191 A4 4 0 0 1 86 187 Z" fill="#d97706"/>
+  <line x1="95" y1="232" x2="95" y2="244" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="115" y1="232" x2="115" y2="251" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="105" y="268" text-anchor="middle" fill="#334155">Bacaklı silindir</text>
+  <!-- SMD teneke -->
+  <rect x="246" y="186" width="48" height="48" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <circle cx="270" cy="210" r="19" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <path d="M251 210 A19 19 0 0 1 289 210 Z" fill="#c2410c"/>
+  <text x="270" y="268" text-anchor="middle" fill="#334155">SMD teneke</text>
+
+  <!-- Kart 3: Tantal -->
+  <rect x="12" y="288" width="356" height="126" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="312" font-size="15" font-weight="bold" fill="#1e293b">Tantal — kutuplu</text>
+  <!-- SMD tantal -->
+  <rect x="65" y="338" width="12" height="24" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="133" y="338" width="12" height="24" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="74" y="328" width="62" height="44" rx="4" fill="#facc15" stroke="#334155" stroke-width="2"/>
+  <rect x="78" y="329" width="14" height="42" fill="#1d4ed8"/>
+  <text x="105" y="402" text-anchor="middle" fill="#334155">SMD blok (şeritli)</text>
+  <!-- Bacaklı damla -->
+  <path d="M270 324 C284 324 290 342 288 358 C286 368 278 372 270 372 C262 372 254 368 252 358 C250 342 256 324 270 324 Z" fill="#eab308" stroke="#334155" stroke-width="2"/>
+  <text x="262" y="356" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d4ed8">+</text>
+  <line x1="262" y1="372" x2="262" y2="388" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="278" y1="372" x2="278" y2="382" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="270" y="402" text-anchor="middle" fill="#334155">Bacaklı damla</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Sinyal izleriyle bölünmüş doldurulmuş GND bakır dökümü</title>
+  <desc>K, L, M ve N harfleriyle işaretli dört bakır bölgesi bulunuyor: K bir GND pad'ine bağlı üst alan; L, K'ye dar bakır köprüyle bağlı sol alt cep; M izle ayrılmış ancak iki ucunda birer GND via taşıyan sağ alan; N ise izler arasında kalmış, hiçbir pad'e, via'ya ya da başka bir bakıra değmeyen alt orta parça.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Doldurulmuş GND bakır dökümü</text>
+
+  
+  <rect x="16" y="38" width="368" height="188" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+
+  
+  <path d="M 24 46 L 236 46 L 236 124 L 84 124 L 84 152 L 124 152 L 124 218 L 24 218 L 24 152 L 64 152 L 64 124 L 24 124 Z" fill="#eab676" stroke="#a65d17" stroke-width="1.5" />
+
+  
+  <circle cx="64" cy="85" r="21" fill="#f1f5f9" stroke="#a65d17" stroke-width="1.1" />
+  <rect x="61" y="63" width="6" height="44" fill="#eab676" stroke="#a65d17" stroke-width="0.9" />
+  <rect x="42" y="82" width="44" height="6" fill="#eab676" stroke="#a65d17" stroke-width="0.9" />
+  <circle cx="64" cy="85" r="12" fill="#f6ca56" stroke="#855200" stroke-width="1.8" />
+  <circle cx="64" cy="85" r="5" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="116" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">GND</text>
+  <rect x="184" y="72" width="28" height="26" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1" />
+  <text x="198" y="91" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">K</text>
+
+  
+  <rect x="60" y="172" width="28" height="26" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1" />
+  <text x="74" y="191" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">L</text>
+
+  
+  <line x1="16" y1="138" x2="42" y2="138" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+  <circle cx="42" cy="138" r="6" fill="#334155" />
+
+  
+  <path d="M 136 226 L 136 137 L 248 137 L 248 38" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="264" y1="38" x2="264" y2="226" stroke="#334155" stroke-width="6" stroke-linecap="round" />
+
+  
+  <rect x="148" y="149" width="104" height="69" rx="3" fill="#eab676" stroke="#a65d17" stroke-width="1.5" />
+  <rect x="186" y="170" width="28" height="26" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1" />
+  <text x="200" y="189" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">N</text>
+
+  
+  <rect x="276" y="46" width="100" height="172" rx="3" fill="#eab676" stroke="#a65d17" stroke-width="1.5" />
+  <circle cx="326" cy="66" r="7" fill="#f6ca56" stroke="#855200" stroke-width="1.6" />
+  <circle cx="326" cy="66" r="3" fill="#ffffff" />
+  <text x="326" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">GND via</text>
+
+  <rect x="312" y="118" width="28" height="26" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1" />
+  <text x="326" y="137" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">M</text>
+
+  <text x="326" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">GND via</text>
+  <circle cx="326" cy="198" r="7" fill="#f6ca56" stroke="#855200" stroke-width="1.6" />
+  <circle cx="326" cy="198" r="3" fill="#ffffff" />
+</svg>
