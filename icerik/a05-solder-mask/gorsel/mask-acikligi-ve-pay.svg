@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256">
+  <rect x="0" y="0" width="400" height="256" fill="#ffffff"/>
+  <title>Mask açıklığı, kayma payı ve maske köprüsü ilişkisi</title>
+  <desc>Yeşil lehim maskesi üzerinde iki komşu parlak metal pad, her birinin etrafında daha geniş birer mask açıklığı ve iki açıklığın ortasında yeşil maske köprüsü şeridi gösteriliyor. Altta Şerit = Boşluk - 2 x Pay bağıntısı yer alıyor.</desc>
+
+  <!-- Yeşil maske yüzeyi -->
+  <rect x="20" y="52" width="360" height="124" rx="8" fill="#2e7d32"/>
+
+  <!-- Sol ve sağ mask açıklıkları -->
+  <rect x="52" y="76" width="112" height="76" rx="4" fill="#efe6cc" stroke="#1b5e20" stroke-width="1.5"/>
+  <rect x="236" y="76" width="112" height="76" rx="4" fill="#efe6cc" stroke="#1b5e20" stroke-width="1.5"/>
+
+  <!-- Sol ve sağ parlak metal pad'ler -->
+  <rect x="70" y="90" width="76" height="48" rx="3" fill="#d9e2ec" stroke="#486581" stroke-width="1.5"/>
+  <rect x="254" y="90" width="76" height="48" rx="3" fill="#d9e2ec" stroke="#486581" stroke-width="1.5"/>
+
+  <!-- Pad etiketleri -->
+  <text x="108" y="119" font-family="sans-serif" font-size="14" font-weight="bold" fill="#102a43" text-anchor="middle">Pad</text>
+  <text x="292" y="119" font-family="sans-serif" font-size="14" font-weight="bold" fill="#102a43" text-anchor="middle">Pad</text>
+
+  <!-- Ortadaki yeşil şerit etiketi -->
+  <text x="200" y="109" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Şerit</text>
+  <text x="200" y="128" font-family="sans-serif" font-size="14" fill="#e8f5e9" text-anchor="middle">(köprü)</text>
+
+  <!-- Üst ölçü: Pad boşluğu (x=146..254) -->
+  <line x1="146" y1="34" x2="146" y2="90" stroke="#334e68" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="254" y1="34" x2="254" y2="90" stroke="#334e68" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="146" y1="36" x2="254" y2="36" stroke="#102a43" stroke-width="1.8"/>
+  <line x1="146" y1="31" x2="146" y2="41" stroke="#102a43" stroke-width="1.8"/>
+  <line x1="254" y1="31" x2="254" y2="41" stroke="#102a43" stroke-width="1.8"/>
+  <text x="200" y="25" font-family="sans-serif" font-size="14" font-weight="bold" fill="#102a43" text-anchor="middle">Boşluk</text>
+
+  <!-- Üst sol etiket: Açıklık -->
+  <text x="72" y="25" font-family="sans-serif" font-size="14" fill="#334e68" text-anchor="middle">Açıklık</text>
+  <line x1="72" y1="31" x2="72" y2="75" stroke="#486581" stroke-width="1.4"/>
+  <circle cx="72" cy="75" r="2.5" fill="#486581"/>
+
+  <!-- Üst sağ etiket: Maske -->
+  <text x="342" y="25" font-family="sans-serif" font-size="14" fill="#1b5e20" text-anchor="middle">Maske</text>
+  <line x1="342" y1="31" x2="342" y2="62" stroke="#1b5e20" stroke-width="1.4"/>
+  <circle cx="342" cy="62" r="2.5" fill="#1b5e20"/>
+
+  <!-- Alt ölçüler: Pay + Şerit + Pay -->
+  <line x1="146" y1="138" x2="146" y2="196" stroke="#c62828" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="164" y1="152" x2="164" y2="196" stroke="#2e7d32" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="236" y1="152" x2="236" y2="196" stroke="#2e7d32" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="254" y1="138" x2="254" y2="196" stroke="#c62828" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+  <line x1="146" y1="192" x2="164" y2="192" stroke="#c62828" stroke-width="2.2"/>
+  <line x1="164" y1="192" x2="236" y2="192" stroke="#2e7d32" stroke-width="2.2"/>
+  <line x1="236" y1="192" x2="254" y2="192" stroke="#c62828" stroke-width="2.2"/>
+
+  <text x="148" y="212" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c62828" text-anchor="end">Pay</text>
+  <text x="200" y="212" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5e20" text-anchor="middle">Şerit</text>
+  <text x="252" y="212" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c62828" text-anchor="start">Pay</text>
+
+  <!-- Alt bağıntı -->
+  <text x="200" y="240" font-family="sans-serif" font-size="14" font-weight="bold" fill="#102a43" text-anchor="middle">Şerit = Boşluk − 2 × Pay</text>
+</svg>
+

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180">
+  <rect width="400" height="180" fill="#ffffff" />
+  <title>Aktarım süresi mertebe ekseni</title>
+  <desc>10 üzeri 0 ile 10 üzeri 5 saniye arasında altı eşit aralıklı basamağa bölünmüş yatay eksen. Araç çıktısı işareti 10 üzeri 1 basamağında, Tahmin işareti ise 10 üzeri 4 basamağında yer alır.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1f2937">Aktarım süresi (saniye)</text>
+
+  
+  <line x1="35" y1="118" x2="365" y2="118" stroke="#374151" stroke-width="2" />
+
+  
+  <line x1="35" y1="112" x2="35" y2="124" stroke="#374151" stroke-width="2" />
+  <text x="35" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10⁰</text>
+
+  <line x1="101" y1="112" x2="101" y2="124" stroke="#374151" stroke-width="2" />
+  <text x="101" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10¹</text>
+
+  <line x1="167" y1="112" x2="167" y2="124" stroke="#374151" stroke-width="2" />
+  <text x="167" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10²</text>
+
+  <line x1="233" y1="112" x2="233" y2="124" stroke="#374151" stroke-width="2" />
+  <text x="233" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10³</text>
+
+  <line x1="299" y1="112" x2="299" y2="124" stroke="#374151" stroke-width="2" />
+  <text x="299" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10⁴</text>
+
+  <line x1="365" y1="112" x2="365" y2="124" stroke="#374151" stroke-width="2" />
+  <text x="365" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10⁵</text>
+
+  
+  <line x1="101" y1="80" x2="101" y2="110" stroke="#d93025" stroke-width="2" />
+  <circle cx="101" cy="118" r="7" fill="#d93025" />
+  <text x="101" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#d93025">Araç çıktısı</text>
+
+  
+  <line x1="299" y1="80" x2="299" y2="110" stroke="#1a73e8" stroke-width="2" />
+  <circle cx="299" cy="118" r="7" fill="#1a73e8" />
+  <text x="299" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a73e8">Tahmin</text>
+</svg>

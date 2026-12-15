@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect width="380" height="280" fill="#ffffff" />
+  <title>Varsayım seçim haritası: etki ve belirsizlik</title>
+  <desc>Dört bölgeli etki-belirsizlik haritası. Yatay eksen soldan sağa artan belirsizliği, dikey eksen aşağıdan yukarıya yanlış çıkma etkisini gösterir. Sağ üst köşedeki yüksek etki ve yüksek belirsizlik bölgesi en riskli varsayım olarak vurgulanmıştır.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <rect x="58" y="24" width="146" height="92" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="214" y="24" width="146" height="92" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5" />
+  <rect x="58" y="126" width="146" height="92" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="214" y="126" width="146" height="92" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+
+  
+  <text x="131" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Önemli ama</text>
+  <text x="131" y="73" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">kanıt var</text>
+  <text x="131" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">İkinci sıraya al</text>
+
+  
+  <text x="287" y="54" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#991b1b">En riskli</text>
+  <text x="287" y="73" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#991b1b">varsayım</text>
+  <text x="287" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#b91c1c">Önce bunu sına</text>
+
+  
+  <text x="131" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">Düşük öncelik</text>
+  <text x="131" y="188" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Şimdilik bekle</text>
+
+  
+  <text x="287" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#92400e">Belirsiz ama</text>
+  <text x="287" y="188" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">düzeltilebilir</text>
+
+  
+  <line x1="46" y1="218" x2="46" y2="26" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+  <text x="24" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b" transform="rotate(-90 24 122)">Yanlışsa etkisi</text>
+
+  
+  <line x1="58" y1="232" x2="358" y2="232" stroke="#334155" stroke-width="2" marker-end="url(#ok)" />
+  <text x="60" y="256" text-anchor="start" font-family="sans-serif" font-size="14" fill="#475569">Kanıt çok</text>
+  <text x="209" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Belirsizlik</text>
+  <text x="358" y="256" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Kanıt yok</text>
+</svg>

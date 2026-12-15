@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230">
+  <rect width="400" height="230" fill="#ffffff"/>
+  <title>Mertebe cetveli: olağan bant ve 1000 katlık ön ek kayması</title>
+  <desc>10 üzeri 1 ile 10 üzeri 6 miliamper arasındaki logaritmik eksende 200 mA tahmini, 20 mA ile 2000 mA arasındaki 0,1 kat ile 10 kat bandı ve 3 mertebe sağdaki 200 A hatalı çıktısı gösterilir.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1f2937">Mertebe cetveli (akım, mA)</text>
+
+  <!-- 0,1x - 10x bandi (20 mA - 2000 mA) -->
+  <rect x="55" y="102" width="132" height="26" rx="4" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="1.5"/>
+
+  <!-- +3 mertebe oku -->
+  <line x1="127" y1="62" x2="311" y2="62" stroke="#d93025" stroke-width="2" stroke-dasharray="5,4"/>
+  <polygon points="318,62 308,57 308,67" fill="#d93025"/>
+  <text x="220" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#d93025">+3 mertebe (×1000)</text>
+
+  <!-- Ana eksen -->
+  <line x1="35" y1="128" x2="365" y2="128" stroke="#374151" stroke-width="2"/>
+
+  <!-- Basamak cizgileri ve etiketleri -->
+  <line x1="35" y1="122" x2="35" y2="134" stroke="#374151" stroke-width="2"/>
+  <text x="35" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10¹</text>
+
+  <line x1="101" y1="122" x2="101" y2="134" stroke="#374151" stroke-width="2"/>
+  <text x="101" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10²</text>
+
+  <line x1="167" y1="122" x2="167" y2="134" stroke="#374151" stroke-width="2"/>
+  <text x="167" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10³</text>
+
+  <line x1="233" y1="122" x2="233" y2="134" stroke="#374151" stroke-width="2"/>
+  <text x="233" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10⁴</text>
+
+  <line x1="299" y1="122" x2="299" y2="134" stroke="#374151" stroke-width="2"/>
+  <text x="299" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10⁵</text>
+
+  <line x1="365" y1="122" x2="365" y2="134" stroke="#374151" stroke-width="2"/>
+  <text x="365" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">10⁶</text>
+
+  <!-- Tahmin noktasi (200 mA -> x=121) -->
+  <line x1="121" y1="92" x2="121" y2="121" stroke="#1a73e8" stroke-width="2"/>
+  <circle cx="121" cy="128" r="6" fill="#1a73e8"/>
+  <text x="121" y="86" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a73e8">200 mA</text>
+
+  <!-- Hatali cikti noktasi (200 A = 200 000 mA -> x=319) -->
+  <line x1="319" y1="92" x2="319" y2="121" stroke="#d93025" stroke-width="2"/>
+  <circle cx="319" cy="128" r="6" fill="#d93025"/>
+  <text x="319" y="86" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#d93025">200 A</text>
+
+  <!-- Lejant -->
+  <rect x="24" y="174" width="14" height="14" rx="2" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="1.5"/>
+  <text x="46" y="186" font-family="sans-serif" font-size="14" fill="#1f2937">0,1× – 10× bandı: aynı mertebe</text>
+
+  <circle cx="31" cy="208" r="6" fill="#d93025"/>
+  <text x="46" y="213" font-family="sans-serif" font-size="14" fill="#1f2937">×1000 (3 mertebe): ön ek kayması şüphesi</text>
+</svg>
+

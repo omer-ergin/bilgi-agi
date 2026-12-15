@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>Hepsi birden deneme ile adım adım birleştirmenin aday sayısı farkı</title>
+  <desc>Üst bölümde dört parça ve üç bağlantı birlikte çalıştırıldığında yedi soru işaretli aday gösterilir. Alt bölümde tek başına onaylanmış iki parça birleştirildiğinde hata çıkınca ilk odak aradaki tek arayüzdür.</desc>
+
+  <rect x="14" y="14" width="372" height="128" rx="8" fill="#fff5f5" stroke="#e5b8b8" stroke-width="1.5" />
+  <text x="28" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Hepsi birden (ilk kez birlikte)</text>
+
+  <rect x="28" y="56" width="56" height="38" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="56" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7f1d1d">A ?</text>
+
+  <line x1="86" y1="75" x2="108" y2="75" stroke="#b91c1c" stroke-width="2" />
+  <polygon points="108,75 101,71 101,79" fill="#b91c1c" />
+  <text x="97" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">?</text>
+
+  <rect x="110" y="56" width="56" height="38" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="138" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7f1d1d">B ?</text>
+
+  <line x1="168" y1="75" x2="190" y2="75" stroke="#b91c1c" stroke-width="2" />
+  <polygon points="190,75 183,71 183,79" fill="#b91c1c" />
+  <text x="179" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">?</text>
+
+  <rect x="192" y="56" width="56" height="38" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="220" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7f1d1d">C ?</text>
+
+  <line x1="250" y1="75" x2="272" y2="75" stroke="#b91c1c" stroke-width="2" />
+  <polygon points="272,75 265,71 265,79" fill="#b91c1c" />
+  <text x="261" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">?</text>
+
+  <rect x="274" y="56" width="56" height="38" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="302" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#7f1d1d">D ?</text>
+
+  <line x1="332" y1="75" x2="346" y2="75" stroke="#b91c1c" stroke-width="2" />
+  <text x="360" y="81" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#dc2626">✕</text>
+
+  <text x="28" y="124" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Çıktı hatalı: 4 parça + 3 arayüz = 7 aday</text>
+
+  <rect x="14" y="158" width="372" height="138" rx="8" fill="#f0fdf4" stroke="#a7d7b8" stroke-width="1.5" />
+  <text x="28" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#166534">Adım adım (onaylı parçaya tek ekleme)</text>
+
+  <rect x="28" y="204" width="90" height="42" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="73" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14532d">A ✓</text>
+
+  <line x1="120" y1="225" x2="210" y2="225" stroke="#d97706" stroke-width="2.5" />
+  <polygon points="210,225 202,220 202,230" fill="#d97706" />
+  <text x="165" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Arayüz ?</text>
+
+  <rect x="212" y="204" width="90" height="42" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="257" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14532d">B ✓</text>
+
+  <line x1="306" y1="225" x2="338" y2="225" stroke="#dc2626" stroke-width="2" />
+  <polygon points="338,225 331,221 331,229" fill="#dc2626" />
+  <text x="356" y="231" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#dc2626">✕</text>
+
+  <text x="28" y="276" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">A ve B tek başına geçti → ilk aday arayüz</text>
+</svg>

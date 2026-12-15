@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <title>Deneme maliyeti, süre ve hatanın bedeline göre taktik seçim haritası</title>
+  <desc>Yatay eksende deneme maliyeti ve süresi, dikey eksende hatanın bedeli bulunur. Sol alt bölge hızlı prototipleme (yazılım, breadboard, 3B baskı); üst ve sağ L biçimli bölge ön tasarımdır: sol üstte geri alınamaz uzak güncelleme, sağ üstte sahaya sevk ve plastik kalıp, sağ altta ise PCB siparişi yer alır.</desc>
+
+  <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Hatanın bedeli ↑</text>
+
+  <path d="M 52 40 H 384 V 260 H 218 V 150 H 52 Z" fill="#fff4e6" stroke="#d97706" stroke-width="1.5" />
+  <line x1="218" y1="40" x2="218" y2="150" stroke="#d97706" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <line x1="218" y1="150" x2="384" y2="150" stroke="#d97706" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <rect x="52" y="150" width="166" height="110" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" />
+
+  <line x1="52" y1="260" x2="52" y2="38" stroke="#334155" stroke-width="2" />
+  <line x1="52" y1="260" x2="386" y2="260" stroke="#334155" stroke-width="2" />
+
+  <text x="32" y="95" transform="rotate(-90 32 95)" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Geri alınamaz</text>
+  <text x="32" y="205" transform="rotate(-90 32 205)" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Geri alınır</text>
+
+  <text x="64" y="172" font-family="sans-serif" font-size="14" font-weight="700" fill="#1b5e20">Hızlı prototipleme</text>
+  <circle cx="72" cy="194" r="4.5" fill="#2e7d32" />
+  <text x="84" y="199" font-family="sans-serif" font-size="14" fill="#1e293b">Yazılım</text>
+  <circle cx="72" cy="217" r="4.5" fill="#2e7d32" />
+  <text x="84" y="222" font-family="sans-serif" font-size="14" fill="#1e293b">Breadboard</text>
+  <circle cx="72" cy="240" r="4.5" fill="#2e7d32" />
+  <text x="84" y="245" font-family="sans-serif" font-size="14" fill="#1e293b">3B baskı</text>
+
+  <text x="230" y="62" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">Ön tasarım</text>
+
+  <circle cx="72" cy="96" r="4.5" fill="#d97706" />
+  <text x="84" y="92" font-family="sans-serif" font-size="14" fill="#1e293b">Geri alınamaz</text>
+  <text x="84" y="110" font-family="sans-serif" font-size="14" fill="#1e293b">uzak güncelleme</text>
+
+  <circle cx="238" cy="92" r="4.5" fill="#d97706" />
+  <text x="250" y="97" font-family="sans-serif" font-size="14" fill="#1e293b">Sahaya sevk</text>
+
+  <circle cx="238" cy="124" r="4.5" fill="#d97706" />
+  <text x="250" y="129" font-family="sans-serif" font-size="14" fill="#1e293b">Plastik kalıp</text>
+
+  <circle cx="238" cy="202" r="4.5" fill="#d97706" />
+  <text x="250" y="207" font-family="sans-serif" font-size="14" fill="#1e293b">PCB siparişi</text>
+
+  <text x="52" y="280" font-family="sans-serif" font-size="14" fill="#475569">Ucuz / Hızlı</text>
+  <text x="384" y="280" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Pahalı / Yavaş</text>
+  <text x="218" y="304" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Deneme maliyeti ve süresi →</text>
+</svg>

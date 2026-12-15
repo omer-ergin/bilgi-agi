@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="284" viewBox="0 0 400 284">
+  <rect x="0" y="0" width="400" height="284" fill="#ffffff"/>
+  <title>Pull-up devresinin iki durumu</title>
+  <desc>Solda anahtar açıkken 10 kΩ pull-up direnci giriş pinini 3,3 V HIGH seviyesinde tutar ve akım neredeyse sıfırdır. Sağda anahtar basılıyken giriş pini GND'ye bağlanıp 0 V LOW olur ve dirençten GND'ye 0,33 mA akım geçer.</desc>
+
+  <!-- Sol panel: Anahtar açık -->
+  <rect x="8" y="10" width="188" height="264" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="102" y="32" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Anahtar açık</text>
+
+  <text x="72" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3V3</text>
+  <line x1="54" y1="64" x2="90" y2="64" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="72" y1="64" x2="72" y2="78" stroke="#1e293b" stroke-width="2"/>
+  <rect x="62" y="78" width="20" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="88" y="103" font-family="sans-serif" font-size="14" fill="#1e293b">10 kΩ</text>
+
+  <line x1="72" y1="118" x2="72" y2="158" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="72" cy="138" r="4" fill="#1e293b"/>
+  <line x1="72" y1="138" x2="116" y2="138" stroke="#1e293b" stroke-width="2"/>
+  <text x="122" y="143" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Giriş</text>
+
+  <circle cx="72" cy="158" r="3" fill="#1e293b"/>
+  <line x1="72" y1="186" x2="55" y2="162" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="72" cy="186" r="3" fill="#1e293b"/>
+  <line x1="72" y1="186" x2="72" y2="200" stroke="#1e293b" stroke-width="2"/>
+
+  <line x1="58" y1="200" x2="86" y2="200" stroke="#1e293b" stroke-width="2"/>
+  <line x1="63" y1="205" x2="81" y2="205" stroke="#1e293b" stroke-width="2"/>
+  <line x1="68" y1="210" x2="76" y2="210" stroke="#1e293b" stroke-width="2"/>
+  <text x="92" y="209" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+
+  <rect x="18" y="222" width="168" height="44" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="102" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">3,3 V · HIGH</text>
+  <text x="102" y="259" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Akım ≈ 0</text>
+
+  <!-- Sağ panel: Anahtar basılı -->
+  <rect x="204" y="10" width="188" height="264" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="298" y="32" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Anahtar basılı</text>
+
+  <text x="268" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3V3</text>
+  <line x1="250" y1="64" x2="286" y2="64" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="268" y1="64" x2="268" y2="78" stroke="#dc2626" stroke-width="2.5"/>
+  <rect x="258" y="78" width="20" height="40" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="284" y="103" font-family="sans-serif" font-size="14" fill="#1e293b">10 kΩ</text>
+
+  <!-- Akım yönü oku -->
+  <line x1="244" y1="80" x2="244" y2="112" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="239,108 249,108 244,118" fill="#dc2626"/>
+  <text x="228" y="103" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">I</text>
+
+  <line x1="268" y1="118" x2="268" y2="158" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="268" cy="138" r="4" fill="#1e293b"/>
+  <line x1="268" y1="138" x2="312" y2="138" stroke="#1e293b" stroke-width="2"/>
+  <text x="318" y="143" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Giriş</text>
+
+  <circle cx="268" cy="158" r="3" fill="#dc2626"/>
+  <line x1="268" y1="158" x2="268" y2="186" stroke="#dc2626" stroke-width="3"/>
+  <circle cx="268" cy="186" r="3" fill="#dc2626"/>
+  <line x1="268" y1="186" x2="268" y2="200" stroke="#dc2626" stroke-width="2.5"/>
+
+  <line x1="244" y1="158" x2="244" y2="182" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="239,178 249,178 244,188" fill="#dc2626"/>
+
+  <line x1="254" y1="200" x2="282" y2="200" stroke="#1e293b" stroke-width="2"/>
+  <line x1="259" y1="205" x2="277" y2="205" stroke="#1e293b" stroke-width="2"/>
+  <line x1="264" y1="210" x2="272" y2="210" stroke="#1e293b" stroke-width="2"/>
+  <text x="288" y="209" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+
+  <rect x="214" y="222" width="168" height="44" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="298" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">0 V · LOW</text>
+  <text x="298" y="259" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">I = 0,33 mA</text>
+</svg>
+

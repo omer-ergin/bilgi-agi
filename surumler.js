@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.67',
+    tarih: '2026-12-15',
+    baslik: '14 ders yenilendi',
+    maddeler: [
+      'Elektronik başlangıç dersleri yenilendi: Ohm yasası, breadboard, pull-up direnci, yüzen giriş, sembol ve footprint, solder mask.',
+      'Düşünme ve iş dersleri yenilendi: koşullu olasılık, mertebe tahmini, planla ya da hızlı dene, sistemi parçalara bölme, müşteriyle konuşma, değer önerisi, kur-ölç-öğren.',
+      'PATH ortam değişkeni dersi yenilendi.',
+      'Yenilenen derslere yeni çizimler ve sorular eklendi.',
+    ],
+  },
+  {
     no: '1.66',
     tarih: '2026-12-15',
     baslik: 'Güvenlik derslerinde net sınırlar',

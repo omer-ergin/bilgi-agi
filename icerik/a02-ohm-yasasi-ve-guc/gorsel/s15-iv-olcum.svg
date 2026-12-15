@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <title>Üç parçanın akım-gerilim ölçüm grafiği</title>
+  <desc>Yatay eksende 0 ile 6 V arası gerilim, dikey eksende 0 ile 30 mA arası akım gösterilir. X eğrisi (0,0) noktasından (6 V, 30 mA) noktasına düz çizgi, Y eğrisi (0,0) noktasından (6 V, 10 mA) noktasına daha yatık düz çizgi olarak uzanır. Z eğrisi 2 V değerine kadar sıfıra yakın ilerleyip 3,5 V civarında 30 mA değerine dik biçimde kıvrılır.</desc>
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Üç parçanın akım – gerilim ölçümü</text>
+  <text x="16" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">I (mA)</text>
+
+  
+  <line x1="64" y1="168" x2="364" y2="168" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="112" x2="364" y2="112" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="56" x2="364" y2="56" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="164" y1="56" x2="164" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="264" y1="56" x2="264" y2="224" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="364" y1="56" x2="364" y2="224" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="64" y1="224" x2="368" y2="224" stroke="#334155" stroke-width="2" />
+  <line x1="64" y1="224" x2="64" y2="52" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="54" y="229" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="54" y="173" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">10</text>
+  <text x="54" y="117" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">20</text>
+  <text x="54" y="61" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">30</text>
+
+  
+  <text x="64" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="164" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">2</text>
+  <text x="264" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">4</text>
+  <text x="364" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">6</text>
+  <text x="214" y="268" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">V (V)</text>
+
+  
+  <line x1="64" y1="224" x2="364" y2="56" stroke="#1d4ed8" stroke-width="3" />
+  <text x="346" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8">X</text>
+
+  
+  <line x1="64" y1="224" x2="364" y2="168" stroke="#0f766e" stroke-width="3" />
+  <text x="346" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Y</text>
+
+  
+  <path d="M 64 223 L 164 222 C 202 220 222 178 239 56" fill="none" stroke="#c2410c" stroke-width="3" />
+  <text x="220" y="74" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#c2410c">Z</text>
+</svg>

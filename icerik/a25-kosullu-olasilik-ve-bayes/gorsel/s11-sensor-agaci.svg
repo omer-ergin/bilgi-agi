@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>1 000 sensörlük test sayım ağacı</title>
+  <desc>Üst kutuda 1 000 sensör yazılıdır. Sol dalda Hatalı 50 sensör kutusu yer alır; altında Uyarı 45 ve Geçer 5 kutuları bulunur. Sağ dalda Sağlam 950 sensör kutusu yer alır; altında Uyarı 30 ve Geçer 920 kutuları bulunur.</desc>
+
+  <rect x="115" y="16" width="170" height="38" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="40" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1 000 sensör</text>
+
+  <line x1="180" y1="54" x2="105" y2="92" stroke="#64748b" stroke-width="1.5" />
+  <line x1="220" y1="54" x2="295" y2="92" stroke="#64748b" stroke-width="1.5" />
+
+  <rect x="18" y="92" width="174" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="105" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Hatalı</text>
+  <text x="105" y="131" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">50 sensör</text>
+
+  <rect x="208" y="92" width="174" height="48" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="295" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Sağlam</text>
+  <text x="295" y="131" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">950 sensör</text>
+
+  <line x1="90" y1="140" x2="58" y2="188" stroke="#1d4ed8" stroke-width="1.5" />
+  <line x1="120" y1="140" x2="152" y2="188" stroke="#94a3b8" stroke-width="1.5" />
+
+  <line x1="280" y1="140" x2="248" y2="188" stroke="#d97706" stroke-width="1.5" />
+  <line x1="310" y1="140" x2="342" y2="188" stroke="#94a3b8" stroke-width="1.5" />
+
+  <rect x="14" y="188" width="88" height="56" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+  <text x="58" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Uyarı</text>
+  <text x="58" y="233" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">45</text>
+
+  <rect x="108" y="188" width="88" height="56" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="152" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Geçer</text>
+  <text x="152" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">5</text>
+
+  <rect x="204" y="188" width="88" height="56" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <text x="248" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Uyarı</text>
+  <text x="248" y="233" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#92400e">30</text>
+
+  <rect x="298" y="188" width="88" height="56" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="342" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Geçer</text>
+  <text x="342" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">920</text>
+</svg>

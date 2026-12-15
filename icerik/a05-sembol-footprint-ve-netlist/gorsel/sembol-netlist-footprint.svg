@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" width="400" height="392">
+  <rect x="0" y="0" width="400" height="392" fill="#ffffff" />
+  <title>Şemadan netlist aracılığıyla karta geçiş</title>
+  <desc>Üç aşamalı akış diyagramı. Üstte şema bölümünde R1 ve R2 sembolleri SURUCU netiyle bağlı. Ortada netlist bölümü SURUCU netini ve footprint atamalarını listeliyor. Altta kart bölümünde R1 0805 ve R2 0603 pad'leri görülüyor; R1 pad 2 ile R2 pad 1 arasında ince kesikli ratsnest çizgisi, R2 pad 2 ile GND pad'i arasında ise kalın düz bakır iz var.</desc>
+
+  
+  <rect x="16" y="14" width="368" height="98" rx="8" fill="#f4f7fb" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="30" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Şema: Semboller ve net</text>
+
+  
+  <line x1="28" y1="74" x2="46" y2="74" stroke="#334155" stroke-width="2" />
+  <rect x="46" y="59" width="60" height="30" fill="#ffffff" stroke="#334155" stroke-width="2" />
+  <text x="76" y="79" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">R1</text>
+  <text x="36" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">1</text>
+  <text x="116" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">2</text>
+
+  
+  <line x1="106" y1="74" x2="224" y2="74" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="165" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">SURUCU</text>
+
+  
+  <rect x="224" y="59" width="60" height="30" fill="#ffffff" stroke="#334155" stroke-width="2" />
+  <text x="254" y="79" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">R2</text>
+  <text x="214" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">1</text>
+  <text x="294" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">2</text>
+  <line x1="284" y1="74" x2="318" y2="74" stroke="#334155" stroke-width="2" />
+  <text x="324" y="79" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">GND</text>
+
+  
+  <line x1="200" y1="112" x2="200" y2="134" stroke="#475569" stroke-width="2" />
+  <polygon points="194,130 206,130 200,139" fill="#475569" />
+
+  
+  <rect x="16" y="140" width="368" height="82" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="30" y="162" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">2. Netlist: Pin bağlantıları</text>
+  <text x="30" y="186" font-family="monospace" font-size="14" fill="#1e293b">SURUCU: R1 pin 2, R2 pin 1</text>
+  <text x="30" y="208" font-family="monospace" font-size="14" fill="#1e293b">R1 → 0805   R2 → 0603</text>
+
+  
+  <line x1="200" y1="222" x2="200" y2="244" stroke="#475569" stroke-width="2" />
+  <polygon points="194,240 206,240 200,249" fill="#475569" />
+
+  
+  <rect x="16" y="250" width="368" height="128" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="30" y="272" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">3. Kart: Footprint ve bağlantılar</text>
+
+  
+  <rect x="34" y="290" width="26" height="28" rx="3" fill="#c2410c" />
+  <text x="47" y="309" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+  <rect x="78" y="290" width="26" height="28" rx="3" fill="#c2410c" />
+  <text x="91" y="309" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+  <text x="69" y="336" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R1</text>
+
+  
+  <line x1="104" y1="304" x2="208" y2="304" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="156" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">ratsnest</text>
+
+  
+  <rect x="208" y="294" width="20" height="20" rx="3" fill="#c2410c" />
+  <text x="218" y="309" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+  <rect x="242" y="294" width="20" height="20" rx="3" fill="#c2410c" />
+  <text x="252" y="309" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+  <text x="235" y="336" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R2</text>
+
+  
+  <line x1="262" y1="304" x2="334" y2="304" stroke="#c2410c" stroke-width="6" />
+  <text x="298" y="293" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">bakır iz</text>
+  <rect x="334" y="294" width="24" height="20" rx="3" fill="#c2410c" />
+  <text x="346" y="336" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">GND</text>
+
+  
+  <line x1="34" y1="360" x2="64" y2="360" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3" />
+  <text x="72" y="365" font-family="sans-serif" font-size="14" fill="#334155">Henüz iz yok</text>
+  <line x1="208" y1="360" x2="238" y2="360" stroke="#c2410c" stroke-width="6" />
+  <text x="246" y="365" font-family="sans-serif" font-size="14" fill="#334155">Bakır iz var</text>
+</svg>

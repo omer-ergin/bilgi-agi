@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" font-family="sans-serif">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>N-kanallı MOSFET devresinde gate pull-down bağlantısı</title>
+  <desc>GPIO pini reset durumunda sürülmezken gate ile source arasına bağlı 100 kΩ direncin gate yükünü 0 V GND hattına boşalttığı şema.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">MOSFET gate pull-down bağlantısı</text>
+
+  
+  <rect x="16" y="44" width="224" height="56" rx="6" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" />
+  <text x="128" y="67" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">Pin sürülmezken:</text>
+  <text x="128" y="88" text-anchor="middle" font-size="14" fill="#0c4a6e">Gate yükü 0 V'a boşalır</text>
+
+  
+  <rect x="16" y="124" width="96" height="48" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="64" y="144" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">GPIO</text>
+  <text x="64" y="163" text-anchor="middle" font-size="14" fill="#475569">(reset)</text>
+
+  
+  <line x1="112" y1="148" x2="268" y2="148" stroke="#1e293b" stroke-width="2" />
+  <circle cx="156" cy="148" r="3.5" fill="#0284c7" />
+  <text x="248" y="140" font-size="14" font-weight="bold" fill="#0f172a">G</text>
+
+  
+  <line x1="156" y1="148" x2="156" y2="164" stroke="#0284c7" stroke-width="2" />
+  <rect x="148" y="164" width="16" height="38" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+  <line x1="156" y1="202" x2="156" y2="222" stroke="#0284c7" stroke-width="2" />
+  <text x="172" y="180" font-size="14" font-weight="bold" fill="#0369a1">100 kΩ</text>
+  <text x="172" y="199" font-size="14" fill="#0369a1">R1</text>
+
+  
+  <line x1="134" y1="166" x2="134" y2="196" stroke="#0284c7" stroke-width="2" />
+  <polygon points="129,192 139,192 134,202" fill="#0284c7" />
+
+  
+  <line x1="280" y1="48" x2="320" y2="48" stroke="#1e293b" stroke-width="2.5" />
+  <text x="328" y="53" font-size="14" font-weight="bold" fill="#1e293b">12 V</text>
+  <line x1="300" y1="48" x2="300" y2="66" stroke="#1e293b" stroke-width="2" />
+  <rect x="272" y="66" width="56" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="300" y="86" text-anchor="middle" font-size="14" font-weight="bold" fill="#92400e">Yük</text>
+  <line x1="300" y1="96" x2="300" y2="130" stroke="#1e293b" stroke-width="2" />
+
+  
+  <circle cx="282" cy="148" r="32" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="268" y1="124" x2="268" y2="172" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="276" y1="124" x2="276" y2="136" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="276" y1="142" x2="276" y2="154" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="276" y1="160" x2="276" y2="172" stroke="#1e293b" stroke-width="2.5" />
+
+  
+  <line x1="276" y1="130" x2="300" y2="130" stroke="#1e293b" stroke-width="2" />
+  <text x="308" y="122" font-size="14" font-weight="bold" fill="#0f172a">D</text>
+
+  <line x1="276" y1="148" x2="300" y2="148" stroke="#1e293b" stroke-width="2" />
+  <polygon points="278,148 286,144 286,152" fill="#1e293b" />
+  <line x1="276" y1="166" x2="300" y2="166" stroke="#1e293b" stroke-width="2" />
+  <line x1="300" y1="148" x2="300" y2="222" stroke="#1e293b" stroke-width="2" />
+  <text x="308" y="178" font-size="14" font-weight="bold" fill="#0f172a">S</text>
+
+  
+  <line x1="156" y1="222" x2="300" y2="222" stroke="#1e293b" stroke-width="2" />
+  <circle cx="228" cy="222" r="3" fill="#1e293b" />
+  <line x1="228" y1="222" x2="228" y2="234" stroke="#1e293b" stroke-width="2" />
+  <line x1="214" y1="234" x2="242" y2="234" stroke="#1e293b" stroke-width="2" />
+  <line x1="219" y1="239" x2="237" y2="239" stroke="#1e293b" stroke-width="2" />
+  <line x1="224" y1="244" x2="232" y2="244" stroke="#1e293b" stroke-width="2" />
+  <text x="250" y="244" font-size="14" font-weight="bold" fill="#334155">GND (0 V)</text>
+</svg>

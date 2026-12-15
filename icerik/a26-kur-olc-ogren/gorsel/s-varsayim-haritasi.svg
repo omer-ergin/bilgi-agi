@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect width="380" height="280" fill="#ffffff" />
+  <title>Dört varsayımın etki ve belirsizlik haritası</title>
+  <desc>Yatay ekseni soldan sağa artan belirsizliği, dikey ekseni aşağıdan yukarıya yanlış çıkma etkisini gösteren dört bölgeli harita. A noktası sol üstte (yüksek etki, düşük belirsizlik), C noktası sağ üstte (yüksek etki, yüksek belirsizlik), D noktası sol altta (düşük etki, düşük belirsizlik), B noktası sağ altta (düşük etki, yüksek belirsizlik) konumlanmıştır.</desc>
+  <defs>
+    <marker id="ok-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  
+  <rect x="58" y="24" width="146" height="92" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="214" y="24" width="146" height="92" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="58" y="126" width="146" height="92" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="214" y="126" width="146" height="92" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <circle cx="116" cy="58" r="16" fill="#1e293b" />
+  <text x="116" y="63" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">A</text>
+
+  
+  <circle cx="308" cy="56" r="16" fill="#1e293b" />
+  <text x="308" y="61" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">C</text>
+
+  
+  <circle cx="112" cy="182" r="16" fill="#1e293b" />
+  <text x="112" y="187" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">D</text>
+
+  
+  <circle cx="302" cy="176" r="16" fill="#1e293b" />
+  <text x="302" y="181" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">B</text>
+
+  
+  <line x1="46" y1="218" x2="46" y2="26" stroke="#334155" stroke-width="2" marker-end="url(#ok-s)" />
+  <text x="24" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b" transform="rotate(-90 24 122)">Yanlışsa etkisi</text>
+
+  
+  <line x1="58" y1="232" x2="358" y2="232" stroke="#334155" stroke-width="2" marker-end="url(#ok-s)" />
+  <text x="60" y="256" text-anchor="start" font-family="sans-serif" font-size="14" fill="#475569">Kanıt çok</text>
+  <text x="209" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Belirsizlik</text>
+  <text x="358" y="256" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Kanıt yok</text>
+</svg>

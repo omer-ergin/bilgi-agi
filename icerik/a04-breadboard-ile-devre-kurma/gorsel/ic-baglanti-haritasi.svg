@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="364" fill="#ffffff" />
+  <title>Breadboard iç bağlantı haritası</title>
+  <desc>Kenarlarda dikey olarak bağlı artı ve eksi besleme rayları, orta bölümde oluğun solunda a–e ve sağında f–j olarak beşer delikli yatay gruplar, altta ise uzun breadboardlarda ortadan bölünmüş rayın köprü kablosuyla birleştirilmesi gösterilir.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Breadboard iç bağlantı haritası</text>
+
+  
+  <rect x="16" y="40" width="368" height="192" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <line x1="28" y1="68" x2="28" y2="212" stroke="#ef4444" stroke-width="2" />
+  <rect x="34" y="68" width="12" height="144" rx="4" fill="#ef4444" fill-opacity="0.24" stroke="#ef4444" stroke-width="1" />
+  <text x="40" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">+</text>
+
+  <rect x="56" y="68" width="12" height="144" rx="4" fill="#3b82f6" fill-opacity="0.24" stroke="#3b82f6" stroke-width="1" />
+  <line x1="74" y1="68" x2="74" y2="212" stroke="#3b82f6" stroke-width="2" />
+  <text x="62" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">-</text>
+
+  
+  <line x1="326" y1="68" x2="326" y2="212" stroke="#ef4444" stroke-width="2" />
+  <rect x="332" y="68" width="12" height="144" rx="4" fill="#ef4444" fill-opacity="0.24" stroke="#ef4444" stroke-width="1" />
+  <text x="338" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">+</text>
+
+  <rect x="354" y="68" width="12" height="144" rx="4" fill="#3b82f6" fill-opacity="0.24" stroke="#3b82f6" stroke-width="1" />
+  <line x1="372" y1="68" x2="372" y2="212" stroke="#3b82f6" stroke-width="2" />
+  <text x="360" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">-</text>
+
+  
+  <g font-size="14" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="104" y="60">a</text>
+    <text x="122" y="60">b</text>
+    <text x="140" y="60">c</text>
+    <text x="158" y="60">d</text>
+    <text x="176" y="60">e</text>
+    <text x="230" y="60">f</text>
+    <text x="248" y="60">g</text>
+    <text x="266" y="60">h</text>
+    <text x="284" y="60">i</text>
+    <text x="302" y="60">j</text>
+  </g>
+
+  
+  <rect x="192" y="68" width="22" height="144" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1" />
+  <text x="203" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#475569" transform="rotate(-90 203 140)">OLUK</text>
+
+  
+  <g fill="#16a34a" fill-opacity="0.22" stroke="#16a34a" stroke-width="1">
+    <rect x="97" y="76" width="86" height="16" rx="5" />
+    <rect x="97" y="104" width="86" height="16" rx="5" />
+    <rect x="97" y="132" width="86" height="16" rx="5" />
+    <rect x="97" y="160" width="86" height="16" rx="5" />
+    <rect x="97" y="188" width="86" height="16" rx="5" />
+  </g>
+  <g fill="#d97706" fill-opacity="0.22" stroke="#d97706" stroke-width="1">
+    <rect x="223" y="76" width="86" height="16" rx="5" />
+    <rect x="223" y="104" width="86" height="16" rx="5" />
+    <rect x="223" y="132" width="86" height="16" rx="5" />
+    <rect x="223" y="160" width="86" height="16" rx="5" />
+    <rect x="223" y="188" width="86" height="16" rx="5" />
+  </g>
+
+  
+  <g font-size="14" fill="#64748b" text-anchor="middle">
+    <text x="86" y="89">1</text>
+    <text x="86" y="117">2</text>
+    <text x="86" y="145">3</text>
+    <text x="86" y="173">4</text>
+    <text x="86" y="201">5</text>
+  </g>
+
+  
+  <g fill="#1e293b">
+    
+    <circle cx="40" cy="84" r="3" /><circle cx="62" cy="84" r="3" />
+    <circle cx="40" cy="112" r="3" /><circle cx="62" cy="112" r="3" />
+    <circle cx="40" cy="140" r="3" /><circle cx="62" cy="140" r="3" />
+    <circle cx="40" cy="168" r="3" /><circle cx="62" cy="168" r="3" />
+    <circle cx="40" cy="196" r="3" /><circle cx="62" cy="196" r="3" />
+    
+    <circle cx="338" cy="84" r="3" /><circle cx="360" cy="84" r="3" />
+    <circle cx="338" cy="112" r="3" /><circle cx="360" cy="112" r="3" />
+    <circle cx="338" cy="140" r="3" /><circle cx="360" cy="140" r="3" />
+    <circle cx="338" cy="168" r="3" /><circle cx="360" cy="168" r="3" />
+    <circle cx="338" cy="196" r="3" /><circle cx="360" cy="196" r="3" />
+    
+    <circle cx="104" cy="84" r="3" /><circle cx="122" cy="84" r="3" /><circle cx="140" cy="84" r="3" /><circle cx="158" cy="84" r="3" /><circle cx="176" cy="84" r="3" />
+    <circle cx="104" cy="112" r="3" /><circle cx="122" cy="112" r="3" /><circle cx="140" cy="112" r="3" /><circle cx="158" cy="112" r="3" /><circle cx="176" cy="112" r="3" />
+    <circle cx="104" cy="140" r="3" /><circle cx="122" cy="140" r="3" /><circle cx="140" cy="140" r="3" /><circle cx="158" cy="140" r="3" /><circle cx="176" cy="140" r="3" />
+    <circle cx="104" cy="168" r="3" /><circle cx="122" cy="168" r="3" /><circle cx="140" cy="168" r="3" /><circle cx="158" cy="168" r="3" /><circle cx="176" cy="168" r="3" />
+    <circle cx="104" cy="196" r="3" /><circle cx="122" cy="196" r="3" /><circle cx="140" cy="196" r="3" /><circle cx="158" cy="196" r="3" /><circle cx="176" cy="196" r="3" />
+    
+    <circle cx="230" cy="84" r="3" /><circle cx="248" cy="84" r="3" /><circle cx="266" cy="84" r="3" /><circle cx="284" cy="84" r="3" /><circle cx="302" cy="84" r="3" />
+    <circle cx="230" cy="112" r="3" /><circle cx="248" cy="112" r="3" /><circle cx="266" cy="112" r="3" /><circle cx="284" cy="112" r="3" /><circle cx="302" cy="112" r="3" />
+    <circle cx="230" cy="140" r="3" /><circle cx="248" cy="140" r="3" /><circle cx="266" cy="140" r="3" /><circle cx="284" cy="140" r="3" /><circle cx="302" cy="140" r="3" />
+    <circle cx="230" cy="168" r="3" /><circle cx="248" cy="168" r="3" /><circle cx="266" cy="168" r="3" /><circle cx="284" cy="168" r="3" /><circle cx="302" cy="168" r="3" />
+    <circle cx="230" cy="196" r="3" /><circle cx="248" cy="196" r="3" /><circle cx="266" cy="196" r="3" /><circle cx="284" cy="196" r="3" /><circle cx="302" cy="196" r="3" />
+  </g>
+
+  <text x="200" y="252" text-anchor="middle" font-size="14" fill="#334155">Aynı şeritteki delikler altta tek yayla bağlıdır.</text>
+
+  
+  <rect x="16" y="266" width="368" height="84" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="30" y="288" font-size="14" font-weight="700" fill="#92400e">Bazı uzun plakalarda ray ortadan bölünür:</text>
+
+  <rect x="30" y="304" width="134" height="16" rx="4" fill="#ef4444" fill-opacity="0.24" stroke="#ef4444" stroke-width="1" />
+  <rect x="236" y="304" width="134" height="16" rx="4" fill="#ef4444" fill-opacity="0.24" stroke="#ef4444" stroke-width="1" />
+  <g fill="#1e293b">
+    <circle cx="50" cy="312" r="3" /><circle cx="82" cy="312" r="3" /><circle cx="114" cy="312" r="3" /><circle cx="146" cy="312" r="3" />
+    <circle cx="254" cy="312" r="3" /><circle cx="286" cy="312" r="3" /><circle cx="318" cy="312" r="3" /><circle cx="350" cy="312" r="3" />
+  </g>
+
+  
+  <path d="M 146 312 Q 200 292 254 312" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" />
+  <text x="200" y="340" text-anchor="middle" font-size="14" font-weight="600" fill="#b91c1c">Araya köprü kablosu</text>
+</svg>

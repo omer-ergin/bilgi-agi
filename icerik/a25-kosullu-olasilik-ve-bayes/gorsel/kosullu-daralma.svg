@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Koşullu olasılıkta payda değişimi: P(alarm | arızalı) ile P(arızalı | alarm) karşılaştırması</title>
+  <desc>10 000 kartlık partide 99 doğru alarm, 100 arızalı kart içinde %99 paya sahipken 594 alarm veren kart içinde 495 yanlış alarmın yanında yaklaşık %17 paya düşer.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Aynı kesişim, farklı payda (10 000 kart)</text>
+
+  <text x="20" y="62" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">P(alarm | arızalı) — 100 arızalı kart</text>
+  <rect x="20" y="72" width="354" height="34" rx="4" fill="#1d4ed8" />
+  <rect x="375" y="72" width="5" height="34" rx="2" fill="#cbd5e1" />
+  <text x="197" y="94" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">99 alarm (99 / 100 = %99)</text>
+
+  <text x="20" y="138" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">P(arızalı | alarm) — 594 alarm veren kart</text>
+  <rect x="20" y="148" width="60" height="34" rx="4" fill="#1d4ed8" />
+  <rect x="82" y="148" width="298" height="34" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.5" />
+  <text x="50" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">99</text>
+  <text x="231" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">495 yanlış alarm</text>
+
+  <rect x="20" y="199" width="12" height="12" rx="2" fill="#1d4ed8" />
+  <text x="38" y="210" font-family="sans-serif" font-size="14" fill="#334155">Doğru alarm (99)</text>
+
+  <rect x="196" y="199" width="12" height="12" rx="2" fill="#fde68a" stroke="#d97706" stroke-width="1.5" />
+  <text x="214" y="210" font-family="sans-serif" font-size="14" fill="#334155">Yanlış alarm (495)</text>
+
+  <text x="200" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">99 / 594 ≈ %17 (payda büyüdü, oran düştü)</text>
+</svg>

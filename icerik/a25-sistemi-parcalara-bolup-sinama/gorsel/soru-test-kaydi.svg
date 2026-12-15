@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#ffffff" />
+  <title>Üç parçalı hattın sınama durumu</title>
+  <desc>Soldan sağa üç kutu ve aralarında oklar: Tarayıcı kutusunda onay işareti, ilk okta onay işareti, Biçimleyici kutusunda onay işareti, ikinci okta soru işareti, Yazıcı kutusunda soru işareti var. Alt kutuda birleşik çıkış için çarpı ve Hata yazıyor.</desc>
+
+  <text x="24" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">✓ Geçti</text>
+  <text x="116" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">? Sınanmadı</text>
+  <text x="244" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">✕ Hata</text>
+
+  <rect x="16" y="58" width="102" height="68" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="67" y="86" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Tarayıcı</text>
+  <text x="67" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#15803d">✓</text>
+
+  <line x1="120" y1="92" x2="146" y2="92" stroke="#15803d" stroke-width="2" />
+  <polygon points="146,92 139,88 139,96" fill="#15803d" />
+  <text x="133" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#15803d">✓</text>
+
+  <rect x="148" y="58" width="110" height="68" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="203" y="86" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Biçimleyici</text>
+  <text x="203" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#15803d">✓</text>
+
+  <line x1="260" y1="92" x2="286" y2="92" stroke="#d97706" stroke-width="2" />
+  <polygon points="286,92 279,88 279,96" fill="#d97706" />
+  <text x="273" y="80" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#b45309">?</text>
+
+  <rect x="288" y="58" width="96" height="68" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="336" y="86" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Yazıcı</text>
+  <text x="336" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#b45309">?</text>
+
+  <rect x="86" y="148" width="228" height="42" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="200" y="174" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Birleşik çıkış: ✕ Hata</text>
+</svg>

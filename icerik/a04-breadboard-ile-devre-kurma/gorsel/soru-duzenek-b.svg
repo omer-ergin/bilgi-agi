@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Breadboard üzerinde 8 bacaklı entegre yerleşimi</title>
+  <desc>11'den 15'e sıralar, a–e sütunları, ortada boş oluk ve sağda f–h sütunları görülür. 8 bacaklı U1 entegresinin sol bacakları b11–b14, sağ bacakları e11–e14 deliklerindedir. Artı rayından a11 deliğine kırmızı, eksi rayından a14 deliğine siyah kablo bağlıdır.</desc>
+
+  <rect x="16" y="16" width="368" height="228" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <line x1="28" y1="50" x2="28" y2="226" stroke="#ef4444" stroke-width="2" />
+  <text x="44" y="38" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">+</text>
+  <line x1="78" y1="50" x2="78" y2="226" stroke="#3b82f6" stroke-width="2" />
+  <text x="64" y="38" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">-</text>
+
+  
+  <g font-size="14" font-weight="700" fill="#334155" text-anchor="middle">
+    <text x="122" y="38">a</text>
+    <text x="150" y="38">b</text>
+    <text x="178" y="38">c</text>
+    <text x="206" y="38">d</text>
+    <text x="234" y="38">e</text>
+    <text x="298" y="38">f</text>
+    <text x="326" y="38">g</text>
+    <text x="354" y="38">h</text>
+  </g>
+
+  
+  <rect x="254" y="48" width="24" height="180" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1" />
+  <text x="266" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#475569" transform="rotate(-90 266 138)">OLUK</text>
+
+  
+  <g font-size="14" fill="#475569" text-anchor="end">
+    <text x="102" y="77">11</text>
+    <text x="102" y="111">12</text>
+    <text x="102" y="145">13</text>
+    <text x="102" y="179">14</text>
+    <text x="102" y="213">15</text>
+  </g>
+
+  
+  <g fill="#334155">
+    
+    <circle cx="44" cy="72" r="3.5" /><circle cx="64" cy="72" r="3.5" />
+    <circle cx="44" cy="106" r="3.5" /><circle cx="64" cy="106" r="3.5" />
+    <circle cx="44" cy="140" r="3.5" /><circle cx="64" cy="140" r="3.5" />
+    <circle cx="44" cy="174" r="3.5" /><circle cx="64" cy="174" r="3.5" />
+    <circle cx="44" cy="208" r="3.5" /><circle cx="64" cy="208" r="3.5" />
+    
+    <circle cx="122" cy="72" r="3.5" /><circle cx="150" cy="72" r="3.5" /><circle cx="178" cy="72" r="3.5" /><circle cx="206" cy="72" r="3.5" /><circle cx="234" cy="72" r="3.5" />
+    <circle cx="122" cy="106" r="3.5" /><circle cx="150" cy="106" r="3.5" /><circle cx="178" cy="106" r="3.5" /><circle cx="206" cy="106" r="3.5" /><circle cx="234" cy="106" r="3.5" />
+    <circle cx="122" cy="140" r="3.5" /><circle cx="150" cy="140" r="3.5" /><circle cx="178" cy="140" r="3.5" /><circle cx="206" cy="140" r="3.5" /><circle cx="234" cy="140" r="3.5" />
+    <circle cx="122" cy="174" r="3.5" /><circle cx="150" cy="174" r="3.5" /><circle cx="178" cy="174" r="3.5" /><circle cx="206" cy="174" r="3.5" /><circle cx="234" cy="174" r="3.5" />
+    <circle cx="122" cy="208" r="3.5" /><circle cx="150" cy="208" r="3.5" /><circle cx="178" cy="208" r="3.5" /><circle cx="206" cy="208" r="3.5" /><circle cx="234" cy="208" r="3.5" />
+    
+    <circle cx="298" cy="72" r="3.5" /><circle cx="326" cy="72" r="3.5" /><circle cx="354" cy="72" r="3.5" />
+    <circle cx="298" cy="106" r="3.5" /><circle cx="326" cy="106" r="3.5" /><circle cx="354" cy="106" r="3.5" />
+    <circle cx="298" cy="140" r="3.5" /><circle cx="326" cy="140" r="3.5" /><circle cx="354" cy="140" r="3.5" />
+    <circle cx="298" cy="174" r="3.5" /><circle cx="326" cy="174" r="3.5" /><circle cx="354" cy="174" r="3.5" />
+    <circle cx="298" cy="208" r="3.5" /><circle cx="326" cy="208" r="3.5" /><circle cx="354" cy="208" r="3.5" />
+  </g>
+
+  
+  <g stroke="#64748b" stroke-width="4" stroke-linecap="round">
+    <line x1="150" y1="72" x2="234" y2="72" />
+    <line x1="150" y1="106" x2="234" y2="106" />
+    <line x1="150" y1="140" x2="234" y2="140" />
+    <line x1="150" y1="174" x2="234" y2="174" />
+  </g>
+
+  
+  <rect x="158" y="60" width="68" height="126" rx="4" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+  <path d="M 184 60 A 8 8 0 0 0 200 60 Z" fill="#cbd5e1" />
+  <text x="192" y="129" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">U1</text>
+  <g font-size="14" fill="#e2e8f0" text-anchor="middle">
+    <text x="170" y="80">1</text>
+    <text x="214" y="80">8</text>
+    <text x="170" y="178">4</text>
+    <text x="214" y="178">5</text>
+  </g>
+
+  
+  <path d="M 44 72 Q 83 54 122 72" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 64 174 Q 93 192 122 174" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round" />
+</svg>
