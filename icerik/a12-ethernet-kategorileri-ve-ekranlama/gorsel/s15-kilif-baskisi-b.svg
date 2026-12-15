@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" font-family="sans-serif">
-  <title>Bir Ethernet kablosunun kılıf baskısı</title>
-  <desc>Gri kablo kılıfı yandan görülüyor. Kılıfın üstünde baskılı tek bir etiket satırı var.</desc>
-  <rect width="400" height="130" fill="#ffffff"/>
-  <rect x="10" y="35" width="380" height="60" rx="30" fill="#dddddd" stroke="#333333" stroke-width="2"/>
-  <text x="200" y="71" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">CAT6A S/FTP SOLID COPPER</text>
-</svg>

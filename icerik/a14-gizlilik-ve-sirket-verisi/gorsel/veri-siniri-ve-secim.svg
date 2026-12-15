@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 468" width="400" height="468" role="img" aria-labelledby="t1 d1">
   <title id="t1">Şirket ağı sınırı ve veri sınıfına göre model seçimi</title>
-  <desc id="d1">Dört veri sınıfının şirket ağı sınırında nasıl ayrıldığını gösterir: parola ve API anahtarı hiçbir modele yazılmaz; gizli bilgi ve kişisel veri şirket ağı içinde kalır, onaylı yerel modelde işlenir ya da yapay örneğe indirgenir; yalnızca kamuya açık veri ve arındırılmış yapay örnek şirket sınırını geçip dış bulut modele gider.</desc>
+  <desc id="d1">Dört veri sınıfının şirket ağı sınırında nasıl ayrıldığını gösterir: parola ve API anahtarı hiçbir modele yazılmaz; gizli bilgi ve kişisel veri şirket ağı içinde tutulur, onaylı yerel modelde işlenir ya da yapay örneğe indirgenir; yalnızca kamuya açık veri ve arındırılmış yapay örnek şirket sınırını geçip dış bulut modele gider.</desc>
   <rect width="400" height="468" fill="#ffffff"/>
 
   <!-- Şirket ağı içi bölgesi -->
   <rect x="14" y="14" width="372" height="256" rx="10" fill="#f0f5fa" stroke="#3b6ea5" stroke-width="1.5"/>
-  <text x="28" y="38" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">ŞİRKET AĞI İÇİ (Veri dışarı çıkmaz)</text>
+  <text x="28" y="38" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">ŞİRKET AĞI İÇİ (İçeride tutulur)</text>
 
   <!-- Kart 1: Parola ve anahtar -->
   <rect x="26" y="50" width="348" height="64" rx="8" fill="#fff1f0" stroke="#cf1322" stroke-width="1.5"/>

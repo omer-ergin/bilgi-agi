@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff"/>
+  <title>Tezgâh üzerindeki LiPo paket yan görünüşü</title>
+  <desc>Düz bir tezgâh çizgisi üzerinde yan profilden çizilmiş LiPo torba paket. Paketin üst ve alt yüzeyi dışa doğru kavisli; tezgâha yalnız orta noktasından değiyor, sol ve sağ uçları yüzeyden yukarıda kalıyor. Sol uçtaki iki yalıtımlı kablo sağlam bir plastik sokete bağlı. Yandaki bilgi kartında 3,9 V, yüzey kuru ve soket sağlam yazıyor.</desc>
+
+  <!-- Düz tezgâh yüzeyi -->
+  <line x1="16" y1="150" x2="232" y2="150" stroke="#475569" stroke-width="2.5"/>
+  <text x="124" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Düz tezgâh (yan görünüş)</text>
+
+  <!-- Kablo ve soket (sağlam, yalıtımlı) -->
+  <rect x="16" y="106" width="16" height="20" rx="2" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <line x1="32" y1="112" x2="56" y2="112" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="32" y1="120" x2="56" y2="120" stroke="#1e293b" stroke-width="2.5"/>
+
+  <!-- Bombeli LiPo paketi (orta noktadan tezgâha değiyor, uçlar havada) -->
+  <path d="M 56 116 Q 136 54 216 116 Q 136 184 56 116 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <line x1="68" y1="116" x2="204" y2="116" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Bilgi kartı -->
+  <rect x="244" y="54" width="140" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="260" y="82" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Kontrol notu</text>
+  <text x="260" y="108" font-family="Arial, sans-serif" font-size="14" fill="#334155">Gerilim: 3,9 V</text>
+  <text x="260" y="132" font-family="Arial, sans-serif" font-size="14" fill="#334155">Yüzey: kuru</text>
+  <text x="260" y="154" font-family="Arial, sans-serif" font-size="14" fill="#334155">Soket: sağlam</text>
+</svg>

@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.66',
+    tarih: '2026-12-15',
+    baslik: 'Güvenlik derslerinde net sınırlar',
+    maddeler: [
+      'Lityum pil dersi yenilendi: duman çıkaran ya da alev alan pile dokunulmaz, alan boşaltılıp yardım çağrılır; ısınan ya da şişen pil yalnız güvenliyse koruyucuyla taşınır.',
+      'Şebeke gerilimi ve multimetre derslerinde canlı ölçümün koşulları açıkça yazıldı: mentorun yanında olmak tek başına yetmez, eğitim, iş yerinin yetkisi ve yazılı prosedür de gerekir.',
+      'Gizlilik dersi düzeltildi: yerel model kullanmak verinin dışarı hiç çıkmayacağı anlamına gelmez; bu, uygulamanın ayarlarına bağlıdır.',
+      'Kod içeren sorularda satırlar ve girintiler artık doğru görünüyor; derleyici ve bilişsel yanılgılar dersleri de yenilendi.',
+    ],
+  },
+  {
     no: '1.65',
     tarih: '2026-12-15',
     baslik: '260 ders yeniden yazıldı',

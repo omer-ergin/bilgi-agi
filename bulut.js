@@ -1784,9 +1784,13 @@ function icerikGetir(id) {
 // shortcut: *italik* ve [bağlantı](…) düz metin kalır; soru metinlerinde kullanılırsa eklenir.
 function satirIci(metin) {
   const f = document.createDocumentFragment();
-  String(metin).split(/`([^`]+)`/).forEach((p, i) => {
-    if (i % 2) f.append(el('code', null, p));
-    else p.split(/\*\*([^*]+)\*\*/).forEach((q, j) => { if (q) f.append(j % 2 ? el('strong', null, q) : q); });
+  // Soru kökündeki ```dil … ``` bloğu satır ve girintisiyle kod kutusu olur; geri kalan metin satır içi biçimlenir.
+  String(metin).split(/```[^\n]*\n([\s\S]*?)\n?```/).forEach((blok, b) => {
+    if (b % 2) { f.append(el('code', 'kod-blok', blok)); return; }
+    blok.split(/`([^`]+)`/).forEach((p, i) => {
+      if (i % 2) f.append(el('code', null, p));
+      else p.split(/\*\*([^*]+)\*\*/).forEach((q, j) => { if (q) f.append(j % 2 ? el('strong', null, q) : q); });
+    });
   });
   return f;
 }

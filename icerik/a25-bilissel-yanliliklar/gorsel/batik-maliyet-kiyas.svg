@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img">
+  <title>Batık maliyet ve kalan süre karşılaştırması</title>
+  <desc>Karar anı çizgisinin solunda iki yol için de eşit olan 3 günlük geçmiş emek yer alır. Sağında eski yolu sürdürmek için +2 gün, yeni yola geçmek için +0,5 gün kalan süre ölçekli çubuklarla gösterilir.</desc>
+  <rect width="400" height="250" fill="#ffffff"/>
+
+  <!-- Başlık -->
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kararda yalnız kalan süre kıyaslanır</text>
+
+  <!-- Geçmiş bölge arka planı -->
+  <rect x="20" y="48" width="150" height="156" rx="8" fill="#f1f5f9"/>
+
+  <!-- Bölge başlıkları -->
+  <text x="95" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Geçmiş (sabit)</text>
+  <text x="284" y="70" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Gelecek (kıyaslanan)</text>
+
+  <!-- Karar anı çizgisi -->
+  <line x1="178" y1="48" x2="178" y2="204" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <!-- 1. Satır: Eski yolu sürdür (1 gün = 42 px -> 3 gün = 126 px, 2 gün = 84 px) -->
+  <text x="188" y="98" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Eski yolu sürdür</text>
+  <rect x="34" y="106" width="126" height="28" rx="4" fill="#cbd5e1"/>
+  <text x="97" y="125" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">3 gün</text>
+  <rect x="188" y="106" width="84" height="28" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="282" y="125" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#991b1b">+2 gün daha</text>
+
+  <!-- 2. Satır: Yeni yola geç (0,5 gün = 21 px) -->
+  <text x="188" y="158" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#166534">Yeni yola geç</text>
+  <rect x="34" y="166" width="126" height="28" rx="4" fill="#cbd5e1"/>
+  <text x="97" y="185" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">3 gün</text>
+  <rect x="188" y="166" width="21" height="28" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="219" y="185" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#166534">+0,5 gün</text>
+
+  <!-- Alt not -->
+  <text x="200" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Harcanan 3 gün iki yolda da geri gelmez</text>
+</svg>

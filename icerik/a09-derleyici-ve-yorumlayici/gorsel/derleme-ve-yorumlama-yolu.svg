@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" font-family="system-ui, -apple-system, sans-serif">
+  <title>C derleme yolu ve Python yorumlama yolu karşılaştırması</title>
+  <desc>Solda C yolu, sağda Python yolu gösterilir. Yatay kesikli çizgi çalıştırmadan önce ve çalıştırırken aşamalarını ayırır. C yolunda kod.c derleyiciden ara dosyaya, bağlayıcıdan kütüphanelerle birleşip çalıştırılabilir makine koduna dönüşür ve işlemcide doğrudan yürür. Python yolunda kod.py çalıştırılırken ön çeviriyle bytecode olur, sanal makine adım adım işler ve işlemciye aktarır.</desc>
+  <rect x="0" y="0" width="400" height="480" fill="#ffffff"/>
+
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <text x="103" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">C yolu</text>
+  <text x="297" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#166534">Python yolu</text>
+
+  <text x="200" y="52" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">Çalıştırmadan önce</text>
+
+  <!-- C: Kaynak kod -->
+  <rect x="16" y="66" width="174" height="46" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="103" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">kod.c</text>
+  <text x="103" y="103" text-anchor="middle" font-size="14" fill="#334155">Kaynak kod</text>
+
+  <line x1="103" y1="112" x2="103" y2="127" stroke="#475569" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <!-- C: Derleyici -->
+  <rect x="16" y="129" width="174" height="48" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="103" y="149" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Derleyici</text>
+  <text x="103" y="168" text-anchor="middle" font-size="14" fill="#1e40af">Ara dosya (.o)</text>
+
+  <line x1="103" y1="177" x2="103" y2="192" stroke="#475569" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <!-- C: Bağlayıcı -->
+  <rect x="16" y="194" width="174" height="48" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="103" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Bağlayıcı</text>
+  <text x="103" y="233" text-anchor="middle" font-size="14" fill="#1e40af">+ kütüphaneler</text>
+
+  <!-- Python: Kaynak kod -->
+  <rect x="210" y="66" width="174" height="46" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="297" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">kod.py</text>
+  <text x="297" y="103" text-anchor="middle" font-size="14" fill="#334155">Kaynak kod</text>
+
+  <!-- Sınır çizgisi -->
+  <line x1="12" y1="256" x2="388" y2="256" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="200" y="276" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">Çalıştırırken</text>
+
+  <!-- Sınırı geçen oklar -->
+  <line x1="103" y1="242" x2="103" y2="288" stroke="#475569" stroke-width="1.8" marker-end="url(#ok)"/>
+  <line x1="297" y1="112" x2="297" y2="288" stroke="#475569" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <!-- C: Çalıştırılabilir dosya -->
+  <rect x="16" y="290" width="174" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="103" y="310" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Çalıştırılabilir</text>
+  <text x="103" y="329" text-anchor="middle" font-size="14" fill="#1e40af">Makine kodu</text>
+
+  <!-- C -> İşlemci doğrudan ok -->
+  <line x1="103" y1="338" x2="103" y2="418" stroke="#2563eb" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <!-- Python: Ön çeviri -->
+  <rect x="210" y="290" width="174" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="297" y="310" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Ön çeviri</text>
+  <text x="297" y="329" text-anchor="middle" font-size="14" fill="#15803d">Bytecode</text>
+
+  <line x1="297" y1="338" x2="297" y2="352" stroke="#475569" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <!-- Python: Sanal makine -->
+  <rect x="210" y="354" width="174" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="297" y="374" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Sanal makine</text>
+  <text x="297" y="393" text-anchor="middle" font-size="14" fill="#15803d">Adım adım işler</text>
+
+  <line x1="297" y1="402" x2="297" y2="418" stroke="#16a34a" stroke-width="1.8" marker-end="url(#ok)"/>
+
+  <!-- İşlemci kutuları -->
+  <rect x="16" y="420" width="174" height="44" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <text x="103" y="447" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">İşlemci</text>
+
+  <rect x="210" y="420" width="174" height="44" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <text x="297" y="447" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">İşlemci</text>
+</svg>
+

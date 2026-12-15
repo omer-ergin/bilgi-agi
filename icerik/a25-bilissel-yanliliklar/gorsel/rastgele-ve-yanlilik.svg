@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230" role="img">
+  <title>Rastgele hata ile bilişsel yanlılık karşılaştırması</title>
+  <desc>Soldaki hedefte noktalar merkezin her yanına rastgele dağılır; sağdaki hedefte noktalar merkezin sağ üstüne doğru aynı yöne toplanır.</desc>
+  <rect width="400" height="230" fill="#ffffff"/>
+
+  <!-- Orta ayırıcı -->
+  <line x1="200" y1="20" x2="200" y2="210" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Sol panel: Rastgele hata -->
+  <text x="102" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Rastgele hata</text>
+
+  <circle cx="102" cy="118" r="56" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="102" cy="118" r="36" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="102" cy="118" r="16" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="94" y1="118" x2="110" y2="118" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="102" y1="110" x2="102" y2="126" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Rastgele dağılmış noktalar -->
+  <circle cx="72" cy="90" r="4.5" fill="#2563eb"/>
+  <circle cx="128" cy="86" r="4.5" fill="#2563eb"/>
+  <circle cx="138" cy="124" r="4.5" fill="#2563eb"/>
+  <circle cx="114" cy="152" r="4.5" fill="#2563eb"/>
+  <circle cx="78" cy="144" r="4.5" fill="#2563eb"/>
+  <circle cx="64" cy="116" r="4.5" fill="#2563eb"/>
+  <circle cx="106" cy="100" r="4.5" fill="#2563eb"/>
+
+  <text x="102" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Yönü belirsiz</text>
+
+  <!-- Sağ panel: Bilişsel yanlılık -->
+  <text x="298" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Bilişsel yanlılık</text>
+
+  <circle cx="298" cy="118" r="56" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="298" cy="118" r="36" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="298" cy="118" r="16" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="290" y1="118" x2="306" y2="118" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="298" y1="110" x2="298" y2="126" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Sapma yönü oku -->
+  <line x1="302" y1="114" x2="322" y2="94" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="326,90 316,92 324,100" fill="#dc2626"/>
+
+  <!-- Aynı yöne toplanmış noktalar -->
+  <circle cx="324" cy="84" r="4.5" fill="#dc2626"/>
+  <circle cx="336" cy="92" r="4.5" fill="#dc2626"/>
+  <circle cx="330" cy="76" r="4.5" fill="#dc2626"/>
+  <circle cx="342" cy="82" r="4.5" fill="#dc2626"/>
+  <circle cx="318" cy="96" r="4.5" fill="#dc2626"/>
+  <circle cx="332" cy="102" r="4.5" fill="#dc2626"/>
+  <circle cx="344" cy="98" r="4.5" fill="#dc2626"/>
+
+  <text x="298" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Hep aynı yöne sapar</text>
+</svg>

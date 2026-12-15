@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 384" width="400" height="384">
+  <rect x="0" y="0" width="400" height="384" fill="#ffffff"/>
+  <title>LiPo ve 18650 gövde yapıları ile hasar belirtileri</title>
+  <desc>Üst bölümde esnek torba yapılı LiPo hücrenin düz oturması ile gaz birikimi sonucu şişip masada sallanması karşılaştırılıyor. Alt bölümde 18 mm çapında 65 mm boyunda metal silindir 18650 hücrede tüm metal gövdenin eksi uca bağlı olduğu, ezik göçüklerin gizli iç hasar, artı uç yanındaki yırtık kılıfın ise kısa devre riski oluşturduğu gösteriliyor.</desc>
+
+  <text x="16" y="26" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">İki gövde yapısı ve hasar belirtileri</text>
+
+  <!-- Üst kutu: LiPo -->
+  <rect x="16" y="40" width="368" height="140" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="64" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1. LiPo (esnek torba hücre)</text>
+
+  <!-- Sağlam düz LiPo -->
+  <line x1="28" y1="132" x2="184" y2="132" stroke="#64748b" stroke-width="2"/>
+  <rect x="52" y="108" width="108" height="22" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <line x1="52" y1="116" x2="36" y2="116" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="52" y1="123" x2="36" y2="123" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="106" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#15803d">Düz oturur</text>
+
+  <!-- Şişmiş LiPo -->
+  <line x1="208" y1="132" x2="372" y2="132" stroke="#64748b" stroke-width="2"/>
+  <path d="M 232 114 Q 290 78 348 114 Q 290 150 232 114 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="232" y1="112" x2="216" y2="112" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="232" y1="119" x2="216" y2="119" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="290" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Şişmiş (sallanır)</text>
+
+  <!-- Alt kutu: 18650 -->
+  <rect x="16" y="194" width="368" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="218" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">2. 18650 (18 × 65 mm metal silindir)</text>
+
+  <!-- Silindir gövde -->
+  <text x="42" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1d4ed8">−</text>
+  <rect x="60" y="236" width="234" height="50" rx="5" fill="#2563eb" stroke="#1e40af" stroke-width="1.5"/>
+
+  <!-- Göçük işareti (alt sol kenarda) -->
+  <path d="M 102 286 Q 118 273 134 286" fill="#f8fafc" stroke="#b45309" stroke-width="2.2"/>
+
+  <!-- Yırtık kılıf ve açık metal gövde (+ uca yakın) -->
+  <polygon points="256,236 294,236 294,270 274,264 266,252" fill="#cbd5e1" stroke="#b91c1c" stroke-width="1.5"/>
+
+  <!-- Artı uç kapağı -->
+  <rect x="294" y="247" width="14" height="28" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <text x="326" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#dc2626">+</text>
+
+  <!-- Gövde içi metin -->
+  <text x="158" y="266" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Metal gövde = (−)</text>
+
+  <!-- Göçük açıklaması -->
+  <line x1="118" y1="286" x2="96" y2="310" stroke="#b45309" stroke-width="1.8"/>
+  <text x="28" y="328" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309">Ezik / göçük</text>
+  <text x="28" y="348" font-family="Arial, sans-serif" font-size="14" fill="#475569">Gizli iç hasar</text>
+
+  <!-- Yırtık kılıf açıklaması -->
+  <line x1="278" y1="270" x2="278" y2="310" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="188" y="328" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Yırtık kılıf (metal −)</text>
+  <text x="188" y="348" font-family="Arial, sans-serif" font-size="14" fill="#475569">+ uca kısa devre riski</text>
+</svg>

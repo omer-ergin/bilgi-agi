@@ -250,6 +250,8 @@ body.sayfa-acik .alt { visibility: hidden; }
 .cubuk span { display: block; height: 100%; background: var(--isik); box-shadow: 0 0 6px var(--isik); transition: width 300ms; }
 .test strong { font-weight: 600; color: var(--odak); }
 .soru .kok { margin: 0 0 18px; font-size: 19px; line-height: 1.55; color: var(--odak); }
+p.kok { white-space: pre-wrap; } /* kökteki satır sonu ve girinti (sözde kod) korunur */
+.kod-blok { display: block; margin: 8px 0; padding: 10px 14px; background: #050913; border: 1px solid var(--cizgi); font: 14px/1.6 var(--mono-yuz); white-space: pre-wrap; overflow-wrap: anywhere; }
 .kod { counter-reset: satir; margin: 0 0 18px; padding: 12px 14px 12px 0; background: #050913; border: 1px solid var(--cizgi); font: 14px/1.6 var(--mono-yuz); }
 .kod code { padding: 0; background: none; font-size: inherit; }
 /* Uzun satır sarılır (yatay kaydırma yok); satır numarası solda asılı kalır. */
