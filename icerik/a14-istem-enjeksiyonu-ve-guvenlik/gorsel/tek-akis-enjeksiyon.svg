@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect x="0" y="0" width="400" height="310" fill="#ffffff" />
+  <title>Sistem talimatı ve güvenilmeyen girdinin tek bağlam akışında birleşmesi</title>
+  <desc>Üstte mavi çerçeveli Sistem talimatı ve kesikli kırmızı çerçeveli Güvenilmeyen girdi kutuları yer alır. İki kutudan çıkan oklar ortadaki Dil modeli tek bağlam akışı kutusuna girer; içeride talimat ve verinin sert sınır olmadan birleştiği gösterilir. Alttaki ok, kırmızı çerçeveli Yetkili araç çağrısı yönlendirilir kutusuna gider.</desc>
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="ok-kirmizi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="16" width="174" height="74" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="101" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Sistem talimatı</text>
+  <text x="101" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">"Yalnızca özetle"</text>
+
+  <rect x="206" y="16" width="180" height="74" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="296" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Güvenilmeyen girdi</text>
+  <text x="296" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Gizli komut var</text>
+
+  <line x1="101" y1="90" x2="148" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <line x1="296" y1="90" x2="252" y2="125" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#ok-kirmizi)" />
+
+  <rect x="24" y="128" width="352" height="92" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="200" y="153" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Dil modeli (tek bağlam akışı)</text>
+
+  <rect x="42" y="166" width="316" height="40" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" />
+  <text x="200" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">Talimat + veri: sert sınır yok</text>
+
+  <line x1="200" y1="220" x2="200" y2="245" stroke="#dc2626" stroke-width="2" marker-end="url(#ok-kirmizi)" />
+
+  <rect x="36" y="248" width="328" height="46" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="200" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Yetkili araç çağrısı yönlendirilir</text>
+</svg>

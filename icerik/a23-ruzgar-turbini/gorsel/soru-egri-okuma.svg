@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+  <rect x="0" y="0" width="400" height="270" fill="#ffffff" />
+  <title>Örnek türbin güç eğrisi ve M noktası</title>
+  <desc>Yatay eksende 0 ile 30 m/s arasında rüzgâr hızı, düşey eksende 0 ile 2,0 MW arasında elektriksel güç gösterilen grafik. Eğri 0 ile 4 m/s arasında sıfırda kalır, 4 ile 13 m/s arasında hızla yükselip 2,0 MW değerine ulaşır, 13 ile 24 m/s arasında 2,0 MW düzeyinde yatay ilerler ve 24 m/s değerinde sıfıra inip 30 m/s hızına kadar sıfırda kalır. M işareti 18 m/s ve 2,0 MW koordinatındaki yatay bölüm üzerindedir.</desc>
+
+  
+  <line x1="62" y1="142" x2="362" y2="142" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="62" y1="72" x2="362" y2="72" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="62" y1="212" x2="372" y2="212" stroke="#334155" stroke-width="2" />
+  <line x1="62" y1="212" x2="62" y2="44" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="18" y="32" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Güç (MW)</text>
+  <text x="54" y="77" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">2,0</text>
+  <text x="54" y="147" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1,0</text>
+  <text x="54" y="217" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <path d="M 62,212 L 102,212 C 138,208 164,148 192,72 L 302,72" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" />
+  <line x1="302" y1="72" x2="302" y2="212" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4,4" />
+  <line x1="302" y1="212" x2="362" y2="212" stroke="#1d4ed8" stroke-width="3.5" />
+
+  
+  <line x1="242" y1="72" x2="242" y2="212" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4" />
+  <circle cx="242" cy="72" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="2" />
+  <text x="242" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#dc2626">M</text>
+
+  
+  <line x1="112" y1="208" x2="112" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="162" y1="208" x2="162" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="212" y1="208" x2="212" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="262" y1="208" x2="262" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="312" y1="208" x2="312" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="362" y1="208" x2="362" y2="216" stroke="#334155" stroke-width="1.5" />
+
+  <text x="62" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="112" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">5</text>
+  <text x="162" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="212" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">15</text>
+  <text x="262" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="312" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">25</text>
+  <text x="362" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">30</text>
+
+  <text x="212" y="255" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Rüzgâr hızı (m/s)</text>
+</svg>

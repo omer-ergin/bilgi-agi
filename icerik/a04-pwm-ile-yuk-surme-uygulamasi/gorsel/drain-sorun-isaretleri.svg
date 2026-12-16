@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Drain sinyalinde iki yaygın arıza işareti: gerilim tepesi ve yüksek V_DS(on)</title>
+  <desc>Üst panelde kapanma kenarlarında 12 V seviyesinin çok üstüne çıkan keskin gerilim tepeleri gösterilir. Alt panelde ise iletim süresince drain geriliminin 0 V tabanına inemediği ve yüksek bir tabanda kaldığı gösterilir.</desc>
+  <rect width="400" height="300" fill="#ffffff" />
+
+  
+  <text x="16" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">1) Kapanmada gerilim tepesi (CH2 Drain)</text>
+  <rect x="64" y="34" width="318" height="98" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5" />
+  <line x1="64" y1="90" x2="382" y2="90" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="64" y1="122" x2="382" y2="122" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+  <text x="58" y="95" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">12 V</text>
+  <text x="58" y="126" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0 V</text>
+
+  <polyline points="64,90 88,90 90,120 156,120 160,40 165,98 171,84 178,90 236,90 238,120 304,120 308,40 313,98 319,84 326,90 382,90" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round" />
+  <text x="178" y="58" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">&gt;&gt; 12 V</text>
+
+  
+  <text x="16" y="162" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">2) İletimde yüksek V_DS tabanı (CH2 Drain)</text>
+  <rect x="64" y="172" width="318" height="94" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5" />
+  <line x1="64" y1="192" x2="382" y2="192" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="64" y1="254" x2="382" y2="254" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+  <text x="58" y="197" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">12 V</text>
+  <text x="58" y="258" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0 V</text>
+
+  
+  <rect x="90" y="232" width="76" height="22" fill="#fed7aa" opacity="0.7" />
+  <rect x="242" y="232" width="76" height="22" fill="#fed7aa" opacity="0.7" />
+
+  <polyline points="64,192 88,192 90,232 166,232 168,192 240,192 242,232 318,232 320,192 382,192" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round" />
+  <text x="204" y="248" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">~3 V</text>
+
+  <text x="200" y="288" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">Drain iletim sırasında 0 V tabanına inemez</text>
+</svg>

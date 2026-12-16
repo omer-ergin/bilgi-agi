@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+  <title>İki tepeli güç-gerilim (P-V) ölçüm eğrisi</title>
+  <desc>Yatay ekseni 0 ile 40 V, dikey ekseni 0 ile 200 W olan P-V eğrisi. Eğri iki ayrı tepeye sahiptir: A noktası 20 V gerilimde 200 W gücünde, B noktası 32 V gerilimde yaklaşık 120 W gücündedir; iki tepe arasında 25 V civarında bir çukur yer alır ve eğri 40 V'ta sıfıra iner.</desc>
+
+  <text x="20" y="26" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Ölçülen güç-gerilim (P-V) eğrisi</text>
+
+  <line x1="54" y1="210" x2="360" y2="210" stroke="#1e293b" stroke-width="2" />
+  <line x1="54" y1="210" x2="54" y2="52" stroke="#1e293b" stroke-width="2" />
+
+  <text x="22" y="54" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">W</text>
+  <text x="368" y="214" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">V</text>
+
+  <line x1="48" y1="143" x2="54" y2="143" stroke="#1e293b" stroke-width="1.5" />
+  <text x="42" y="148" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">100</text>
+  <line x1="48" y1="76" x2="54" y2="76" stroke="#1e293b" stroke-width="1.5" />
+  <text x="42" y="81" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">200</text>
+  <text x="42" y="215" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">0</text>
+
+  <line x1="126" y1="210" x2="126" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="126" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">10</text>
+  <line x1="198" y1="210" x2="198" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="198" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">20</text>
+  <line x1="270" y1="210" x2="270" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="270" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">30</text>
+  <line x1="342" y1="210" x2="342" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="342" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">40</text>
+
+  <path d="M 54 210 C 110 174, 162 76, 198 76 C 216 76, 224 152, 234 152 C 248 152, 266 130, 284 130 C 306 130, 326 172, 342 210" fill="none" stroke="#d97706" stroke-width="2.5" />
+
+  <circle cx="198" cy="76" r="5" fill="#1d4ed8" />
+  <text x="198" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">A</text>
+
+  <circle cx="284" cy="130" r="5" fill="#1d4ed8" />
+  <text x="284" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">B</text>
+</svg>

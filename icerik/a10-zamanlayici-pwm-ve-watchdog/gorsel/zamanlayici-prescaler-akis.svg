@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260">
+  <rect x="0" y="0" width="380" height="260" fill="#ffffff"/>
+  <title>Donanım zamanlayıcısı, prescaler ve alarm akışı</title>
+  <desc>80 MHz saat sinyali 80 prescaler ile bölünür, 1 MHz sayaç her 1 mikrosaniyede bir artar ve alarm eşiğinde hem kesme üretir hem de sıfıra döner.</desc>
+
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Kutu 1: Saat kaynağı -->
+  <rect x="16" y="20" width="156" height="58" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <text x="94" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Saat (APB_CLK)</text>
+  <text x="94" y="65" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">80 MHz</text>
+
+  <!-- Ok 1 -> 2 -->
+  <line x1="172" y1="49" x2="202" y2="49" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- Kutu 2: Prescaler -->
+  <rect x="208" y="20" width="156" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="286" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Prescaler</text>
+  <text x="286" y="65" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1e40af">÷ 80 → 1 MHz</text>
+
+  <!-- Ok 2 -> 3 -->
+  <line x1="286" y1="78" x2="286" y2="108" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- Kutu 3: Sayaç -->
+  <rect x="208" y="114" width="156" height="58" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="286" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#134e4a">Donanım sayacı</text>
+  <text x="286" y="159" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#0f766e">1 tik = 1 µs</text>
+
+  <!-- Ok 3 -> 4 -->
+  <line x1="208" y1="143" x2="178" y2="143" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- Kutu 4: Alarm karşılaştırıcı -->
+  <rect x="16" y="114" width="156" height="58" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="94" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#78350f">Alarm eşiği</text>
+  <text x="94" y="159" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#92400e">10 000 tik (10 ms)</text>
+
+  <!-- Auto-reload dönüş oku (Kutu 4 -> Kutu 3) -->
+  <path d="M 146 172 L 146 218 L 286 218 L 286 178" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ok-yesil)"/>
+  <text x="220" y="240" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f766e">auto-reload: 0'a dön</text>
+
+  <!-- Kesme çıkışı (Kutu 4 -> aşağı) -->
+  <line x1="68" y1="172" x2="68" y2="208" stroke="#2563eb" stroke-width="2" marker-end="url(#ok-mavi)"/>
+  <rect x="16" y="214" width="112" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="72" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Kesme (ISR)</text>
+</svg>

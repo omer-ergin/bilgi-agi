@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+  <title>Aynı panelde iki farklı anda alınan I-V eğrileri</title>
+  <desc>Yatay ekseni 0 ile 40 V, dikey ekseni 0 ile 10 A aralığında olan I-V grafiği. Düz mavi çizgili Ölçüm 1 dikey ekseni 9,6 A'da ve yatay ekseni 40 V'ta keser. Kesikli kırmızı çizgili Ölçüm 2 dikey ekseni 9,8 A'da ve yatay ekseni 35 V'ta keser.</desc>
+
+  <text x="20" y="26" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Aynı panelde iki farklı ölçüm (I-V)</text>
+
+  <line x1="54" y1="210" x2="360" y2="210" stroke="#1e293b" stroke-width="2" />
+  <line x1="54" y1="210" x2="54" y2="54" stroke="#1e293b" stroke-width="2" />
+
+  <text x="26" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">A</text>
+  <text x="368" y="214" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">V</text>
+
+  <line x1="48" y1="151" x2="54" y2="151" stroke="#1e293b" stroke-width="1.5" />
+  <text x="42" y="156" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">5</text>
+  <line x1="48" y1="92" x2="54" y2="92" stroke="#1e293b" stroke-width="1.5" />
+  <text x="42" y="97" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">10</text>
+  <text x="42" y="215" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">0</text>
+
+  <line x1="126" y1="210" x2="126" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="126" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">10</text>
+  <line x1="198" y1="210" x2="198" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="198" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">20</text>
+  <line x1="270" y1="210" x2="270" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="270" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">30</text>
+  <line x1="342" y1="210" x2="342" y2="216" stroke="#1e293b" stroke-width="1.5" />
+  <text x="342" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">40</text>
+
+  <path d="M 54 97 L 254 100 C 298 103, 322 142, 342 210" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <path d="M 54 94 L 222 97 C 264 100, 288 142, 306 210" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4" />
+
+  <line x1="256" y1="52" x2="288" y2="52" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="296" y="57" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d4ed8">Ölçüm 1</text>
+
+  <line x1="256" y1="74" x2="288" y2="74" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4" />
+  <text x="296" y="79" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626">Ölçüm 2</text>
+</svg>

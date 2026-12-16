@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280">
+  <rect x="0" y="0" width="380" height="280" fill="#ffffff"/>
+  <title>Aynı periyotta yüzde 25 ve yüzde 75 PWM görev oranı</title>
+  <desc>İki PWM dalgası aynı T periyoduna ve 3,3 V tepe gerilimine sahiptir. Üst dalga yüzde 25 görev oranıyla ortalama 0,83 V, alt dalga yüzde 75 görev oranıyla ortalama 2,48 V verir.</desc>
+
+  <!-- Üst panel: %25 görev oranı -->
+  <text x="16" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">%25 görev oranı (V_ort ≈ 0,83 V)</text>
+
+  <!-- Eksen ve rehber çizgileri (Üst) -->
+  <line x1="58" y1="42" x2="58" y2="114" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="58" y1="110" x2="360" y2="110" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="50" y="52" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="#334155">3,3V</text>
+  <text x="50" y="114" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="#334155">0V</text>
+
+  <!-- Ortalama çizgisi %25 -->
+  <line x1="58" y1="95" x2="358" y2="95" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Kare dalga %25 (T = 140 px, t_acik = 35 px) -->
+  <polyline points="58,110 58,50 93,50 93,110 198,110 198,50 233,50 233,110 338,110 338,50 358,50" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+
+  <!-- t_acik ve T işareti (Üst) -->
+  <line x1="58" y1="126" x2="93" y2="126" stroke="#2563eb" stroke-width="2"/>
+  <text x="76" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e40af">t_açık</text>
+  <line x1="198" y1="126" x2="338" y2="126" stroke="#0f172a" stroke-width="2"/>
+  <line x1="198" y1="121" x2="198" y2="131" stroke="#0f172a" stroke-width="2"/>
+  <line x1="338" y1="121" x2="338" y2="131" stroke="#0f172a" stroke-width="2"/>
+  <text x="268" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">T (aynı)</text>
+
+  <!-- Alt panel: %75 görev oranı -->
+  <text x="16" y="176" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">%75 görev oranı (V_ort ≈ 2,48 V)</text>
+
+  <!-- Eksen (Alt) -->
+  <line x1="58" y1="192" x2="58" y2="264" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="58" y1="260" x2="360" y2="260" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="50" y="202" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="#334155">3,3V</text>
+  <text x="50" y="264" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="#334155">0V</text>
+
+  <!-- Ortalama çizgisi %75 -->
+  <line x1="58" y1="215" x2="358" y2="215" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Kare dalga %75 (T = 140 px, t_acik = 105 px) -->
+  <polyline points="58,260 58,200 163,200 163,260 198,260 198,200 303,200 303,260 338,260 338,200 358,200" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+
+  <!-- Periyot dikey hizalama çizgisi -->
+  <line x1="198" y1="44" x2="198" y2="262" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="338" y1="44" x2="338" y2="262" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+</svg>

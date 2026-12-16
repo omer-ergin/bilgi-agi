@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Fan-takoz sistemi iletim grafiği ve P çalışma noktası</title>
+  <desc>Yatay eksende 0 ile 100 Hz uyarma frekansı, dikey eksende 0 ile 3 arası iletim oranı T çizilmiştir. Eğri 0 Hz'de T=1'den başlayıp 34 Hz civarında T=3,0 tepe değerine çıkar, 50 Hz civarında T=1 yatay kesikli çizgisini aşağı keser ve 100 Hz'de T=0,2 düzeyine iner. P noktası eğri üzerinde 42 Hz ve T=1,8 konumunda işaretlenmiştir.</desc>
+
+  
+  <line x1="56" y1="26" x2="56" y2="210" stroke="#1e293b" stroke-width="2" />
+  <line x1="56" y1="210" x2="372" y2="210" stroke="#1e293b" stroke-width="2" />
+
+  
+  <line x1="56" y1="160" x2="366" y2="160" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="364" y="152" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">T = 1</text>
+
+  
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.5" points="56,160 103,149 134,117 149,81 161,60 165,63 174,85 186,122 209,160 242,181 289,193 335,198 366,200" />
+
+  
+  <line x1="186" y1="122" x2="186" y2="210" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="56" y1="122" x2="186" y2="122" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3" />
+  <circle cx="186" cy="122" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+  <text x="200" y="118" font-family="sans-serif" font-size="16" font-weight="bold" fill="#b91c1c">P</text>
+
+  
+  <text x="46" y="215" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="46" y="165" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1</text>
+  <text x="46" y="115" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+  <text x="46" y="65" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+  <text x="18" y="120" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">T</text>
+
+  
+  <text x="56" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="118" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="180" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="242" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">60</text>
+  <text x="304" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">80</text>
+  <text x="366" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="211" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Uyarma frekansı f (Hz)</text>
+</svg>

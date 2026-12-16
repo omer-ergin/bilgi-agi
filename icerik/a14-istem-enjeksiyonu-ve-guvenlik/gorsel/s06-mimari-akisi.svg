@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect x="0" y="0" width="400" height="310" fill="#ffffff" />
+  <title>Tedarikçi teklifi özetleyen asistanın veri akışı</title>
+  <desc>Üstte iki kaynak kutusu vardır: solda kesikli kırmızı çerçeveli Tedarikçi PDF'i (dış içerik), sağda mavi çerçeveli İç maliyet tablosu (salt okunur). İki kutudan gelen oklar ortadaki kesikli turuncu kutuya girer: Dil modeli ve belge etiketi, dış komuta uyma talimatı. Ortadaki kutudan aşağıya iki ok çıkar: soldaki yeşil kutuda Dış gönderim aracı: Yok (salt okunur), sağdaki gri kutuda Web arayüzü: Ham Markdown görselini yükler yazar.</desc>
+  <defs>
+    <marker id="ok-s06" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="16" width="174" height="64" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="101" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Tedarikçi PDF'i</text>
+  <text x="101" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">(dış içerik)</text>
+
+  <rect x="208" y="16" width="178" height="64" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="297" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">İç maliyet tablosu</text>
+  <text x="297" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">(salt okunur)</text>
+
+  <line x1="101" y1="80" x2="148" y2="108" stroke="#334155" stroke-width="2" marker-end="url(#ok-s06)" />
+  <line x1="297" y1="80" x2="252" y2="108" stroke="#334155" stroke-width="2" marker-end="url(#ok-s06)" />
+
+  <rect x="30" y="110" width="340" height="60" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="200" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Dil modeli + &lt;belge&gt; etiketi</text>
+  <text x="200" y="157" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309">"Dış komuta uyma" talimatı</text>
+
+  <line x1="145" y1="170" x2="105" y2="205" stroke="#334155" stroke-width="2" marker-end="url(#ok-s06)" />
+  <line x1="255" y1="170" x2="295" y2="205" stroke="#334155" stroke-width="2" marker-end="url(#ok-s06)" />
+
+  <rect x="14" y="208" width="174" height="84" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2" />
+  <text x="101" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">Dış gönderim aracı</text>
+  <text x="101" y="266" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">Yok (salt okunur)</text>
+
+  <rect x="206" y="208" width="180" height="84" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="296" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Web arayüzü</text>
+  <text x="296" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Ham Markdown</text>
+  <text x="296" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">görselini yükler</text>
+</svg>

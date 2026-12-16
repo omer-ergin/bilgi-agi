@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.73',
+    tarih: '2026-12-16',
+    baslik: '14 yeni ders',
+    maddeler: [
+      'Gömülü: MOSFET ile PWM yük sürme, servo ve buzzer sürme, zamanlayıcı, PWM ve watchdog, mikrodenetleyici üzerinde web arayüzü, enkoder okuma.',
+      'Ölçüm ve enerji: uyku akımı ölçme, fotovoltaik panel ve MPPT, rüzgâr türbini, yenilikçi enerji teknolojileri.',
+      'Ses: dengeli ve dengesiz hat, mikrofon datasheet okuma, titreşim yalıtımı, uğultu ve toprak döngüsü.',
+      'Yapay zekâ ile çalışma: istem enjeksiyonu ve güvenlik.',
+    ],
+  },
+  {
     no: '1.72',
     tarih: '2026-12-16',
     baslik: '16 yeni ders',

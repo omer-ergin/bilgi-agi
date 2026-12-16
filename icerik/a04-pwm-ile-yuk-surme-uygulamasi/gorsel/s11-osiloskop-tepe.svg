@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290">
+  <title>İki kanallı osiloskop ölçümü: CH1 gate ve CH2 drain</title>
+  <desc>Üst panelde CH1 0 V ile 3,3 V arasında 40 mikrosaniye periyotlu kare dalga gösterir. Alt panelde CH2, CH1 yüksekken 0 V çizgisine iner, CH1 sıfıra inerken her düşen kenarda kısa süreli olarak 48 V civarına yükselip ardından 24 V düzeyinde sabitlenir.</desc>
+  <rect width="400" height="290" fill="#ffffff" />
+
+  <text x="200" y="22" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">CH1: 2 V/böl | CH2: 10 V/böl | 20 µs/böl</text>
+
+  
+  <rect x="56" y="34" width="320" height="80" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  
+  <line x1="96" y1="34" x2="96" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="136" y1="34" x2="136" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="176" y1="34" x2="176" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="216" y1="34" x2="216" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="256" y1="34" x2="256" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="296" y1="34" x2="296" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="336" y1="34" x2="336" y2="114" stroke="#e2e8f0" stroke-width="1" />
+  
+  <line x1="56" y1="74" x2="376" y2="74" stroke="#e2e8f0" stroke-width="1" />
+
+  <text x="50" y="42" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">4 V</text>
+  <text x="50" y="116" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0 V</text>
+
+  
+  <polyline points="56,112 76,112 76,48 108,48 108,112 156,112 156,48 188,48 188,112 236,112 236,48 268,48 268,112 316,112 316,48 348,48 348,112 376,112" fill="none" stroke="#0369a1" stroke-width="2.5" stroke-linejoin="round" />
+
+  
+  <rect x="56" y="132" width="320" height="130" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  
+  <line x1="96" y1="132" x2="96" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="136" y1="132" x2="136" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="176" y1="132" x2="176" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="216" y1="132" x2="216" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="256" y1="132" x2="256" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="296" y1="132" x2="296" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="336" y1="132" x2="336" y2="262" stroke="#e2e8f0" stroke-width="1" />
+  
+  <line x1="56" y1="158" x2="376" y2="158" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="184" x2="376" y2="184" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="210" x2="376" y2="210" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="56" y1="236" x2="376" y2="236" stroke="#e2e8f0" stroke-width="1" />
+
+  <text x="50" y="142" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">50 V</text>
+  <text x="50" y="214" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">20 V</text>
+  <text x="50" y="264" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0 V</text>
+
+  
+  <polyline points="56,200 76,200 78,260 108,260 111,138 115,208 119,195 124,200 156,200 158,260 188,260 191,138 195,208 199,195 204,200 236,200 238,260 268,260 271,138 275,208 279,195 284,200 316,200 318,260 348,260 351,138 355,208 359,195 364,200 376,200" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round" />
+
+  <text x="200" y="282" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">CH1 (mavi): Gate   CH2 (turuncu): Drain</text>
+</svg>

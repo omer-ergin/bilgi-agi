@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>Fotovoltaik panel I-V ve P-V eğrileri ile MPP</title>
+  <desc>Mavi I-V eğrisi Isc'den başlayıp diz noktasından sonra Voc'ta sıfıra iner. Turuncu P-V eğrisi tam diz noktası gerilimi Vmp'de en yüksek değer olan MPP tepesine ulaşır. Kırmızı nokta ise doğrudan akü gerilimine kelepçelenen yükün çok daha düşük güçte kaldığını gösterir.</desc>
+
+  <text x="20" y="26" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">I-V ve P-V eğrisi: MPP ile doğrudan yük</text>
+
+  <line x1="52" y1="224" x2="352" y2="224" stroke="#1e293b" stroke-width="2" />
+  <line x1="52" y1="224" x2="52" y2="54" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="352" y1="224" x2="352" y2="54" stroke="#d97706" stroke-width="2" />
+
+  <text x="28" y="60" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">I</text>
+  <text x="362" y="60" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#d97706">P</text>
+  <text x="202" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Gerilim (V)</text>
+
+  <path d="M 52 88 C 145 89, 232 91, 268 108 C 296 122, 316 172, 332 224" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <path d="M 52 224 C 110 186, 225 72, 268 72 C 296 72, 315 148, 332 224" fill="none" stroke="#d97706" stroke-width="2.5" />
+
+  <line x1="268" y1="72" x2="268" y2="224" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4" />
+  <circle cx="268" cy="72" r="5" fill="#d97706" />
+  <circle cx="268" cy="108" r="4.5" fill="#1d4ed8" />
+
+  <text x="278" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b45309">MPP</text>
+  <text x="268" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Vmp</text>
+  <text x="332" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Voc</text>
+  <text x="16" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d4ed8">Isc</text>
+
+  <line x1="138" y1="89" x2="138" y2="224" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4" />
+  <circle cx="138" cy="156" r="5" fill="#dc2626" />
+  <text x="62" y="124" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626">Aküye düz</text>
+  <text x="62" y="142" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626">bağlı yük</text>
+</svg>

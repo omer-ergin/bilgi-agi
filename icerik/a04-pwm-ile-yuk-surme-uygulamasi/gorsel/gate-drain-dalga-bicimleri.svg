@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Sağlıklı alt taraf MOSFET anahtarlamasında gate ve drain dalga biçimleri</title>
+  <desc>Üst panelde CH1 gate 0 V ile 3,3 V arasında kare dalga üretir. Alt panelde CH2 drain ters fazdadır: gate 3,3 V iken drain 0 V'a yakın V_DS(on) tabanına iner; gate 0 V'a indiğinde drain küçük bir diyot +V_F çıkıntısıyla 12 V'a yükselir.</desc>
+  <rect width="400" height="300" fill="#ffffff" />
+
+  <text x="200" y="24" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">Sağlıklı Gate (CH1) ve Drain (CH2)</text>
+
+  
+  <rect x="66" y="52" width="314" height="76" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="66" y1="116" x2="380" y2="116" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <text x="60" y="72" font-family="sans-serif" font-size="14" fill="#0369a1" text-anchor="end">3,3 V</text>
+  <text x="60" y="121" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0 V</text>
+  <text x="14" y="96" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">CH1</text>
+
+  
+  <line x1="94" y1="46" x2="164" y2="46" stroke="#0369a1" stroke-width="1.5" />
+  <text x="129" y="42" font-family="sans-serif" font-size="14" fill="#0369a1" text-anchor="middle">t_açık</text>
+  <line x1="234" y1="46" x2="374" y2="46" stroke="#475569" stroke-width="1.5" />
+  <text x="304" y="42" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">Periyot T</text>
+
+  
+  <line x1="94" y1="52" x2="94" y2="254" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,4" />
+  <line x1="164" y1="52" x2="164" y2="254" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,4" />
+  <line x1="234" y1="52" x2="234" y2="254" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,4" />
+  <line x1="304" y1="52" x2="304" y2="254" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,4" />
+
+  
+  <polyline points="66,116 94,116 94,66 164,66 164,116 234,116 234,66 304,66 304,116 380,116" fill="none" stroke="#0369a1" stroke-width="2.5" stroke-linejoin="round" />
+
+  
+  <text x="318" y="150" font-family="sans-serif" font-size="14" fill="#c2410c" text-anchor="middle">+V_F (diyot)</text>
+
+  
+  <rect x="66" y="160" width="314" height="94" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="66" y1="188" x2="380" y2="188" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="66" y1="244" x2="380" y2="244" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+  <text x="60" y="193" font-family="sans-serif" font-size="14" fill="#c2410c" text-anchor="end">12 V</text>
+  <text x="60" y="248" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="end">0 V</text>
+  <text x="14" y="220" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">CH2</text>
+
+  
+  <polyline points="66,188 94,188 96,240 164,240 166,177 178,177 184,188 234,188 236,240 304,240 306,177 318,177 324,188 380,188" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round" />
+
+  <text x="130" y="228" font-family="sans-serif" font-size="14" fill="#15803d" text-anchor="middle">V_DS(on)</text>
+
+  
+  <text x="200" y="282" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">Ters faz: Gate yüksekken Drain sıfıra yakın</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Geniş bant düz kapsül ve konuşma MEMS kapsülü frekans tepkisi karşılaştırması</title>
+  <desc>20 Hz ile 20 kHz arasında 1 kHz referanslı frekans tepkisi: mavi düz eğri ±3 dB bandında kalırken, turuncu kesikli eğri 100 Hz altında düşer ve 14 kHz civarında +6 dB tepe yapar.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">Frekans tepkisi: bant ve rezonans</text>
+
+  
+  <rect x="58" y="100" width="318" height="40" fill="#eaf4fc" />
+
+  
+  <rect x="58" y="52" width="318" height="136" fill="none" stroke="#555555" stroke-width="1.5" />
+  <line x1="58" y1="120" x2="376" y2="120" stroke="#888888" stroke-width="1" stroke-dasharray="4 3" />
+  <line x1="132" y1="52" x2="132" y2="188" stroke="#dddddd" stroke-width="1" />
+  <line x1="238" y1="52" x2="238" y2="188" stroke="#dddddd" stroke-width="1" />
+  <line x1="344" y1="52" x2="344" y2="188" stroke="#dddddd" stroke-width="1" />
+
+  
+  <text x="26" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#444444">dB</text>
+  <text x="50" y="57" text-anchor="end" font-family="sans-serif" font-size="14" fill="#333333">+10</text>
+  <text x="50" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#333333">0</text>
+  <text x="50" y="192" text-anchor="end" font-family="sans-serif" font-size="14" fill="#333333">-10</text>
+
+  
+  <text x="58" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">20</text>
+  <text x="132" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">100</text>
+  <text x="238" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">1 kHz</text>
+  <text x="344" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">10 kHz</text>
+
+  
+  <path d="M 58,134 Q 90,122 132,120 L 238,120 L 320,120 Q 350,122 376,138" fill="none" stroke="#1565c0" stroke-width="2.8" />
+  <path d="M 58,186 C 92,174 115,144 138,126 C 165,120 210,120 270,120 C 315,118 342,90 356,78 C 364,72 370,86 376,108" fill="none" stroke="#d84315" stroke-width="2.8" stroke-dasharray="7 4" />
+
+  
+  <line x1="18" y1="233" x2="40" y2="233" stroke="#1565c0" stroke-width="3" />
+  <text x="46" y="238" font-family="sans-serif" font-size="14" fill="#1a1a1a">Düz kapsül</text>
+
+  <line x1="142" y1="233" x2="164" y2="233" stroke="#d84315" stroke-width="3" stroke-dasharray="6 3" />
+  <text x="170" y="238" font-family="sans-serif" font-size="14" fill="#1a1a1a">Konuşma/MEMS</text>
+
+  <rect x="312" y="226" width="16" height="12" fill="#eaf4fc" stroke="#90caf9" stroke-width="1" />
+  <text x="334" y="238" font-family="sans-serif" font-size="14" fill="#1a1a1a">±3 dB</text>
+</svg>

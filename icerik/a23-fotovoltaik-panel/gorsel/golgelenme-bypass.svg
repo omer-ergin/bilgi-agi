@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="385" viewBox="0 0 400 385">
+  <rect x="0" y="0" width="400" height="385" fill="#ffffff" />
+  <title>Gölgelenen alt diziyi bypass diyotunun atlaması ve çift tepeli P-V eğrisi</title>
+  <desc>Üst şemada seri bağlı üç alt diziden ikincisi gölgelendiğinde akımın ters paralel bağlı bypass diyotu üzerinden atlayarak aktığı gösterilir. Alt grafikte bu durumun P-V eğrisinde bir küresel tepe ve bir yerel tepe oluşturduğu çizilir.</desc>
+
+  <text x="20" y="26" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Bypass diyotu gölgelenen alt diziyi atlar</text>
+
+  <line x1="16" y1="78" x2="32" y2="78" stroke="#15803d" stroke-width="3" />
+  <rect x="32" y="54" width="88" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="76" y="83" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Alt dizi 1</text>
+
+  <line x1="120" y1="78" x2="156" y2="78" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3" />
+  <rect x="156" y="54" width="88" height="48" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+  <text x="200" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#991b1b">Alt dizi 2</text>
+  <text x="200" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#991b1b">Gölgeli</text>
+
+  <line x1="244" y1="78" x2="280" y2="78" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3" />
+  <rect x="280" y="54" width="88" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" />
+  <text x="324" y="83" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Alt dizi 3</text>
+  <line x1="368" y1="78" x2="384" y2="78" stroke="#15803d" stroke-width="3" />
+
+  <polyline points="120,78 138,78 138,136 186,136" fill="none" stroke="#15803d" stroke-width="3" />
+  <polygon points="186,125 186,147 208,136" fill="#dcfce7" stroke="#15803d" stroke-width="2.5" />
+  <line x1="208" y1="125" x2="208" y2="147" stroke="#15803d" stroke-width="3" />
+  <polyline points="208,136 262,136 262,78 280,78" fill="none" stroke="#15803d" stroke-width="3" />
+  <polygon points="386,78 376,72 376,84" fill="#15803d" />
+
+  <text x="200" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#15803d">İletimdeki bypass diyotu (akım yolu)</text>
+
+  <line x1="20" y1="184" x2="380" y2="184" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="20" y="210" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Sonuç: P-V eğrisinde çift tepe oluşabilir</text>
+
+  <line x1="52" y1="340" x2="362" y2="340" stroke="#1e293b" stroke-width="2" />
+  <line x1="52" y1="340" x2="52" y2="230" stroke="#1e293b" stroke-width="2" />
+  <text x="32" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">P</text>
+  <text x="370" y="344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">V</text>
+
+  <path d="M 52 340 C 110 300, 174 248, 210 248 C 228 248, 236 294, 246 294 C 258 294, 276 276, 294 276 C 314 276, 330 308, 342 340" fill="none" stroke="#d97706" stroke-width="2.5" />
+
+  <circle cx="210" cy="248" r="5" fill="#15803d" />
+  <text x="114" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#15803d">Küresel tepe</text>
+
+  <circle cx="294" cy="276" r="5" fill="#dc2626" />
+  <text x="298" y="266" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Yerel tepe</text>
+
+  <text x="206" y="368" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Gerilim (V)</text>
+</svg>

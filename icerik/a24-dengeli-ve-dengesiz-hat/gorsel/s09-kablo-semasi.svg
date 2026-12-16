@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Dengeli kaynak ile alıcı arası kablo şeması</title>
+  <desc>Solda dengeli kaynak (+, −, Şasi), sağda dengeli alıcı (+, −, Şasi) bulunur. Kaynak + ucu İletken 1 ile alıcı + ucuna bağlıdır. İletken 2 iki uçta da boştadır. Kaynak − ve alıcı − uçları kablonun şasiye bağlı dış blendajına bağlanmıştır.</desc>
+  <rect width="400" height="220" fill="#ffffff" />
+
+  
+  <rect x="16" y="34" width="84" height="150" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <text x="58" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kaynak</text>
+  <text x="88" y="67" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">+</text>
+  <text x="88" y="133" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">−</text>
+  <text x="88" y="167" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Şasi</text>
+
+  
+  <rect x="300" y="34" width="84" height="150" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <text x="342" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Alıcı</text>
+  <text x="312" y="67" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">+</text>
+  <text x="312" y="133" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">−</text>
+  <text x="312" y="167" text-anchor="start" font-family="sans-serif" font-size="14" fill="#475569">Şasi</text>
+
+  
+  <line x1="100" y1="62" x2="300" y2="62" stroke="#2563eb" stroke-width="2.5" />
+  <text x="200" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">İletken 1</text>
+
+  
+  <line x1="142" y1="98" x2="258" y2="98" stroke="#0f766e" stroke-width="2.5" />
+  <circle cx="142" cy="98" r="4" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
+  <circle cx="258" cy="98" r="4" fill="#ffffff" stroke="#0f766e" stroke-width="2" />
+  <text x="200" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">İletken 2 (boş)</text>
+
+  
+  <line x1="100" y1="162" x2="300" y2="162" stroke="#64748b" stroke-width="3" stroke-dasharray="6 3" />
+  <text x="200" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Blendaj</text>
+
+  
+  <polyline points="100,128 122,128 122,162" fill="none" stroke="#0f766e" stroke-width="2.5" />
+  <circle cx="122" cy="162" r="4.5" fill="#0f766e" />
+
+  <polyline points="300,128 278,128 278,162" fill="none" stroke="#0f766e" stroke-width="2.5" />
+  <circle cx="278" cy="162" r="4.5" fill="#0f766e" />
+</svg>

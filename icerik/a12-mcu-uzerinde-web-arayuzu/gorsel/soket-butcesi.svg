@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img">
+  <rect width="400" height="280" fill="#ffffff"/>
+  <title>lwIP soket bütçesi ve LRU temizleme davranışı</title>
+  <desc>Toplam 10 lwIP soketinin 3 tanesi sunucu iç kullanımı için ayrılır. Kalan 7 istemci soketi 3 WebSocket ve 4 HTTP bağlantısıyla dolduğunda, lru_purge kapalıysa yeni istek yer bulamaz; açıksa en uzun süredir hareketsiz bağlantı kapatılır.</desc>
+
+  <text x="16" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">lwIP soket bütçesi (ör. toplam 10)</text>
+
+  <rect x="17" y="42" width="32" height="42" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="33" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">İç</text>
+
+  <rect x="54" y="42" width="32" height="42" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="70" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">İç</text>
+
+  <rect x="91" y="42" width="32" height="42" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="107" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">İç</text>
+
+  <rect x="128" y="42" width="32" height="42" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="144" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">WS</text>
+
+  <rect x="165" y="42" width="32" height="42" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="181" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">WS</text>
+
+  <rect x="202" y="42" width="32" height="42" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="218" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">WS</text>
+
+  <rect x="239" y="42" width="32" height="42" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+  <text x="255" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">HT</text>
+
+  <rect x="276" y="42" width="32" height="42" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+  <text x="292" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">HT</text>
+
+  <rect x="313" y="42" width="32" height="42" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+  <text x="329" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">HT</text>
+
+  <rect x="350" y="42" width="32" height="42" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+  <text x="366" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">HT</text>
+
+  <line x1="17" y1="92" x2="123" y2="92" stroke="#64748b" stroke-width="1.5"/>
+  <text x="70" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">İç: 3 soket</text>
+
+  <line x1="128" y1="92" x2="382" y2="92" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="255" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">İstemci: 7/7 dolu</text>
+
+  <text x="200" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">8. istemci isteği geldiğinde:</text>
+
+  <rect x="16" y="152" width="178" height="112" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="105" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">lru_purge = false</text>
+  <text x="105" y="202" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yeni istek yer</text>
+  <text x="105" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">bulamaz; bekler</text>
+  <text x="105" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">veya reddedilir.</text>
+
+  <rect x="206" y="152" width="178" height="112" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="295" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">lru_purge = true</text>
+  <text x="295" y="202" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">En eski hareketsiz</text>
+  <text x="295" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">bağlantı kapanır,</text>
+  <text x="295" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">yeniye yer açılır.</text>
+</svg>

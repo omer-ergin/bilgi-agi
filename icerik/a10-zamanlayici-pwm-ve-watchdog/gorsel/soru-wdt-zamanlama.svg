@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 284" width="380" height="284">
+  <rect x="0" y="0" width="380" height="284" fill="#ffffff"/>
+  <title>Ana döngü, zamanlayıcı kesmesi ve WDT sayacı zaman çizelgesi</title>
+  <desc>0 ile 6 saniye arasında üç satırlık zaman çizelgesi. Ana döngü 0 ile 2 saniye arasında düzenli çalışır, 2 saniyede sabit kalıp durur. Zamanlayıcı kesmesi 0 ile 6 saniye arasında her 1 saniyede bir darbe üretir. WDT sayacı 5 saniye sınırının altında kalarak her 1 saniyede bir, 2 saniyeden sonra da sıfırlanır.</desc>
+
+  <!-- Zaman ızgarası: x=50..350 (6 saniye, her 1 s = 50 px) -->
+  <line x1="100" y1="24" x2="100" y2="246" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="150" y1="24" x2="150" y2="246" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="200" y1="24" x2="200" y2="246" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="250" y1="24" x2="250" y2="246" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="300" y1="24" x2="300" y2="246" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="350" y1="24" x2="350" y2="246" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Satır 1: Ana döngü -->
+  <text x="16" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Ana döngü</text>
+  <rect x="52" y="44" width="44" height="22" rx="4" fill="#dcfce7" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="102" y="44" width="44" height="22" rx="4" fill="#dcfce7" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="150" y="44" width="200" height="22" rx="4" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="250" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#991b1b">t = 2 s'de dondu</text>
+
+  <!-- Satır 2: Zamanlayıcı ISR -->
+  <text x="16" y="102" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Zamanlayıcı ISR (1 s)</text>
+  <line x1="50" y1="134" x2="356" y2="134" stroke="#64748b" stroke-width="1.5"/>
+  <polyline points="50,134 96,134 96,112 104,112 104,134 146,134 146,112 154,112 154,134 196,134 196,112 204,112 204,134 246,134 246,112 254,112 254,134 296,134 296,112 304,112 304,134 346,134 346,112 354,112 354,134" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Satır 3: WDT sayacı -->
+  <text x="16" y="170" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">WDT sayacı (sınır: 5 s)</text>
+  <line x1="50" y1="184" x2="356" y2="184" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="354" y="178" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" fill="#b91c1c">5 s</text>
+  <line x1="50" y1="240" x2="356" y2="240" stroke="#64748b" stroke-width="1.5"/>
+  <!-- 1 saniyede sınırın 1/5'ine çıkıp sıfırlanıyor -->
+  <polyline points="50,240 100,224 100,240 150,224 150,240 200,224 200,240 250,224 250,240 300,224 300,240 350,224 350,240" fill="none" stroke="#b45309" stroke-width="2.5"/>
+
+  <!-- Alt zaman ekseni etiketleri -->
+  <text x="50" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">0s</text>
+  <text x="100" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">1s</text>
+  <text x="150" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">2s</text>
+  <text x="200" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">3s</text>
+  <text x="250" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">4s</text>
+  <text x="300" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">5s</text>
+  <text x="350" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#334155">6s</text>
+</svg>

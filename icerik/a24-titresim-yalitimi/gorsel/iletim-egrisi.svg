@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff"/>
+  <title>Frekans oranına göre titreşim iletim eğrisi</title>
+  <desc>Frekans oranı f/fn yatay eksende 0 ile 3 arasında, iletim oranı T dikey eksende 0 ile 3 arasında gösterilir. √2 solunda büyütme, sağında yalıtım bölgesi vardır; az sönümlü eğri rezonansta yüksek tepe yaparken yalıtım bölgesinde daha aşağı iner.</desc>
+
+  <!-- Bölgeler -->
+  <rect x="56" y="36" width="150" height="192" fill="#fdecec"/>
+  <rect x="206" y="36" width="168" height="192" fill="#eaf7ee"/>
+
+  <!-- Bölge başlıkları -->
+  <text x="131" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Büyütme (T &gt; 1)</text>
+  <text x="290" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Yalıtım (T &lt; 1)</text>
+
+  <!-- Eksenler -->
+  <line x1="56" y1="36" x2="56" y2="228" stroke="#1e293b" stroke-width="2"/>
+  <line x1="56" y1="228" x2="376" y2="228" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Referans çizgileri -->
+  <line x1="56" y1="178" x2="374" y2="178" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="206" y1="36" x2="206" y2="228" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <!-- Az sönüm eğrisi (zeta = 0.15) -->
+  <polyline fill="none" stroke="#c0392b" stroke-width="2.5"
+    points="56,178 109,162 141,109 157,56 162,54 173,94 189,149 206,178 236,200 268,209 321,216 374,220"/>
+
+  <!-- Çok sönüm eğrisi (zeta = 0.50) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.5"
+    points="56,178 109,166 141,155 151,155 162,158 183,167 206,178 236,189 268,197 321,205 374,210"/>
+
+  <!-- Eşik kesişim noktası -->
+  <circle cx="206" cy="178" r="4.5" fill="#0f172a"/>
+
+  <!-- Gösterge -->
+  <rect x="224" y="54" width="138" height="62" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="236" y1="74" x2="260" y2="74" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="268" y="79" font-family="sans-serif" font-size="14" fill="#1e293b">Az sönüm</text>
+  <line x1="236" y1="100" x2="260" y2="100" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="268" y="105" font-family="sans-serif" font-size="14" fill="#1e293b">Çok sönüm</text>
+
+  <!-- T=1 etiketi -->
+  <text x="370" y="170" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">T = 1</text>
+
+  <!-- Y ekseni değerleri -->
+  <text x="46" y="233" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="46" y="183" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1</text>
+  <text x="46" y="133" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+  <text x="46" y="83" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+  <text x="18" y="136" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">T</text>
+
+  <!-- X ekseni değerleri -->
+  <text x="56" y="247" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="162" y="247" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">1</text>
+  <text x="206" y="247" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">√2</text>
+  <text x="268" y="247" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+  <text x="374" y="247" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+  <text x="215" y="269" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Frekans oranı (f / fn)</text>
+</svg>
+

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="370" viewBox="0 0 400 370">
+  <rect x="0" y="0" width="400" height="370" fill="#ffffff"/>
+  <title>Işınım ve sıcaklığın fotovoltaik panel I-V eğrisine etkisi</title>
+  <desc>Üst grafikte ışınım düştüğünde kısa devre akımının belirgin biçimde azaldığı, açık devre geriliminin ise az değiştiği gösterilir. Alt grafikte hücre sıcaklığı 25 °C'den 65 °C'ye çıktığında açık devre geriliminin sola kayarak düştüğü, kısa devre akımının ise çok hafif yükseldiği gösterilir.</desc>
+
+  <text x="20" y="28" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Işınım düşerse: akım azalır</text>
+
+  <line x1="52" y1="152" x2="364" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <line x1="52" y1="152" x2="52" y2="46" stroke="#1e293b" stroke-width="2"/>
+  <text x="34" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">I</text>
+  <text x="372" y="156" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">V</text>
+
+  <path d="M 52 62 L 240 65 C 288 67, 316 96, 336 152" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="108" y="56" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d4ed8">Yüksek ışınım</text>
+
+  <path d="M 52 108 L 232 111 C 278 113, 304 128, 322 152" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="108" y="101" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Düşük ışınım</text>
+
+  <line x1="74" y1="68" x2="74" y2="98" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="74,104 69,94 79,94" fill="#dc2626"/>
+
+  <line x1="20" y1="184" x2="380" y2="184" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="20" y="212" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Sıcaklık artarsa: gerilim düşer</text>
+
+  <line x1="52" y1="340" x2="364" y2="340" stroke="#1e293b" stroke-width="2"/>
+  <line x1="52" y1="340" x2="52" y2="232" stroke="#1e293b" stroke-width="2"/>
+  <text x="34" y="242" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">I</text>
+  <text x="372" y="344" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">V</text>
+
+  <path d="M 52 254 L 250 257 C 296 259, 322 288, 342 340" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="328" y="278" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d4ed8">25 °C</text>
+
+  <path d="M 52 246 L 194 250 C 234 252, 256 284, 274 340" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="190" y="294" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626">65 °C</text>
+
+  <line x1="322" y1="324" x2="284" y2="324" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="278,324 288,319 288,329" fill="#dc2626"/>
+</svg>
+

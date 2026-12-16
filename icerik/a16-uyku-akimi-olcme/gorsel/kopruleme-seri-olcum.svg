@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <title>Köprüleme anahtarı ile seri uyku akımı ölçümü</title>
+  <desc>3,3 V besleme ile kart arasındaki seri ölçüm boşluğuna multimetre mikroamper kademesinde bağlanır. Aynı iki ölçüm pini arasına paralel bir köprü anahtarı yerleştirilir. Başlatma sırasında köprü kapalı tutularak akım multimetreyi atlar; kart uykuya geçince köprü açılır ve akım multimetreden okunur.</desc>
+  <rect width="400" height="264" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111827">Köprüleme ile µA ölçümü</text>
+
+  <!-- Kaynak kutusu -->
+  <rect x="18" y="88" width="76" height="80" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="56" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#111827">3,3 V</text>
+  <text x="56" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#4b5563">Kaynak</text>
+
+  <!-- Kart kutusu -->
+  <rect x="306" y="88" width="76" height="80" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="344" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Kart</text>
+  <text x="344" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e40af">(MCU)</text>
+
+  <!-- VDD hatti ve dugumler -->
+  <line x1="94" y1="104" x2="132" y2="104" stroke="#b91c1c" stroke-width="2.2"/>
+  <circle cx="132" cy="104" r="4" fill="#b91c1c"/>
+  <line x1="268" y1="104" x2="306" y2="104" stroke="#b91c1c" stroke-width="2.2"/>
+  <circle cx="268" cy="104" r="4" fill="#b91c1c"/>
+
+  <!-- Ust paralel kol: Kopru anahtari -->
+  <line x1="132" y1="104" x2="132" y2="62" stroke="#15803d" stroke-width="2"/>
+  <line x1="132" y1="62" x2="176" y2="62" stroke="#15803d" stroke-width="2"/>
+  <circle cx="176" cy="62" r="3.5" fill="#15803d"/>
+  <!-- Anahtar kolu -->
+  <line x1="176" y1="62" x2="220" y2="48" stroke="#15803d" stroke-width="2.5"/>
+  <circle cx="224" cy="62" r="3.5" fill="#15803d"/>
+  <line x1="224" y1="62" x2="268" y2="62" stroke="#15803d" stroke-width="2"/>
+  <line x1="268" y1="62" x2="268" y2="104" stroke="#15803d" stroke-width="2"/>
+  <text x="200" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#166534">Köprü</text>
+
+  <!-- Alt seri kol: DMM -->
+  <line x1="132" y1="104" x2="132" y2="130" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="132" y1="130" x2="148" y2="130" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="148" y="108" width="104" height="44" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="200" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">DMM (µA)</text>
+  <line x1="252" y1="130" x2="268" y2="130" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="268" y1="130" x2="268" y2="104" stroke="#1d4ed8" stroke-width="2"/>
+
+  <!-- GND donus hatti -->
+  <line x1="94" y1="156" x2="306" y2="156" stroke="#374151" stroke-width="2.2"/>
+  <text x="200" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#374151">GND (ortak dönüş)</text>
+
+  <!-- Adim ozeti kutusu -->
+  <rect x="18" y="192" width="364" height="58" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="30" y="215" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#166534">1. Açılış: Köprü KAPALI → darbe atlar</text>
+  <text x="30" y="238" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e3a8a">2. Uyku: Köprü AÇIK → DMM µA okur</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Mekanik köprü ve burçlu yalıtımlı montaj karşılaştırması</title>
+  <desc>Solda cıvatanın motor flanşını doğrudan gövdeye bağlayıp elastomer takozu atladığı hatalı montaj, sağda ise burçlu elastomer grometin flanşı metal temastan tamamen ayırdığı yalıtımlı montaj kesiti.</desc>
+
+  
+  <line x1="200" y1="14" x2="200" y2="236" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <text x="100" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Hatalı: Mekanik köprü</text>
+
+  
+  <rect x="20" y="124" width="160" height="20" fill="#94a3b8" stroke="#334155" stroke-width="1.5" />
+  
+  <rect x="38" y="100" width="124" height="24" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+  
+  <rect x="26" y="82" width="148" height="18" fill="#64748b" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <rect x="84" y="66" width="32" height="16" rx="2" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="93" y="82" width="14" height="72" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <path d="M 60 88 L 88 74 L 100 74 L 100 134 L 136 134" fill="none" stroke="#dc2626" stroke-width="2.5" />
+  <polygon points="142,134 133,129 133,139" fill="#dc2626" />
+
+  
+  <text x="48" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Flanş</text>
+  <text x="150" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Cıvata</text>
+  <text x="48" y="164" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Gövde</text>
+
+  <text x="100" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Cıvata metali metale</text>
+  <text x="100" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">bağlar; takoz atlanır</text>
+
+  
+  <text x="300" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Doğru: Burçlu gromet</text>
+
+  
+  <rect x="220" y="132" width="160" height="20" fill="#94a3b8" stroke="#334155" stroke-width="1.5" />
+
+  
+  <path d="M 264 76 H 336 V 90 H 324 V 108 H 336 V 132 H 264 V 108 H 276 V 90 H 264 Z" fill="#1e3a2f" stroke="#15803d" stroke-width="1.5" />
+
+  
+  <rect x="226" y="90" width="50" height="18" fill="#64748b" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="324" y="90" width="50" height="18" fill="#64748b" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <rect x="288" y="76" width="24" height="56" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="270" y="68" width="60" height="8" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <rect x="284" y="52" width="32" height="16" rx="2" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="293" y="68" width="14" height="90" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <text x="356" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">Burç</text>
+  <line x1="336" y1="68" x2="314" y2="82" stroke="#15803d" stroke-width="1.2" />
+  <text x="242" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">Gromet</text>
+
+  <text x="300" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Flanş yalnız elastomere</text>
+  <text x="300" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">değer; metal köprü yok</text>
+</svg>

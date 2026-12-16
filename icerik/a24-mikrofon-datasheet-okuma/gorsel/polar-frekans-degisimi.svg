@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#ffffff" />
+  <title>Yönlü mikrofonda frekansla değişen polar desen</title>
+  <desc>Merkezi 0, -10 ve -20 dB halkaları üzerinde 250 Hz'de geniş ve 180 derecede yalnızca yaklaşık 5 dB zayıflayan, 1 kHz'de kardioid (180 derecede -18 dB), 8 kHz'de daha dar (180 derecede -24 dB) polar eğriler.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">Frekansla değişen polar desen</text>
+
+  
+  <circle cx="200" cy="148" r="90" fill="none" stroke="#999999" stroke-width="1.2" />
+  <circle cx="200" cy="148" r="60" fill="none" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3 3" />
+  <circle cx="200" cy="148" r="30" fill="none" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3 3" />
+
+  
+  <line x1="200" y1="58" x2="200" y2="238" stroke="#cccccc" stroke-width="1" />
+  <line x1="110" y1="148" x2="290" y2="148" stroke="#cccccc" stroke-width="1" />
+
+  
+  <text x="200" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">0°</text>
+  <text x="298" y="153" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333333">90°</text>
+  <text x="200" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">180°</text>
+  <text x="102" y="153" text-anchor="end" font-family="sans-serif" font-size="14" fill="#333333">270°</text>
+
+  
+  <text x="268" y="80" font-family="sans-serif" font-size="14" fill="#555555">0 dB</text>
+  <text x="245" y="103" font-family="sans-serif" font-size="14" fill="#555555">-10</text>
+  <text x="223" y="127" font-family="sans-serif" font-size="14" fill="#555555">-20</text>
+
+  
+  <path d="M 200,58 C 250,58 284,96 284,148 C 284,192 246,223 200,223 C 154,223 116,192 116,148 C 116,96 150,58 200,58 Z" fill="none" stroke="#d84315" stroke-width="2.5" stroke-dasharray="7 4" />
+
+  
+  <path d="M 200,58 C 244,58 272,98 272,148 C 272,184 240,198 200,184 C 160,198 128,184 128,148 C 128,98 156,58 200,58 Z" fill="none" stroke="#1565c0" stroke-width="2.8" />
+
+  
+  <path d="M 200,58 C 234,58 260,104 260,148 C 260,174 230,178 200,166 C 170,178 140,174 140,148 C 140,104 166,58 200,58 Z" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-dasharray="3 3" />
+
+  
+  <line x1="30" y1="281" x2="54" y2="281" stroke="#d84315" stroke-width="2.8" stroke-dasharray="6 3" />
+  <text x="60" y="286" font-family="sans-serif" font-size="14" fill="#1a1a1a">250 Hz</text>
+
+  <line x1="150" y1="281" x2="174" y2="281" stroke="#1565c0" stroke-width="2.8" />
+  <text x="180" y="286" font-family="sans-serif" font-size="14" fill="#1a1a1a">1 kHz</text>
+
+  <line x1="262" y1="281" x2="286" y2="281" stroke="#2e7d32" stroke-width="2.8" stroke-dasharray="3 3" />
+  <text x="292" y="286" font-family="sans-serif" font-size="14" fill="#1a1a1a">8 kHz</text>
+</svg>

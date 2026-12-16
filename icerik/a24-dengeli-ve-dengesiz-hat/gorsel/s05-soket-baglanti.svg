@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Üç temaslı giriş soketine takılı fiş kesiti</title>
+  <desc>Üç temaslı bir giriş soketine tek siyah yalıtım halkalı bir fiş takılmıştır. Soketin Uç (+) kontağı fişin uç metaline, Halka (−) ve Gövde (B) kontakları ise fişin aynı kesintisiz uzun gövde metaline temas etmektedir.</desc>
+  <rect width="400" height="220" fill="#ffffff" />
+
+  
+  <rect x="116" y="44" width="256" height="128" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="2" />
+
+  
+  <rect x="20" y="82" width="66" height="52" rx="6" fill="#334155" />
+  <rect x="86" y="92" width="174" height="32" fill="#cbd5e1" stroke="#334155" stroke-width="1.5" />
+  <rect x="260" y="92" width="14" height="32" fill="#0f172a" />
+  <polygon points="274,92 318,92 332,108 318,124 274,124" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+
+  
+  <line x1="302" y1="92" x2="302" y2="34" stroke="#1d4ed8" stroke-width="2.5" />
+  <circle cx="302" cy="92" r="5" fill="#1d4ed8" />
+  <text x="306" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Uç (+)</text>
+
+  
+  <line x1="214" y1="92" x2="214" y2="34" stroke="#0f766e" stroke-width="2.5" />
+  <circle cx="214" cy="92" r="5" fill="#0f766e" />
+  <text x="214" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">Halka (−)</text>
+
+  
+  <line x1="154" y1="124" x2="154" y2="184" stroke="#475569" stroke-width="2.5" />
+  <circle cx="154" cy="124" r="5" fill="#475569" />
+  <text x="154" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">Gövde (B)</text>
+</svg>

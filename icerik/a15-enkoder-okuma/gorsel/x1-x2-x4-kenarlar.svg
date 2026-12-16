@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#ffffff" />
+  <title>Bir elektriksel darbe içinde x1, x2 ve x4 kod çözme kenarları</title>
+  <desc>Tek bir PPR periyodunda AB durumları 10, 11, 01 ve 00 olarak ilerler. x1 yalnız A yükselen kenarında 1 kez, x2 A yükselen ve düşen kenarlarında 2 kez, x4 ise A ve B kanallarının tüm 4 kenarında sayım üretir.</desc>
+
+  <text x="16" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1 darbe (PPR) içinde kenar sayımı</text>
+
+  
+  <text x="117" y="48" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#334155">10</text>
+  <text x="179" y="48" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#334155">11</text>
+  <text x="241" y="48" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#334155">01</text>
+  <text x="303" y="48" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#334155">00</text>
+
+  
+  <line x1="86" y1="54" x2="86" y2="284" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="148" y1="54" x2="148" y2="284" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="210" y1="54" x2="210" y2="284" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="272" y1="54" x2="272" y2="284" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  
+  <text x="16" y="80" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">A</text>
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.5" points="56,88 86,88 86,60 210,60 210,88 334,88" />
+
+  
+  <text x="16" y="124" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b45309">B</text>
+  <polyline fill="none" stroke="#b45309" stroke-width="2.5" points="56,132 148,132 148,104 272,104 272,132 334,132" />
+
+  
+  <text x="86" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">A↑</text>
+  <text x="148" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309">B↑</text>
+  <text x="210" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">A↓</text>
+  <text x="272" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309">B↓</text>
+
+  <line x1="16" y1="168" x2="384" y2="168" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <text x="16" y="198" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">x1</text>
+  <line x1="56" y1="193" x2="334" y2="193" stroke="#e2e8f0" stroke-width="2" />
+  <circle cx="86" cy="193" r="6" fill="#0f766e" />
+  <text x="352" y="198" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">1×</text>
+
+  
+  <text x="16" y="238" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">x2</text>
+  <line x1="56" y1="233" x2="334" y2="233" stroke="#e2e8f0" stroke-width="2" />
+  <circle cx="86" cy="233" r="6" fill="#0f766e" />
+  <circle cx="210" cy="233" r="6" fill="#0f766e" />
+  <text x="352" y="238" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">2×</text>
+
+  
+  <text x="16" y="278" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">x4</text>
+  <line x1="56" y1="273" x2="334" y2="273" stroke="#e2e8f0" stroke-width="2" />
+  <circle cx="86" cy="273" r="6" fill="#0f766e" />
+  <circle cx="148" cy="273" r="6" fill="#0f766e" />
+  <circle cx="210" cy="273" r="6" fill="#0f766e" />
+  <circle cx="272" cy="273" r="6" fill="#0f766e" />
+  <text x="352" y="278" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">4×</text>
+</svg>

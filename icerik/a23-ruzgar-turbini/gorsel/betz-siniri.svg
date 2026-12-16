@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356">
+  <rect x="0" y="0" width="400" height="356" fill="#ffffff"/>
+  <title>Betz akış tüpü ve güç katsayısı eğrisi</title>
+  <desc>Üst bölümde rüzgârın girişte dar bir kesitten v1 hızıyla gelip süpürülen A alanlı rotordan geçerken yavaşladığı ve çıkışta genişleyerek v2 = v1/3 hızına indiği akış tüpü gösterilir. Alt bölümde güç katsayısı Cp'nin çıkış/giriş hız oranı b = v2/v1'e göre değişimi çizilir; eğri b = 0'da 0,50, b = 1/3'te en yüksek değer olan 16/27 (%59,3) ve b = 1'de 0 değerini alır.</desc>
+
+  <!-- Üst başlık -->
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Akış tüpü: hava yavaşlarken genişler</text>
+
+  <!-- Akış tüpü dolgusu -->
+  <path d="M 38,74 C 110,74 140,66 180,64 C 235,61 285,52 362,50 L 362,136 C 285,134 235,125 180,122 C 140,120 110,112 38,112 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Merkez akış okları -->
+  <line x1="50" y1="93" x2="114" y2="93" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="114,88 124,93 114,98" fill="#1d4ed8"/>
+
+  <line x1="252" y1="93" x2="292" y2="93" stroke="#0f766e" stroke-width="2.5"/>
+  <polygon points="292,88 302,93 292,98" fill="#0f766e"/>
+
+  <!-- Rotor diski (süpürülen alan) -->
+  <ellipse cx="180" cy="93" rx="8" ry="29" fill="#cbd5e1" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Üst panel etiketleri -->
+  <text x="82" y="154" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">Giriş: v₁</text>
+  <text x="180" y="154" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Alan A</text>
+  <text x="304" y="154" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f766e">Çıkış: v₂ = v₁/3</text>
+
+  <!-- Ayırıcı -->
+  <line x1="20" y1="170" x2="380" y2="170" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Alt panel: Cp - (v2/v1) grafiği -->
+  <!-- Eksenler -->
+  <line x1="64" y1="304" x2="372" y2="304" stroke="#334155" stroke-width="2"/>
+  <line x1="64" y1="304" x2="64" y2="192" stroke="#334155" stroke-width="2"/>
+
+  <!-- Eksen etiketleri -->
+  <text x="54" y="196" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Cp</text>
+  <text x="56" y="214" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f766e">0,59</text>
+  <text x="56" y="308" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0</text>
+
+  <!-- Betz tepe kılavuz çizgileri -->
+  <line x1="64" y1="209" x2="164" y2="209" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="164" y1="209" x2="164" y2="304" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Cp = 0.5*(1+b)*(1-b^2) kesin eğrisi -->
+  <polyline points="64,224 94,217 124,212 164,209 214,214 274,235 304,252 334,275 364,304" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Tepe noktası -->
+  <circle cx="164" cy="209" r="5" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="176" y="198" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Betz: 16/27 (%59,3)</text>
+
+  <!-- X ekseni değerleri -->
+  <line x1="164" y1="300" x2="164" y2="308" stroke="#0f766e" stroke-width="2"/>
+  <line x1="364" y1="300" x2="364" y2="308" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="324" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="164" y="324" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">1/3</text>
+  <text x="364" y="324" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">1</text>
+
+  <text x="214" y="344" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Çıkış / giriş hız oranı (v₂ / v₁)</text>
+</svg>
+

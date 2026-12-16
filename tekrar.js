@@ -1,5 +1,5 @@
 // "Bugünün tekrarı"nın saf mantığı (DOM yok): düğüm durumu, vadeliler, oturum seçimi (docs/02 §3'ün en küçük hali).
-// Tarayıcıda düz betik olarak, Node'da `import './tekrar.js?v=d79de43708'` ile yüklenir; ikisinde de globalThis.Tekrar. TestMotoru önce yüklenir.
+// Tarayıcıda düz betik olarak, Node'da `import './tekrar.js?v=4670ab167e'` ile yüklenir; ikisinde de globalThis.Tekrar. TestMotoru önce yüklenir.
 // Hata önceliği: en son cevabı yanlış olan soru ("açık hata") oturuma önce girer; doğru cevaplanınca kapanır.
 // shortcut: FSRS yok, sabit [1, 7, 30] gün basamakları, soru düzeyinde zamanlama yok (açık hata yalnız sıra önceliği);
 // kapsar üzerinden örtük tekrar, günlük tavan ayarı, karistirilir çiftleri, "önce görülmemiş soru" tercihi ve yönetici

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242" role="img">
+  <rect width="400" height="242" fill="#ffffff"/>
+  <title>Tek görevli web sunucusu çalışma zaman çizelgesi</title>
+  <desc>Sunucu görevi 0 ile 5 ms arasında kök sayfayı verir, ardından 5 ile 1205 ms arasında POST /api/kalibre işlemini yürütür. 150 ms anında gelen GET /api/durum isteği 1205 ms anında, 400 ms anında sıraya giren WebSocket gönderimi ise 1210 ms anında işlenir.</desc>
+
+  <text x="16" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sunucu görevi zaman çizelgesi</text>
+
+  <line x1="16" y1="62" x2="386" y2="62" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="16" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0 ms</text>
+  <text x="96" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">150 ms</text>
+  <text x="172" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4f46e5">400 ms</text>
+  <text x="298" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">1205 ms</text>
+
+  <line x1="96" y1="58" x2="96" y2="70" stroke="#1e40af" stroke-width="2"/>
+  <line x1="172" y1="58" x2="172" y2="70" stroke="#4f46e5" stroke-width="2"/>
+  <line x1="298" y1="58" x2="298" y2="70" stroke="#475569" stroke-width="1.5"/>
+
+  <rect x="16" y="72" width="22" height="40" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="27" y="97" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">/</text>
+
+  <rect x="42" y="72" width="256" height="40" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="170" y="97" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">POST /api/kalibre (1200 ms)</text>
+
+  <rect x="302" y="72" width="40" height="40" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="322" y="97" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e40af">API</text>
+
+  <rect x="346" y="72" width="40" height="40" rx="4" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="366" y="97" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3730a3">WS</text>
+
+  <rect x="16" y="128" width="370" height="44" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="26" y="147" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">150 ms: GET /api/durum geldi</text>
+  <text x="26" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yanıt 1205 ms anında verildi</text>
+
+  <rect x="16" y="182" width="370" height="44" rx="6" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1"/>
+  <text x="26" y="201" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#312e81">400 ms: WS çerçevesi sıraya girdi</text>
+  <text x="26" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Gönderim 1210 ms anında yapıldı</text>
+</svg>

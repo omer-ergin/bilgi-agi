@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <title>ESP32 ile alt taraf N-kanal MOSFET PWM yük sürme devresi</title>
+  <desc>ESP32 3,3 V PWM çıkışı R_G seri direnci ve R_PD pull-down direnci üzerinden N-kanal MOSFET gate ucuna bağlanır. Drain ile +12 V arasında DC motor ve ters paralel flyback diyodu bulunur. Source, R_PD ve ESP32 aynı ortak GND hattında birleşir. CH1 gate, CH2 drain düğümüne bağlıdır.</desc>
+  <rect width="400" height="320" fill="#ffffff"/>
+
+  <!-- Top +12 V rail -->
+  <text x="294" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">+12 V (Yük)</text>
+  <line x1="246" y1="38" x2="344" y2="38" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="254" cy="38" r="3.5" fill="#1e293b"/>
+
+  <!-- DC Motor on x=254 -->
+  <line x1="254" y1="38" x2="254" y2="58" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="254" cy="84" r="26" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="254" y="90" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle">M</text>
+  <text x="216" y="89" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="end">Motor</text>
+  <line x1="254" y1="110" x2="254" y2="200" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Flyback diode in parallel on x=338 -->
+  <line x1="338" y1="38" x2="338" y2="72" stroke="#1e293b" stroke-width="2"/>
+  <!-- Cathode bar at top -->
+  <line x1="326" y1="72" x2="350" y2="72" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- Triangle pointing up -->
+  <polygon points="338,72 327,94 349,94" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+  <line x1="338" y1="94" x2="338" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <line x1="338" y1="132" x2="254" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="254" cy="132" r="3.5" fill="#1e293b"/>
+  <text x="338" y="152" font-family="sans-serif" font-size="14" fill="#334155" text-anchor="middle">Flyback</text>
+
+  <!-- ESP32 box -->
+  <rect x="14" y="160" width="94" height="72" rx="6" fill="#f1f5f9" stroke="#1e293b" stroke-width="2"/>
+  <text x="61" y="188" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b" text-anchor="middle">ESP32</text>
+  <text x="61" y="212" font-family="sans-serif" font-size="14" fill="#0369a1" text-anchor="middle">3,3 V PWM</text>
+  <line x1="61" y1="232" x2="61" y2="282" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Gate path: R_G and R_PD -->
+  <line x1="108" y1="196" x2="122" y2="196" stroke="#1e293b" stroke-width="2"/>
+  <rect x="122" y="186" width="44" height="20" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="144" y="178" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">R_G</text>
+  <line x1="166" y1="196" x2="224" y2="196" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- R_PD vertical -->
+  <circle cx="182" cy="196" r="3.5" fill="#1e293b"/>
+  <line x1="182" y1="196" x2="182" y2="218" stroke="#1e293b" stroke-width="2"/>
+  <rect x="172" y="218" width="20" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="164" y="244" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="end">R_PD</text>
+  <line x1="182" y1="258" x2="182" y2="282" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- CH1 Gate probe badge -->
+  <rect x="174" y="130" width="52" height="24" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <text x="200" y="147" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1" text-anchor="middle">CH1</text>
+  <line x1="200" y1="154" x2="200" y2="196" stroke="#0369a1" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="200" cy="196" r="3.5" fill="#0369a1"/>
+
+  <!-- CH2 Drain probe badge -->
+  <rect x="278" y="164" width="52" height="24" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="304" y="181" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c" text-anchor="middle">CH2</text>
+  <line x1="278" y1="176" x2="254" y2="176" stroke="#c2410c" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="254" cy="176" r="3.5" fill="#c2410c"/>
+
+  <!-- N-MOSFET symbol -->
+  <line x1="224" y1="196" x2="224" y2="236" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="232" y1="194" x2="232" y2="206" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="232" y1="211" x2="232" y2="223" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="232" y1="228" x2="232" y2="240" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- Drain connection -->
+  <line x1="232" y1="200" x2="254" y2="200" stroke="#1e293b" stroke-width="2"/>
+  <!-- Source + bulk connection -->
+  <line x1="232" y1="217" x2="254" y2="217" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="233,217 242,212 242,222" fill="#1e293b"/>
+  <line x1="232" y1="234" x2="254" y2="234" stroke="#1e293b" stroke-width="2"/>
+  <line x1="254" y1="217" x2="254" y2="282" stroke="#1e293b" stroke-width="2"/>
+  <text x="270" y="224" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">N-MOS</text>
+  <text x="268" y="204" font-family="sans-serif" font-size="14" fill="#475569">D</text>
+  <text x="268" y="252" font-family="sans-serif" font-size="14" fill="#475569">S</text>
+  <text x="210" y="216" font-family="sans-serif" font-size="14" fill="#475569">G</text>
+
+  <!-- Common GND rail -->
+  <line x1="40" y1="282" x2="352" y2="282" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="61" cy="282" r="3.5" fill="#1e293b"/>
+  <circle cx="182" cy="282" r="3.5" fill="#1e293b"/>
+  <circle cx="254" cy="282" r="3.5" fill="#1e293b"/>
+  <text x="200" y="305" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">Ortak GND (prob şaseleri buraya)</text>
+</svg>
+

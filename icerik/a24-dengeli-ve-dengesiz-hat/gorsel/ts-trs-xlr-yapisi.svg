@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 324" width="400" height="324">
+  <title>TS, TRS ve XLR konnektör kontak yapıları</title>
+  <desc>Üstte tek yalıtım halkalı iki temaslı TS fiş, ortada iki yalıtım halkalı üç temaslı TRS fiş, altta kilitli üç pimli XLR konnektör ve kontak görevleri gösterilir.</desc>
+  <rect width="400" height="324" fill="#ffffff" />
+
+  
+  <rect x="12" y="12" width="376" height="90" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="34" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">6,35 mm TS (2 temas)</text>
+  <rect x="24" y="50" width="38" height="30" rx="4" fill="#334155" />
+  <rect x="62" y="57" width="80" height="16" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <rect x="142" y="57" width="8" height="16" fill="#0f172a" />
+  <polygon points="150,57 176,57 184,65 176,73 150,73" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="200" y="60" font-family="sans-serif" font-size="14" fill="#1d4ed8">Uç (T): Sinyal</text>
+  <text x="200" y="82" font-family="sans-serif" font-size="14" fill="#475569">Gövde (S): Dönüş/B</text>
+
+  
+  <rect x="12" y="112" width="376" height="96" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="134" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">6,35 mm TRS (3 temas)</text>
+  <rect x="24" y="152" width="38" height="30" rx="4" fill="#334155" />
+  <rect x="62" y="159" width="46" height="16" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <rect x="108" y="159" width="7" height="16" fill="#0f172a" />
+  <rect x="115" y="159" width="27" height="16" fill="#a7f3d0" stroke="#0f766e" stroke-width="1.5" />
+  <rect x="142" y="159" width="7" height="16" fill="#0f172a" />
+  <polygon points="149,159 176,159 184,167 176,175 149,175" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="200" y="154" font-family="sans-serif" font-size="14" fill="#1d4ed8">Uç (T): Sıcak (+)</text>
+  <text x="200" y="174" font-family="sans-serif" font-size="14" fill="#0f766e">Halka (R): Soğuk (−)</text>
+  <text x="200" y="194" font-family="sans-serif" font-size="14" fill="#475569">Gövde (S): Blendaj</text>
+
+  
+  <rect x="12" y="218" width="376" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="240" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">XLR (3 pim + kilit)</text>
+  <circle cx="104" cy="274" r="28" fill="#e2e8f0" stroke="#334155" stroke-width="2.5" />
+  <circle cx="92" cy="266" r="6" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5" />
+  <circle cx="116" cy="266" r="6" fill="#a7f3d0" stroke="#0f766e" stroke-width="1.5" />
+  <circle cx="104" cy="286" r="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="262" font-family="sans-serif" font-size="14" fill="#0f172a">Sıcak, soğuk, blendaj</text>
+  <text x="200" y="282" font-family="sans-serif" font-size="14" fill="#475569">Mekanik kilitli gövde</text>
+  <text x="200" y="302" font-family="sans-serif" font-size="14" fill="#475569">Pim sırası belgeden</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <rect width="400" height="230" fill="#ffffff"/>
+  <title>Mikrofon ses basıncı penceresi: EIN, SNR, AOP ve dinamik aralık</title>
+  <desc>0 ile 140 dB SPL ekseninde 29 dB SPL öz gürültü tabanı (EIN), 94 dB SPL referansı, 65 dB SNR, 130 dB SPL AOP (%10 THD) ve 101 dB dinamik aralık ilişkisi.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">Bir mikrofonun ses basıncı penceresi</text>
+
+  <!-- Dinamik aralik ust parantezi (29 -> 130 dB SPL: x=96.5 -> 349) -->
+  <text x="223" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1565c0">Dinamik aralık = 101 dB</text>
+  <path d="M 96.5,64 L 96.5,56 L 349,56 L 349,64" fill="none" stroke="#1565c0" stroke-width="2"/>
+
+  <!-- Yatay serit (y=72..112) -->
+  <rect x="24" y="72" width="72.5" height="40" fill="#f5d5d5" stroke="#c62828" stroke-width="1.5"/>
+  <rect x="96.5" y="72" width="162.5" height="40" fill="#d8ebfa" stroke="#1565c0" stroke-width="1.5"/>
+  <rect x="259" y="72" width="90" height="40" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+  <rect x="349" y="72" width="25" height="40" fill="#ffe0b2" stroke="#e65100" stroke-width="1.5"/>
+
+  <text x="60" y="97" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#8e0000">EIN</text>
+  <text x="178" y="97" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0d47a1">SNR = 65 dB</text>
+  <text x="304" y="97" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5e20">+36 dB</text>
+
+  <!-- Eksen ve isaretciler -->
+  <line x1="24" y1="120" x2="374" y2="120" stroke="#333333" stroke-width="2"/>
+  <line x1="24" y1="115" x2="24" y2="126" stroke="#333333" stroke-width="2"/>
+  <line x1="96.5" y1="115" x2="96.5" y2="126" stroke="#c62828" stroke-width="2"/>
+  <line x1="259" y1="68" x2="259" y2="126" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="349" y1="115" x2="349" y2="126" stroke="#e65100" stroke-width="2"/>
+
+  <!-- Degerler -->
+  <text x="24" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">0</text>
+  <text x="96.5" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c62828">29</text>
+  <text x="259" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1a1a">94</text>
+  <text x="349" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#e65100">130</text>
+
+  <!-- Aciklama etiketleri -->
+  <text x="96.5" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8e0000">Öz gürültü</text>
+  <text x="96.5" y="183" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8e0000">tabanı</text>
+
+  <text x="259" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">Referans</text>
+  <text x="259" y="183" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1a1a">(1 Pa)</text>
+
+  <text x="349" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#bf360c">AOP</text>
+  <text x="349" y="183" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#bf360c">(%10 THD)</text>
+
+  <text x="200" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#444444">Eksen birimi: dB SPL (örnek kapsül)</text>
+</svg>
+
