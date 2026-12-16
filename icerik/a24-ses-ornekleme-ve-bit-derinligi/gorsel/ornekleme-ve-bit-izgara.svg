@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+  <title>Örnekleme hızı ve bit derinliğinin zaman ve genlik eksenlerine etkisi</title>
+  <desc>İki panelde sinyal ölçüm ızgarası karşılaştırılır. A panelinde seyrek dikey zaman çizgileri (düşük örnekleme hızı) ve sık yatay genlik çizgileri (yüksek bit derinliği) bulunur. B panelinde sık dikey zaman çizgileri (yüksek örnekleme hızı) ve seyrek yatay genlik çizgileri (düşük bit derinliği) gösterilir.</desc>
+  <rect x="0" y="0" width="400" height="290" fill="#ffffff"/>
+
+  <!-- Panel A -->
+  <rect x="16" y="14" width="368" height="122" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">A: Düşük örnekleme, yüksek bit</text>
+
+  <!-- Yatay genlik cizgileri (sik - yuksek bit) -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="32" y1="48" x2="368" y2="48"/>
+    <line x1="32" y1="59" x2="368" y2="59"/>
+    <line x1="32" y1="70" x2="368" y2="70"/>
+    <line x1="32" y1="81" x2="368" y2="81"/>
+    <line x1="32" y1="92" x2="368" y2="92"/>
+    <line x1="32" y1="103" x2="368" y2="103"/>
+    <line x1="32" y1="114" x2="368" y2="114"/>
+    <line x1="32" y1="124" x2="368" y2="124"/>
+  </g>
+
+  <!-- Dikey zaman cizgileri (seyrek - dusuk ornekleme) -->
+  <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3">
+    <line x1="32" y1="48" x2="32" y2="124"/>
+    <line x1="116" y1="48" x2="116" y2="124"/>
+    <line x1="200" y1="48" x2="200" y2="124"/>
+    <line x1="284" y1="48" x2="284" y2="124"/>
+    <line x1="368" y1="48" x2="368" y2="124"/>
+  </g>
+
+  <!-- Analog dalga ve ornek noktalari -->
+  <path d="M 32 86 Q 116 34, 200 86 T 368 86" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="32" cy="81" r="4.5" fill="#1d4ed8"/>
+  <circle cx="116" cy="59" r="4.5" fill="#1d4ed8"/>
+  <circle cx="200" cy="81" r="4.5" fill="#1d4ed8"/>
+  <circle cx="284" cy="114" r="4.5" fill="#1d4ed8"/>
+  <circle cx="368" cy="81" r="4.5" fill="#1d4ed8"/>
+
+  <!-- Panel B -->
+  <rect x="16" y="152" width="368" height="122" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="174" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">B: Yüksek örnekleme, düşük bit</text>
+
+  <!-- Yatay genlik cizgileri (seyrek - dusuk bit) -->
+  <g stroke="#94a3b8" stroke-width="1.3">
+    <line x1="32" y1="188" x2="368" y2="188"/>
+    <line x1="32" y1="225" x2="368" y2="225"/>
+    <line x1="32" y1="262" x2="368" y2="262"/>
+  </g>
+
+  <!-- Dikey zaman cizgileri (sik - yuksek ornekleme) -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="32" y1="188" x2="32" y2="262"/>
+    <line x1="60" y1="188" x2="60" y2="262"/>
+    <line x1="88" y1="188" x2="88" y2="262"/>
+    <line x1="116" y1="188" x2="116" y2="262"/>
+    <line x1="144" y1="188" x2="144" y2="262"/>
+    <line x1="172" y1="188" x2="172" y2="262"/>
+    <line x1="200" y1="188" x2="200" y2="262"/>
+    <line x1="228" y1="188" x2="228" y2="262"/>
+    <line x1="256" y1="188" x2="256" y2="262"/>
+    <line x1="284" y1="188" x2="284" y2="262"/>
+    <line x1="312" y1="188" x2="312" y2="262"/>
+    <line x1="340" y1="188" x2="340" y2="262"/>
+    <line x1="368" y1="188" x2="368" y2="262"/>
+  </g>
+
+  <!-- Analog dalga ve kaba nicelemeli ornek noktalari -->
+  <path d="M 32 225 Q 116 173, 200 225 T 368 225" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="32" cy="225" r="4" fill="#b91c1c"/>
+  <circle cx="60" cy="225" r="4" fill="#b91c1c"/>
+  <circle cx="88" cy="188" r="4" fill="#b91c1c"/>
+  <circle cx="116" cy="188" r="4" fill="#b91c1c"/>
+  <circle cx="144" cy="188" r="4" fill="#b91c1c"/>
+  <circle cx="172" cy="225" r="4" fill="#b91c1c"/>
+  <circle cx="200" cy="225" r="4" fill="#b91c1c"/>
+  <circle cx="228" cy="225" r="4" fill="#b91c1c"/>
+  <circle cx="256" cy="262" r="4" fill="#b91c1c"/>
+  <circle cx="284" cy="262" r="4" fill="#b91c1c"/>
+  <circle cx="312" cy="262" r="4" fill="#b91c1c"/>
+  <circle cx="340" cy="225" r="4" fill="#b91c1c"/>
+  <circle cx="368" cy="225" r="4" fill="#b91c1c"/>
+</svg>
+

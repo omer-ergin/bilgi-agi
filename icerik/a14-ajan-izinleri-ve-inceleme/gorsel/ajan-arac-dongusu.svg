@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364">
+  <rect x="0" y="0" width="400" height="364" fill="#ffffff" />
+  <title>Ajan araç döngüsü ve izin kapısı</title>
+  <desc>Modelin araç çağrısı önerdiği, çalıştırıcı ortamın izin kapısından geçirdiği, reddedilirse aracın çalışmayıp ret bilgisinin modele geri döndüğü, izin verilirse aracın çalışıp çıktısının yeni bağlam olarak modele geri beslendiği döngü şeması.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="ok-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b83232" />
+    </marker>
+  </defs>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Ajan araç döngüsü ve izin kapısı</text>
+
+  
+  <rect x="44" y="44" width="196" height="58" rx="8" fill="#eef4ff" stroke="#2b5cab" stroke-width="1.5" />
+  <text x="142" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">1. Model karar verir</text>
+  <text x="142" y="86" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Araç çağrısı önerir</text>
+
+  <line x1="142" y1="102" x2="142" y2="121" stroke="#334155" stroke-width="1.8" marker-end="url(#ok)" />
+
+  
+  <rect x="44" y="124" width="196" height="58" rx="8" fill="#fff6e2" stroke="#b56b00" stroke-width="1.5" />
+  <text x="142" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#8a5000">2. İzin kapısı</text>
+  <text x="142" y="166" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Yetki ve onay kontrolü</text>
+
+  
+  <line x1="240" y1="153" x2="261" y2="153" stroke="#b83232" stroke-width="1.8" marker-end="url(#ok-red)" />
+  <rect x="264" y="126" width="122" height="54" rx="8" fill="#fdeeee" stroke="#b83232" stroke-width="1.5" />
+  <text x="325" y="147" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#8f2020">Ret</text>
+  <text x="325" y="167" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Araç çalışmaz</text>
+
+  <path d="M 325 126 L 325 73 L 243 73" fill="none" stroke="#b83232" stroke-width="1.8" marker-end="url(#ok-red)" />
+  <text x="320" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#8f2020">Ret bilgisi</text>
+  <text x="320" y="65" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#8f2020">modele döner</text>
+
+  <line x1="142" y1="182" x2="142" y2="203" stroke="#334155" stroke-width="1.8" marker-end="url(#ok)" />
+  <text x="152" y="198" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#267347">İzinli</text>
+
+  
+  <rect x="44" y="206" width="196" height="58" rx="8" fill="#eef8f1" stroke="#267347" stroke-width="1.5" />
+  <text x="142" y="228" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1c5735">3. Araç çalışır</text>
+  <text x="142" y="248" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Dosya · Komut · Ağ</text>
+
+  <line x1="142" y1="264" x2="142" y2="283" stroke="#334155" stroke-width="1.8" marker-end="url(#ok)" />
+
+  
+  <rect x="44" y="286" width="196" height="58" rx="8" fill="#f3f1fc" stroke="#5a4ca6" stroke-width="1.5" />
+  <text x="142" y="308" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#3f337d">4. Çıktı bağlama döner</text>
+  <text x="142" y="328" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Sonraki adımı etkiler</text>
+
+  
+  <path d="M 44 315 L 18 315 L 18 73 L 41 73" fill="none" stroke="#334155" stroke-width="1.8" marker-end="url(#ok)" />
+</svg>

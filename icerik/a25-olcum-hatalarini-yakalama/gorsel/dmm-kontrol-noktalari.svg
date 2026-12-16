@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290">
+  <rect width="400" height="290" fill="#ffffff"/>
+  <title>Multimetrede ölçümden önce bakılan dört nokta</title>
+  <desc>Bir dijital multimetrenin ön paneli ve dört kontrol noktası: ekran birimi ve pil simgesi, DC/AC mod kadranı, kırmızı prob için VΩ soketi ve siyah prob için COM soketi; akım soketleri uyarı ile işaretli.</desc>
+
+  <!-- Multimetre gövdesi -->
+  <rect x="12" y="18" width="180" height="254" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+  <!-- Ekran -->
+  <rect x="26" y="34" width="152" height="62" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="36" y="54" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">DC</text>
+  <!-- Pil simgesi -->
+  <rect x="138" y="42" width="24" height="12" rx="2" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="162" y="45" width="4" height="6" fill="#b91c1c"/>
+  <text x="36" y="84" font-family="monospace" font-size="22" font-weight="bold" fill="#0f172a">3.29</text>
+  <text x="136" y="84" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1d4ed8">V</text>
+
+  <!-- Kadran -->
+  <circle cx="102" cy="152" r="34" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <line x1="102" y1="152" x2="80" y2="134" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="102" cy="152" r="6" fill="#334155"/>
+  <text x="34" y="132" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">V⎓</text>
+  <text x="142" y="132" font-family="sans-serif" font-size="14" fill="#475569">V~</text>
+  <text x="144" y="176" font-family="sans-serif" font-size="14" fill="#475569">Ω</text>
+  <text x="38" y="176" font-family="sans-serif" font-size="14" fill="#475569">A</text>
+
+  <!-- Soketler -->
+  <circle cx="42" cy="226" r="11" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="42" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">10A</text>
+
+  <circle cx="82" cy="226" r="11" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="82" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">mA</text>
+
+  <circle cx="122" cy="226" r="11" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="122" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">COM</text>
+
+  <circle cx="162" cy="226" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  <text x="162" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">VΩ</text>
+
+  <!-- Sağda 4 kısa kontrol etiketi -->
+  <line x1="178" y1="50" x2="204" y2="50" stroke="#b91c1c" stroke-width="1.8"/>
+  <rect x="204" y="26" width="184" height="48" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="216" y="47" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">1. Pil ve birim</text>
+  <text x="216" y="65" font-family="sans-serif" font-size="14" fill="#334155">mV/V ve pil ikonu</text>
+
+  <line x1="178" y1="138" x2="204" y2="118" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="204" y="92" width="184" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="216" y="113" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">2. Mod ve aralık</text>
+  <text x="216" y="131" font-family="sans-serif" font-size="14" fill="#334155">DC/AC ve kademe</text>
+
+  <line x1="173" y1="226" x2="204" y2="184" stroke="#15803d" stroke-width="1.8"/>
+  <rect x="204" y="158" width="184" height="48" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="216" y="179" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">3. Gerilim soketi</text>
+  <text x="216" y="197" font-family="sans-serif" font-size="14" fill="#334155">Kırmızı VΩ, siyah COM</text>
+
+  <line x1="82" y1="237" x2="204" y2="246" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <rect x="204" y="224" width="184" height="48" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="216" y="245" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">4. Akım soketi</text>
+  <text x="216" y="263" font-family="sans-serif" font-size="14" fill="#334155">Gerilimde boş kalır</text>
+</svg>

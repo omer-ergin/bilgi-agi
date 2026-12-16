@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <title>FSR ve sabit direnç ile gerilim bölücü şeması</title>
+  <desc>Üstte 3,3 V beslemeye bağlı FSR, altta GND'ye bağlı R_sabit direnci ve orta düğümden MCU/ESP32 ADC girişine giden çıkış bağlantısı. Kuvvet arttıkça FSR direnci düşer ve çıkış gerilimi artar.</desc>
+  <rect width="400" height="280" fill="#ffffff"/>
+
+  <!-- Besleme etiketi ve üst hat -->
+  <text x="115" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">3,3 V (V_bes)</text>
+  <line x1="115" y1="36" x2="115" y2="62" stroke="#0f172a" stroke-width="2.2"/>
+
+  <!-- Kuvvet okları -->
+  <text x="26" y="96" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#b91c1c">F</text>
+  <line x1="40" y1="79" x2="70" y2="79" stroke="#b91c1c" stroke-width="2.2"/>
+  <polygon points="75,79 66,74 66,84" fill="#b91c1c"/>
+  <line x1="40" y1="103" x2="70" y2="103" stroke="#b91c1c" stroke-width="2.2"/>
+  <polygon points="75,103 66,98 66,108" fill="#b91c1c"/>
+
+  <!-- FSR kutusu -->
+  <rect x="78" y="62" width="74" height="58" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="115" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">FSR</text>
+
+  <!-- Orta düğüm ve ADC hattı -->
+  <line x1="115" y1="120" x2="115" y2="174" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="115" cy="146" r="4.5" fill="#0f172a"/>
+  <line x1="115" y1="146" x2="225" y2="146" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="188" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">V_çıkış</text>
+
+  <!-- MCU / ADC kutusu -->
+  <rect x="225" y="121" width="152" height="50" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="301" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">MCU / ESP32</text>
+  <text x="301" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">ADC girişi</text>
+
+  <!-- Sabit direnç kutusu -->
+  <rect x="78" y="174" width="74" height="54" rx="4" fill="#fefce8" stroke="#a16207" stroke-width="2.2"/>
+  <text x="115" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#713f12">R_sabit</text>
+
+  <!-- GND -->
+  <line x1="115" y1="228" x2="115" y2="250" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="99" y1="250" x2="131" y2="250" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="105" y1="256" x2="125" y2="256" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="111" y1="262" x2="119" y2="262" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="154" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+
+  <!-- Davranış özet kutuları -->
+  <rect x="225" y="34" width="152" height="72" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+  <text x="301" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#166534">F artar</text>
+  <text x="301" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">R_FSR düşer</text>
+  <text x="301" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#166534">V_çıkış artar</text>
+
+  <rect x="225" y="190" width="152" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="301" y="215" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">Yüksüz (F = 0):</text>
+  <text x="301" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">V_çıkış ≈ 0 V</text>
+</svg>
+

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>0x11 CFG_FS bit alanları ve oku-değiştir-yaz adımları</title>
+  <desc>8 bitlik 0x11 CFG_FS kaydında bit 7 BDU, bit 6 RES, bit 5:4 FS[1:0] ve bit 3:0 RES alanları gösterilir. Mevcut 0x92 değeri 0x30 maskesiyle temizlenerek 0x82 yapılır, ardından 0x20 yerleştirilerek BDU ve RES bozulmadan 0xA2 yazılır.</desc>
+  <rect width="400" height="350" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">0x11 (CFG_FS): oku-değiştir-yaz</text>
+
+  <!-- Bit numaraları -->
+  <g font-size="14" fill="#475569" text-anchor="middle">
+    <text x="42.5" y="52">7</text>
+    <text x="87.5" y="52">6</text>
+    <text x="132.5" y="52">5</text>
+    <text x="177.5" y="52">4</text>
+    <text x="222.5" y="52">3</text>
+    <text x="267.5" y="52">2</text>
+    <text x="312.5" y="52">1</text>
+    <text x="357.5" y="52">0</text>
+  </g>
+
+  <!-- Bit alanları -->
+  <rect x="20" y="60" width="45" height="44" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="42.5" y="87" text-anchor="middle" font-size="14" font-weight="600" fill="#1e3a8a">BDU</text>
+
+  <rect x="65" y="60" width="45" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="87.5" y="87" text-anchor="middle" font-size="14" fill="#334155">RES</text>
+
+  <rect x="110" y="60" width="90" height="44" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="155" y="87" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">FS[1:0]</text>
+
+  <rect x="200" y="60" width="180" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="290" y="87" text-anchor="middle" font-size="14" fill="#334155">RES (ayrılmış)</text>
+
+  <text x="200" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Hedef: FS = 01 (±4 g) → 10 (±8 g)</text>
+
+  <!-- Adım 1 -->
+  <rect x="20" y="142" width="360" height="54" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="34" y="164" font-size="14" font-weight="700" fill="#0f172a">1. Oku: 0x92  (1 0 [01] 0010)</text>
+  <text x="34" y="185" font-size="14" fill="#475569">BDU=1, FS=01, RES=0010 okunur</text>
+
+  <!-- Adım 2 -->
+  <rect x="20" y="208" width="360" height="54" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="34" y="230" font-size="14" font-weight="700" fill="#92400e">2. Temizle (&amp; ~0x30): 0x82</text>
+  <text x="34" y="251" font-size="14" fill="#475569">1 0 [00] 0010 — yalnız FS sıfırlanır</text>
+
+  <!-- Adım 3 -->
+  <rect x="20" y="274" width="360" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="34" y="296" font-size="14" font-weight="700" fill="#065f46">3. Yerleştir (| 0x20) → Yaz: 0xA2</text>
+  <text x="34" y="317" font-size="14" fill="#475569">1 0 [10] 0010 — BDU ve RES korunur</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+  <title>16 bit ve 24 bit dinamik aralık, tepe payı ve örnek analog gürültü sınırı</title>
+  <desc>0 dBFS tavanından aşağı doğru iki sütun karşılaştırılır. Sol sütundaki 16 bit -96 dBFS tabanına iner ve -18 dBFS hizalama seviyesi altında 78 dB temiz aralık kalır. Sağ sütundaki 24 bit teorik olarak -144 dBFS seviyesine uzanır ancak örnek devredeki -110 dBFS analog gürültü tabanı gerçek sınırı belirler ve -18 dBFS altında 92 dB temiz aralık kalır.</desc>
+  <rect x="0" y="0" width="400" height="284" fill="#ffffff"/>
+
+  <!-- Sutun basliklari -->
+  <text x="155" y="26" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">16 bit (~96 dB)</text>
+  <text x="311" y="26" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">24 bit (~144 dB)</text>
+
+  <!-- 0 dBFS tavan cizgisi -->
+  <text x="12" y="46" font-family="sans-serif" font-size="14" fill="#334155">0 dBFS</text>
+  <line x1="82" y1="42" x2="384" y2="42" stroke="#0f172a" stroke-width="1.5"/>
+
+  <!-- -18 dBFS hizalama / tepe payi siniri -->
+  <text x="12" y="72" font-family="sans-serif" font-size="14" fill="#92400e">-18 dBFS</text>
+
+  <!-- Sol sutun: 16 bit -->
+  <rect x="96" y="42" width="118" height="26" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="155" y="60" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#92400e">Tepe payı</text>
+
+  <rect x="96" y="68" width="118" height="108" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="155" y="118" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#1e3a8a">78 dB</text>
+  <text x="155" y="138" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1e3a8a">temiz aralık</text>
+
+  <text x="155" y="194" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#334155">-96 dBFS</text>
+
+  <!-- Sag sutun: 24 bit -->
+  <rect x="252" y="42" width="118" height="26" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="311" y="60" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#92400e">Tepe payı</text>
+
+  <rect x="252" y="68" width="118" height="128" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="311" y="128" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#14532d">92 dB</text>
+  <text x="311" y="148" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#14532d">temiz aralık</text>
+
+  <!-- Ornek analog gurultu siniri cizgisi -->
+  <line x1="82" y1="196" x2="384" y2="196" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="12" y="214" font-family="sans-serif" font-size="14" fill="#b91c1c">-110 dBFS</text>
+
+  <!-- Analog gurultu alti bolge (-110..-144 dBFS) -->
+  <rect x="252" y="196" width="118" height="48" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+  <text x="311" y="217" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#334155">Analog gürültü</text>
+  <text x="311" y="236" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#334155">altında kalır</text>
+
+  <text x="311" y="263" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#334155">-144 dBFS (teorik)</text>
+</svg>
+

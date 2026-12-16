@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 332">
+  <rect width="400" height="332" fill="#ffffff" />
+  <title>Gömülü sistemde debugger iletişim zinciri</title>
+  <desc>Yukarıdan aşağıya dört katmanlı hata ayıklama zinciri: IDE veya terminal, GDB, OpenOCD ve mikrodenetleyici. Aralarında komutlar, TCP GDB sunucusu ve USB ile SWD/JTAG prob bağlantısı bulunur.</desc>
+
+  <rect x="24" y="16" width="352" height="54" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="200" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">IDE veya Terminal</text>
+  <text x="200" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">STM32CubeIDE / ESP-IDF</text>
+
+  <line x1="96" y1="70" x2="96" y2="92" stroke="#475569" stroke-width="2" />
+  <polygon points="90,89 102,89 96,97" fill="#475569" />
+  <text x="112" y="89" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Durak ve adım komutları</text>
+
+  <rect x="24" y="98" width="352" height="54" rx="6" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5" />
+  <text x="200" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">GDB (Hata Ayıklayıcı)</text>
+  <text x="200" y="139" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">ELF sembolleri, satır ↔ adres</text>
+
+  <line x1="96" y1="152" x2="96" y2="174" stroke="#475569" stroke-width="2" />
+  <polygon points="90,171 102,171 96,179" fill="#475569" />
+  <text x="112" y="171" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">TCP (GDB sunucusu)</text>
+
+  <rect x="24" y="180" width="352" height="54" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="200" y="202" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">OpenOCD (Köprü Sunucu)</text>
+  <text x="200" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">Komutları prob protokolüne çevirir</text>
+
+  <line x1="96" y1="234" x2="96" y2="256" stroke="#475569" stroke-width="2" />
+  <polygon points="90,253 102,253 96,261" fill="#475569" />
+  <text x="112" y="253" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">USB → Prob (SWD / JTAG)</text>
+
+  <rect x="24" y="262" width="352" height="54" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="200" y="284" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Mikrodenetleyici (STM32 / ESP32)</text>
+  <text x="200" y="303" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Donanım debug birimi ve bellek</text>
+</svg>

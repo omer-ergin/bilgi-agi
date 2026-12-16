@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 185" width="400" height="185" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>0x18 CTRL_B kayıt bit düzeni</title>
+  <desc>8 bitlik 0x18 CTRL_B kaydı soldan sağa bit 7 EN değeri 1, bit 6:5 RES değeri 01, bit 4:2 ODR[2:0] değeri 011, bit 1:0 MODE değeri 10 olacak şekilde gösterilir; mevcut bayt 0xAE.</desc>
+  <rect width="400" height="185" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">0x18 (CTRL_B) kayıt düzeni</text>
+
+  <!-- Bit numaraları -->
+  <g font-size="14" fill="#475569" text-anchor="middle">
+    <text x="42.5" y="55">7</text>
+    <text x="87.5" y="55">6</text>
+    <text x="132.5" y="55">5</text>
+    <text x="177.5" y="55">4</text>
+    <text x="222.5" y="55">3</text>
+    <text x="267.5" y="55">2</text>
+    <text x="312.5" y="55">1</text>
+    <text x="357.5" y="55">0</text>
+  </g>
+
+  <!-- Bit alanları -->
+  <rect x="20" y="63" width="45" height="42" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="42.5" y="89" text-anchor="middle" font-size="14" font-weight="600" fill="#1e3a8a">EN</text>
+
+  <rect x="65" y="63" width="90" height="42" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="110" y="89" text-anchor="middle" font-size="14" fill="#334155">RES</text>
+
+  <rect x="155" y="63" width="135" height="42" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="222.5" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">ODR[2:0]</text>
+
+  <rect x="290" y="63" width="90" height="42" rx="4" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="335" y="89" text-anchor="middle" font-size="14" font-weight="600" fill="#312e81">MODE</text>
+
+  <!-- Mevcut bit değerleri -->
+  <g stroke="#cbd5e1" stroke-width="1" fill="#f8fafc">
+    <rect x="20" y="113" width="45" height="36" rx="3"/>
+    <rect x="65" y="113" width="45" height="36" rx="3"/>
+    <rect x="110" y="113" width="45" height="36" rx="3"/>
+    <rect x="155" y="113" width="45" height="36" rx="3" fill="#fffbeb" stroke="#d97706"/>
+    <rect x="200" y="113" width="45" height="36" rx="3" fill="#fffbeb" stroke="#d97706"/>
+    <rect x="245" y="113" width="45" height="36" rx="3" fill="#fffbeb" stroke="#d97706"/>
+    <rect x="290" y="113" width="45" height="36" rx="3"/>
+    <rect x="335" y="113" width="45" height="36" rx="3"/>
+  </g>
+  <g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="42.5" y="136">1</text>
+    <text x="87.5" y="136">0</text>
+    <text x="132.5" y="136">1</text>
+    <text x="177.5" y="136" fill="#92400e">0</text>
+    <text x="222.5" y="136" fill="#92400e">1</text>
+    <text x="267.5" y="136" fill="#92400e">1</text>
+    <text x="312.5" y="136">1</text>
+    <text x="357.5" y="136">0</text>
+  </g>
+
+  <text x="200" y="172" text-anchor="middle" font-size="14" fill="#475569">Okunan mevcut değer: 0xAE</text>
+</svg>

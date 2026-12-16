@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 212" width="400" height="212">
+  <rect x="0" y="0" width="400" height="212" fill="#ffffff" />
+  <title>Seri hat akışı zaman çizelgesi</title>
+  <desc>timeout=1.0 s ayarlı bir seri hatta 0.0 s ile 2.2 s arası bayt akışı: 0.0 s ile 0.4 s arasında V=3. baytları gelir; 0.4 s ile 1.6 s arasında hiç bayt gelmez; 1.6 s ile 2.0 s arasında 31\n baytları gelir; 2.0 s sonrası boştur.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111827">Seri hat akışı (timeout = 1.0 s)</text>
+
+  <line x1="28" y1="114" x2="372" y2="114" stroke="#9ca3af" stroke-width="2" />
+  <polygon points="372,109 382,114 372,119" fill="#9ca3af" />
+
+  <line x1="28" y1="68" x2="28" y2="156" stroke="#6b7280" stroke-width="1.5" />
+  <line x1="90" y1="68" x2="90" y2="156" stroke="#6b7280" stroke-width="1.5" />
+  <line x1="276" y1="68" x2="276" y2="156" stroke="#6b7280" stroke-width="1.5" />
+  <line x1="338" y1="68" x2="338" y2="156" stroke="#6b7280" stroke-width="1.5" />
+
+  <rect x="28" y="90" width="62" height="44" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5" />
+  <text x="59" y="117" text-anchor="middle" font-family="monospace" font-size="14" fill="#9a3412">V=3.</text>
+
+  <text x="183" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#6b7280">bayt yok</text>
+
+  <rect x="276" y="90" width="62" height="44" rx="4" fill="#d1fae5" stroke="#059669" stroke-width="1.5" />
+  <text x="307" y="117" text-anchor="middle" font-family="monospace" font-size="14" fill="#065f46">31\n</text>
+
+  <text x="28" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">0.0 s</text>
+  <text x="90" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">0.4 s</text>
+  <text x="276" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">1.6 s</text>
+  <text x="338" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">2.0 s</text>
+</svg>

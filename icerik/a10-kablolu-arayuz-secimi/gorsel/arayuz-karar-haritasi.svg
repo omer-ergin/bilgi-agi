@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>Kablolu arayüzlerin mesafe ve hız konumlandırması</title>
+  <desc>Yatay eksende tipik kablo mesafesi (kart içi, 1-5 m, 10-1200 m), dikey eksende veri hızı (kbit/s, Mbit/s, Gbit/s). Sol bölgedeki tek uçlu arayüzler (SPI, UART, I2C, 1-Wire) kart içi kısa bağlantılarda, sağ bölgedeki diferansiyel arayüzler (USB, Ethernet, CAN, RS-485) kart dışı ve uzun hatlarda yer alır.</desc>
+
+  <text x="200" y="25" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kablolu arayüzler: Mesafe ve hız</text>
+
+  <!-- Regions -->
+  <rect x="68" y="42" width="122" height="210" fill="#fffbeb" />
+  <rect x="190" y="42" width="194" height="210" fill="#eff6ff" />
+  <line x1="190" y1="42" x2="190" y2="252" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" />
+
+  <!-- Region titles -->
+  <text x="129" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Tek uçlu</text>
+  <text x="287" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Diferansiyel</text>
+
+  <!-- Axes -->
+  <line x1="68" y1="42" x2="68" y2="252" stroke="#334155" stroke-width="2" />
+  <line x1="68" y1="252" x2="384" y2="252" stroke="#334155" stroke-width="2" />
+
+  <!-- Y axis labels -->
+  <text x="60" y="96" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Gbit/s</text>
+  <text x="60" y="148" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Mbit/s</text>
+  <text x="60" y="214" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">kbit/s</text>
+
+  <!-- X axis labels -->
+  <text x="129" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Kart içi</text>
+  <text x="230" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">1–5 m</text>
+  <text x="328" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10–1200 m</text>
+  <text x="226" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Tipik kablo mesafesi →</text>
+
+  <!-- Single-ended pills -->
+  <rect x="84" y="114" width="90" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="129" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">SPI</text>
+
+  <rect x="84" y="148" width="90" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="129" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">UART</text>
+
+  <rect x="84" y="182" width="90" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="129" y="200" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">I2C</text>
+
+  <rect x="84" y="216" width="90" height="26" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="129" y="234" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">1-Wire</text>
+
+  <!-- Differential pills -->
+  <rect x="268" y="80" width="102" height="28" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="319" y="99" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Ethernet</text>
+
+  <rect x="198" y="118" width="64" height="28" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="230" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">USB</text>
+
+  <rect x="284" y="164" width="86" height="28" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="327" y="183" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">CAN</text>
+
+  <rect x="284" y="204" width="86" height="28" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="327" y="223" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">RS-485</text>
+</svg>

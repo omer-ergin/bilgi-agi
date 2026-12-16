@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286">
+  <rect width="400" height="286" fill="#ffffff"/>
+  <title>Uzun toprak kablosunun ürettiği sahte çınlama ve kısa toprak yayı farkı</title>
+  <desc>Üstteki osiloskop ekranında uzun timsah klipsli toprak kablosuyla ölçülen hızlı yükselen kenarın ardından belirgin sönümlü çınlama ve aşma görülür. Alttaki ekranda aynı sinyalin kısa toprak yayıyla ölçülen temiz ve düz tepeli kenarı gösterilir.</desc>
+
+  <!-- Üst kutu: Uzun toprak kablosu -->
+  <rect x="14" y="14" width="372" height="124" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Uzun toprak kablosu (geniş halka)</text>
+
+  <!-- Mini osiloskop ızgarası 1 -->
+  <rect x="28" y="46" width="344" height="62" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="28" y1="77" x2="372" y2="77" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="114" y1="46" x2="114" y2="108" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="200" y1="46" x2="200" y2="108" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="286" y1="46" x2="286" y2="108" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Çınlamalı dalga -->
+  <path d="M 34 98 L 96 98 L 106 50 L 116 74 L 128 54 L 140 70 L 154 58 L 168 67 L 184 61 L 200 65 L 220 63 L 364 63"
+        fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="28" y="128" font-family="sans-serif" font-size="14" fill="#991b1b">Kenar ardında sahte çınlama ve aşma</text>
+
+  <!-- Alt kutu: Kısa toprak yayı -->
+  <rect x="14" y="148" width="372" height="124" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="28" y="170" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Kısa toprak yayı (dar halka)</text>
+
+  <!-- Mini osiloskop ızgarası 2 -->
+  <rect x="28" y="180" width="344" height="62" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="28" y1="211" x2="372" y2="211" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="114" y1="180" x2="114" y2="242" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="200" y1="180" x2="200" y2="242" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="286" y1="180" x2="286" y2="242" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Temiz kenarlı dalga -->
+  <path d="M 34 232 L 96 232 L 106 197 L 364 197"
+        fill="none" stroke="#15803d" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="28" y="262" font-family="sans-serif" font-size="14" fill="#166534">Aynı sinyalin gerçek kenarı temiz</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+  <rect x="0" y="0" width="400" height="270" fill="#ffffff"/>
+  <title>Inlay yapısı ve kritik gerilme bölgesi</title>
+  <desc>Bir kumaş parçası içine yerleştirilmiş dikdörtgen RFID inlay, dış çevresinde güvenli dikiş hattı, içte üç sarımlı anten bobini, sağ kenarda sert çip ve çipin üzerinden geçen kırmızı kesikli katlanma ekseni gösteriliyor.</desc>
+
+  <text x="200" y="26" font-family="sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle">Inlay yapısı ve kritik gerilme bölgesi</text>
+
+  <rect x="24" y="42" width="352" height="162" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="38" y="54" width="324" height="138" rx="8" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,5"/>
+
+  <rect x="66" y="72" width="268" height="102" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+
+  <rect x="78" y="82" width="244" height="82" rx="4" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <rect x="86" y="90" width="228" height="66" rx="3" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <rect x="94" y="98" width="212" height="50" rx="2" fill="none" stroke="#b45309" stroke-width="2.5"/>
+
+  <line x1="234" y1="123" x2="246" y2="123" stroke="#b45309" stroke-width="3"/>
+  <line x1="280" y1="123" x2="306" y2="123" stroke="#b45309" stroke-width="3"/>
+  <rect x="246" y="112" width="34" height="22" rx="2" fill="#1e293b"/>
+
+  <ellipse cx="263" cy="123" rx="34" ry="22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="263" y1="44" x2="263" y2="202" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <text x="162" y="128" font-family="sans-serif" font-size="14" font-weight="600" fill="#78350f" text-anchor="middle">Anten bobini</text>
+
+  <line x1="24" y1="226" x2="48" y2="226" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="56" y="231" font-family="sans-serif" font-size="14" fill="#1e293b">Güvenli dikiş</text>
+
+  <rect x="176" y="218" width="18" height="14" rx="2" fill="#1e293b"/>
+  <text x="202" y="231" font-family="sans-serif" font-size="14" fill="#1e293b">Çip ve bağlantı</text>
+
+  <line x1="24" y1="252" x2="48" y2="252" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <text x="56" y="257" font-family="sans-serif" font-size="14" fill="#991b1b">Katlanma ekseni (çipten uzak tut)</text>
+</svg>
+

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 306" width="400" height="306">
+  <rect width="400" height="306" fill="#ffffff" />
+  <title>Hat kapasitansının I2C yükselen kenarına etkisi</title>
+  <desc>4,7 kΩ pull-up dirençli 3,3 V I2C hattında iki yükselen kenar karşılaştırması. Üst grafikte 40 pF kısa kart izinde sinyal yüzde 30 ile yüzde 70 arasını yaklaşık 159 ns sürede geçer ve 300 ns Fast-mode sınırının içinde kalır. Alt grafikte 240 pF 4 m kabloda yükselme süresi yaklaşık 956 ns olur ve 300 ns sınırını aşar.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">I2C yükselen kenar (4,7 kΩ, 3,3 V)</text>
+
+  <!-- Top panel: Short PCB -->
+  <text x="56" y="50" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Kısa kart (40 pF)</text>
+  <text x="376" y="50" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">t_r ≈ 159 ns</text>
+
+  <rect x="56" y="58" width="320" height="82" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="56" y1="88" x2="376" y2="88" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="56" y1="112" x2="376" y2="112" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="48" y="93" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">70%</text>
+  <text x="48" y="117" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">30%</text>
+
+  <path d="M 56 130 Q 65 121, 77 112 Q 99 98, 128 88 Q 165 77, 216 74 L 376 70" fill="none" stroke="#15803d" stroke-width="3" />
+  <circle cx="77" cy="112" r="4" fill="#15803d" />
+  <circle cx="128" cy="88" r="4" fill="#15803d" />
+
+  <!-- Bottom panel: 4 m cable -->
+  <text x="56" y="166" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">4 m kablo (240 pF)</text>
+  <text x="376" y="166" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">t_r ≈ 956 ns</text>
+
+  <rect x="56" y="174" width="320" height="82" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="56" y1="204" x2="376" y2="204" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="56" y1="228" x2="376" y2="228" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="48" y="209" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">70%</text>
+  <text x="48" y="233" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">30%</text>
+
+  <path d="M 56 246 Q 118 237, 185 228 Q 275 218, 376 211" fill="none" stroke="#dc2626" stroke-width="3" />
+  <circle cx="185" cy="228" r="4" fill="#dc2626" />
+
+  <!-- 300 ns Fast-mode limit line across both panels -->
+  <line x1="152" y1="58" x2="152" y2="256" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" />
+
+  <!-- Time ticks -->
+  <text x="56" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="152" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">300 ns</text>
+  <text x="248" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">600</text>
+  <text x="376" y="276" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1000 ns</text>
+
+  <text x="216" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#dc2626">Fast-mode sınırı: t_r ≤ 300 ns</text>
+</svg>

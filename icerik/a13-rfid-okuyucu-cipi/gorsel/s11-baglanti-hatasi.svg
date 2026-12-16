@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect width="400" height="296" fill="#ffffff" />
+  <title>ESP32 ve RC522 bağlantı şeması</title>
+  <desc>ESP32 ile RC522 arasındaki kablolar: 3V3 pini 3.3V pinine, GND pini GND pinine, GPIO18 SCK pini SCK pinine, GPIO23 MOSI pini RC522 MISO pinine, GPIO19 MISO pini RC522 MOSI pinine, GPIO5 CS pini SDA/SS pinine, GPIO22 pini ise RST pinine bağlı.</desc>
+
+  
+  <rect x="18" y="20" width="128" height="256" rx="8" fill="#eef5ff" stroke="#2563eb" stroke-width="2" />
+  <text x="82" y="46" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">ESP32</text>
+
+  <text x="136" y="78" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">3V3</text>
+  <text x="136" y="106" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">GND</text>
+  <text x="136" y="134" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">GPIO18 SCK</text>
+  <text x="136" y="162" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">GPIO23 MOSI</text>
+  <text x="136" y="190" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">GPIO19 MISO</text>
+  <text x="136" y="218" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">GPIO5 CS</text>
+  <text x="136" y="246" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">GPIO22</text>
+
+  
+  <rect x="262" y="20" width="120" height="256" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="322" y="46" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#065f46">RC522</text>
+
+  <text x="274" y="78" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">3.3V</text>
+  <text x="274" y="106" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">GND</text>
+  <text x="274" y="134" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">SCK</text>
+  <text x="274" y="162" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">MOSI</text>
+  <text x="274" y="190" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">MISO</text>
+  <text x="274" y="218" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">SDA/SS</text>
+  <text x="274" y="246" text-anchor="start" font-family="sans-serif" font-size="14" fill="#111827">RST</text>
+
+  
+  <line x1="146" y1="73" x2="262" y2="73" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="146" y1="101" x2="262" y2="101" stroke="#374151" stroke-width="2.5" />
+  <line x1="146" y1="129" x2="262" y2="129" stroke="#2563eb" stroke-width="2.2" />
+  <line x1="146" y1="157" x2="262" y2="185" stroke="#2563eb" stroke-width="2.2" />
+  <line x1="146" y1="185" x2="262" y2="157" stroke="#0891b2" stroke-width="2.2" />
+  <line x1="146" y1="213" x2="262" y2="213" stroke="#2563eb" stroke-width="2.2" />
+  <line x1="146" y1="241" x2="262" y2="241" stroke="#d97706" stroke-width="2.2" />
+</svg>

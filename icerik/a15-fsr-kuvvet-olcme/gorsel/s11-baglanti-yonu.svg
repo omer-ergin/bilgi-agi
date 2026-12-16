@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265">
+  <title>Sabit direnç üstte, FSR altta gerilim bölücü şeması</title>
+  <desc>Üstte 3,3 V besleme ile orta düğüm arasında 10 kΩ sabit direnç, altta orta düğüm ile GND arasında üzerine F kuvveti uygulanan FSR bağlıdır. Orta düğüm V_çıkış olarak ADC girişine gider.</desc>
+  <rect width="400" height="265" fill="#ffffff" />
+
+  
+  <text x="125" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">3,3 V</text>
+  <line x1="125" y1="34" x2="125" y2="56" stroke="#0f172a" stroke-width="2.2" />
+
+  
+  <rect x="88" y="56" width="74" height="52" rx="4" fill="#fefce8" stroke="#a16207" stroke-width="2.2" />
+  <text x="125" y="87" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#713f12">10 kΩ</text>
+
+  
+  <line x1="125" y1="108" x2="125" y2="162" stroke="#0f172a" stroke-width="2.2" />
+  <circle cx="125" cy="135" r="4.5" fill="#0f172a" />
+  <line x1="125" y1="135" x2="235" y2="135" stroke="#0f172a" stroke-width="2.2" />
+  <text x="180" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">V_çıkış</text>
+
+  <rect x="235" y="112" width="140" height="46" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="305" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">ADC girişi</text>
+
+  
+  <text x="30" y="194" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#b91c1c">F</text>
+  <line x1="46" y1="178" x2="78" y2="178" stroke="#b91c1c" stroke-width="2.2" />
+  <polygon points="84,178 74,173 74,183" fill="#b91c1c" />
+  <line x1="46" y1="200" x2="78" y2="200" stroke="#b91c1c" stroke-width="2.2" />
+  <polygon points="84,200 74,195 74,205" fill="#b91c1c" />
+
+  
+  <rect x="88" y="162" width="74" height="54" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.2" />
+  <text x="125" y="194" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">FSR</text>
+
+  
+  <line x1="125" y1="216" x2="125" y2="238" stroke="#0f172a" stroke-width="2.2" />
+  <line x1="109" y1="238" x2="141" y2="238" stroke="#0f172a" stroke-width="2.2" />
+  <line x1="115" y1="244" x2="135" y2="244" stroke="#0f172a" stroke-width="2.2" />
+  <line x1="121" y1="250" x2="129" y2="250" stroke="#0f172a" stroke-width="2.2" />
+  <text x="164" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+</svg>

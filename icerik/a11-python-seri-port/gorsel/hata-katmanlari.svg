@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 332" width="400" height="332">
+  <rect x="0" y="0" width="400" height="332" fill="#ffffff" />
+  <title>Seri port okumada iki katmanlı hata yönetimi</title>
+  <desc>Dış katman with Serial bloğunda bağlantı hatalarını (SerialException, OSError) yakalayıp portu kapatır, bekler ve yeniden açar. İç döngü tek satır hatalarını (boş bayt, eksik satır sonu, UnicodeDecodeError, ValueError) kaydedip portu kapatmadan devam eder. En altta KeyboardInterrupt temiz kapanışı sağlar.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111827">İki katmanlı hata yönetimi</text>
+
+  <rect x="16" y="44" width="368" height="224" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="32" y="70" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Dış katman: Bağlantı (with Serial)</text>
+
+  <rect x="32" y="84" width="336" height="114" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="2" />
+  <text x="46" y="108" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">İç döngü: Tek satır</text>
+  <text x="46" y="134" font-family="sans-serif" font-size="14" fill="#1f2937">• b"" veya \n eksik → atla</text>
+  <text x="46" y="158" font-family="sans-serif" font-size="14" fill="#1f2937">• UnicodeDecodeError / ValueError</text>
+  <text x="46" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">→ Kaydet, okumaya devam et</text>
+
+  <text x="32" y="224" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">SerialException / OSError:</text>
+  <text x="32" y="248" font-family="sans-serif" font-size="14" fill="#1f2937">Portu kapat, bekle, yeniden aç</text>
+
+  <rect x="16" y="280" width="368" height="36" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+  <text x="200" y="303" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">KeyboardInterrupt → kapat ve çık</text>
+</svg>

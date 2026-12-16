@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Tek büyük görev ile küçük adımlara bölünmüş akışın karşılaştırması</title>
+  <desc id="d2">Üst kutuda tek büyük görev çok dosyada karışık fark, zor inceleme ve zor geri alma üretir. Alt kutuda iş iki küçük adıma bölünür ve her adım ayrı test edilip commit edilir.</desc>
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+  </defs>
+
+  <rect width="400" height="340" fill="#ffffff" />
+
+  
+  <rect x="14" y="14" width="372" height="128" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="28" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Tek büyük görev</text>
+
+  <rect x="28" y="54" width="90" height="48" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.5" />
+  <text x="73" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Geniş</text>
+  <text x="73" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">görev</text>
+
+  <line x1="120" y1="78" x2="136" y2="78" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-red)" />
+
+  <rect x="138" y="54" width="106" height="48" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.5" />
+  <text x="191" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Çok dosya,</text>
+  <text x="191" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">karışık fark</text>
+
+  <line x1="246" y1="78" x2="262" y2="78" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-red)" />
+
+  <rect x="264" y="54" width="108" height="48" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.5" />
+  <text x="318" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Zor inceleme</text>
+  <text x="318" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">ve geri alma</text>
+
+  <text x="28" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Tek hata tüm değişikliği riske atar.</text>
+
+  
+  <rect x="14" y="158" width="372" height="168" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <text x="28" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#166534">Küçük, doğrulanabilir adımlar</text>
+
+  
+  <rect x="28" y="198" width="154" height="36" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="1.5" />
+  <text x="105" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">1. Çekirdek mantık</text>
+
+  <line x1="184" y1="216" x2="200" y2="216" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-green)" />
+
+  <rect x="202" y="198" width="76" height="36" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="1.5" />
+  <text x="240" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">Test</text>
+
+  <line x1="280" y1="216" x2="296" y2="216" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-green)" />
+
+  <rect x="298" y="198" width="74" height="36" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="1.5" />
+  <text x="335" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">Commit</text>
+
+  
+  <rect x="28" y="246" width="154" height="36" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="1.5" />
+  <text x="105" y="269" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">2. Çağrı noktası</text>
+
+  <line x1="184" y1="264" x2="200" y2="264" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-green)" />
+
+  <rect x="202" y="246" width="76" height="36" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="1.5" />
+  <text x="240" y="269" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">Test</text>
+
+  <line x1="280" y1="264" x2="296" y2="264" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-green)" />
+
+  <rect x="298" y="246" width="74" height="36" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="1.5" />
+  <text x="335" y="269" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">Commit</text>
+
+  <text x="28" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">Her adım küçük fark üretir, kolay döner.</text>
+</svg>

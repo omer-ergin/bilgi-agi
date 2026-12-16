@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352">
+  <rect width="400" height="352" fill="#ffffff"/>
+  <title>İki noktalı doğru ve kalan hata grafiği</title>
+  <desc>Üst panelde 100 ile 900 ADC arasında yukarı doğru bükülen gerçek sensör eğrisi ile uç noktaları bağlayan iki noktalı düz doğru görülüyor. Alt panelde ise aynı modelin kalan hatası uçlarda sıfır, 500 ve 700 ADC dolayında +2,1 N tepe yapan bir yay oluşturuyor.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sensör tepkisi ve iki noktalı doğru</text>
+  <text x="14" y="46" font-family="sans-serif" font-size="14" fill="#475569">Kuvvet (N)</text>
+
+  <line x1="60" y1="50" x2="60" y2="158" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="60" y1="158" x2="370" y2="158" stroke="#64748b" stroke-width="1.5"/>
+
+  <text x="52" y="55" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">9</text>
+  <text x="52" y="103" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">5</text>
+  <text x="52" y="162" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+
+  <line x1="60" y1="146" x2="364" y2="50" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <path d="M 60,146 Q 212,130 288,99 T 364,50" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+
+  <line x1="212" y1="98" x2="212" y2="123" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="220" y="114" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">+2,1 N</text>
+
+  <circle cx="60" cy="146" r="4" fill="#1d4ed8"/>
+  <circle cx="136" cy="136" r="4" fill="#1d4ed8"/>
+  <circle cx="212" cy="123" r="4" fill="#1d4ed8"/>
+  <circle cx="288" cy="99" r="4" fill="#1d4ed8"/>
+  <circle cx="326" cy="79" r="4" fill="#1d4ed8"/>
+  <circle cx="364" cy="50" r="4" fill="#1d4ed8"/>
+
+  <text x="82" y="84" font-family="sans-serif" font-size="14" fill="#dc2626">İki noktalı doğru</text>
+  <text x="242" y="148" font-family="sans-serif" font-size="14" fill="#1d4ed8">Gerçek tepki</text>
+
+  <line x1="24" y1="180" x2="376" y2="180" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <text x="200" y="204" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Kalan hata (model − referans)</text>
+
+  <line x1="60" y1="222" x2="60" y2="304" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="60" y1="296" x2="370" y2="296" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <text x="52" y="236" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">+2</text>
+  <text x="52" y="301" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+
+  <line x1="136" y1="296" x2="136" y2="260" stroke="#fca5a5" stroke-width="2"/>
+  <line x1="212" y1="296" x2="212" y2="233" stroke="#fca5a5" stroke-width="2"/>
+  <line x1="288" y1="296" x2="288" y2="233" stroke="#fca5a5" stroke-width="2"/>
+  <line x1="326" y1="296" x2="326" y2="254" stroke="#fca5a5" stroke-width="2"/>
+
+  <path d="M 60,296 C 110,275 168,233 212,233 C 256,233 272,233 288,233 C 314,233 340,268 364,296" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+
+  <circle cx="60" cy="296" r="4" fill="#dc2626"/>
+  <circle cx="136" cy="260" r="4" fill="#dc2626"/>
+  <circle cx="212" cy="233" r="4" fill="#dc2626"/>
+  <circle cx="288" cy="233" r="4" fill="#dc2626"/>
+  <circle cx="326" cy="254" r="4" fill="#dc2626"/>
+  <circle cx="364" cy="296" r="4" fill="#dc2626"/>
+
+  <text x="60" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">100</text>
+  <text x="212" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">500</text>
+  <text x="364" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">900</text>
+  <text x="212" y="340" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Ham değer (ADC)</text>
+</svg>
+

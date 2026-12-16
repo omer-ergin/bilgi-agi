@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356">
+  <rect x="0" y="0" width="400" height="356" fill="#ffffff" />
+  <title>readline çağrısının zaman aşımına göre üç sonucu</title>
+  <desc>timeout=1.0 s iken readline çağrısının üç davranışı: 1) \n erken gelirse beklemeden tam satır b"23.4\r\n" döner; 2) hiç bayt gelmezse 1.0 s sessizlik sonunda b"" döner; 3) satır yarıda durursa son bayttan sonra 1.0 s sessizlik geçince b"23." döner, daha sonra gelen 4\n bir sonraki çağrıda okunur.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111827">readline() ve timeout = 1.0 s</text>
+
+  <text x="20" y="54" font-family="sans-serif" font-size="14" fill="#4b5563">Zaman akışı</text>
+  <text x="319" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Dönen</text>
+
+  <text x="20" y="82" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">1) \n gelir (beklemeden döner)</text>
+  <line x1="20" y1="108" x2="240" y2="108" stroke="#d1d5db" stroke-width="2" />
+  <rect x="20" y="92" width="106" height="32" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.5" />
+  <text x="73" y="113" text-anchor="middle" font-family="monospace" font-size="14" fill="#065f46">23.4\r\n</text>
+  <circle cx="126" cy="108" r="5" fill="#059669" />
+  <rect x="254" y="92" width="130" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="319" y="113" text-anchor="middle" font-family="monospace" font-size="14" fill="#065f46">b"23.4\r\n"</text>
+
+  <text x="20" y="156" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4b5563">2) Hiç bayt yok (1.0 s sessizlik)</text>
+  <line x1="20" y1="180" x2="130" y2="180" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4" />
+  <circle cx="130" cy="180" r="5" fill="#d97706" />
+  <text x="75" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">1.0 s sessizlik</text>
+  <rect x="254" y="164" width="130" height="32" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="319" y="185" text-anchor="middle" font-family="monospace" font-size="14" fill="#92400e">b""</text>
+
+  <text x="20" y="236" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">3) Yarıda durur (son bayttan +1.0 s)</text>
+  <rect x="20" y="248" width="52" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5" />
+  <text x="46" y="269" text-anchor="middle" font-family="monospace" font-size="14" fill="#9a3412">23.</text>
+  <line x1="72" y1="264" x2="182" y2="264" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4" />
+  <circle cx="182" cy="264" r="5" fill="#dc2626" />
+  <text x="127" y="300" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">1.0 s sessizlik</text>
+  <rect x="194" y="248" width="48" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" />
+  <text x="218" y="269" text-anchor="middle" font-family="monospace" font-size="14" fill="#4b5563">4\n</text>
+  <rect x="254" y="248" width="130" height="32" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="319" y="269" text-anchor="middle" font-family="monospace" font-size="14" fill="#991b1b">b"23."</text>
+
+  <text x="200" y="336" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">Kalan 4\n bir sonraki çağrıda gelir</text>
+</svg>

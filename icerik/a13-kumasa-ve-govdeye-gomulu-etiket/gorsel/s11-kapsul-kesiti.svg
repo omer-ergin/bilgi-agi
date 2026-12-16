@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 238" width="400" height="238">
+  <rect x="0" y="0" width="400" height="238" fill="#ffffff" />
+  <title>Silikon gövde prototipi kesit incelemesi</title>
+  <desc>Gri dikdörtgen silikon gövde kesitinin dikey ortasında yatay bir inlay taşıyıcısı, üzerinde bakır renkli anten bobini kesitleri ve merkezde koyu renkli çip yer alıyor. Üst ve alt silikon duvar kalınlıkları eşit, iç yüzeyler düz ve bobinler gövde içinde. Ancak sağ dış kenardan içeri doğru uzanan ve doğrudan sağdaki bakır bobin kesitlerine değen beyaz bir hava boşluğu görülüyor.</desc>
+
+  <text x="200" y="26" font-family="sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle">Silikon gövde prototipi (kesit)</text>
+
+  <rect x="30" y="44" width="340" height="114" rx="14" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
+
+  <rect x="76" y="94" width="224" height="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" />
+  <rect x="88" y="97" width="6" height="8" fill="#b45309" />
+  <rect x="98" y="97" width="6" height="8" fill="#b45309" />
+  <rect x="108" y="97" width="6" height="8" fill="#b45309" />
+  <rect x="172" y="95" width="32" height="12" rx="1" fill="#1e293b" />
+  <rect x="264" y="97" width="6" height="8" fill="#b45309" />
+  <rect x="274" y="97" width="6" height="8" fill="#b45309" />
+  <rect x="284" y="97" width="6" height="8" fill="#b45309" />
+
+  <path d="M 370 90 L 320 90 Q 290 84 282 101 Q 290 118 320 112 L 370 112 Z" fill="#ffffff" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" />
+
+  <rect x="30" y="176" width="16" height="14" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+  <text x="54" y="188" font-family="sans-serif" font-size="14" fill="#1e293b">Silikon gövde</text>
+
+  <rect x="174" y="176" width="16" height="14" rx="2" fill="#b45309" />
+  <text x="198" y="188" font-family="sans-serif" font-size="14" fill="#1e293b">Anten bobini</text>
+
+  <rect x="308" y="176" width="16" height="14" rx="2" fill="#1e293b" />
+  <text x="332" y="188" font-family="sans-serif" font-size="14" fill="#1e293b">Çip</text>
+
+  <rect x="30" y="206" width="16" height="14" rx="2" fill="#ffffff" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2" />
+  <text x="54" y="218" font-family="sans-serif" font-size="14" fill="#991b1b">Hava boşluğu</text>
+</svg>

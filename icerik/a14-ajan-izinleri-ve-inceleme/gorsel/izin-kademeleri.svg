@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330">
+  <rect x="0" y="0" width="400" height="330" fill="#ffffff" />
+  <title>En az yetki için üç izin kademesi</title>
+  <desc>Otomatik izin verilen salt okunur yerel işlemler, insan onayına bağlanan kod çalıştırma ve dış etkili işlemler ile erişimi kapalı tutulan yasak kaynaklar arasındaki ayrımı gösteren üç kademeli şema.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">En az yetki: üç izin kademesi</text>
+
+  
+  <rect x="18" y="44" width="364" height="82" rx="8" fill="#eef8f1" stroke="#267347" stroke-width="1.5" />
+  <rect x="18" y="44" width="6" height="82" rx="3" fill="#267347" />
+  <text x="36" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1c5735">1. Otomatik izin (salt okunur)</text>
+  <text x="36" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Proje içi okuma, arama, git diff</text>
+  <text x="36" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Gizli dosyalar kapsam dışı kalır</text>
+
+  
+  <rect x="18" y="138" width="364" height="82" rx="8" fill="#fff6e2" stroke="#b56b00" stroke-width="1.5" />
+  <rect x="18" y="138" width="6" height="82" rx="3" fill="#b56b00" />
+  <text x="36" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#8a5000">2. İnsan onayı (komut / dış etki)</text>
+  <text x="36" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Test/komut, silme, paket, git push</text>
+  <text x="36" y="204" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yayınlama ve dış API yazma isteği</text>
+
+  
+  <rect x="18" y="232" width="364" height="82" rx="8" fill="#fdeeee" stroke="#b83232" stroke-width="1.5" />
+  <rect x="18" y="232" width="6" height="82" rx="3" fill="#b83232" />
+  <text x="36" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#8f2020">3. Yasak / izole (erişim kapalı)</text>
+  <text x="36" y="278" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Üretim veritabanı ve canlı cihaz</text>
+  <text x="36" y="298" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Gizli anahtar, ortak dal force push</text>
+</svg>

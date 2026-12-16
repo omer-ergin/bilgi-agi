@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+  <rect width="400" height="284" fill="#ffffff" />
+  <title>Osiloskop ve lojik analizör görünümü karşılaştırması</title>
+  <desc>Üstte yavaş yükselen ve tepe noktasında çınlama yapan analog sinyal ile eşik çizgisi; altta aynı sinyalin lojik analizörde keskin 0 ve 1 kare dalgasına dönüşmüş hâli, örnekleme noktaları ve çözümleyici çıkışı.</desc>
+
+  <text x="16" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Osiloskop (analog gerilim)</text>
+
+  <rect x="52" y="40" width="332" height="88" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="46" y="61" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">3,3 V</text>
+  <text x="46" y="121" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0 V</text>
+
+  <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2,3">
+    <line x1="76" y1="40" x2="76" y2="228" />
+    <line x1="112" y1="40" x2="112" y2="228" />
+    <line x1="148" y1="40" x2="148" y2="228" />
+    <line x1="184" y1="40" x2="184" y2="228" />
+    <line x1="220" y1="40" x2="220" y2="228" />
+    <line x1="256" y1="40" x2="256" y2="228" />
+    <line x1="292" y1="40" x2="292" y2="228" />
+    <line x1="328" y1="40" x2="328" y2="228" />
+    <line x1="364" y1="40" x2="364" y2="228" />
+  </g>
+
+  <line x1="52" y1="88" x2="384" y2="88" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="378" y="81" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b45309">Eşik</text>
+
+  <path d="M 56 116 L 94 116 C 110 116 118 96 134 74 C 146 58 156 50 166 47 C 174 45 178 63 188 53 C 196 47 202 60 212 56 L 264 56 C 272 56 278 112 288 120 C 296 124 302 113 312 116 L 380 116" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round" />
+
+  <text x="16" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Lojik analizör (0 / 1 eşikleme)</text>
+
+  <rect x="52" y="166" width="332" height="62" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="46" y="185" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">1</text>
+  <text x="46" y="221" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0</text>
+
+  <polyline points="56,216 148,216 148,180 292,180 292,216 380,216" fill="none" stroke="#059669" stroke-width="2.5" />
+
+  <g fill="#047857">
+    <circle cx="76" cy="216" r="3.5" />
+    <circle cx="112" cy="216" r="3.5" />
+    <circle cx="148" cy="180" r="3.5" />
+    <circle cx="184" cy="180" r="3.5" />
+    <circle cx="220" cy="180" r="3.5" />
+    <circle cx="256" cy="180" r="3.5" />
+    <circle cx="292" cy="216" r="3.5" />
+    <circle cx="328" cy="216" r="3.5" />
+    <circle cx="364" cy="216" r="3.5" />
+  </g>
+
+  <rect x="52" y="236" width="332" height="32" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="1" />
+  <text x="218" y="257" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#065f46">Çözümleyici çıkışı: temiz 0 → 1 → 0</text>
+</svg>

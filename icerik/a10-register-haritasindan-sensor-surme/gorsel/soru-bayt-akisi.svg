@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 185" width="400" height="185" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>16-bit sıcaklık sensörü veri kayıtları</title>
+  <desc>0x3B TEMP_H kaydında 0xFF, 0x3C TEMP_L kaydında 0x9C değeri görülür. Veri biçimi ikiye tümleyen ve ölçek 0,25 °C/LSB olarak verilir.</desc>
+  <rect width="400" height="185" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Sıcaklık veri kayıtları (16-bit)</text>
+
+  <rect x="24" y="48" width="164" height="64" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="106" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">0x3B  TEMP_H</text>
+  <text x="106" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">0xFF</text>
+
+  <rect x="212" y="48" width="164" height="64" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="294" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">0x3C  TEMP_L</text>
+  <text x="294" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">0x9C</text>
+
+  <rect x="24" y="128" width="352" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="200" y="153" text-anchor="middle" font-size="14" fill="#334155">Biçim: ikiye tümleyen  |  0,25 °C/LSB</text>
+</svg>

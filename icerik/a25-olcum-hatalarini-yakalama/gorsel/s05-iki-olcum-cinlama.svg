@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 272" width="400" height="272">
+  <rect width="400" height="272" fill="#ffffff"/>
+  <title>Aynı saat hattında iki farklı toprak bağlantısıyla alınan osiloskop kayıtları</title>
+  <desc>Üstteki Ölçüm A ekranında 15 cm timsah klipsle alınan yükselen kenarın ardından belirgin sönümlü salınımlar görülür. Alttaki Ölçüm B ekranında kısa toprak yayıyla alınan yükselen kenarın ardından da neredeyse aynı genlik ve sıklıkta sönümlü salınımlar sürer.</desc>
+
+  <!-- Ölçüm A -->
+  <rect x="14" y="14" width="372" height="116" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ölçüm A — 15 cm timsah klips</text>
+  <rect x="28" y="48" width="344" height="68" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="28" y1="82" x2="372" y2="82" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="114" y1="48" x2="114" y2="116" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="200" y1="48" x2="200" y2="116" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="286" y1="48" x2="286" y2="116" stroke="#e2e8f0" stroke-width="1"/>
+  <path d="M 34 104 L 94 104 L 104 54 L 116 80 L 128 58 L 142 76 L 156 61 L 172 72 L 188 64 L 206 69 L 224 66 L 364 66"
+        fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- Ölçüm B -->
+  <rect x="14" y="142" width="372" height="116" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="28" y="166" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ölçüm B — Kısa toprak yayı</text>
+  <rect x="28" y="176" width="344" height="68" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="28" y1="210" x2="372" y2="210" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="114" y1="176" x2="114" y2="244" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="200" y1="176" x2="200" y2="244" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="286" y1="176" x2="286" y2="244" stroke="#e2e8f0" stroke-width="1"/>
+  <path d="M 34 232 L 94 232 L 104 183 L 116 207 L 128 187 L 142 203 L 156 190 L 172 200 L 188 192 L 206 197 L 224 194 L 364 194"
+        fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>

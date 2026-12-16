@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.72',
+    tarih: '2026-12-16',
+    baslik: '16 yeni ders',
+    maddeler: [
+      'Gömülü ve haberleşme: kablolu arayüz seçimi, register haritasından sensör sürme, lojik analizör ve debugger, Python ile seri port, Wi-Fi ve HTTP isteği, systemd servis dosyası.',
+      'Ölçüm ve sensör: ölçümde sık hatalar, doğrusallaştırma ve çok noktalı kalibrasyon, FSR ile kuvvet ölçme, ses için örnekleme hızı ve bit derinliği.',
+      'RFID: 13,56 MHz okuyucu çipi, kumaşa ve gövdeye gömülü etiket. Enerji ve mekanik: enerji depolama yöntemleri, soğutucu metalleri.',
+      'Yapay zekâ ile çalışma: kodlama asistanına görev tanımlama, ajan izinleri ve inceleme.',
+    ],
+  },
+  {
     no: '1.71',
     tarih: '2026-12-16',
     baslik: '11 yeni ders, düzeltmeler',

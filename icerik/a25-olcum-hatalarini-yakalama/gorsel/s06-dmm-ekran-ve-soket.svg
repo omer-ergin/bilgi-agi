@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292" width="400" height="292">
+  <rect width="400" height="292" fill="#ffffff"/>
+  <title>Ölçüm öncesi hazırlanan multimetrenin ön paneli</title>
+  <desc>Dijital multimetre ekranında DC simgesi, 0.000 sayısı ve V birimi görünür; pil uyarı simgesi yanmıyor. Seçici kadran V⎓ konumunda. Alttaki dört soketten siyah kablo COM soketinde, kırmızı kablo 10A soketinde takılı; mA ve VΩ soketleri boş.</desc>
+
+  <!-- Multimetre gövdesi -->
+  <rect x="86" y="14" width="228" height="248" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+
+  <!-- Ekran -->
+  <rect x="106" y="28" width="188" height="60" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="118" y="48" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">DC</text>
+  <text x="118" y="78" font-family="monospace" font-size="24" font-weight="bold" fill="#0f172a">0.000</text>
+  <text x="262" y="78" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0f172a">V</text>
+
+  <!-- Kadran -->
+  <circle cx="200" cy="140" r="34" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <line x1="200" y1="140" x2="178" y2="122" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="200" cy="140" r="6" fill="#334155"/>
+  <text x="130" y="122" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">V⎓</text>
+  <text x="242" y="122" font-family="sans-serif" font-size="14" fill="#475569">V~</text>
+  <text x="244" y="164" font-family="sans-serif" font-size="14" fill="#475569">Ω</text>
+  <text x="134" y="164" font-family="sans-serif" font-size="14" fill="#475569">A</text>
+
+  <!-- Soket etiketleri (soketlerin üstünde, çakışmasız) -->
+  <text x="122" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">10A</text>
+  <text x="174" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">mA</text>
+  <text x="226" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">COM</text>
+  <text x="278" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">VΩ</text>
+
+  <!-- Soketler -->
+  <!-- 10A: KIRMIZI FİŞ TAKILI -->
+  <circle cx="122" cy="228" r="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2.2"/>
+  <circle cx="122" cy="228" r="5" fill="#fecaca"/>
+  <path d="M 122 241 L 122 268 L 76 268" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- mA: boş -->
+  <circle cx="174" cy="228" r="13" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+
+  <!-- COM: SİYAH FİŞ TAKILI -->
+  <circle cx="226" cy="228" r="13" fill="#0f172a" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="226" cy="228" r="5" fill="#94a3b8"/>
+  <path d="M 226 241 L 226 268 L 324 268" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- VΩ: boş -->
+  <circle cx="278" cy="228" r="13" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+
+  <!-- Kablo renk etiketleri -->
+  <text x="44" y="273" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Kırmızı</text>
+  <text x="358" y="273" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Siyah</text>
+</svg>

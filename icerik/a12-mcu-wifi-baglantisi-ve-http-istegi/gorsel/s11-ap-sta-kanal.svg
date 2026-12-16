@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236" role="img">
+  <title>Planlanan AP+STA kurulum şeması</title>
+  <desc>Solda Cihaz AP kutusunda Kanal 1 (sabit) ve Tablet bağlantısı yer alır. Ortada MCU kutusu AP + STA ve Tek Radyo etiketlerini taşır. Sağda Depo Ağı kutusunda Kanal 6, WPA2 ve STA bağlantısı yazılıdır. Alt şeritte AP IP: 192.168.4.1, Tablet: 192.168.4.2, STA IP: 10.0.0.42 ve Mod: AP+STA bilgileri yer alır.</desc>
+  <rect width="400" height="236" fill="#ffffff" />
+  <defs>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Planlanan AP+STA Kurulum Şeması</text>
+
+  <rect x="12" y="44" width="110" height="102" rx="6" fill="#eef4ff" stroke="#2b5ea7" stroke-width="1.5" />
+  <text x="67" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Cihaz AP</text>
+  <text x="67" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Kanal 1</text>
+  <text x="67" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">(sabit)</text>
+  <text x="67" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">← Tablet</text>
+
+  <line x1="125" y1="95" x2="139" y2="95" stroke="#334155" stroke-width="1.8" marker-start="url(#arr-s)" marker-end="url(#arr-s)" />
+
+  <rect x="142" y="44" width="116" height="102" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8" />
+  <text x="200" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">MCU</text>
+  <text x="200" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">AP + STA</text>
+  <rect x="152" y="102" width="96" height="34" rx="5" fill="#fef3c7" stroke="#b87a00" stroke-width="1.4" />
+  <text x="200" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7c4d00">Tek Radyo</text>
+
+  <line x1="261" y1="95" x2="275" y2="95" stroke="#334155" stroke-width="1.8" marker-start="url(#arr-s)" marker-end="url(#arr-s)" />
+
+  <rect x="278" y="44" width="110" height="102" rx="6" fill="#e8f7ee" stroke="#1f7a45" stroke-width="1.5" />
+  <text x="333" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">Depo Ağı</text>
+  <text x="333" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Kanal 6</text>
+  <text x="333" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">WPA2</text>
+  <text x="333" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">STA →</text>
+
+  <rect x="12" y="160" width="376" height="62" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" />
+  <text x="200" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">AP: 192.168.4.1 · Tablet: 192.168.4.2</text>
+  <text x="200" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">STA: 10.0.0.42 · Mod: AP+STA</text>
+</svg>

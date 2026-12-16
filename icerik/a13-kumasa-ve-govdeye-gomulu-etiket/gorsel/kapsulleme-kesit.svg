@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect x="0" y="0" width="400" height="296" fill="#ffffff" />
+  <title>Kumaş-tela ve silikon-plastik kapsülleme kesitleri</title>
+  <desc>Üstte kumaş ve tela katmanları arasına alınmış, dikiş hatları bobin dışında bırakılmış inlay kesiti; altta ise silikon veya plastik gövde içine eşit üst ve alt duvar kalınlığıyla, hava boşluğu bırakılmadan merkezlenmiş inlay kesiti gösteriliyor.</desc>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="15" font-weight="600" fill="#0f172a">Kumaş ve tela katmanları (kesit)</text>
+  <rect x="20" y="38" width="360" height="100" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <rect x="34" y="52" width="332" height="16" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+  <rect x="34" y="68" width="332" height="8" fill="#e2e8f0" />
+  <rect x="96" y="76" width="208" height="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" />
+
+  <rect x="108" y="79" width="6" height="8" fill="#b45309" />
+  <rect x="118" y="79" width="6" height="8" fill="#b45309" />
+  <rect x="128" y="79" width="6" height="8" fill="#b45309" />
+  <rect x="184" y="77" width="32" height="12" rx="1" fill="#1e293b" />
+  <rect x="266" y="79" width="6" height="8" fill="#b45309" />
+  <rect x="276" y="79" width="6" height="8" fill="#b45309" />
+  <rect x="286" y="79" width="6" height="8" fill="#b45309" />
+
+  <rect x="34" y="90" width="332" height="8" fill="#e2e8f0" />
+  <rect x="34" y="98" width="332" height="16" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+
+  <line x1="62" y1="48" x2="62" y2="118" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5,4" />
+  <line x1="338" y1="48" x2="338" y2="118" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5,4" />
+
+  <text x="200" y="132" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">Dikiş bobin dışında, iki yan eşit paylı</text>
+
+  <text x="20" y="170" font-family="sans-serif" font-size="15" font-weight="600" fill="#0f172a">Silikon veya plastik gövde (kesit)</text>
+  <rect x="20" y="180" width="360" height="102" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <rect x="44" y="194" width="312" height="58" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="96" y="216" width="208" height="14" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" />
+
+  <rect x="108" y="219" width="6" height="8" fill="#b45309" />
+  <rect x="118" y="219" width="6" height="8" fill="#b45309" />
+  <rect x="128" y="219" width="6" height="8" fill="#b45309" />
+  <rect x="184" y="217" width="32" height="12" rx="1" fill="#1e293b" />
+  <rect x="266" y="219" width="6" height="8" fill="#b45309" />
+  <rect x="276" y="219" width="6" height="8" fill="#b45309" />
+  <rect x="286" y="219" width="6" height="8" fill="#b45309" />
+
+  <text x="200" y="274" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">Eşit duvar kalınlığı, hava boşluğu yok</text>
+</svg>

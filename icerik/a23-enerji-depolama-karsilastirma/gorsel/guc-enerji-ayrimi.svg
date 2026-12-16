@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+  <rect width="400" height="284" fill="#ffffff" />
+  <title>Güç ve enerji ayrımı: bağımlı ve ayrık mimari</title>
+  <desc>Bağımlı mimaride güç ve enerjinin aynı hücre modülünde birlikte ölçeklendiğini, ayrık mimaride ise dönüştürücü gücü ile depo enerji hacminin bağımsız büyüdüğünü gösteren karşılaştırma şeması.</desc>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Güç ve Enerji Ayrımı</text>
+
+  <rect x="16" y="42" width="368" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="64" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Bağımlı: Li-iyon Pil ve Süper Kapasitör</text>
+  <rect x="28" y="76" width="118" height="32" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+  <text x="87" y="97" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">Hücre Modülü</text>
+  <line x1="146" y1="92" x2="174" y2="92" stroke="#2563eb" stroke-width="2" />
+  <polygon points="174,88 182,92 174,96" fill="#2563eb" />
+  <text x="188" y="97" font-family="sans-serif" font-size="14" fill="#1e293b">Güç (kW) + Enerji (kWh)</text>
+  <text x="28" y="134" font-family="sans-serif" font-size="14" fill="#475569">2× enerji için 2× hücre gerekir</text>
+
+  <rect x="16" y="162" width="368" height="108" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <text x="28" y="184" font-family="sans-serif" font-size="15" font-weight="700" fill="#14532d">Ayrık: Pompaj, CAES ve Hidrojen</text>
+  <rect x="28" y="196" width="118" height="24" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2" />
+  <text x="87" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#14532d">Dönüştürücü</text>
+  <line x1="146" y1="208" x2="174" y2="208" stroke="#16a34a" stroke-width="2" />
+  <polygon points="174,204 182,208 174,212" fill="#16a34a" />
+  <text x="188" y="213" font-family="sans-serif" font-size="14" fill="#1e293b">Güç (MW) bağımsız</text>
+
+  <rect x="28" y="226" width="118" height="24" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2" />
+  <text x="87" y="243" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#14532d">Depo Hacmi</text>
+  <line x1="146" y1="238" x2="174" y2="238" stroke="#16a34a" stroke-width="2" />
+  <polygon points="174,234 182,238 174,242" fill="#16a34a" />
+  <text x="188" y="243" font-family="sans-serif" font-size="14" fill="#1e293b">Enerji (MWh) bağımsız</text>
+</svg>
