@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <rect x="0" y="0" width="400" height="256" fill="#ffffff"/>
+  <title>ISO 14443A ve ISO 15693 karşılaştırması</title>
+  <desc>Aynı 13,56 MHz bandında çalışan iki standardın menzil, veri hızı ve kullanım amacı karşılaştırması. Üstte ISO 14443A okuyucu ile kart arası 5–10 cm'ye kadar menzil, yüksek hız ve tekil okuma; altta ISO 15693 anten ile etiketler arası en çok 1 m menzil, daha düşük hız ve toplu okuma.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">13,56 MHz: İki Farklı Menzil Tasarımı</text>
+
+  <rect x="12" y="42" width="376" height="94" rx="8" fill="#f4f8fc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="26" y="64" font-family="sans-serif" font-size="14" font-weight="700" fill="#2b6cb0">ISO 14443A (Yakınlık)</text>
+
+  <rect x="26" y="76" width="76" height="34" rx="4" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="64" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a202c">Okuyucu</text>
+
+  <line x1="106" y1="93" x2="132" y2="93" stroke="#2b6cb0" stroke-width="2"/>
+  <polygon points="106,93 113,89 113,97" fill="#2b6cb0"/>
+  <polygon points="132,93 125,89 125,97" fill="#2b6cb0"/>
+
+  <rect x="136" y="76" width="52" height="34" rx="4" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="162" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a202c">Kart</text>
+
+  <text x="204" y="90" font-family="sans-serif" font-size="14" fill="#2d3748">5–10 cm'ye kadar</text>
+  <text x="204" y="112" font-family="sans-serif" font-size="14" fill="#2d3748">Yüksek hız · Tekil</text>
+
+  <rect x="12" y="148" width="376" height="96" rx="8" fill="#f3faf7" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="26" y="170" font-family="sans-serif" font-size="14" font-weight="700" fill="#2f855a">ISO 15693 (Çevre / Vicinity)</text>
+
+  <rect x="26" y="180" width="76" height="34" rx="4" fill="#ffffff" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="64" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a202c">Anten</text>
+
+  <line x1="108" y1="197" x2="234" y2="197" stroke="#2f855a" stroke-width="2"/>
+  <polygon points="108,197 115,193 115,201" fill="#2f855a"/>
+  <polygon points="234,197 227,193 227,201" fill="#2f855a"/>
+  <text x="171" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#276749">En çok 1 m</text>
+
+  <rect x="248" y="176" width="66" height="28" rx="4" fill="#e6fffa" stroke="#2f855a" stroke-width="1.2"/>
+  <rect x="240" y="182" width="66" height="32" rx="4" fill="#e6fffa" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="273" y="203" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a202c">Etiket</text>
+
+  <text x="26" y="233" font-family="sans-serif" font-size="14" fill="#2d3748">Daha düşük hız · Toplu okuma</text>
+</svg>
+

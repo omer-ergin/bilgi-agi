@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <title>Fototransistörlü optokuplörde kenar gecikmesi</title>
+  <desc>Üst grafikte keskin yükselen ve keskin düşen giriş LED akımı darbesi, alt grafikte ise LED açıldığında hızlı düşen ancak LED kapandığında gecikmeyle ve yavaş yükselen çıkış gerilimi gösterilir.</desc>
+  <rect width="400" height="250" fill="#ffffff" />
+
+  <text x="20" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Giriş: LED akımı (I_F)</text>
+
+  <line x1="56" y1="46" x2="380" y2="46" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="56" y1="96" x2="380" y2="96" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="48" y="51" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Var</text>
+  <text x="48" y="100" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Yok</text>
+
+  <line x1="104" y1="46" x2="104" y2="206" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="196" y1="46" x2="196" y2="206" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  <polyline points="56,96 104,96 104,46 196,46 196,96 376,96" fill="none" stroke="#2563eb" stroke-width="2.5" />
+
+  <text x="20" y="132" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Çıkış: fototransistör (V_OUT)</text>
+
+  <line x1="56" y1="154" x2="380" y2="154" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="56" y1="206" x2="380" y2="206" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="48" y="159" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3,3V</text>
+  <text x="48" y="210" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0 V</text>
+
+  <path d="M 56 154 L 104 154 Q 110 194 118 200 L 214 200 C 244 198, 286 160, 356 155 L 376 154" fill="none" stroke="#dc2626" stroke-width="2.5" />
+
+  <line x1="286" y1="214" x2="274" y2="184" stroke="#b91c1c" stroke-width="1.5" />
+  <polygon points="274,184 273,193 280,190" fill="#b91c1c" />
+  <text x="292" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Yavaş yükseliş</text>
+</svg>

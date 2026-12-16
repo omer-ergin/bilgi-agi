@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
+  <rect width="400" height="310" fill="#ffffff"/>
+  <title>Oturum çerezi ile JWT token doğrulamasının karşılaştırması</title>
+  <desc>Üst bölümde tarayıcının Cookie başlığıyla gönderdiği oturum kimliğini sunucunun oturum deposundan doğruladığı, alt bölümde ise istemcinin Bearer başlığıyla gönderdiği JWT'yi sunucunun depo sorgusu olmadan imza ve süre kontrolüyle doğruladığı gösterilir.</desc>
+  <defs>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="372" height="132" rx="10" fill="#f0f7ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">1. Oturum çerezi (tarayıcı)</text>
+
+  <rect x="26" y="54" width="88" height="46" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="70" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Tarayıcı</text>
+
+  <line x1="114" y1="77" x2="188" y2="77" stroke="#2563eb" stroke-width="2" marker-end="url(#ok-mavi)"/>
+  <text x="151" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Cookie</text>
+
+  <rect x="190" y="54" width="76" height="46" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="228" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Sunucu</text>
+
+  <line x1="266" y1="77" x2="288" y2="77" stroke="#2563eb" stroke-width="2" marker-start="url(#ok-mavi)" marker-end="url(#ok-mavi)"/>
+
+  <rect x="290" y="54" width="84" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="332" y="73" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Oturum</text>
+  <text x="332" y="91" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">deposu</text>
+
+  <text x="28" y="128" font-family="sans-serif" font-size="14" fill="#1e40af">Kayıt silinirse oturum anında kesilir.</text>
+
+  <rect x="14" y="162" width="372" height="134" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="28" y="186" font-family="sans-serif" font-size="15" font-weight="bold" fill="#14532d">2. JWT token (mobil ve API)</text>
+
+  <rect x="26" y="202" width="88" height="46" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="70" y="230" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">İstemci</text>
+
+  <line x1="114" y1="225" x2="188" y2="225" stroke="#15803d" stroke-width="2" marker-end="url(#ok-yesil)"/>
+  <text x="151" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Bearer</text>
+
+  <rect x="190" y="202" width="184" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="282" y="221" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Sunucu: imza + süre</text>
+  <text x="282" y="239" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">(depo sorgusu yok)</text>
+
+  <text x="28" y="278" font-family="sans-serif" font-size="14" fill="#166534">Depo gerekmez; erken iptal zordur.</text>
+</svg>
+

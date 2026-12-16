@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245">
+  <rect width="400" height="245" fill="#ffffff" />
+  <title>5 pinli SMD footprint katman incelemesi</title>
+  <desc>Solda üç, sağda iki kırmızı bakır ped bulunur. Ortada gri gövde dikdörtgeni ve merkezinde siyah artı işareti yer alır. Gövdenin üstünde ve altında pedlere değmeyen mavi silkscreen çizgileri ile sol üst dışta mavi pin 1 noktası vardır. Mor kesikli çerçeve yalnızca ortadaki gri gövdeyi sarar; beş kırmızı pedin tamamı mor çerçevenin dışında kalır.</desc>
+
+  <rect x="36" y="60" width="34" height="20" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+  <rect x="36" y="114" width="34" height="20" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+  <rect x="36" y="168" width="34" height="20" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+  <rect x="160" y="60" width="34" height="20" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+  <rect x="160" y="168" width="34" height="20" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+
+  <rect x="78" y="54" width="74" height="140" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <rect x="72" y="48" width="86" height="152" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6,4" />
+
+  <line x1="78" y1="42" x2="152" y2="42" stroke="#0369a1" stroke-width="2.5" />
+  <line x1="78" y1="206" x2="152" y2="206" stroke="#0369a1" stroke-width="2.5" />
+  <circle cx="52" cy="44" r="5" fill="#0369a1" />
+
+  <line x1="107" y1="124" x2="123" y2="124" stroke="#0f172a" stroke-width="2" />
+  <line x1="115" y1="116" x2="115" y2="132" stroke="#0f172a" stroke-width="2" />
+
+  <rect x="228" y="40" width="20" height="14" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1" />
+  <text x="256" y="52" font-family="sans-serif" font-size="14" fill="#0f172a">Bakır ped</text>
+
+  <rect x="228" y="72" width="20" height="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="256" y="84" font-family="sans-serif" font-size="14" fill="#0f172a">Gövde (Fab)</text>
+
+  <line x1="228" y1="111" x2="248" y2="111" stroke="#0369a1" stroke-width="3" />
+  <text x="256" y="116" font-family="sans-serif" font-size="14" fill="#0f172a">Silkscreen</text>
+
+  <circle cx="238" cy="143" r="5" fill="#0369a1" />
+  <text x="256" y="148" font-family="sans-serif" font-size="14" fill="#0f172a">Pin 1 işareti</text>
+
+  <rect x="228" y="168" width="20" height="14" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,2" />
+  <text x="256" y="180" font-family="sans-serif" font-size="14" fill="#0f172a">Yerleşim sınırı</text>
+
+  <line x1="231" y1="207" x2="245" y2="207" stroke="#0f172a" stroke-width="2" />
+  <line x1="238" y1="200" x2="238" y2="214" stroke="#0f172a" stroke-width="2" />
+  <text x="256" y="212" font-family="sans-serif" font-size="14" fill="#0f172a">Orijin (+)</text>
+</svg>

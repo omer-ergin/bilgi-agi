@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" width="400" height="390">
+  <title>x86 ve ARM/RISC-V mimarilerinde dönüş adresinin saklanması</title>
+  <desc>Üst kutuda x86 mimarisinde call komutunun dönüş adresini doğrudan stack'e itmesi; alt kutuda ARM ve RISC-V mimarilerinde bl veya jal komutunun dönüş adresini önce LR veya ra register'ına yazması ve içeride başka çağrı varsa stack'e kaydetmesi gösterilir.</desc>
+  <rect x="0" y="0" width="400" height="390" fill="#ffffff" />
+
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+    </marker>
+  </defs>
+
+  <rect x="16" y="16" width="368" height="110" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" />
+  <text x="30" y="42" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">x86: dönüş adresi doğrudan stack'e</text>
+
+  <rect x="30" y="58" width="116" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4" />
+  <text x="88" y="87" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#1e3a8a">call f</text>
+
+  <line x1="146" y1="82" x2="210" y2="82" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)" />
+  <text x="178" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">iter</text>
+
+  <rect x="218" y="58" width="150" height="48" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+  <text x="293" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Stack (SP)</text>
+  <text x="293" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">dönüş adresi</text>
+
+  <rect x="16" y="142" width="368" height="232" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4" />
+  <text x="30" y="168" font-family="sans-serif" font-size="15" font-weight="bold" fill="#115e59">ARM / RISC-V: önce LR (ra)</text>
+
+  <text x="30" y="194" font-family="sans-serif" font-size="14" fill="#334155">Başka fonksiyon çağırmıyorsa:</text>
+
+  <rect x="30" y="204" width="110" height="40" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.4" />
+  <text x="85" y="229" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#115e59">bl / jal</text>
+
+  <line x1="140" y1="224" x2="198" y2="224" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)" />
+
+  <rect x="206" y="204" width="162" height="40" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.4" />
+  <text x="287" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#115e59">LR / ra (register)</text>
+
+  <text x="30" y="274" font-family="sans-serif" font-size="14" fill="#334155">İçeride başka çağrı yapıyorsa:</text>
+
+  <rect x="30" y="286" width="76" height="42" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.4" />
+  <text x="68" y="312" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#115e59">bl/jal</text>
+
+  <line x1="106" y1="307" x2="128" y2="307" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)" />
+
+  <rect x="134" y="286" width="74" height="42" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.4" />
+  <text x="171" y="312" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#115e59">LR / ra</text>
+
+  <line x1="208" y1="307" x2="256" y2="307" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)" />
+  <text x="232" y="298" text-anchor="middle" font-family="monospace" font-size="14" fill="#334155">push</text>
+
+  <rect x="262" y="286" width="106" height="42" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.4" />
+  <text x="315" y="312" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Stack (SP)</text>
+
+  <text x="30" y="356" font-family="sans-serif" font-size="14" fill="#475569">İkinci çağrı LR'yi ezeceği için saklanır.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <title>Sertifika zinciri ve cihaz güven deposu</title>
+  <desc>Üstte cihaz güven deposunda önceden yüklü Kök CA kutusu, altta sunucudan gelen zincir çerçevesinde Ara CA ve Sunucu sertifikası kutuları bulunur. Kök CA ara CA'yı, ara CA sunucu sertifikasını imzalar.</desc>
+  <rect width="400" height="316" fill="#ffffff" />
+  <defs>
+    <marker id="ok-yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+    <marker id="ok-zincir" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+  </defs>
+
+  <rect x="16" y="14" width="368" height="88" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="30" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Cihaz güven deposu (önceden yüklü)</text>
+  <rect x="30" y="46" width="240" height="44" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.5" />
+  <text x="150" y="73" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#14532d">Kök CA (Root CA)</text>
+
+  <rect x="16" y="118" width="368" height="184" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="30" y="140" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Sunucudan gelen zincir</text>
+
+  <rect x="30" y="152" width="240" height="44" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="150" y="179" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a">Ara CA (Intermediate)</text>
+
+  <rect x="30" y="222" width="240" height="66" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <text x="150" y="247" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sunucu sertifikası</text>
+  <text x="150" y="271" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">alan adı · tarih · anahtar</text>
+
+  <path d="M 270 68 L 296 68 L 296 174 L 274 174" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#ok-yesil)" />
+  <text x="306" y="113" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">imzalar</text>
+
+  <path d="M 270 174 L 296 174 L 296 255 L 274 255" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#ok-zincir)" />
+  <text x="306" y="220" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">imzalar</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356">
+  <rect width="400" height="356" fill="#ffffff" />
+  <title>Klasik MCU, kablosuz SoC ve uygulama sınıfı SoC karşılaştırması</title>
+  <desc>Üç yatay bantta klasik MCU, ESP32 gibi kablosuz SoC/MCU ve telefon ya da tek kartlı bilgisayarlardaki uygulama sınıfı SoC mimarileri bellek ve harici bileşen farklarıyla karşılaştırılır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">MCU, Kablosuz SoC ve Uygulama SoC</text>
+
+  <rect x="14" y="40" width="372" height="90" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="60" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">1. Klasik MCU (ör. motor denetleyici)</text>
+  <rect x="26" y="70" width="234" height="46" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.8" />
+  <text x="143" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">CPU + SRAM + Flaş + G/Ç</text>
+  <text x="272" y="88" font-family="sans-serif" font-size="14" fill="#334155">Tek yonga,</text>
+  <text x="272" y="108" font-family="sans-serif" font-size="14" fill="#334155">yalın / RTOS</text>
+
+  <rect x="14" y="142" width="372" height="90" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="162" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">2. Kablosuz SoC / MCU (ör. ESP32)</text>
+  <rect x="26" y="172" width="234" height="46" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8" />
+  <text x="143" y="200" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#4c1d95">CPU + SRAM + G/Ç + Radyo</text>
+  <text x="272" y="190" font-family="sans-serif" font-size="14" fill="#334155">+ Modül flaş,</text>
+  <text x="272" y="210" font-family="sans-serif" font-size="14" fill="#334155">düşük güç</text>
+
+  <rect x="14" y="244" width="372" height="96" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="26" y="264" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">3. Uygulama SoC (Telefon / SBC)</text>
+  <rect x="26" y="274" width="192" height="52" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+  <text x="122" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">MPU + GPU + NPU</text>
+  <text x="122" y="315" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Bellek Den. + G/Ç</text>
+  <line x1="218" y1="300" x2="236" y2="300" stroke="#c2410c" stroke-width="2.5" />
+  <rect x="236" y="274" width="138" height="52" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8" />
+  <text x="305" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#9a3412">Harici DRAM</text>
+  <text x="305" y="315" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">+ Depolama</text>
+</svg>

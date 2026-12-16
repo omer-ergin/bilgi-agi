@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <title>İmzalı JWT (JWS) üç parçası: başlık, yük ve imza</title>
+  <desc>İmzalı bir JWT'nin (JWS) noktayla ayrılmış başlık, yük ve imza bölümleri gösterilir. Başlık ve yükün Base64URL ile kodlandığı, şifreli olmadığı ve herkesçe okunabildiği; imzanın ise bütünlüğü koruyup değişiklikleri yakaladığı belirtilir.</desc>
+
+  <text x="200" y="30" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">İmzalı JWT (JWS): üç parça, iki görev</text>
+
+  <rect x="18" y="46" width="100" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="68" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Başlık</text>
+
+  <text x="128" y="72" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#334155">.</text>
+
+  <rect x="138" y="46" width="134" height="38" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="205" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Yük (Payload)</text>
+
+  <text x="282" y="72" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#334155">.</text>
+
+  <rect x="292" y="46" width="90" height="38" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="337" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">İmza</text>
+
+  <line x1="68" y1="84" x2="68" y2="96" stroke="#d97706" stroke-width="1.5"/>
+  <line x1="205" y1="84" x2="205" y2="96" stroke="#d97706" stroke-width="1.5"/>
+  <line x1="68" y1="96" x2="205" y2="96" stroke="#d97706" stroke-width="1.5"/>
+  <line x1="136" y1="96" x2="136" y2="106" stroke="#d97706" stroke-width="1.5"/>
+
+  <rect x="18" y="106" width="364" height="90" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="32" y="130" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Başlık + Yük: şifreli DEĞİL (Base64URL)</text>
+  <text x="32" y="155" font-family="sans-serif" font-size="14" fill="#334155">Örnek: { sub: 42, rol: "uye", exp: ... }</text>
+  <text x="32" y="180" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Herkes okur; parola veya gizli veri konmaz.</text>
+
+  <rect x="18" y="210" width="364" height="76" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="32" y="234" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">İmza: gizlilik değil, bütünlük sağlar</text>
+  <text x="32" y="257" font-family="sans-serif" font-size="14" fill="#334155">Yük değiştirilirse (örn. rol: "yonetici")</text>
+  <text x="32" y="276" font-family="sans-serif" font-size="14" fill="#334155">imza bozulur ve sunucu isteği reddeder.</text>
+</svg>
+

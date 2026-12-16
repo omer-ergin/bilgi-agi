@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <title>TLS el sıkışması ve oturum anahtarı akışı</title>
+  <desc>İstemci ile sunucu arasında beş adımlı TLS el sıkışması: TCP bağlantısı, el sıkışma başlangıcı, sunucudan sertifika ve imza gönderimi, istemcinin zincir, alan adı ve tarih doğrulaması, son olarak ortak oturum anahtarıyla simetrik şifreli veri akışı.</desc>
+  <rect width="400" height="316" fill="#ffffff"/>
+  <defs>
+    <marker id="ok-sag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="ok-mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect x="16" y="14" width="138" height="36" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="85" y="37" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">İstemci</text>
+
+  <rect x="246" y="14" width="138" height="36" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="315" y="37" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sunucu</text>
+
+  <line x1="85" y1="50" x2="85" y2="302" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="315" y1="50" x2="315" y2="302" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <text x="200" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">1. TCP bağlantısı</text>
+  <line x1="92" y1="82" x2="308" y2="82" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3"/>
+
+  <text x="200" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">2. El sıkışma başlangıcı</text>
+  <line x1="88" y1="120" x2="308" y2="120" stroke="#1e293b" stroke-width="2" marker-end="url(#ok-sag)"/>
+
+  <text x="200" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">3. Sertifika ve imza</text>
+  <line x1="312" y1="158" x2="92" y2="158" stroke="#2563eb" stroke-width="2" marker-end="url(#ok-mavi)"/>
+
+  <rect x="16" y="178" width="218" height="50" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="125" y="199" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">4. İstemci doğrular:</text>
+  <text x="125" y="219" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">zincir, alan adı, tarih</text>
+
+  <rect x="24" y="246" width="352" height="54" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="200" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">5. Ortak oturum anahtarı</text>
+  <text x="200" y="289" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">Simetrik şifreli veri (HTTPS / MQTTS)</text>
+</svg>
+

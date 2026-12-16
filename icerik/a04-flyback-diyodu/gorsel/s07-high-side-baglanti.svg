@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265">
+  <rect x="0" y="0" width="400" height="265" fill="#ffffff" />
+  <title>12 V yüksek taraflı sürücü şeması</title>
+  <desc>12 V besleme hattı ile X düğümü arasında bir anahtar bulunur. X düğümü ile GND arasında bobin ve ona paralel bir diyot yer alır. Diyodun katodu X düğümüne, anodu GND hattına bağlıdır.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">12 V yüksek taraflı sürücü</text>
+
+  
+  <text x="64" y="54" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">+12 V</text>
+  <line x1="94" y1="49" x2="162" y2="49" stroke="#0f172a" stroke-width="2" />
+  <line x1="140" y1="49" x2="140" y2="62" stroke="#0f172a" stroke-width="2" />
+
+  
+  <circle cx="140" cy="62" r="3" fill="#0f172a" />
+  <line x1="140" y1="62" x2="124" y2="94" stroke="#0f172a" stroke-width="2.2" />
+  <circle cx="140" cy="98" r="3" fill="#0f172a" />
+  <text x="164" y="85" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Anahtar</text>
+
+  
+  <line x1="140" y1="98" x2="140" y2="132" stroke="#0f172a" stroke-width="2" />
+  <circle cx="140" cy="116" r="4" fill="#0f172a" />
+  <line x1="140" y1="116" x2="250" y2="116" stroke="#0f172a" stroke-width="2" />
+  <text x="114" y="121" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">X</text>
+
+  
+  <path d="M 140 132 A 7.5 7.5 0 0 1 140 147 A 7.5 7.5 0 0 1 140 162 A 7.5 7.5 0 0 1 140 177 A 7.5 7.5 0 0 1 140 192" fill="none" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="140" y1="192" x2="140" y2="224" stroke="#0f172a" stroke-width="2" />
+  <text x="76" y="167" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Bobin</text>
+
+  
+  <line x1="250" y1="116" x2="250" y2="148" stroke="#0f172a" stroke-width="2" />
+  <line x1="236" y1="148" x2="264" y2="148" stroke="#1e293b" stroke-width="2.8" />
+  <polygon points="250,148 236,174 264,174" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="250" y1="174" x2="250" y2="208" stroke="#0f172a" stroke-width="2" />
+  <line x1="140" y1="208" x2="250" y2="208" stroke="#0f172a" stroke-width="2" />
+  <circle cx="140" cy="208" r="3.5" fill="#0f172a" />
+
+  <text x="276" y="153" font-family="sans-serif" font-size="14" fill="#334155">Katot</text>
+  <text x="276" y="179" font-family="sans-serif" font-size="14" fill="#334155">Anot</text>
+
+  
+  <line x1="126" y1="224" x2="154" y2="224" stroke="#0f172a" stroke-width="2" />
+  <line x1="131" y1="230" x2="149" y2="230" stroke="#0f172a" stroke-width="2" />
+  <line x1="136" y1="236" x2="144" y2="236" stroke="#0f172a" stroke-width="2" />
+  <text x="140" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+</svg>

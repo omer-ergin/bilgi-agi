@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#ffffff" />
+  <title>Bir SoC'nin iç blokları ve harici bağlantıları</title>
+  <desc>SoC silikonu içinde üstte CPU çekirdekleri, GPU ve NPU blokları ortak iç bağlantı ağına bağlanır. Altta bellek denetleyici, çevre birimleri ve isteğe bağlı radyo bulunur. Yonga dışında harici DRAM, G/Ç ve depolama ile anten ön ucu yer alır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Bir SoC'nin İç Blokları ve Dış Dünya</text>
+
+  <rect x="14" y="38" width="372" height="196" rx="12" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="26" y="58" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">SoC Silikonu (Tek Kalıp)</text>
+
+  <rect x="24" y="70" width="116" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+  <text x="82" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">CPU</text>
+  <text x="82" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Çekirdekler</text>
+
+  <rect x="148" y="70" width="104" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+  <text x="200" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">GPU</text>
+  <text x="200" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">(Grafik)</text>
+
+  <rect x="260" y="70" width="116" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+  <text x="318" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">NPU</text>
+  <text x="318" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">(Yapay Zekâ)</text>
+
+  <line x1="82" y1="122" x2="82" y2="136" stroke="#475569" stroke-width="2" />
+  <line x1="200" y1="122" x2="200" y2="136" stroke="#475569" stroke-width="2" />
+  <line x1="318" y1="122" x2="318" y2="136" stroke="#475569" stroke-width="2" />
+
+  <rect x="24" y="136" width="352" height="28" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="155" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">İç Bağlantı Ağı (Veri Yolu)</text>
+
+  <line x1="82" y1="164" x2="82" y2="176" stroke="#475569" stroke-width="2" />
+  <line x1="200" y1="164" x2="200" y2="176" stroke="#475569" stroke-width="2" />
+  <line x1="318" y1="164" x2="318" y2="176" stroke="#475569" stroke-width="2" />
+
+  <rect x="24" y="176" width="116" height="48" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" />
+  <text x="82" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#78350f">Bellek</text>
+  <text x="82" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Denetleyici</text>
+
+  <rect x="148" y="176" width="104" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6" />
+  <text x="200" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">Çevre</text>
+  <text x="200" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Birimleri</text>
+
+  <rect x="260" y="176" width="116" height="48" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5,3" />
+  <text x="318" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#4c1d95">Radyo</text>
+  <text x="318" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4c1d95">(Varsa)</text>
+
+  <line x1="82" y1="224" x2="82" y2="256" stroke="#c2410c" stroke-width="3" />
+  <line x1="200" y1="224" x2="200" y2="256" stroke="#475569" stroke-width="2" />
+  <line x1="318" y1="224" x2="318" y2="256" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,3" />
+
+  <rect x="24" y="256" width="116" height="48" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8" />
+  <text x="82" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#9a3412">Harici</text>
+  <text x="82" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a3412">DRAM</text>
+
+  <rect x="148" y="256" width="104" height="48" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.6" />
+  <text x="200" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">G/Ç ve</text>
+  <text x="200" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Depolama</text>
+
+  <rect x="260" y="256" width="116" height="48" rx="8" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5,3" />
+  <text x="318" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#4c1d95">Anten /</text>
+  <text x="318" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4c1d95">RF Ön Uç</text>
+</svg>

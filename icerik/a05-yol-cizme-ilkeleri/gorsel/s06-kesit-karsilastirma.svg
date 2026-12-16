@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" width="400" height="226">
+  <rect x="0" y="0" width="400" height="226" fill="#ffffff" />
+  <title>Dört katmanlı PCB kesitinde İz X ve İz Y</title>
+  <desc>Dört katmanlı bir PCB dikey kesiti: üst yüzeyde ince yeşil kaplama altında ve üstü ortam havasına bakan İz X etiketli bakır şerit yer alıyor; kartın içinde her iki yüzü FR-4 yalıtkan tabaka arasında kalan İz Y etiketli bakır şerit bulunuyor. İki bakır şerit eşit bakır kalınlığında çizilmiş.</desc>
+
+  <text x="24" y="34" font-family="sans-serif" font-size="14" fill="#475569">Ortam havası</text>
+  <text x="200" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">İz X</text>
+
+  <rect x="20" y="52" width="360" height="8" fill="#86efac" />
+  <rect x="20" y="60" width="360" height="128" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+
+  <line x1="22" y1="104" x2="378" y2="104" stroke="#6ee7b7" stroke-width="1.2" stroke-dasharray="5,4" />
+  <line x1="22" y1="164" x2="378" y2="164" stroke="#6ee7b7" stroke-width="1.2" stroke-dasharray="5,4" />
+
+  <rect x="152" y="54" width="96" height="12" fill="#d97706" stroke="#92400e" stroke-width="1.5" />
+  <text x="32" y="92" font-family="sans-serif" font-size="14" fill="#065f46">FR-4</text>
+
+  <rect x="152" y="120" width="96" height="12" fill="#d97706" stroke="#92400e" stroke-width="1.5" />
+  <text x="200" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">İz Y</text>
+
+  <text x="200" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">İz X ve İz Y: eşit bakır kalınlığı</text>
+</svg>

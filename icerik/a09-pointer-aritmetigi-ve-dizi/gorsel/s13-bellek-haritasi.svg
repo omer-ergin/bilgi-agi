@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 185" width="400" height="185">
+  <rect width="400" height="185" fill="#ffffff" />
+  <title>Bitişik bellek hücreleri ve p, q işaretçileri</title>
+  <desc>Dört bitişik bellek hücresi: 0x4000 adresinde 12, 0x4004 adresinde 25, 0x4008 adresinde 38, 0x400C adresinde 51 değerleri bulunur. p oku 0x4004 hücresini, q oku 0x400C hücresini gösterir.</desc>
+
+  <text x="156" y="34" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#1d4ed8">p</text>
+  <g stroke="#1d4ed8" stroke-width="2" fill="none">
+    <line x1="156" y1="42" x2="156" y2="70" />
+    <polyline points="151,64 156,70 161,64" />
+  </g>
+
+  <text x="332" y="34" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#0f766e">q</text>
+  <g stroke="#0f766e" stroke-width="2" fill="none">
+    <line x1="332" y1="42" x2="332" y2="70" />
+    <polyline points="327,64 332,70 337,64" />
+  </g>
+
+  <g fill="#f8fafc" stroke="#334155" stroke-width="1.8">
+    <rect x="24" y="74" width="88" height="62" />
+    <rect x="112" y="74" width="88" height="62" />
+    <rect x="200" y="74" width="88" height="62" />
+    <rect x="288" y="74" width="88" height="62" />
+  </g>
+
+  <g font-family="monospace" text-anchor="middle">
+    <text x="68" y="100" font-size="15" font-weight="700" fill="#0f172a">12</text>
+    <text x="68" y="123" font-size="14" fill="#475569">0x4000</text>
+    <text x="156" y="100" font-size="15" font-weight="700" fill="#0f172a">25</text>
+    <text x="156" y="123" font-size="14" fill="#475569">0x4004</text>
+    <text x="244" y="100" font-size="15" font-weight="700" fill="#0f172a">38</text>
+    <text x="244" y="123" font-size="14" fill="#475569">0x4008</text>
+    <text x="332" y="100" font-size="15" font-weight="700" fill="#0f172a">51</text>
+    <text x="332" y="123" font-size="14" fill="#475569">0x400C</text>
+  </g>
+
+  <text x="200" y="164" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Üst satır: değer  |  Alt satır: adres</text>
+</svg>

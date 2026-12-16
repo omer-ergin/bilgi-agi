@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290">
+  <rect width="400" height="290" fill="#ffffff" />
+  <title>Gömülü ortamların hız ve donanım kontrolü dengesi</title>
+  <desc>Yatay eksende donanım kontrolü derinliği, dikey eksende başlangıç hızı yer alır. MicroPython sol üstte, Arduino orta-üstte, ESP-IDF sağ ortada, STM32CubeIDE sağ altta konumlanır; PlatformIO kesikli çerçeveyle Arduino ve ESP-IDF çerçevelerini yöneten üst katman olarak gösterilir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Hız ve kontrol dengesi</text>
+
+  
+  <line x1="44" y1="224" x2="44" y2="44" stroke="#334155" stroke-width="1.8" />
+  <polygon points="39,50 49,50 44,41" fill="#334155" />
+  <line x1="44" y1="224" x2="380" y2="224" stroke="#334155" stroke-width="1.8" />
+  <polygon points="374,219 374,229 383,224" fill="#334155" />
+
+  
+  <text x="20" y="134" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" transform="rotate(-90 20 134)">Başlangıç hızı</text>
+  <text x="212" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Donanım kontrolü derinliği</text>
+
+  
+  <rect x="58" y="56" width="116" height="32" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="116" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#92400e">MicroPython</text>
+
+  
+  <rect x="182" y="52" width="194" height="114" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="279" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">PlatformIO (yönetici)</text>
+
+  
+  <rect x="196" y="84" width="110" height="30" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.5" />
+  <text x="251" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">Arduino</text>
+
+  
+  <rect x="252" y="124" width="110" height="30" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" />
+  <text x="307" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#075985">ESP-IDF</text>
+
+  
+  <rect x="228" y="178" width="144" height="32" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="300" y="199" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">STM32CubeIDE</text>
+
+  
+  <text x="200" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">PlatformIO çerçeve değil, üst katmandır.</text>
+</svg>

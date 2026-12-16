@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <title>Sert açma ve yumuşak başlatma dalga şekilleri karşılaştırması</title>
+  <desc>Sol sütundaki sert açmada V_OUT dikey olarak yükselir, aynı anda ana besleme V_BUS keskin bir çökme yaşar ve giriş akımı I_IN yüksek bir tepe yapar. Sağ sütundaki yumuşak başlatmada V_OUT rampa biçiminde yükselir, V_BUS sabit kalır ve I_IN düşük, yayvan bir tepe oluşturur.</desc>
+  <rect width="400" height="260" fill="#ffffff" />
+
+  
+  <line x1="202" y1="14" x2="202" y2="246" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4" />
+
+  
+  <text x="108" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#dc2626">Sert açma</text>
+  <text x="302" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Yumuşak başlatma</text>
+
+  
+  <line x1="36" y1="42" x2="36" y2="122" stroke="#475569" stroke-width="1.5" />
+  <line x1="36" y1="122" x2="188" y2="122" stroke="#475569" stroke-width="1.5" />
+  <text x="16" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">V</text>
+
+  
+  <polyline points="38,56 76,56 82,94 106,56 184,56" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5 3" />
+  
+  <polyline points="38,118 76,118 79,60 184,60" fill="none" stroke="#2563eb" stroke-width="2.5" />
+  <text x="136" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#dc2626">V_BUS çökme</text>
+
+  
+  <line x1="36" y1="146" x2="36" y2="228" stroke="#475569" stroke-width="1.5" />
+  <line x1="36" y1="228" x2="188" y2="228" stroke="#475569" stroke-width="1.5" />
+  <text x="18" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">I</text>
+  <polyline points="38,224 76,224 81,152 94,218 184,218" fill="none" stroke="#dc2626" stroke-width="2.5" />
+  <text x="138" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#dc2626">Yüksek tepe</text>
+  <text x="182" y="246" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Zaman</text>
+
+  
+  <line x1="222" y1="42" x2="222" y2="122" stroke="#475569" stroke-width="1.5" />
+  <line x1="222" y1="122" x2="380" y2="122" stroke="#475569" stroke-width="1.5" />
+  
+  <line x1="224" y1="54" x2="376" y2="54" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="5 3" />
+  
+  <polyline points="224,118 254,118 320,60 376,60" fill="none" stroke="#2563eb" stroke-width="2.5" />
+  <text x="336" y="106" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#2563eb">Rampa</text>
+
+  
+  <line x1="222" y1="146" x2="222" y2="228" stroke="#475569" stroke-width="1.5" />
+  <line x1="222" y1="228" x2="380" y2="228" stroke="#475569" stroke-width="1.5" />
+  <polyline points="224,224 254,224 260,202 316,202 322,218 376,218" fill="none" stroke="#0f766e" stroke-width="2.5" />
+  <text x="306" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Sınırlı akım</text>
+  <text x="376" y="246" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Zaman</text>
+</svg>

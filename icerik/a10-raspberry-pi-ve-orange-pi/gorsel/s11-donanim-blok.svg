@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286" role="img" aria-labelledby="title-s11 desc-s11">
+  <title id="title-s11">Saha cihazı donanım blok şeması</title>
+  <desc id="desc-s11">Üstte üzerinde SoC, RAM ve lehimli eMMC bulunan sökülebilir bir işlem modülü yer alır. Bu modül yüksek hızlı soket bağlantısıyla, üzerinde USB-A ve HDMI bulunmayan özel tasarım alt PCB'ye oturur. Alt PCB üzerinde PoE+ giriş, CAN Bus ve NVMe M.2 blokları gösterilmiştir.</desc>
+  <rect x="0" y="0" width="400" height="286" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Saha Cihazı Donanım Blok Şeması</text>
+
+  <rect x="44" y="46" width="312" height="62" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="200" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Sökülebilir İşlem Modülü</text>
+  <text x="200" y="94" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">SoC • RAM • Lehimli eMMC</text>
+
+  <rect x="78" y="108" width="20" height="36" fill="#475569" />
+  <rect x="302" y="108" width="20" height="36" fill="#475569" />
+  <text x="200" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yüksek hızlı soket</text>
+
+  <rect x="16" y="144" width="368" height="126" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="200" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Özel Tasarım Alt PCB</text>
+  <text x="200" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">(Standart USB-A ve HDMI soketi yok)</text>
+
+  <rect x="28" y="208" width="106" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" />
+  <text x="81" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">PoE+ Giriş</text>
+
+  <rect x="147" y="208" width="106" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2" />
+  <text x="200" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">CAN Bus</text>
+
+  <rect x="266" y="208" width="106" height="44" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2" />
+  <text x="319" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#5b21b6">NVMe M.2</text>
+</svg>

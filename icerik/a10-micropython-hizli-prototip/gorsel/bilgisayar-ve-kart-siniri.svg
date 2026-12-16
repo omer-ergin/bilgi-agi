@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 314" width="400" height="314">
+  <rect x="0" y="0" width="400" height="314" fill="#ffffff" />
+  <title>Bilgisayar ve Kart Sınırı</title>
+  <desc>Solda Bilgisayar (CPython) ortamı, pip install yerel paketi ve Thonny ile mpremote araçları; sağda Kart (MicroPython) flaş belleğindeki boot.py, main.py, /lib (mip) ve RAM REPL oturumu. pip paketi karta geçmezken, kod ve mip USB üzerinden karta aktarılır.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2933">Bilgisayar ve Kart Sınırı</text>
+
+  
+  <rect x="10" y="42" width="166" height="220" rx="8" fill="#eef4fb" stroke="#3b6ea5" stroke-width="1.5" />
+  <text x="93" y="64" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e4d7b">Bilgisayar</text>
+  <text x="93" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334e68">(CPython)</text>
+
+  <rect x="20" y="96" width="146" height="58" rx="6" fill="#ffffff" stroke="#8aa8cc" stroke-width="1.2" />
+  <text x="93" y="119" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b33a2b">pip install</text>
+  <text x="93" y="139" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334e68">PC ortamı</text>
+
+  <rect x="20" y="168" width="146" height="82" rx="6" fill="#ffffff" stroke="#8aa8cc" stroke-width="1.2" />
+  <text x="93" y="191" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e4d7b">Thonny /</text>
+  <text x="93" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e4d7b">mpremote</text>
+  <text x="93" y="234" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334e68">PC dosyası</text>
+
+  
+  <line x1="200" y1="42" x2="200" y2="262" stroke="#cbd2d9" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <line x1="176" y1="125" x2="222" y2="125" stroke="#d9534f" stroke-width="2" stroke-dasharray="4,3" />
+  <line x1="193" y1="118" x2="207" y2="132" stroke="#b33a2b" stroke-width="2.5" />
+  <line x1="207" y1="118" x2="193" y2="132" stroke="#b33a2b" stroke-width="2.5" />
+
+  
+  <text x="200" y="200" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2e7d52">USB</text>
+  <line x1="178" y1="212" x2="220" y2="212" stroke="#2e7d52" stroke-width="2" />
+  <polygon points="224,212 216,207 216,217" fill="#2e7d52" />
+  <polygon points="174,212 182,207 182,217" fill="#2e7d52" />
+
+  
+  <rect x="224" y="42" width="166" height="220" rx="8" fill="#eef7f1" stroke="#2e7d52" stroke-width="1.5" />
+  <text x="307" y="64" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f5c3a">Kart (MCU)</text>
+  <text x="307" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2f523e">(MicroPython)</text>
+
+  <rect x="234" y="96" width="146" height="88" rx="6" fill="#ffffff" stroke="#7ab393" stroke-width="1.2" />
+  <text x="307" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f5c3a">Flaş (kalıcı)</text>
+  <text x="307" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2933">boot.py</text>
+  <text x="307" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2933">main.py</text>
+  <text x="307" y="174" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2e7d52">/lib (mip)</text>
+
+  <rect x="234" y="194" width="146" height="56" rx="6" fill="#ffffff" stroke="#7ab393" stroke-width="1.2" />
+  <text x="307" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f5c3a">RAM (geçici)</text>
+  <text x="307" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2933">REPL oturumu</text>
+
+  
+  <text x="200" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b33a2b">pip PC'de kalır, karta geçmez.</text>
+  <text x="200" y="301" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f5c3a">Kod ve mip USB ile karta yazılır.</text>
+</svg>

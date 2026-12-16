@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 462" width="400" height="462">
+  <rect x="0" y="0" width="400" height="462" fill="#ffffff" />
+  <title>Farklı ölçekli iki serinin tek eksen, ikinci eksen ve alt grafikte görünümü</title>
+  <desc>Üstte tek eksende gerilim üstte kalırken küçük akım sinyali tabana yapışır. Ortada twinx ile sol eksen gerilimi, sağ eksen akımı gösterir. Altta subplots ile iki sinyal kendi ekseninde üst üste ayrılır.</desc>
+
+  
+  <rect x="12" y="12" width="376" height="124" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5" />
+  <text x="24" y="34" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">1. Tek eksen: küçük sinyal tabana yapışır</text>
+  <rect x="64" y="46" width="308" height="74" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="56" y="58" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">12</text>
+  <text x="56" y="120" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <polyline points="70,52 132,53 196,56 260,54 324,52 366,52" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <polyline points="70,118 132,118 196,117 260,117 324,118 366,118" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4" />
+  <text x="360" y="74" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">Gerilim (V)</text>
+  <text x="360" y="108" text-anchor="end" font-family="sans-serif" font-size="14" fill="#b91c1c">Akım (A)</text>
+
+  
+  <rect x="12" y="148" width="376" height="124" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="170" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">2. İkinci Y ekseni (twinx): sol V, sağ mA</text>
+  <rect x="64" y="182" width="268" height="74" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="56" y="196" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">12V</text>
+  <text x="56" y="256" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">11V</text>
+  <text x="338" y="196" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c">50mA</text>
+  <text x="338" y="256" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c">0mA</text>
+  <polyline points="70,192 126,196 184,234 242,216 294,196 326,194" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <polyline points="70,246 126,240 184,196 242,204 294,238 326,244" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4" />
+
+  
+  <rect x="12" y="284" width="376" height="166" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5" />
+  <text x="24" y="306" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">3. Alt grafik (subplots): en temiz ayrım</text>
+
+  
+  <rect x="64" y="318" width="308" height="48" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="56" y="332" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">12V</text>
+  <text x="56" y="364" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">11V</text>
+  <polyline points="70,326 132,328 196,356 260,342 324,328 366,326" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="362" y="358" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">Gerilim (V)</text>
+
+  
+  <rect x="64" y="376" width="308" height="48" fill="#ffffff" stroke="#475569" stroke-width="1.2" />
+  <text x="56" y="390" text-anchor="end" font-family="sans-serif" font-size="14" fill="#b91c1c">50</text>
+  <text x="56" y="422" text-anchor="end" font-family="sans-serif" font-size="14" fill="#b91c1c">0</text>
+  <polyline points="70,416 132,412 196,384 260,390 324,410 366,414" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4" />
+  <text x="362" y="394" text-anchor="end" font-family="sans-serif" font-size="14" fill="#b91c1c">Akım (mA)</text>
+
+  <text x="218" y="444" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Ortak zaman ekseni (sharex=True)</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Üst katman yerleşim kesiti: U1 ve C1 bağlantıları</title>
+  <desc>Sol tarafta U1 entegresinin VDD ve GND pinleri görünür. U1 GND pini hemen yanındaki bir GND viasına kısa yolla bağlanmıştır. C1 (100 nF) kapasitörü U1 VDD pinine 2 mm uzunluğunda kısa bir yolla bağlıdır. C1 kapasitörünün diğer pedinden çıkan GND yolu ise 16 mm boyunca sağa ve aşağı doğru uzanıp uzak bir GND viasına iner.</desc>
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+
+  <text x="18" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Üst katman yerleşimi (alt katman: GND)</text>
+
+  
+  <rect x="18" y="44" width="86" height="148" rx="4" fill="#334155" />
+  <text x="28" y="68" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">U1</text>
+  <text x="60" y="92" font-family="sans-serif" font-size="14" fill="#ffffff">VDD</text>
+  <text x="60" y="156" font-family="sans-serif" font-size="14" fill="#ffffff">GND</text>
+  <rect x="104" y="81" width="12" height="10" fill="#d97706" />
+  <rect x="104" y="145" width="12" height="10" fill="#0284c7" />
+
+  
+  <line x1="116" y1="150" x2="138" y2="150" stroke="#0284c7" stroke-width="3.5" />
+  <circle cx="140" cy="150" r="7" fill="#0284c7" />
+  <circle cx="140" cy="150" r="3" fill="#ffffff" />
+  <text x="116" y="178" font-family="sans-serif" font-size="14" fill="#0369a1">GND via</text>
+
+  
+  <line x1="116" y1="86" x2="146" y2="86" stroke="#d97706" stroke-width="4" />
+  <text x="112" y="112" font-family="sans-serif" font-size="14" fill="#b45309">2 mm</text>
+
+  
+  <rect x="146" y="76" width="54" height="20" rx="2" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <rect x="146" y="76" width="10" height="20" fill="#94a3b8" />
+  <rect x="190" y="76" width="10" height="20" fill="#94a3b8" />
+  <text x="134" y="66" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C1 (100 nF)</text>
+
+  
+  <polyline points="200,86 356,86 356,168" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linejoin="round" />
+  <text x="254" y="76" font-family="sans-serif" font-size="14" fill="#0369a1">16 mm</text>
+
+  
+  <circle cx="356" cy="170" r="7" fill="#0284c7" />
+  <circle cx="356" cy="170" r="3" fill="#ffffff" />
+  <text x="318" y="200" font-family="sans-serif" font-size="14" fill="#0369a1">GND via</text>
+</svg>

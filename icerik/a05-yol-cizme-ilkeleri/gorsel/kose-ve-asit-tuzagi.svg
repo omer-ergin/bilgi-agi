@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect x="0" y="0" width="400" height="240" fill="#ffffff" />
+  <title>Dar açılı köşe ve 45 derece pahlı köşe karşılaştırması</title>
+  <desc>Soldaki kırmızı kutuda 90 dereceden dar açıyla kırılan bakır izin iç cebinde oluşan asit tuzağı riski, sağdaki yeşil kutuda ise 45 derecelik pahlı köşe ve temiz 90 derecelik T-birleşim gösteriliyor.</desc>
+
+  <rect x="14" y="14" width="180" height="212" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="104" y="38" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Kaçın: dar açı</text>
+
+  <polyline points="42,68 150,104 48,134" fill="none" stroke="#d97706" stroke-width="10" stroke-linecap="round" stroke-linejoin="miter" />
+  <circle cx="122" cy="105" r="11" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5" />
+  <line x1="104" y1="160" x2="119" y2="118" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="104" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Asit tuzağı</text>
+  <text x="104" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">İç açı &lt; 90°</text>
+
+  <rect x="206" y="14" width="180" height="212" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="296" y="38" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Tercih: 45° ve 90°</text>
+
+  <polyline points="234,68 286,68 318,100 358,100" fill="none" stroke="#d97706" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="234" y1="150" x2="358" y2="150" stroke="#d97706" stroke-width="10" stroke-linecap="round" />
+  <line x1="296" y1="150" x2="296" y2="122" stroke="#d97706" stroke-width="10" stroke-linecap="round" />
+
+  <text x="296" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">45° pahlı köşe</text>
+  <text x="296" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">Temiz T-birleşim</text>
+</svg>

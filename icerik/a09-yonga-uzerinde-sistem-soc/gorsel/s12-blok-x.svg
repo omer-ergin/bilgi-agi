@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>İç blok bağlantıları ve X birimi şeması</title>
+  <desc>Ana Yonga sınırı içinde üstte CPU, GPU ve NPU kutuları ortak İç Bağlantı Ağına bağlıdır. İç Bağlantı Ağının altında solda SPI ve I2C kutusu, ortada vurgulanan X kutusu, sağda ise yonga dışındaki Anten kutusuna bağlanan Radyo kutusu vardır. Ortadaki X kutusu yonga sınırını aşan kalın bir hatla dışarıdaki Harici DRAM kutusuna bağlanır.</desc>
+
+  <rect x="16" y="16" width="368" height="184" rx="12" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="28" y="36" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Ana Yonga</text>
+
+  <rect x="28" y="48" width="104" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+  <text x="80" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">CPU</text>
+
+  <rect x="148" y="48" width="104" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+  <text x="200" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">GPU</text>
+
+  <rect x="268" y="48" width="104" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+  <text x="320" y="71" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">NPU</text>
+
+  <line x1="80" y1="84" x2="80" y2="96" stroke="#475569" stroke-width="2" />
+  <line x1="200" y1="84" x2="200" y2="96" stroke="#475569" stroke-width="2" />
+  <line x1="320" y1="84" x2="320" y2="96" stroke="#475569" stroke-width="2" />
+
+  <rect x="28" y="96" width="344" height="30" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">İç Bağlantı Ağı</text>
+
+  <line x1="80" y1="126" x2="80" y2="142" stroke="#475569" stroke-width="2" />
+  <line x1="200" y1="126" x2="200" y2="142" stroke="#ca8a04" stroke-width="2.5" />
+  <line x1="320" y1="126" x2="320" y2="142" stroke="#475569" stroke-width="2" />
+
+  <rect x="28" y="142" width="104" height="44" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6" />
+  <text x="80" y="169" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#14532d">SPI / I2C</text>
+
+  <rect x="148" y="142" width="104" height="44" rx="6" fill="#fef08a" stroke="#ca8a04" stroke-width="2.5" />
+  <text x="200" y="170" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#713f12">X</text>
+
+  <rect x="268" y="142" width="104" height="44" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.6" />
+  <text x="320" y="169" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#4c1d95">Radyo</text>
+
+  <line x1="200" y1="186" x2="200" y2="222" stroke="#c2410c" stroke-width="3" />
+  <rect x="130" y="222" width="140" height="42" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+  <text x="200" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#9a3412">Harici DRAM</text>
+
+  <line x1="320" y1="186" x2="320" y2="222" stroke="#7c3aed" stroke-width="2" />
+  <rect x="284" y="222" width="88" height="42" rx="8" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.6" />
+  <text x="328" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#4c1d95">Anten</text>
+</svg>

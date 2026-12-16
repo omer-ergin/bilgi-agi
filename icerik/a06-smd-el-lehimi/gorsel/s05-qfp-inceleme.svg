@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#ffffff" />
+  <title>Altı bacaklı QFP kenarı büyüteç görünümü</title>
+  <desc>Üstte koyu gri QFP gövdesinden yeşil kart üzerindeki altı bakır pad'e uzanan 1'den 6'ya numaralı bacaklar. Tüm bacaklar pad'lerinin ortasında duruyor. 1, 2, 5 ve 6 numaralı bacaklarda parlak gümüş lehim yalnız kendi pad sınırında pürüzsüz biçimde yayılmış. 3 ve 4 numaralı bacaklar arasında ise yeşil boşluğu aşarak iki bacağı ve iki pad'i birleştiren sürekli gümüş renkli bir lehim kütlesi görülüyor.</desc>
+
+  
+  <rect x="16" y="16" width="368" height="178" rx="8" fill="#166534" />
+
+  
+  <rect x="36" y="16" width="328" height="54" fill="#1f2937" />
+  <text x="200" y="48" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">QFP gövde</text>
+
+  
+  <rect x="55" y="96" width="26" height="62" rx="3" fill="#d97706" />
+  <rect x="108" y="96" width="26" height="62" rx="3" fill="#d97706" />
+  <rect x="161" y="96" width="26" height="62" rx="3" fill="#d97706" />
+  <rect x="214" y="96" width="26" height="62" rx="3" fill="#d97706" />
+  <rect x="267" y="96" width="26" height="62" rx="3" fill="#d97706" />
+  <rect x="320" y="96" width="26" height="62" rx="3" fill="#d97706" />
+
+  
+  <rect x="57" y="100" width="22" height="52" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="110" y="100" width="22" height="52" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="269" y="100" width="22" height="52" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="322" y="100" width="22" height="52" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+
+  
+  <path d="M 162 104 Q 200 96 239 104 L 239 152 Q 200 158 162 152 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+
+  
+  <rect x="61" y="70" width="14" height="72" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="114" y="70" width="14" height="72" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="167" y="70" width="14" height="72" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="220" y="70" width="14" height="72" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="273" y="70" width="14" height="72" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+  <rect x="326" y="70" width="14" height="72" fill="#94a3b8" stroke="#475569" stroke-width="1" />
+
+  
+  <text x="68" y="182" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">1</text>
+  <text x="121" y="182" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">2</text>
+  <text x="174" y="182" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">3</text>
+  <text x="227" y="182" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">4</text>
+  <text x="280" y="182" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">5</text>
+  <text x="333" y="182" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">6</text>
+</svg>

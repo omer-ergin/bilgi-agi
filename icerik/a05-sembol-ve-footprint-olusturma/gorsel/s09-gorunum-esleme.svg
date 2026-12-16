@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Datasheet alttan görünüm ve PCB üstten görünüm ped eşleştirme</title>
+  <desc>Sol kutuda üst kenarında yarım daire çentik bulunan 6 pedli bir parçanın alttan görünümü yer alır; sağ alt köşedeki ped kırmızı renkli ve 1 ile işaretlidir. Sağ kutuda aynı üst çentikli PCB footprint üstten görünümü bulunur; sol üst köşe K, sağ üst köşe L, sol alt köşe M ve sağ alt köşe N harfiyle etiketlenmiştir.</desc>
+
+  <rect x="14" y="14" width="172" height="214" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="100" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Datasheet</text>
+  <text x="100" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Alttan görünüm</text>
+
+  <path d="M 52 68 L 90 68 A 10 10 0 0 0 110 68 L 148 68 L 148 188 L 52 188 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2" />
+
+  <rect x="52" y="84" width="20" height="20" rx="2" fill="#94a3b8" />
+  <rect x="52" y="118" width="20" height="20" rx="2" fill="#94a3b8" />
+  <rect x="52" y="152" width="20" height="20" rx="2" fill="#94a3b8" />
+  <rect x="128" y="84" width="20" height="20" rx="2" fill="#94a3b8" />
+  <rect x="128" y="118" width="20" height="20" rx="2" fill="#94a3b8" />
+  <rect x="128" y="152" width="20" height="20" rx="2" fill="#dc2626" />
+  <text x="138" y="167" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+
+  <text x="100" y="212" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Kırmızı: Pin 1</text>
+
+  <rect x="214" y="14" width="172" height="214" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="300" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">PCB footprint</text>
+  <text x="300" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Üstten görünüm</text>
+
+  <path d="M 252 68 L 290 68 A 10 10 0 0 0 310 68 L 348 68 L 348 188 L 252 188 Z" fill="#f1f5f9" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,3" />
+
+  <rect x="252" y="84" width="20" height="20" rx="2" fill="#c2410c" />
+  <rect x="252" y="118" width="20" height="20" rx="2" fill="#c2410c" />
+  <rect x="252" y="152" width="20" height="20" rx="2" fill="#c2410c" />
+  <rect x="328" y="84" width="20" height="20" rx="2" fill="#c2410c" />
+  <rect x="328" y="118" width="20" height="20" rx="2" fill="#c2410c" />
+  <rect x="328" y="152" width="20" height="20" rx="2" fill="#c2410c" />
+
+  <text x="236" y="99" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">K</text>
+  <text x="364" y="99" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">L</text>
+  <text x="236" y="167" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">M</text>
+  <text x="364" y="167" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">N</text>
+
+  <text x="300" y="212" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Pin 1 hangi ped?</text>
+</svg>

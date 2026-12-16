@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <title>Soğuk çekme sonrası üç farklı filament ucu profili</title>
+  <desc>Solda temiz konik uç işlemin tamamlandığını, ortada koyu parçacıklar taşıyan konik uç işlemin tekrarlanması gerektiğini, sağda ince ip gibi uzayıp kopan uç ise çekme sıcaklığının fazla yüksek olduğunu gösterir.</desc>
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Soğuk çekme sonrası uç görünümleri</text>
+
+  
+  <rect x="12" y="42" width="118" height="196" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <path d="M59,58 L83,58 L83,118 L74,148 L74,162 L68,162 L68,148 L59,118 Z" fill="#fffbeb" stroke="#475569" stroke-width="2" />
+  <text x="71" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Temiz koni</text>
+  <text x="71" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">İşlem tamam</text>
+
+  
+  <rect x="141" y="42" width="118" height="196" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <path d="M188,58 L212,58 L212,118 L203,148 L203,162 L197,162 L197,148 L188,118 Z" fill="#fffbeb" stroke="#475569" stroke-width="2" />
+  <circle cx="196" cy="126" r="3" fill="#1e293b" />
+  <circle cx="204" cy="134" r="2.5" fill="#451a03" />
+  <circle cx="199" cy="144" r="3" fill="#1e293b" />
+  <circle cx="201" cy="154" r="2.2" fill="#451a03" />
+  <text x="200" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Artık çıktı</text>
+  <text x="200" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Tekrar çek</text>
+
+  
+  <rect x="270" y="42" width="118" height="196" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <path d="M317,58 L341,58 L341,100 C341,116 332,126 331,144 C330,154 333,160 329,168 C326,158 327,148 326,138 C325,124 317,114 317,100 Z" fill="#fffbeb" stroke="#475569" stroke-width="2" />
+  <text x="329" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Uzayıp koptu</text>
+  <text x="329" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Çok sıcaktı</text>
+</svg>

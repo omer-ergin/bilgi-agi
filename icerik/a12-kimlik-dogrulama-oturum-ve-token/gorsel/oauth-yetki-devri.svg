@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#ffffff" />
+  <title>OAuth yetki devri akışı</title>
+  <desc>Kullanıcı, Uygulama ve Hesap Sağlayıcı arasında dört adımlı OAuth akışı gösterilir. Uygulama kullanıcıyı sağlayıcıya yönlendirir, kullanıcı parolasını yalnız sağlayıcıya girip yetki kapsamını onaylar, sağlayıcı uygulamaya kısıtlı token verir ve uygulama yalnız bu kapsamda API çağrısı yapar.</desc>
+  <defs>
+    <marker id="ok-koyu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="ok-yesil2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+  </defs>
+
+  <rect x="14" y="16" width="90" height="42" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+  <text x="59" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Kullanıcı</text>
+
+  <rect x="150" y="16" width="100" height="42" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="200" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Uygulama</text>
+
+  <rect x="296" y="16" width="90" height="42" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="341" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">Sağlayıcı</text>
+
+  <line x1="59" y1="58" x2="59" y2="256" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="200" y1="58" x2="200" y2="256" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="341" y1="58" x2="341" y2="256" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <line x1="198" y1="98" x2="62" y2="98" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <text x="130" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">1. İzin isteği</text>
+
+  <rect x="108" y="122" width="184" height="22" fill="#ffffff" />
+  <line x1="62" y1="148" x2="338" y2="148" stroke="#15803d" stroke-width="2" marker-end="url(#ok-yesil2)" />
+  <text x="200" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#14532d">2. Parola + scope onayı</text>
+
+  <line x1="338" y1="194" x2="202" y2="194" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <text x="270" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">3. Kısıtlı token</text>
+
+  <line x1="202" y1="240" x2="338" y2="240" stroke="#334155" stroke-width="2" marker-end="url(#ok-koyu)" />
+  <text x="270" y="230" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">4. Scope ile API</text>
+
+  <rect x="14" y="266" width="372" height="40" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="200" y="291" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Parola uygulamaya hiç verilmez.</text>
+</svg>

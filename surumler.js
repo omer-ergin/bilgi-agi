@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.69',
+    tarih: '2026-12-16',
+    baslik: '26 yeni ders',
+    maddeler: [
+      'Devre ve kart tasarımı: flyback diyodu, optokuplör ve yalıtım, yük anahtarı, yük anahtarlama seçimi, dekuplaj yerleşimi, kristal ve anten çevresi, sembol ve footprint oluşturma, yol çizme ilkeleri.',
+      'Bilgisayar temelleri ve atölye: boru hattı ve önbellek, makine dili ve assembly, pointer aritmetiği, yonga üzerinde sistem (SoC), SMD el lehimi, nozül tıkanması ve yazıcı bakımı.',
+      'Gömülü sistemler: ESP32 ADC kalibrasyonu, ESP32 boot modu, geliştirme ortamları, gömülü Linux temeli, MicroPython, Raspberry Pi ve Orange Pi.',
+      'Python, ağ ve RFID: matplotlib, NumPy, pandas, kimlik doğrulama ve token, TLS ve sertifika, ISO standartları ve MIFARE.',
+    ],
+  },
+  {
     no: '1.68',
     tarih: '2026-12-16',
     baslik: '26 yeni ders',

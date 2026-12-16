@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282">
+  <rect x="0" y="0" width="400" height="282" fill="#ffffff" />
+  <title>Başlık kesiti ve LED bağlantısı</title>
+  <desc>9 ile 14 numaralı altı pinden oluşan başlık kesiti. Sol sütunda pin 9 GND, pin 11 chip0 hat 17, pin 13 chip0 hat 27; sağ sütunda pin 10 chip0 hat 15, pin 12 chip0 hat 18, pin 14 GND yer alır. Direnç ve LED kutusunun kırmızı kablosu 13 numaralı pine, koyu kablosu 14 numaralı pine bağlıdır.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Başlık kesiti ve bağlı LED</text>
+
+  <rect x="156" y="46" width="88" height="148" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+
+  <circle cx="178" cy="76" r="14" fill="#334155" />
+  <text x="178" y="81" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">9</text>
+
+  <circle cx="222" cy="76" r="14" fill="#16a34a" />
+  <text x="222" y="81" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">10</text>
+
+  <circle cx="178" cy="120" r="14" fill="#16a34a" />
+  <text x="178" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">11</text>
+
+  <circle cx="222" cy="120" r="14" fill="#16a34a" />
+  <text x="222" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">12</text>
+
+  <circle cx="178" cy="164" r="14" fill="#16a34a" stroke="#dc2626" stroke-width="3" />
+  <text x="178" y="169" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">13</text>
+
+  <circle cx="222" cy="164" r="14" fill="#334155" stroke="#0f172a" stroke-width="3" />
+  <text x="222" y="169" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">14</text>
+
+  <text x="144" y="81" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+  <text x="144" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#166534">chip0 · hat 17</text>
+  <text x="144" y="169" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#166534">chip0 · hat 27</text>
+
+  <text x="256" y="81" text-anchor="start" font-family="sans-serif" font-size="14" fill="#166534">chip0 · hat 15</text>
+  <text x="256" y="125" text-anchor="start" font-family="sans-serif" font-size="14" fill="#166534">chip0 · hat 18</text>
+  <text x="256" y="169" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">GND</text>
+
+  <line x1="178" y1="178" x2="178" y2="222" stroke="#dc2626" stroke-width="3" />
+  <line x1="222" y1="178" x2="222" y2="222" stroke="#334155" stroke-width="3" />
+
+  <rect x="116" y="222" width="168" height="42" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2" />
+  <text x="200" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#9a3412">Direnç + LED</text>
+</svg>

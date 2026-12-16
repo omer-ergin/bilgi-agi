@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <rect width="400" height="256" fill="#ffffff" />
+  <title>Yanlış dallanma tahmini ve boru hattı boşaltma</title>
+  <desc>D1 dallanma komutu Ç1'de getirilir ve Ç3'teki yürütme aşamasında tahminin yanlış olduğu anlaşılır. Ç2 ve Ç3'te yanlış yoldan alınan S1 ve S2 komutları Ç4'te iptal edilerek boşaltılır; doğru hedef komut H1 Ç4'te yeni baştan getirilir.</desc>
+
+  <g font-family="sans-serif" font-size="14" fill="#1e293b">
+    <text x="14" y="26" font-size="15" font-weight="bold" fill="#0f172a">Yanlış tahmin ve boru hattı boşaltma</text>
+    <text x="14" y="46" fill="#475569">D1: Dal  •  S1,S2: Yanlış yol  •  H1: Hedef</text>
+
+    <g text-anchor="middle" font-weight="bold" fill="#475569">
+      <text x="76" y="72">Ç1</text>
+      <text x="124" y="72">Ç2</text>
+      <text x="172" y="72">Ç3</text>
+      <text x="220" y="72">Ç4</text>
+      <text x="268" y="72">Ç5</text>
+      <text x="316" y="72">Ç6</text>
+      <text x="364" y="72">Ç7</text>
+    </g>
+
+    <line x1="196" y1="78" x2="196" y2="206" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4" />
+
+    <text x="16" y="99" font-weight="bold">D1</text>
+    <rect x="54" y="80" width="44" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+    <text x="76" y="98" text-anchor="middle" font-weight="bold" fill="#1e3a8a">G</text>
+    <rect x="102" y="80" width="44" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+    <text x="124" y="98" text-anchor="middle" font-weight="bold" fill="#78350f">Ç</text>
+    <rect x="150" y="80" width="44" height="26" rx="4" fill="#dcfce7" stroke="#dc2626" stroke-width="2.5" />
+    <text x="172" y="98" text-anchor="middle" font-weight="bold" fill="#14532d">Y</text>
+    <rect x="198" y="80" width="44" height="26" rx="4" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5" />
+    <text x="220" y="98" text-anchor="middle" font-weight="bold" fill="#581c87">B</text>
+    <rect x="246" y="80" width="44" height="26" rx="4" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5" />
+    <text x="268" y="98" text-anchor="middle" font-weight="bold" fill="#881337">GY</text>
+
+    <text x="16" y="131" font-weight="bold" fill="#991b1b">S1</text>
+    <rect x="102" y="112" width="44" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+    <text x="124" y="130" text-anchor="middle" font-weight="bold" fill="#1e3a8a">G</text>
+    <rect x="150" y="112" width="44" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+    <text x="172" y="130" text-anchor="middle" font-weight="bold" fill="#78350f">Ç</text>
+    <rect x="198" y="112" width="44" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3" />
+    <text x="220" y="130" text-anchor="middle" font-weight="bold" fill="#b91c1c">×</text>
+
+    <text x="16" y="163" font-weight="bold" fill="#991b1b">S2</text>
+    <rect x="150" y="144" width="44" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+    <text x="172" y="162" text-anchor="middle" font-weight="bold" fill="#1e3a8a">G</text>
+    <rect x="198" y="144" width="44" height="26" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3" />
+    <text x="220" y="162" text-anchor="middle" font-weight="bold" fill="#b91c1c">×</text>
+
+    <text x="16" y="195" font-weight="bold" fill="#166534">H1</text>
+    <rect x="198" y="176" width="44" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+    <text x="220" y="194" text-anchor="middle" font-weight="bold" fill="#1e3a8a">G</text>
+    <rect x="246" y="176" width="44" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+    <text x="268" y="194" text-anchor="middle" font-weight="bold" fill="#78350f">Ç</text>
+    <rect x="294" y="176" width="44" height="26" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+    <text x="316" y="194" text-anchor="middle" font-weight="bold" fill="#14532d">Y</text>
+    <rect x="342" y="176" width="44" height="26" rx="4" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5" />
+    <text x="364" y="194" text-anchor="middle" font-weight="bold" fill="#581c87">B</text>
+
+    <rect x="14" y="214" width="372" height="28" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+    <text x="200" y="233" text-anchor="middle" fill="#991b1b">Ç3 sonunda hata anlaşılır; S1 ve S2 atılır</text>
+  </g>
+</svg>

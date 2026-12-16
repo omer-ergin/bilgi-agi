@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268">
+  <title>Derlenmiş döngü akış şeması</title>
+  <desc>Beş ardışık komut adresi ve iki atlama okunu gösteren şema: 0x0800 ldr r1, [r0]; 0x0804 cmp r1, #0; 0x0808 bne 0x0810 komutu sağdan ileri okla 0x0810 adresine; 0x080C b 0x0804 komutu soldan geri okla 0x0804 adresine gider; 0x0810 bx lr.</desc>
+  <rect x="0" y="0" width="400" height="268" fill="#ffffff" />
+
+  <defs>
+    <marker id="arr-left" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+    </marker>
+    <marker id="arr-right" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+  </defs>
+
+  <rect x="76" y="22" width="224" height="34" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.4" />
+  <text x="90" y="44" font-family="monospace" font-size="14" fill="#0f172a">0x0800  ldr r1, [r0]</text>
+
+  <rect x="76" y="68" width="224" height="34" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.4" />
+  <text x="90" y="90" font-family="monospace" font-size="14" fill="#0f172a">0x0804  cmp r1, #0</text>
+
+  <rect x="76" y="114" width="224" height="34" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6" />
+  <text x="90" y="136" font-family="monospace" font-size="14" font-weight="bold" fill="#1e3a8a">0x0808  bne 0x0810</text>
+
+  <rect x="76" y="160" width="224" height="34" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.6" />
+  <text x="90" y="182" font-family="monospace" font-size="14" font-weight="bold" fill="#92400e">0x080C  b   0x0804</text>
+
+  <rect x="76" y="206" width="224" height="34" rx="5" fill="#f8fafc" stroke="#64748b" stroke-width="1.4" />
+  <text x="90" y="228" font-family="monospace" font-size="14" fill="#0f172a">0x0810  bx  lr</text>
+
+  <path d="M 76 177 L 34 177 L 34 85 L 69 85" fill="none" stroke="#b45309" stroke-width="2.2" marker-end="url(#arr-left)" />
+
+  <path d="M 300 131 L 348 131 L 348 223 L 307 223" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arr-right)" />
+</svg>

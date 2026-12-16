@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+  <title>Dış ve iç katman konumu</title>
+  <desc>Dört katmanlı PCB dikey kesitinde üst dış katmandaki bakır izin ortam havasına bakan konumu ve iki yandan FR-4 yalıtkanın içine gömülü iç katmandaki bakır izin konumu gösteriliyor; IPC-2221 hesabında iç iz için daha geniş bakır önerildiği ve katman değişince hesabın yenilenmesi gerektiği belirtiliyor.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Dış ve iç katman konumu</text>
+
+  <text x="24" y="64" font-family="sans-serif" font-size="14" fill="#475569">Ortam havası</text>
+
+  <rect x="20" y="82" width="360" height="8" fill="#86efac" />
+  <rect x="20" y="90" width="360" height="132" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+
+  <rect x="154" y="84" width="76" height="14" fill="#d97706" stroke="#92400e" stroke-width="1.5" />
+  <text x="136" y="96" text-anchor="end" font-family="sans-serif" font-size="14" fill="#92400e">t</text>
+  <line x1="142" y1="84" x2="148" y2="84" stroke="#92400e" stroke-width="1.5" />
+  <line x1="142" y1="98" x2="148" y2="98" stroke="#92400e" stroke-width="1.5" />
+  <line x1="145" y1="84" x2="145" y2="98" stroke="#92400e" stroke-width="1.5" />
+  <text x="244" y="74" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Dış iz (w)</text>
+
+  <text x="34" y="122" font-family="sans-serif" font-size="14" fill="#065f46">FR-4 yalıtkan</text>
+
+  <rect x="112" y="144" width="160" height="14" fill="#d97706" stroke="#92400e" stroke-width="1.5" />
+  <text x="200" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">İç iz (IPC-2221: daha geniş)</text>
+  <text x="200" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#374151">İki yandan FR-4 ile çevrili</text>
+
+  <text x="200" y="246" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Katman değişince hesabı yenile</text>
+</svg>

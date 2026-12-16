@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292" width="400" height="292">
+  <rect width="400" height="292" fill="#ffffff"/>
+  <title>NumPy yayınlama kuralları ve üç biçim örneği</title>
+  <desc>Üç kutuda (1000, 4) ile (4,) uyumlu yayınlamasını, (1000, 4) ile (1000,) ValueError uyumsuzluğunu ve (4, 1) ile (4,) çiftinin sessizce (4, 4) matris üretmesini gösterir.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Yayınlama: sağdan hizalama</text>
+
+  <rect x="16" y="44" width="368" height="70" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="30" y="70" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#0f172a">(1000, 4) + (4,) → (1000, 4)</text>
+  <text x="370" y="70" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#047857">Uyumlu</text>
+  <text x="30" y="96" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Sağdan hizalı (1, 4): 4 = 4 ve 1 yayılır</text>
+
+  <rect x="16" y="126" width="368" height="70" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="30" y="152" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#0f172a">(1000, 4) + (1000,) → Hata</text>
+  <text x="370" y="152" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">ValueError</text>
+  <text x="30" y="178" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Son eksenler: 4 ≠ 1000, ikisi de 1 değil</text>
+
+  <rect x="16" y="208" width="368" height="70" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="30" y="234" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#0f172a">(4, 1) + (4,) → (4, 4)</text>
+  <text x="370" y="234" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">Sessiz tuzak</text>
+  <text x="30" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">(4, 1) ve (1, 4) uyuşur; 2B matris oluşur</text>
+</svg>
+

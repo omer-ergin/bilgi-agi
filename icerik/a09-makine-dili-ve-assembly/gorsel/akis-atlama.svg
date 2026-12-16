@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 374" width="400" height="374">
+  <title>Koşulda ileri atlama ve döngüde geriye atlama akışı</title>
+  <desc>Üst bölümde if (x &gt; 10) için 0x104 ble 0x10C komutuyla 0x108 gövdesinin üzerinden 0x10C'ye ileri atlama; alt bölümde ise döngü için 0x208 bne 0x200 komutuyla 0x200'e geriye atlama gösterilir.</desc>
+  <rect x="0" y="0" width="400" height="374" fill="#ffffff" />
+
+  <defs>
+    <marker id="arrow-fwd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrow-back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+    </marker>
+  </defs>
+
+  <text x="20" y="32" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">if (x &gt; 10): ileri atlama</text>
+
+  <rect x="20" y="46" width="216" height="28" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="32" y="65" font-family="monospace" font-size="14" fill="#0f172a">0x100  cmp r0, #10</text>
+
+  <rect x="20" y="80" width="216" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6" />
+  <text x="32" y="99" font-family="monospace" font-size="14" font-weight="bold" fill="#1e3a8a">0x104  ble 0x10C</text>
+
+  <rect x="20" y="114" width="216" height="28" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="32" y="133" font-family="monospace" font-size="14" fill="#334155">0x108  mov r1, #1</text>
+
+  <rect x="20" y="148" width="216" height="28" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="32" y="167" font-family="monospace" font-size="14" fill="#0f172a">0x10C  ... (devam)</text>
+
+  <path d="M 236 94 L 278 94 L 278 162 L 243 162" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow-fwd)" />
+  <text x="290" y="124" font-family="sans-serif" font-size="14" fill="#1d4ed8">x ≤ 10</text>
+  <text x="290" y="142" font-family="sans-serif" font-size="14" fill="#1d4ed8">gövdeyi atla</text>
+
+  <line x1="20" y1="192" x2="380" y2="192" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  <text x="20" y="216" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Döngü: geriye atlama</text>
+
+  <rect x="20" y="230" width="216" height="28" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="32" y="249" font-family="monospace" font-size="14" fill="#0f172a">0x200  sub r0, #1</text>
+
+  <rect x="20" y="264" width="216" height="28" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="32" y="283" font-family="monospace" font-size="14" fill="#0f172a">0x204  cmp r0, #0</text>
+
+  <rect x="20" y="298" width="216" height="28" rx="4" fill="#fffbeb" stroke="#b45309" stroke-width="1.6" />
+  <text x="32" y="317" font-family="monospace" font-size="14" font-weight="bold" fill="#92400e">0x208  bne 0x200</text>
+
+  <rect x="20" y="332" width="216" height="28" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="32" y="351" font-family="monospace" font-size="14" fill="#0f172a">0x20C  ... (çıkış)</text>
+
+  <path d="M 236 312 L 278 312 L 278 244 L 243 244" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#arrow-back)" />
+  <text x="290" y="274" font-family="sans-serif" font-size="14" fill="#b45309">r0 ≠ 0</text>
+  <text x="290" y="292" font-family="sans-serif" font-size="14" fill="#b45309">başa dön</text>
+</svg>

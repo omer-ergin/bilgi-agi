@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <title>Çıkarılan filament ucunun yakın görünümü</title>
+  <desc>Soldan sağa uzanan açık renkli filament gövdesi sağda düzgün bir koni biçimine daralır ve kısa ince bir uçla biter. Konik yüzeyde ve uç kısmında beş koyu renkli parçacık yapışmış durumdadır.</desc>
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+
+  <rect x="20" y="16" width="360" height="188" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <path d="M52,80 L218,80 L298,99 L334,99 L334,109 L298,109 L218,128 L52,128 Z" fill="#fffbeb" stroke="#475569" stroke-width="2.5" />
+
+  
+  <circle cx="242" cy="96" r="4.5" fill="#1e293b" />
+  <ellipse cx="264" cy="112" rx="5" ry="3.5" fill="#451a03" />
+  <circle cx="282" cy="102" r="3.5" fill="#1e293b" />
+  <circle cx="305" cy="105" r="3" fill="#451a03" />
+  <circle cx="322" cy="103" r="2.8" fill="#1e293b" />
+
+  <text x="200" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Çıkarılan filament ucu</text>
+</svg>

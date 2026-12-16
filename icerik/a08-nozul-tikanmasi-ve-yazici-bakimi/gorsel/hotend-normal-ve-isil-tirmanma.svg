@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <title>Normal hotend çalışma düzeni ile ısıl tırmanma karşılaştırması</title>
+  <desc>Solda çalışan hotend soğutucu fanı soğutucu bloğu serin tutar, filament yalnızca alt erime bölgesinde eriyip nozülden düzgün akar. Sağda durmuş fan nedeniyle ısı soğutucu bloğa tırmanır, filament üst bölgede şişip kanalı tıkar ve nozülden akış durur.</desc>
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+
+  
+  <text x="103" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a5f">Normal çalışma</text>
+  <rect x="12" y="40" width="182" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <rect x="22" y="78" width="26" height="58" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <line x1="27" y1="90" x2="43" y2="124" stroke="#334155" stroke-width="2" />
+  <line x1="43" y1="90" x2="27" y2="124" stroke="#334155" stroke-width="2" />
+  <circle cx="35" cy="107" r="4" fill="#475569" />
+
+  
+  <line x1="53" y1="92" x2="73" y2="92" stroke="#2563eb" stroke-width="2" />
+  <polygon points="73,88 80,92 73,96" fill="#2563eb" />
+  <line x1="53" y1="107" x2="73" y2="107" stroke="#2563eb" stroke-width="2" />
+  <polygon points="73,103 80,107 73,111" fill="#2563eb" />
+  <line x1="53" y1="122" x2="73" y2="122" stroke="#2563eb" stroke-width="2" />
+  <polygon points="73,118 80,122 73,126" fill="#2563eb" />
+  <text x="50" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d4ed8">Fan açık</text>
+
+  
+  <rect x="86" y="76" width="60" height="10" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+  <rect x="86" y="92" width="60" height="10" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+  <rect x="86" y="108" width="60" height="10" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+  <rect x="86" y="124" width="60" height="10" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2" />
+  <rect x="108" y="76" width="16" height="60" fill="#bfdbfe" />
+
+  
+  <rect x="109" y="136" width="14" height="28" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2" />
+
+  
+  <rect x="88" y="164" width="56" height="36" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+
+  
+  <polygon points="104,200 128,200 122,216 119,224 113,224 110,216" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" />
+
+  
+  <rect x="113" y="52" width="6" height="114" fill="#1e40af" />
+  <polygon points="112,166 120,166 120,204 117,224 115,224 112,204" fill="#ea580c" />
+  <line x1="116" y1="224" x2="116" y2="254" stroke="#ea580c" stroke-width="3" />
+
+  <text x="103" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Üst bölge serin</text>
+  <text x="103" y="296" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">Akış düzgün</text>
+
+  
+  <text x="297" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#991b1b">Isıl tırmanma</text>
+  <rect x="206" y="40" width="182" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <rect x="216" y="78" width="26" height="58" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" />
+  <line x1="219" y1="84" x2="239" y2="130" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="239" y1="84" x2="219" y2="130" stroke="#dc2626" stroke-width="2.5" />
+  <text x="247" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Fan durdu</text>
+
+  
+  <rect x="280" y="76" width="60" height="10" rx="2" fill="#ffedd5" stroke="#ea580c" stroke-width="1.2" />
+  <rect x="280" y="92" width="60" height="10" rx="2" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2" />
+  <rect x="280" y="108" width="60" height="10" rx="2" fill="#fdba74" stroke="#dc2626" stroke-width="1.2" />
+  <rect x="280" y="124" width="60" height="10" rx="2" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2" />
+  <rect x="302" y="76" width="16" height="60" fill="#fed7aa" />
+
+  
+  <line x1="354" y1="162" x2="354" y2="112" stroke="#dc2626" stroke-width="2.5" />
+  <polygon points="349,114 354,104 359,114" fill="#dc2626" />
+
+  
+  <rect x="303" y="136" width="14" height="28" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2" />
+
+  
+  <rect x="282" y="164" width="56" height="36" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+
+  
+  <polygon points="298,200 322,200 316,216 313,224 307,224 304,216" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" />
+
+  
+  <rect x="307" y="52" width="6" height="48" fill="#1e40af" />
+  <path d="M307,100 C301,112 301,148 305,164 L315,164 C319,148 319,112 313,100 Z" fill="#c2410c" />
+
+  
+  <line x1="304" y1="234" x2="316" y2="246" stroke="#b91c1c" stroke-width="2.5" />
+  <line x1="316" y1="234" x2="304" y2="246" stroke="#b91c1c" stroke-width="2.5" />
+
+  <text x="297" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Isı yukarı çıktı</text>
+  <text x="297" y="296" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Şişti, akış durdu</text>
+</svg>

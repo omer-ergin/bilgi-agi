@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect x="0" y="0" width="400" height="264" fill="#ffffff" />
+  <title>Sıcaklık ve çıkış hatası ölçüm grafiği</title>
+  <desc>Yatay eksende 20 ile 60 °C arasında ortam sıcaklığı, dikey eksende 0 ile 8 mV arasında çıkış hatası bulunur. Noktalar sıcaklık arttıkça yükselme eğilimi gösterse de ardışık noktalar sol ve sağ arasında ileri geri uzanan düz çizgilerle birbirine bağlanmıştır.</desc>
+
+  <text x="224" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Sıcaklık – Çıkış Hatası</text>
+
+  
+  <rect x="76" y="42" width="298" height="156" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <line x1="76" y1="94" x2="374" y2="94" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="76" y1="146" x2="374" y2="146" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="175" y1="42" x2="175" y2="198" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="274" y1="42" x2="274" y2="198" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <polyline points="96,184 352,62 152,158 302,86 118,172 330,72 218,126 184,142 268,102" fill="none" stroke="#1d4ed8" stroke-width="2" />
+
+  
+  <circle cx="96" cy="184" r="3.5" fill="#1d4ed8" />
+  <circle cx="352" cy="62" r="3.5" fill="#1d4ed8" />
+  <circle cx="152" cy="158" r="3.5" fill="#1d4ed8" />
+  <circle cx="302" cy="86" r="3.5" fill="#1d4ed8" />
+  <circle cx="118" cy="172" r="3.5" fill="#1d4ed8" />
+  <circle cx="330" cy="72" r="3.5" fill="#1d4ed8" />
+  <circle cx="218" cy="126" r="3.5" fill="#1d4ed8" />
+  <circle cx="184" cy="142" r="3.5" fill="#1d4ed8" />
+  <circle cx="268" cy="102" r="3.5" fill="#1d4ed8" />
+
+  
+  <text x="68" y="54" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">8</text>
+  <text x="68" y="124" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="68" y="196" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="26" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" transform="rotate(-90 26 120)">Hata (mV)</text>
+
+  
+  <text x="92" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="225" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="358" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">60</text>
+  <text x="225" y="246" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Sıcaklık (°C)</text>
+</svg>

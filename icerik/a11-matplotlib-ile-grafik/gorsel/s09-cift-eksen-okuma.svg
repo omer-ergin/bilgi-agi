@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>Motor yük testi devir ve akım grafiği</title>
+  <desc>Yatay eksende 0 ile 10 saniye arasında zaman yer alır. Sol mavi eksen 0 ile 3000 rpm arasında devri, sağ kırmızı eksen 0 ile 6 A arasında akımı gösterir. Düz mavi çizgi t=0'da 2500, t=2'de 2000, t=4'te 1500, t=6, 8 ve 10'da 1000 hizasındadır. Kesikli kırmızı çizgi t=0'da 1, t=2'de 2, t=4'te 3, t=6'da 4, t=8'de 4,5 ve t=10'da 5 hizasındadır.</desc>
+
+  
+  <line x1="78" y1="26" x2="104" y2="26" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="110" y="31" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Devir (sol)</text>
+  <line x1="214" y1="26" x2="240" y2="26" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4" />
+  <text x="246" y="31" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Akım (sağ)</text>
+
+  
+  <rect x="86" y="54" width="240" height="150" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <line x1="86" y1="104" x2="326" y2="104" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="86" y1="154" x2="326" y2="154" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="134" y1="54" x2="134" y2="204" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="182" y1="54" x2="182" y2="204" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="230" y1="54" x2="230" y2="204" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="278" y1="54" x2="278" y2="204" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <polyline points="86,79 134,104 182,129 230,154 278,154 326,154" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <circle cx="86" cy="79" r="3.2" fill="#1d4ed8" />
+  <circle cx="134" cy="104" r="3.2" fill="#1d4ed8" />
+  <circle cx="182" cy="129" r="3.2" fill="#1d4ed8" />
+  <circle cx="230" cy="154" r="3.5" fill="#1d4ed8" />
+  <circle cx="278" cy="154" r="3.2" fill="#1d4ed8" />
+  <circle cx="326" cy="154" r="3.2" fill="#1d4ed8" />
+
+  
+  <polyline points="86,179 134,154 182,129 230,104 278,91.5 326,79" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,4" />
+  <circle cx="86" cy="179" r="3.2" fill="#b91c1c" />
+  <circle cx="134" cy="154" r="3.2" fill="#b91c1c" />
+  <circle cx="182" cy="129" r="3.2" fill="#b91c1c" />
+  <circle cx="230" cy="104" r="3.5" fill="#b91c1c" />
+  <circle cx="278" cy="91.5" r="3.2" fill="#b91c1c" />
+  <circle cx="326" cy="79" r="3.2" fill="#b91c1c" />
+
+  
+  <text x="80" y="59" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">3000</text>
+  <text x="80" y="109" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">2000</text>
+  <text x="80" y="159" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">1000</text>
+  <text x="80" y="209" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1d4ed8">0</text>
+  <text x="24" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8" transform="rotate(-90 24 129)">Devir (rpm)</text>
+
+  
+  <text x="334" y="59" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c">6</text>
+  <text x="334" y="109" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c">4</text>
+  <text x="334" y="159" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c">2</text>
+  <text x="334" y="209" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c">0</text>
+  <text x="376" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c" transform="rotate(90 376 129)">Akım (A)</text>
+
+  
+  <text x="86" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="134" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+  <text x="182" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="230" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">6</text>
+  <text x="278" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">8</text>
+  <text x="326" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="206" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Zaman (s)</text>
+</svg>

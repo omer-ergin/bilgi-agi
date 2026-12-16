@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <title>Mikrodenetleyici ve GPS modülü anahtarlama şeması</title>
+  <desc>3,3 V hattı mikrodenetleyiciye ve GPS modülünün VCC ucuna doğrudan bağlıdır. İki blok arasında UART TX veri hattı vardır. GPS modülünün GND ucu bir N-MOSFET üzerinden toprağa gider ve MOSFET gate pini 0 V değerindedir.</desc>
+  <rect width="400" height="225" fill="#ffffff" />
+
+  <line x1="28" y1="30" x2="372" y2="30" stroke="#1e293b" stroke-width="2.2" />
+  <text x="200" y="21" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3,3 V</text>
+
+  <rect x="22" y="54" width="106" height="86" rx="6" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+  <text x="75" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">MCU</text>
+  <text x="75" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">TX çıkışı</text>
+
+  <rect x="256" y="54" width="120" height="86" rx="6" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+  <text x="316" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">GPS</text>
+  <text x="316" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">RX girişi</text>
+
+  <line x1="75" y1="30" x2="75" y2="54" stroke="#1e293b" stroke-width="2" />
+  <line x1="316" y1="30" x2="316" y2="54" stroke="#1e293b" stroke-width="2" />
+
+  <line x1="128" y1="106" x2="256" y2="106" stroke="#1e293b" stroke-width="2" />
+  <text x="192" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">UART TX</text>
+
+  <line x1="75" y1="140" x2="75" y2="196" stroke="#1e293b" stroke-width="2" />
+
+  <line x1="316" y1="140" x2="316" y2="154" stroke="#1e293b" stroke-width="2" />
+  <rect x="262" y="154" width="108" height="28" rx="4" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.8" />
+  <text x="316" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">N-MOSFET</text>
+  <line x1="316" y1="182" x2="316" y2="196" stroke="#1e293b" stroke-width="2" />
+
+  <line x1="186" y1="168" x2="262" y2="168" stroke="#1e293b" stroke-width="2" />
+  <text x="180" y="173" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">V_GS = 0 V</text>
+
+  <line x1="28" y1="196" x2="372" y2="196" stroke="#1e293b" stroke-width="2.2" />
+  <text x="200" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">GND</text>
+</svg>

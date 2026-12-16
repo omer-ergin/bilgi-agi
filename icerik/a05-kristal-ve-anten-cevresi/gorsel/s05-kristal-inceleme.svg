@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff" />
+  <title>Kristal yerleşim inceleme örneği</title>
+  <desc>Solda MCU bloğu ve XI ile XO pinlerinden sağdaki XTAL bileşenine giden kısa ve eşit uzunlukta iki yatay iz bulunur. XTAL bileşeninin hemen sağında C1 ve C2 kondansatörleri kısa yollarla yerel GND noktasına bağlanır. Kesikli çizgiyle gösterilen bir PWM izi yukarıdan aşağıya doğru doğrudan XTAL gövdesinin altından geçer.</desc>
+
+  <rect x="14" y="14" width="372" height="222" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+
+  <line x1="192" y1="22" x2="192" y2="228" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="6,4" />
+  <text x="202" y="42" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">PWM (alt)</text>
+
+  <rect x="28" y="64" width="88" height="122" rx="4" fill="#e3edf7" stroke="#2c5282" stroke-width="1.5" />
+  <text x="64" y="129" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a5f">MCU</text>
+  <text x="98" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a5f">XI</text>
+  <text x="98" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a5f">XO</text>
+
+  <line x1="116" y1="97" x2="156" y2="97" stroke="#c05621" stroke-width="3" />
+  <line x1="116" y1="153" x2="156" y2="153" stroke="#c05621" stroke-width="3" />
+
+  <rect x="156" y="78" width="72" height="94" rx="4" fill="#fff3cd" fill-opacity="0.82" stroke="#b7791f" stroke-width="1.5" />
+  <text x="192" y="130" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#744210">XTAL</text>
+
+  <line x1="228" y1="97" x2="256" y2="97" stroke="#c05621" stroke-width="3" />
+  <line x1="228" y1="153" x2="256" y2="153" stroke="#c05621" stroke-width="3" />
+
+  <rect x="256" y="82" width="46" height="30" rx="3" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5" />
+  <text x="279" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b6e35">C1</text>
+
+  <rect x="256" y="138" width="46" height="30" rx="3" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5" />
+  <text x="279" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b6e35">C2</text>
+
+  <polyline points="302,97 322,97 322,153 302,153" fill="none" stroke="#2e7d32" stroke-width="2.5" />
+  <line x1="322" y1="125" x2="334" y2="125" stroke="#2e7d32" stroke-width="2.5" />
+  <text x="358" y="130" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b6e35">GND</text>
+</svg>

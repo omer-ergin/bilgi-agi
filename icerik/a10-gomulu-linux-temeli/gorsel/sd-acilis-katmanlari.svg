@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356">
+  <rect x="0" y="0" width="400" height="356" fill="#ffffff" />
+  <title>SD kart imajından çalışan systemd servisine açılış zinciri</title>
+  <desc>Yukarıdan aşağıya dört katmanlı akış: 1. SD kart imajı (bölüm tablosu, boot ve kök bölümü), 2. Bootloader ve Device Tree (.dtb ve .dtbo yüklenir), 3. Linux çekirdeği ve sürücüler (/dev/gpiochip*, ağ ve I2C/SPI açılır), 4. systemd ve kullanıcı alanı (SSH erişimi ve açılış servisleri).</desc>
+
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect x="20" y="18" width="360" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="200" y="44" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">1. SD kart imajı (ham disk düzeni)</text>
+  <text x="200" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">Bölüm tablosu · Boot · Kök (ext4)</text>
+
+  <line x1="200" y1="82" x2="200" y2="100" stroke="#475569" stroke-width="2.2" marker-end="url(#ok)" />
+
+  <rect x="20" y="104" width="360" height="64" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" />
+  <text x="200" y="130" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#4c1d95">2. Bootloader + Device Tree</text>
+  <text x="200" y="152" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#5b21b6">Çekirdek, .dtb ve .dtbo yüklenir</text>
+
+  <line x1="200" y1="168" x2="200" y2="186" stroke="#475569" stroke-width="2.2" marker-end="url(#ok)" />
+
+  <rect x="20" y="190" width="360" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="200" y="216" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#065f46">3. Linux çekirdeği ve sürücüler</text>
+  <text x="200" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#047857">/dev/gpiochip*, ağ ve I2C/SPI açılır</text>
+
+  <line x1="200" y1="254" x2="200" y2="272" stroke="#475569" stroke-width="2.2" marker-end="url(#ok)" />
+
+  <rect x="20" y="276" width="360" height="64" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2" />
+  <text x="200" y="302" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#9a3412">4. systemd ve kullanıcı alanı</text>
+  <text x="200" y="324" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#c2410c">SSH erişimi ve açılış servisleri</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect x="0" y="0" width="400" height="296" fill="#ffffff" />
+  <title>Taban device tree ve overlay birleşimi</title>
+  <desc>Taban .dtb dosyası (temel kart düzeni) ile overlay .dtbo yaması (ek çevre birimi) açılışta bootloader tarafından birleştirilir; çekirdek yeniden derlenmeden Linux çekirdeği ilgili sürücüleri ve aygıt dosyalarını açar.</desc>
+
+  <defs>
+    <marker id="ok2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect x="18" y="20" width="166" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="101" y="48" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Taban .dtb</text>
+  <text x="101" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">Temel kart düzeni</text>
+
+  <text x="200" y="60" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#475569">+</text>
+
+  <rect x="216" y="20" width="166" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <text x="299" y="48" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#92400e">Overlay .dtbo</text>
+  <text x="299" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309">Ek çevre birimi</text>
+
+  <line x1="101" y1="88" x2="165" y2="118" stroke="#475569" stroke-width="2" marker-end="url(#ok2)" />
+  <line x1="299" y1="88" x2="235" y2="118" stroke="#475569" stroke-width="2" marker-end="url(#ok2)" />
+
+  <rect x="28" y="122" width="344" height="64" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" />
+  <text x="200" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#4c1d95">Bootloader açılışta birleştirir</text>
+  <text x="200" y="170" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#5b21b6">Çekirdek yeniden derlenmez</text>
+
+  <line x1="200" y1="186" x2="200" y2="208" stroke="#475569" stroke-width="2.2" marker-end="url(#ok2)" />
+
+  <rect x="28" y="212" width="344" height="66" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="200" y="238" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#065f46">Linux çekirdeği</text>
+  <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#047857">İlgili sürücü ve /dev/i2c-* açılır</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 326" width="400" height="326" role="img" aria-labelledby="title-harita desc-harita">
+  <title id="title-harita">Raspberry Pi ailesinin üç ana kulvarı</title>
+  <desc id="desc-harita">Üstte mikrodenetleyici kulvarında Linux çalıştırmayan Pico ve Pico W; ortada Linux tek kartlı bilgisayar kulvarında soldan sağa Zero 2 W, Pi 4 ve Pi 5; altta seri üretim için Compute Module ve taşıyıcı kart yapısı gösterilmiştir.</desc>
+  <rect x="0" y="0" width="400" height="326" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Raspberry Pi ailesi: 3 ana kulvar</text>
+
+  <rect x="16" y="44" width="368" height="76" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+  <text x="200" y="67" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">MİKRODENETLEYİCİ (Linux yok)</text>
+  <text x="200" y="89" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Pico / Pico W</text>
+  <text x="200" y="109" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Hızlı açılış • Düşük güç • Keskin G/Ç</text>
+
+  <rect x="16" y="134" width="368" height="96" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="200" y="157" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#075985">TEK KARTLI BİLGİSAYAR (Linux)</text>
+
+  <rect x="28" y="168" width="102" height="32" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.2" />
+  <text x="79" y="189" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Zero 2 W</text>
+
+  <line x1="132" y1="184" x2="146" y2="184" stroke="#0284c7" stroke-width="2" />
+  <polygon points="145,179 152,184 145,189" fill="#0284c7" />
+
+  <rect x="152" y="168" width="96" height="32" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.2" />
+  <text x="200" y="189" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Pi 4</text>
+
+  <line x1="250" y1="184" x2="264" y2="184" stroke="#0284c7" stroke-width="2" />
+  <polygon points="263,179 270,184 263,189" fill="#0284c7" />
+
+  <rect x="270" y="168" width="102" height="32" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.2" />
+  <text x="321" y="189" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Pi 5</text>
+
+  <text x="200" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Küçük, düşük güç  ↔  Yüksek G/Ç, PCIe</text>
+
+  <rect x="16" y="244" width="368" height="68" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" />
+  <text x="200" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">ÜRÜNE GÖMÜLEN MODÜL (Linux)</text>
+  <text x="200" y="286" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e293b">Compute Module + Taşıyıcı kart</text>
+  <text x="200" y="304" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Özel portlar • Lehimli eMMC • Seri üretim</text>
+</svg>

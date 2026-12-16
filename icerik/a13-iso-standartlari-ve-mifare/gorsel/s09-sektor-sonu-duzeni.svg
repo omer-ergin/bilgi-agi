@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150">
+  <rect x="0" y="0" width="400" height="150" fill="#ffffff" />
+  <title>Sektör sonu bloğu bayt alanları</title>
+  <desc>On altı baytlık bir sektör sonu bloğunu üç bitişik dikdörtgene bölen diyagram: solda Alan X etiketiyle Bayt 0–5, ortada Alan Y etiketiyle Bayt 6–9, sağda Alan Z etiketiyle Bayt 10–15 yer alıyor.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">Sektör Sonu Bloğu (16 Bayt)</text>
+
+  <rect x="16" y="48" width="130" height="76" rx="4" fill="#f7fafc" stroke="#4a5568" stroke-width="1.5" />
+  <text x="81" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">Alan X</text>
+  <text x="81" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Bayt 0–5</text>
+
+  <rect x="146" y="48" width="108" height="76" rx="4" fill="#f7fafc" stroke="#4a5568" stroke-width="1.5" />
+  <text x="200" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">Alan Y</text>
+  <text x="200" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Bayt 6–9</text>
+
+  <rect x="254" y="48" width="130" height="76" rx="4" fill="#f7fafc" stroke="#4a5568" stroke-width="1.5" />
+  <text x="319" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">Alan Z</text>
+  <text x="319" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Bayt 10–15</text>
+</svg>

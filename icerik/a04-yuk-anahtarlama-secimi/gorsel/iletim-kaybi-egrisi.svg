@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245">
+  <title>Akıma göre doğrusal ve karesel iletim kaybı karşılaştırması</title>
+  <desc>Örnek değerlerle 1,0 V sabit düşümlü anahtarın doğrusal kaybı ile 150 mΩ ve 20 mΩ dirençli anahtarların karesel kaybı 0 ile 10 A arasında karşılaştırılır.</desc>
+  <rect width="400" height="245" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Örnek İletim Kaybı: I×V ve I²×R</text>
+
+  <line x1="54" y1="195" x2="372" y2="195" stroke="#334155" stroke-width="1.8" />
+  <line x1="54" y1="195" x2="54" y2="40" stroke="#334155" stroke-width="1.8" />
+
+  <line x1="54" y1="145" x2="364" y2="145" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="54" y1="95" x2="364" y2="95" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="54" y1="45" x2="364" y2="45" stroke="#e2e8f0" stroke-width="1" />
+
+  <text x="46" y="199" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="46" y="150" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">5</text>
+  <text x="46" y="100" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">10</text>
+  <text x="46" y="50" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">15 W</text>
+
+  <text x="54" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">0 A</text>
+  <text x="209" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">5 A</text>
+  <text x="364" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">10 A</text>
+
+  <polyline points="54,195 116,189 178,171 240,141 302,99 364,45" fill="none" stroke="#dc2626" stroke-width="2.8" />
+  <line x1="54" y1="195" x2="364" y2="95" stroke="#d97706" stroke-width="2.8" />
+  <polyline points="54,195 178,192 240,188 302,182 364,175" fill="none" stroke="#15803d" stroke-width="2.8" />
+
+  <circle cx="261" cy="128" r="4.5" fill="#0f172a" />
+
+  <text x="296" y="64" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">150 mΩ (I²R)</text>
+  <text x="358" y="116" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">1,0 V (I×V)</text>
+  <text x="358" y="166" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">20 mΩ (I²R)</text>
+</svg>

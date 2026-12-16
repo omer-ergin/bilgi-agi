@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" font-family="sans-serif">
+  <rect width="400" height="190" fill="#ffffff" />
+  <title>EN/RST ve GPIO0 lojik analizör kaydı</title>
+  <desc>İki sinyalin zaman eksenindeki seviyeleri gösterilir. EN/RST sinyali t1 anında düşüğe iner ve t3 anında yükseğe çıkar. GPIO0 sinyali t1 anından önce düşüğe iner, ancak t3 anından önce t2 anında yeniden yükseğe çıkar ve t3 anında yüksek seviyededir.</desc>
+
+  <text x="16" y="26" font-size="14" font-weight="700" fill="#1e293b">Lojik analizör kaydı (zaman →)</text>
+
+  
+  <text x="14" y="70" font-size="14" fill="#334155">EN/RST</text>
+  <text x="76" y="56" font-size="14" fill="#64748b">1</text>
+  <text x="76" y="84" font-size="14" fill="#64748b">0</text>
+  <polyline points="94,52 155,52 155,80 275,80 275,52 380,52" fill="none" stroke="#1e293b" stroke-width="2.4" />
+
+  
+  <text x="14" y="132" font-size="14" fill="#334155">GPIO0</text>
+  <text x="76" y="118" font-size="14" fill="#64748b">1</text>
+  <text x="76" y="146" font-size="14" fill="#64748b">0</text>
+  <polyline points="94,114 118,114 118,142 220,142 220,114 380,114" fill="none" stroke="#2563eb" stroke-width="2.4" />
+
+  
+  <line x1="155" y1="44" x2="155" y2="154" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,4" />
+  <text x="155" y="174" text-anchor="middle" font-size="14" fill="#334155">t1</text>
+
+  <line x1="220" y1="44" x2="220" y2="154" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,4" />
+  <text x="220" y="174" text-anchor="middle" font-size="14" fill="#334155">t2</text>
+
+  <line x1="275" y1="44" x2="275" y2="154" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,4" />
+  <text x="275" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">t3</text>
+</svg>

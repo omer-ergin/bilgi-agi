@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 324" width="400" height="324">
+  <rect width="400" height="324" fill="#ffffff" />
+  <title>0805 puntalama akışı ve oturma karşılaştırması</title>
+  <desc>Üstte 0805 direncin dört adımlı puntalama akışı: tek pad kalaylama, eritip cımbızla kaydırma, sağ ucu lehimleme ve ilk ucu taze flux ile yeniden akıtma. Altta yan kesitten düz oturma ile yüksek lehim kubbesi nedeniyle kalkık oturma karşılaştırması.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111827">0805 puntalama akışı</text>
+
+  
+  <rect x="12" y="38" width="182" height="86" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="58" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Tek pad kalayla</text>
+  <rect x="34" y="72" width="138" height="40" rx="4" fill="#166534" />
+  <rect x="52" y="80" width="32" height="24" rx="2" fill="#d97706" />
+  <rect x="55" y="83" width="26" height="18" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+  <rect x="122" y="80" width="32" height="24" rx="2" fill="#d97706" />
+
+  
+  <rect x="206" y="38" width="182" height="86" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="218" y="58" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2. Erit ve kaydır</text>
+  <rect x="228" y="72" width="138" height="40" rx="4" fill="#166534" />
+  <rect x="246" y="80" width="32" height="24" rx="2" fill="#d97706" />
+  <rect x="249" y="83" width="26" height="18" rx="4" fill="#cbd5e1" />
+  <rect x="316" y="80" width="32" height="24" rx="2" fill="#d97706" />
+  
+  <rect x="266" y="82" width="62" height="20" rx="2" fill="#1f2937" />
+  <rect x="266" y="82" width="12" height="20" fill="#94a3b8" />
+  <rect x="316" y="82" width="12" height="20" fill="#94a3b8" />
+  
+  <polygon points="222,74 248,88 242,96 218,84" fill="#ea580c" />
+  
+  <line x1="364" y1="74" x2="328" y2="86" stroke="#334155" stroke-width="2.5" />
+  <line x1="364" y1="110" x2="328" y2="98" stroke="#334155" stroke-width="2.5" />
+
+  
+  <rect x="12" y="132" width="182" height="86" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="152" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3. Sağ ucu lehimle</text>
+  <rect x="34" y="166" width="138" height="40" rx="4" fill="#166534" />
+  <rect x="52" y="174" width="32" height="24" rx="2" fill="#d97706" />
+  <rect x="122" y="174" width="32" height="24" rx="2" fill="#d97706" />
+  <rect x="56" y="177" width="16" height="18" rx="3" fill="#94a3b8" />
+  <rect x="134" y="177" width="17" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="72" y="176" width="62" height="20" rx="2" fill="#1f2937" />
+  <rect x="72" y="176" width="12" height="20" fill="#94a3b8" />
+  <rect x="122" y="176" width="12" height="20" fill="#94a3b8" />
+  
+  <polygon points="178,168 150,183 156,191 182,178" fill="#ea580c" />
+
+  
+  <rect x="206" y="132" width="182" height="86" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="218" y="152" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">4. İlk ucu tazele</text>
+  <rect x="228" y="166" width="138" height="40" rx="4" fill="#166534" />
+  <rect x="246" y="174" width="32" height="24" rx="2" fill="#d97706" />
+  <rect x="316" y="174" width="32" height="24" rx="2" fill="#d97706" />
+  
+  <ellipse cx="262" cy="186" rx="18" ry="14" fill="#fde68a" fill-opacity="0.7" />
+  <rect x="250" y="177" width="17" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="328" y="177" width="17" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1" />
+  <rect x="266" y="176" width="62" height="20" rx="2" fill="#1f2937" />
+  <rect x="266" y="176" width="12" height="20" fill="#94a3b8" />
+  <rect x="316" y="176" width="12" height="20" fill="#94a3b8" />
+  
+  <polygon points="222,168 250,183 244,191 218,178" fill="#ea580c" />
+
+  
+  <rect x="12" y="230" width="182" height="82" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <text x="24" y="250" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Düz oturma</text>
+  <rect x="28" y="290" width="150" height="12" rx="2" fill="#166534" />
+  <rect x="46" y="286" width="36" height="4" fill="#d97706" />
+  <rect x="124" y="286" width="36" height="4" fill="#d97706" />
+  
+  <path d="M 48 286 Q 64 285 68 268 L 68 286 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+  <path d="M 158 286 Q 142 285 138 268 L 138 286 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+  <rect x="68" y="268" width="70" height="18" rx="2" fill="#1f2937" />
+  <rect x="68" y="268" width="12" height="18" fill="#94a3b8" />
+  <rect x="126" y="268" width="12" height="18" fill="#94a3b8" />
+
+  
+  <rect x="206" y="230" width="182" height="82" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="218" y="250" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Kalkık oturma</text>
+  <rect x="222" y="290" width="150" height="12" rx="2" fill="#166534" />
+  <rect x="240" y="286" width="36" height="4" fill="#d97706" />
+  <rect x="318" y="286" width="36" height="4" fill="#d97706" />
+  
+  <path d="M 242 286 Q 258 262 274 286 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+  
+  <g transform="rotate(-14 274 274)">
+    <rect x="266" y="262" width="70" height="18" rx="2" fill="#1f2937" />
+    <rect x="266" y="262" width="12" height="18" fill="#94a3b8" />
+    <rect x="324" y="262" width="12" height="18" fill="#94a3b8" />
+  </g>
+</svg>

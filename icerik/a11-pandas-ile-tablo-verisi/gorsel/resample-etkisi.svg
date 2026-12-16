@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>5 dakikalık yeniden örneklemede ortalama, tepe değer ve boş pencere farkı</title>
+  <desc>Üç 5 dakikalık pencerede ham sıcaklık noktaları, mavi ortalama çizgisi ve kırmızı tepe değer çizgisi. İlk pencerede 88 °C zirve ortalama 56 °C içine gizlenir; ikinci pencere veri olmadığından NaN kalır; üçüncü pencere 48 °C civarında durağandır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">5 dk pencere: mean() ve max() farkı</text>
+
+  <circle cx="46" cy="44" r="4.5" fill="#64748b" />
+  <text x="58" y="49" font-family="Arial, sans-serif" font-size="14" fill="#334155">Ham</text>
+  <line x1="126" y1="44" x2="152" y2="44" stroke="#2563eb" stroke-width="3" />
+  <text x="160" y="49" font-family="Arial, sans-serif" font-size="14" fill="#1d4ed8">mean()</text>
+  <line x1="244" y1="44" x2="270" y2="44" stroke="#dc2626" stroke-width="3" />
+  <text x="278" y="49" font-family="Arial, sans-serif" font-size="14" fill="#b91c1c">max()</text>
+
+  <rect x="162" y="66" width="104" height="148" fill="#f1f5f9" />
+
+  <line x1="58" y1="96" x2="370" y2="96" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="58" y1="136" x2="370" y2="136" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="58" y1="176" x2="370" y2="176" stroke="#e2e8f0" stroke-width="1" />
+
+  <line x1="58" y1="66" x2="58" y2="214" stroke="#334155" stroke-width="1.5" />
+  <line x1="58" y1="214" x2="370" y2="214" stroke="#334155" stroke-width="1.5" />
+
+  <line x1="162" y1="66" x2="162" y2="214" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="266" y1="66" x2="266" y2="214" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+  <line x1="370" y1="66" x2="370" y2="214" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4" />
+
+  <text x="24" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155">°C</text>
+  <text x="50" y="101" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#334155">90</text>
+  <text x="50" y="141" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#334155">70</text>
+  <text x="50" y="181" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#334155">50</text>
+
+  <circle cx="72" cy="180" r="4" fill="#64748b" />
+  <circle cx="91" cy="180" r="4" fill="#64748b" />
+  <circle cx="110" cy="100" r="4.5" fill="#64748b" />
+  <circle cx="129" cy="180" r="4" fill="#64748b" />
+  <circle cx="148" cy="180" r="4" fill="#64748b" />
+
+  <line x1="64" y1="100" x2="156" y2="100" stroke="#dc2626" stroke-width="3" />
+  <text x="110" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">88 °C</text>
+
+  <line x1="64" y1="164" x2="156" y2="164" stroke="#2563eb" stroke-width="3" />
+  <text x="110" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">56 °C</text>
+
+  <text x="214" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Veri yok</text>
+  <text x="214" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#475569">(NaN)</text>
+
+  <circle cx="280" cy="180" r="4" fill="#64748b" />
+  <circle cx="299" cy="178" r="4" fill="#64748b" />
+  <circle cx="318" cy="180" r="4" fill="#64748b" />
+  <circle cx="337" cy="182" r="4" fill="#64748b" />
+  <circle cx="356" cy="180" r="4" fill="#64748b" />
+
+  <line x1="272" y1="176" x2="364" y2="176" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="272" y1="181" x2="364" y2="181" stroke="#2563eb" stroke-width="2.5" />
+
+  <text x="110" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">10:00–05</text>
+  <text x="214" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">10:05–10</text>
+  <text x="318" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">10:10–15</text>
+
+  <text x="200" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">mean() zirveyi gizler; boş aralık NaN olur</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292" width="400" height="292">
+  <rect width="400" height="292" fill="#ffffff" />
+  <title>uint16_t ve uint32_t dizilerinin bellekte yerleşimi</title>
+  <desc>Üstte 2 bayt adımlı uint16_t a[4] dizisi 0x1000 ile 0x1006 arasında, altta 4 bayt adımlı uint32_t b[4] dizisi 0x2000 ile 0x200C arasında bitişik kutularla ve p, q işaretçi adımlarıyla gösterilir.</desc>
+
+  <text x="24" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">uint16_t a[4]</text>
+  <text x="376" y="28" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">p + 1 → +2 bayt</text>
+
+  <g font-family="monospace" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">
+    <text x="68" y="52">p</text>
+    <text x="156" y="52">p+1</text>
+    <text x="244" y="52">p+2</text>
+    <text x="332" y="52">p+3</text>
+  </g>
+  <g stroke="#1d4ed8" stroke-width="1.8" fill="none">
+    <line x1="68" y1="57" x2="68" y2="68" />
+    <polyline points="64,63 68,68 72,63" />
+    <line x1="156" y1="57" x2="156" y2="68" />
+    <polyline points="152,63 156,68 160,63" />
+    <line x1="244" y1="57" x2="244" y2="68" />
+    <polyline points="240,63 244,68 248,63" />
+    <line x1="332" y1="57" x2="332" y2="68" />
+    <polyline points="328,63 332,68 336,63" />
+  </g>
+
+  <g fill="#eff6ff" stroke="#2563eb" stroke-width="1.8">
+    <rect x="24" y="70" width="88" height="56" />
+    <rect x="112" y="70" width="88" height="56" />
+    <rect x="200" y="70" width="88" height="56" />
+    <rect x="288" y="70" width="88" height="56" />
+  </g>
+  <g font-family="monospace" font-size="14" text-anchor="middle">
+    <text x="68" y="93" font-weight="700" fill="#0f172a">a[0]</text>
+    <text x="68" y="114" fill="#475569">0x1000</text>
+    <text x="156" y="93" font-weight="700" fill="#0f172a">a[1]</text>
+    <text x="156" y="114" fill="#475569">0x1002</text>
+    <text x="244" y="93" font-weight="700" fill="#0f172a">a[2]</text>
+    <text x="244" y="114" fill="#475569">0x1004</text>
+    <text x="332" y="93" font-weight="700" fill="#0f172a">a[3]</text>
+    <text x="332" y="114" fill="#475569">0x1006</text>
+  </g>
+
+  <line x1="24" y1="144" x2="376" y2="144" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="24" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e293b">uint32_t b[4]</text>
+  <text x="376" y="170" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f766e">q + 1 → +4 bayt</text>
+
+  <g font-family="monospace" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle">
+    <text x="68" y="194">q</text>
+    <text x="156" y="194">q+1</text>
+    <text x="244" y="194">q+2</text>
+    <text x="332" y="194">q+3</text>
+  </g>
+  <g stroke="#0f766e" stroke-width="1.8" fill="none">
+    <line x1="68" y1="199" x2="68" y2="210" />
+    <polyline points="64,205 68,210 72,205" />
+    <line x1="156" y1="199" x2="156" y2="210" />
+    <polyline points="152,205 156,210 160,205" />
+    <line x1="244" y1="199" x2="244" y2="210" />
+    <polyline points="240,205 244,210 248,205" />
+    <line x1="332" y1="199" x2="332" y2="210" />
+    <polyline points="328,205 332,210 336,205" />
+  </g>
+
+  <g fill="#f0fdfa" stroke="#0d9488" stroke-width="1.8">
+    <rect x="24" y="212" width="88" height="56" />
+    <rect x="112" y="212" width="88" height="56" />
+    <rect x="200" y="212" width="88" height="56" />
+    <rect x="288" y="212" width="88" height="56" />
+  </g>
+  <g font-family="monospace" font-size="14" text-anchor="middle">
+    <text x="68" y="235" font-weight="700" fill="#0f172a">b[0]</text>
+    <text x="68" y="256" fill="#475569">0x2000</text>
+    <text x="156" y="235" font-weight="700" fill="#0f172a">b[1]</text>
+    <text x="156" y="256" fill="#475569">0x2004</text>
+    <text x="244" y="235" font-weight="700" fill="#0f172a">b[2]</text>
+    <text x="244" y="256" fill="#475569">0x2008</text>
+    <text x="332" y="235" font-weight="700" fill="#0f172a">b[3]</text>
+    <text x="332" y="256" fill="#475569">0x200C</text>
+  </g>
+</svg>

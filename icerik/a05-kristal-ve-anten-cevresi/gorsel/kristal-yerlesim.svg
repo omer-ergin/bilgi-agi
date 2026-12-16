@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff"/>
+  <title>Doğru ve hatalı kristal yerleşimi karşılaştırması</title>
+  <desc>Solda MCU'nun XI ve XO pinlerine kısa ve simetrik bağlanmış XTAL ile C1, C2 yük kapasitörleri ve yerel GND dönüşü yer alır. Sağda ise uzun ve asimetrik izler ile XTAL gövdesinin altından geçen bir sinyal izi gösterilir.</desc>
+
+  <text x="102" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1b6e35">Doğru yerleşim</text>
+  <rect x="12" y="40" width="180" height="228" rx="8" fill="#f7fbf8" stroke="#2e7d32" stroke-width="1.5"/>
+
+  <rect x="36" y="56" width="132" height="46" rx="4" fill="#e3edf7" stroke="#2c5282" stroke-width="1.5"/>
+  <text x="102" y="75" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a5f">MCU</text>
+  <text x="72" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a5f">XI</text>
+  <text x="132" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a5f">XO</text>
+
+  <line x1="72" y1="102" x2="72" y2="134" stroke="#c05621" stroke-width="3"/>
+  <line x1="132" y1="102" x2="132" y2="134" stroke="#c05621" stroke-width="3"/>
+
+  <rect x="58" y="134" width="88" height="32" rx="4" fill="#fff3cd" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="102" y="155" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#744210">XTAL</text>
+
+  <line x1="72" y1="166" x2="72" y2="184" stroke="#c05621" stroke-width="3"/>
+  <line x1="132" y1="166" x2="132" y2="184" stroke="#c05621" stroke-width="3"/>
+
+  <rect x="50" y="184" width="44" height="26" rx="3" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="72" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b6e35">C1</text>
+
+  <rect x="110" y="184" width="44" height="26" rx="3" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="132" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b6e35">C2</text>
+
+  <polyline points="72,210 72,226 132,226 132,210" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+  <line x1="102" y1="226" x2="102" y2="236" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="102" y="254" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b6e35">Yerel GND</text>
+
+  <text x="298" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b91c1c">Hatalı yerleşim</text>
+  <rect x="208" y="40" width="180" height="228" rx="8" fill="#fdf7f7" stroke="#c53030" stroke-width="1.5"/>
+
+  <rect x="232" y="56" width="132" height="46" rx="4" fill="#e3edf7" stroke="#2c5282" stroke-width="1.5"/>
+  <text x="298" y="75" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e3a5f">MCU</text>
+  <text x="268" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a5f">XI</text>
+  <text x="328" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a5f">XO</text>
+
+  <line x1="268" y1="102" x2="268" y2="174" stroke="#c05621" stroke-width="3"/>
+  <polyline points="328,102 328,122 372,122 372,162 328,162 328,174" fill="none" stroke="#c05621" stroke-width="3"/>
+
+  <line x1="216" y1="190" x2="380" y2="190" stroke="#7c3aed" stroke-width="3" stroke-dasharray="6,4"/>
+
+  <rect x="254" y="174" width="88" height="32" rx="4" fill="#fff3cd" fill-opacity="0.82" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="298" y="195" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#744210">XTAL</text>
+
+  <text x="298" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#6b21a8">Altından sinyal</text>
+  <text x="298" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Uzun, asimetrik</text>
+</svg>
+
