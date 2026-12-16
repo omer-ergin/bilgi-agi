@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308" width="400" height="308">
+  <rect width="400" height="308" fill="#ffffff" />
+  <title>Bozuk mantık seviyesi, yavaş yükselme ve kenar çınlaması</title>
+  <desc>Üç elektriksel haberleşme kusurunun dalga şekilleri: V_IL üstünde kalan bozuk düşük seviye, open-drain I2C hattında yuvarlak yavaş yükselme eğrisi ve hızlı kenarlarda aşım ve alt-aşım yapan çınlama.</desc>
+
+  
+  <rect x="12" y="10" width="376" height="90" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="24" y="30" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Bozuk mantık seviyesi</text>
+  <rect x="24" y="54" width="292" height="18" fill="#fef3c7" />
+  <line x1="24" y1="54" x2="316" y2="54" stroke="#b45309" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="24" y1="72" x2="316" y2="72" stroke="#b45309" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="24" y1="90" x2="316" y2="90" stroke="#94a3b8" stroke-width="1" />
+  <text x="324" y="57" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#92400e">V_IH</text>
+  <text x="324" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#92400e">V_IL</text>
+  <text x="324" y="94" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">0 V</text>
+  <polyline points="24,42 74,42 74,64 134,64 134,42 194,42 194,64 254,64 254,42 316,42" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" />
+
+  
+  <rect x="12" y="108" width="376" height="90" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="24" y="128" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2. Yavaş yükselme süresi (I2C)</text>
+  <line x1="24" y1="152" x2="316" y2="152" stroke="#b45309" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="24" y1="186" x2="316" y2="186" stroke="#94a3b8" stroke-width="1" />
+  <text x="324" y="156" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#92400e">V_IH</text>
+  <text x="324" y="190" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">0 V</text>
+  <path d="M 24 144 L 64 144 L 68 186 L 100 186 C 116 158 148 148 186 146 L 190 186 L 222 186 C 238 158 270 148 308 146 L 312 186 L 316 186" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" />
+  <line x1="104" y1="178" x2="170" y2="178" stroke="#dc2626" stroke-width="1.8" />
+  <line x1="104" y1="173" x2="104" y2="183" stroke="#dc2626" stroke-width="1.8" />
+  <line x1="170" y1="173" x2="170" y2="183" stroke="#dc2626" stroke-width="1.8" />
+  <text x="137" y="172" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">t_r</text>
+
+  
+  <rect x="12" y="206" width="376" height="92" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="24" y="226" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3. Kenar çınlaması (ringing)</text>
+  <line x1="24" y1="248" x2="316" y2="248" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3" />
+  <line x1="24" y1="280" x2="316" y2="280" stroke="#94a3b8" stroke-width="1" />
+  <text x="324" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">3,3 V</text>
+  <text x="324" y="284" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">0 V</text>
+  <polyline points="24,280 76,280 82,233 90,258 98,242 106,251 114,247 122,248 194,248 200,293 208,269 216,285 224,277 232,281 240,280 316,280" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" />
+</svg>

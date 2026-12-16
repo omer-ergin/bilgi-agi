@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 255" width="400" height="255">
+  <rect width="400" height="255" fill="#ffffff" />
+  <title>Datasheet üstten görünümü ile ayna footprint hatasının karşılaştırması</title>
+  <desc>Sol panelde Datasheet üstten görünümü gösterilir: 1. pin noktası sol üsttedir; sol kenarda yukarıdan aşağı 1, 2, 3, sağ kenarda aşağıdan yukarı 4, 5, 6 numaralı pad'ler vardır. Sağ panelde ayna footprint hatası gösterilir: 1. pin noktası sağ üsttedir; sağ kenarda yukarıdan aşağı 1, 2, 3, sol kenarda aşağıdan yukarı 4, 5, 6 numaralı pad'ler yer alır.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Üstten Görünüm ve Ayna Hatası</text>
+
+  <rect x="16" y="42" width="176" height="196" rx="8" fill="#f8fafc" stroke="#10b981" stroke-width="1.5" />
+  <text x="104" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065f46">Datasheet (üstten)</text>
+
+  <rect x="68" y="84" width="72" height="106" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" />
+  <circle cx="80" cy="98" r="5" fill="#0f172a" />
+
+  <rect x="48" y="92" width="20" height="18" rx="2" fill="#10b981" />
+  <rect x="48" y="128" width="20" height="18" rx="2" fill="#10b981" />
+  <rect x="48" y="164" width="20" height="18" rx="2" fill="#10b981" />
+  <text x="40" y="106" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1</text>
+  <text x="40" y="142" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2</text>
+  <text x="40" y="178" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3</text>
+
+  <rect x="140" y="92" width="20" height="18" rx="2" fill="#10b981" />
+  <rect x="140" y="128" width="20" height="18" rx="2" fill="#10b981" />
+  <rect x="140" y="164" width="20" height="18" rx="2" fill="#10b981" />
+  <text x="168" y="106" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">6</text>
+  <text x="168" y="142" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5</text>
+  <text x="168" y="178" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">4</text>
+
+  <text x="104" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">1. pin sol üstte</text>
+
+  <rect x="208" y="42" width="176" height="196" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+  <text x="296" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Ayna footprint</text>
+
+  <rect x="260" y="84" width="72" height="106" rx="4" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5" />
+  <circle cx="320" cy="98" r="5" fill="#991b1b" />
+
+  <rect x="240" y="92" width="20" height="18" rx="2" fill="#ef4444" />
+  <rect x="240" y="128" width="20" height="18" rx="2" fill="#ef4444" />
+  <rect x="240" y="164" width="20" height="18" rx="2" fill="#ef4444" />
+  <text x="232" y="106" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">6</text>
+  <text x="232" y="142" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">5</text>
+  <text x="232" y="178" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">4</text>
+
+  <rect x="332" y="92" width="20" height="18" rx="2" fill="#ef4444" />
+  <rect x="332" y="128" width="20" height="18" rx="2" fill="#ef4444" />
+  <rect x="332" y="164" width="20" height="18" rx="2" fill="#ef4444" />
+  <text x="360" y="106" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">1</text>
+  <text x="360" y="142" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">2</text>
+  <text x="360" y="178" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">3</text>
+
+  <text x="296" y="222" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">1. pin sağ üstte</text>
+</svg>

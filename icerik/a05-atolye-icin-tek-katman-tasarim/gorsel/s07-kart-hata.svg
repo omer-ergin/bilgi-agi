@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" width="400" height="226">
+  <title>Tek katman kart çizim kesiti</title>
+  <desc>Geniş dairesel padler, altta geniş aralıklı iki yatay bakır iz, üst sağda iki pad arasında düz kesikli tel köprü ve sol üstteki pad'den orta yatay ize yaklaşık 27 derecelik dar bir iç açıyla birleşen çapraz bakır iz görülüyor.</desc>
+  <rect x="0" y="0" width="400" height="226" fill="#ffffff" />
+
+  
+  <rect x="16" y="16" width="368" height="194" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+
+  
+  <line x1="226" y1="58" x2="338" y2="58" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 4" />
+  <text x="282" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">J1</text>
+
+  
+  <line x1="62" y1="130" x2="338" y2="130" stroke="#d97706" stroke-width="14" stroke-linecap="round" />
+  <line x1="62" y1="60" x2="202" y2="130" stroke="#d97706" stroke-width="14" stroke-linecap="round" />
+  <line x1="62" y1="180" x2="338" y2="180" stroke="#d97706" stroke-width="14" stroke-linecap="round" />
+
+  
+  <circle cx="62" cy="60" r="16" fill="#d97706" />
+  <circle cx="62" cy="60" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="62" cy="130" r="16" fill="#d97706" />
+  <circle cx="62" cy="130" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="338" cy="130" r="16" fill="#d97706" />
+  <circle cx="338" cy="130" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="62" cy="180" r="16" fill="#d97706" />
+  <circle cx="62" cy="180" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="338" cy="180" r="16" fill="#d97706" />
+  <circle cx="338" cy="180" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="226" cy="58" r="16" fill="#d97706" />
+  <circle cx="226" cy="58" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="338" cy="58" r="16" fill="#d97706" />
+  <circle cx="338" cy="58" r="6" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+</svg>

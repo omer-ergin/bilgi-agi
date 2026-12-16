@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Dört cihazlı RS-485 hat şeması</title>
+  <desc>PLC, S1, S2 ve S3 cihazlarının tek bir A-B ana hattı boyunca zincir biçiminde bağlandığı, ortak GND referans telinin çekildiği ve dört cihazın her birinde 120 ohm direnç bulunduğu bağlantı şeması.</desc>
+
+  <text x="20" y="26" font-size="15" font-weight="700" fill="#1e293b">Saha RS-485 bağlantı şeması</text>
+
+  
+  <line x1="24" y1="88" x2="376" y2="88" stroke="#1e293b" stroke-width="3" />
+  <text x="20" y="106" font-size="14" fill="#475569">A / B</text>
+
+  
+  <g stroke="#1e293b" stroke-width="1.5">
+    <line x1="60" y1="70" x2="60" y2="88" />
+    <rect x="34" y="44" width="52" height="26" rx="4" fill="#f1f5f9" />
+
+    <line x1="152" y1="70" x2="152" y2="88" />
+    <rect x="126" y="44" width="52" height="26" rx="4" fill="#f1f5f9" />
+
+    <line x1="244" y1="70" x2="244" y2="88" />
+    <rect x="218" y="44" width="52" height="26" rx="4" fill="#f1f5f9" />
+
+    <line x1="336" y1="70" x2="336" y2="88" />
+    <rect x="310" y="44" width="52" height="26" rx="4" fill="#f1f5f9" />
+  </g>
+
+  <g text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">
+    <text x="60" y="62">120 Ω</text>
+    <text x="152" y="62">120 Ω</text>
+    <text x="244" y="62">120 Ω</text>
+    <text x="336" y="62">120 Ω</text>
+  </g>
+
+  
+  <g stroke="#1e293b" stroke-width="2">
+    <line x1="60" y1="88" x2="60" y2="114" />
+    <line x1="152" y1="88" x2="152" y2="114" />
+    <line x1="244" y1="88" x2="244" y2="114" />
+    <line x1="336" y1="88" x2="336" y2="114" />
+  </g>
+
+  <g fill="#ffffff" stroke="#1e293b" stroke-width="1.5">
+    <rect x="32" y="114" width="56" height="32" rx="5" />
+    <rect x="124" y="114" width="56" height="32" rx="5" />
+    <rect x="216" y="114" width="56" height="32" rx="5" />
+    <rect x="308" y="114" width="56" height="32" rx="5" />
+  </g>
+
+  <g text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">
+    <text x="60" y="135">PLC</text>
+    <text x="152" y="135">S1</text>
+    <text x="244" y="135">S2</text>
+    <text x="336" y="135">S3</text>
+  </g>
+
+  
+  <g stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 3">
+    <line x1="60" y1="146" x2="60" y2="176" />
+    <line x1="152" y1="146" x2="152" y2="176" />
+    <line x1="244" y1="146" x2="244" y2="176" />
+    <line x1="336" y1="146" x2="336" y2="176" />
+    <line x1="60" y1="176" x2="336" y2="176" />
+  </g>
+  <text x="200" y="202" text-anchor="middle" font-size="14" fill="#475569">Ortak referans (GND)</text>
+</svg>

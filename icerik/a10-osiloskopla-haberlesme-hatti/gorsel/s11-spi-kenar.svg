@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>SPI SCK kanalı osiloskop yakalaması</title>
+  <desc>Osiloskop ızgarası, dikey ölçek 1 V/bölme, yatay ölçek 50 ns/bölme, sol kenarda -1 V ile 5 V arası işaretli. Dalga 0 V ile 3,3 V arasında dik geçişler yapıyor; yükselen kenarın ardından 4,3 V tepeye fırlayıp 2,7 V'a inerek sönümlenen salınımlar, düşen kenarda ise -0,8 V'a inip 0,6 V'a zıplayarak sönümlenen salınımlar görülüyor.</desc>
+
+  
+  <text x="52" y="20" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">CH1 (SCK): 1 V/div</text>
+  <text x="380" y="20" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">50 ns/div</text>
+
+  
+  <rect x="52" y="32" width="328" height="156" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <line x1="93" y1="32" x2="93" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="134" y1="32" x2="134" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="175" y1="32" x2="175" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="216" y1="32" x2="216" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="257" y1="32" x2="257" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="298" y1="32" x2="298" y2="188" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="339" y1="32" x2="339" y2="188" stroke="#cbd5e1" stroke-width="1" />
+
+  <line x1="52" y1="58" x2="380" y2="58" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="52" y1="84" x2="380" y2="84" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="52" y1="110" x2="380" y2="110" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="52" y1="136" x2="380" y2="136" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="52" y1="162" x2="380" y2="162" stroke="#94a3b8" stroke-width="1.2" />
+
+  
+  <text x="44" y="37" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">5V</text>
+  <text x="44" y="63" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">4V</text>
+  <text x="44" y="89" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">3V</text>
+  <text x="44" y="115" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">2V</text>
+  <text x="44" y="141" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">1V</text>
+  <text x="44" y="167" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">0V</text>
+  <text x="44" y="193" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">-1V</text>
+
+  
+  <polyline points="52,162 114,162 120,50 128,92 136,68 144,82 152,74 160,76 236,76 242,183 250,146 258,167 266,158 274,163 282,162 380,162" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round" />
+</svg>

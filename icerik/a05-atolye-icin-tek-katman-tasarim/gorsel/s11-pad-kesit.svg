@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" width="400" height="226">
+  <title>Üç bacaklı konektör ayak izi ölçüleri</title>
+  <desc>Merkezleri 2,54 mm aralıklı üç adet dairesel pad yan yana dizilmiştir. Her padin dış çapı 2,4 mm, merkezdeki delik çapı 0,8 mm'dir ve komşu padlerin dış kenarları neredeyse birbirine değmektedir. Her padden aşağıya dik açıyla birer bakır iz çıkar.</desc>
+  <rect x="0" y="0" width="400" height="226" fill="#ffffff" />
+
+  <text x="200" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3 bacaklı konektör ayak izi</text>
+
+  
+  <line x1="110" y1="54" x2="200" y2="54" stroke="#334155" stroke-width="1.5" />
+  <line x1="110" y1="48" x2="110" y2="62" stroke="#334155" stroke-width="1.5" />
+  <line x1="200" y1="48" x2="200" y2="62" stroke="#334155" stroke-width="1.5" />
+  <text x="155" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">2,54 mm</text>
+
+  
+  <line x1="248" y1="54" x2="332" y2="54" stroke="#334155" stroke-width="1.5" />
+  <line x1="248" y1="48" x2="248" y2="62" stroke="#334155" stroke-width="1.5" />
+  <line x1="332" y1="48" x2="332" y2="62" stroke="#334155" stroke-width="1.5" />
+  <text x="290" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Ø 2,4 mm</text>
+
+  
+  <line x1="110" y1="150" x2="110" y2="190" stroke="#d97706" stroke-width="16" stroke-linecap="round" />
+  <line x1="200" y1="150" x2="200" y2="190" stroke="#d97706" stroke-width="16" stroke-linecap="round" />
+  <line x1="290" y1="150" x2="290" y2="190" stroke="#d97706" stroke-width="16" stroke-linecap="round" />
+
+  
+  <circle cx="110" cy="112" r="42" fill="#d97706" />
+  <circle cx="110" cy="112" r="14" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="200" cy="112" r="42" fill="#d97706" />
+  <circle cx="200" cy="112" r="14" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <circle cx="290" cy="112" r="42" fill="#d97706" />
+  <circle cx="290" cy="112" r="14" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+
+  <text x="200" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Delik çapı: 0,8 mm</text>
+</svg>

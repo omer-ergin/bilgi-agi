@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#ffffff" />
+  <title>UART, I2C ve SPI hatlarında başlangıç kenarı tetik noktaları</title>
+  <desc>Üç haberleşme protokolünün osiloskopta başlangıç tetikleme noktaları: UART başlangıç biti düşüşü, I2C'de SCL yüksekken SDA düşüşü (START) ve SPI'da aktif-düşük CS düşüşü.</desc>
+
+  
+  <rect x="12" y="12" width="376" height="82" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="24" y="33" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">UART — başlangıç biti (düşen)</text>
+  <polyline points="24,52 126,52 126,80 164,80 164,52 202,52 202,80 278,80 278,52 374,52" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" />
+  <line x1="126" y1="42" x2="126" y2="88" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3" />
+  <circle cx="126" cy="66" r="4.5" fill="#dc2626" />
+  <text x="74" y="79" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Tetik</text>
+
+  
+  <rect x="12" y="104" width="376" height="90" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="24" y="125" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">I2C — START (SCL yüksekken SDA düşer)</text>
+  <text x="24" y="152" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f766e">SCL</text>
+  <polyline points="66,138 166,138 166,154 196,154 196,138 226,138 226,154 256,154 256,138 286,138 286,154 316,154 316,138 346,138 346,154 374,154" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linejoin="round" />
+  <text x="24" y="184" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">SDA</text>
+  <polyline points="66,168 136,168 136,184 180,184 180,168 240,168 240,184 300,184 300,168 374,168" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round" />
+  <line x1="136" y1="132" x2="136" y2="190" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3" />
+  <circle cx="136" cy="176" r="4.5" fill="#dc2626" />
+  <text x="100" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">START</text>
+
+  
+  <rect x="12" y="204" width="376" height="84" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <text x="24" y="225" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">SPI — CS düşüşü (aktif-düşük)</text>
+  <text x="24" y="250" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b45309">CS</text>
+  <polyline points="66,236 136,236 136,252 374,252" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round" />
+  <text x="24" y="279" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f766e">SCK</text>
+  <polyline points="66,280 166,280 166,264 184,264 184,280 202,280 202,264 220,264 220,280 238,280 238,264 256,264 256,280 274,280 274,264 292,264 292,280 310,280 310,264 328,264 328,280 346,280 346,264 364,264 364,280 374,280" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linejoin="round" />
+  <line x1="136" y1="230" x2="136" y2="284" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3" />
+  <circle cx="136" cy="244" r="4.5" fill="#dc2626" />
+  <text x="100" y="255" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Tetik</text>
+</svg>

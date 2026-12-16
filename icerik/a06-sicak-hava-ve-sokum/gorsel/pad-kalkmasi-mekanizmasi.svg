@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+  <title>Pad kalkması mekanizması: sağlam ve hasarlı söküm kesiti</title>
+  <desc>İki yan yana kesit: solda tamamen erimiş lehimde bacak dirençsiz kalkar ve cam-epoksi FR-4 üzerine lamineli bakır pad düz kalır; sağda yarı katı lehimde yukarı zorlama uygulandığında ısıyla zayıflayan epoksi reçine bağı ayrılır ve bakır pad karttan soyulur.</desc>
+  <rect width="400" height="280" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sökümde pad kalkması kesiti</text>
+
+  
+  <rect x="14" y="40" width="178" height="226" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+  <text x="103" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534">Tam erimiş lehim</text>
+
+  
+  <rect x="28" y="164" width="150" height="40" fill="#86efac" stroke="#15803d" stroke-width="1.5" />
+  <text x="103" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#14532d">FR-4 alt tabaka</text>
+
+  
+  <rect x="46" y="154" width="114" height="10" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" />
+
+  
+  <path d="M56 154 Q103 138 150 154 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5" />
+
+  
+  <rect x="88" y="96" width="30" height="34" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+  
+  <line x1="142" y1="130" x2="142" y2="96" stroke="#16a34a" stroke-width="2.5" />
+  <polygon points="142,88 136,100 148,100" fill="#16a34a" />
+
+  <text x="103" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Dirençsiz kalkar,</text>
+  <text x="103" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">pad düz kalır.</text>
+
+  
+  <rect x="208" y="40" width="178" height="226" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+  <text x="297" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Yarı katı + zorlama</text>
+
+  
+  <rect x="222" y="164" width="150" height="40" fill="#86efac" stroke="#15803d" stroke-width="1.5" />
+  <text x="297" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#14532d">FR-4 alt tabaka</text>
+
+  
+  <line x1="280" y1="164" x2="348" y2="164" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4 3" />
+
+  
+  <polygon points="240,164 240,154 276,154 344,124 348,133 278,164" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" />
+
+  
+  <polygon points="292,147 336,127 330,113 290,128" fill="#94a3b8" stroke="#475569" stroke-width="1.5" />
+
+  
+  <rect x="298" y="84" width="30" height="34" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+  
+  <line x1="350" y1="118" x2="350" y2="84" stroke="#dc2626" stroke-width="2.5" />
+  <polygon points="350,76 344,88 356,88" fill="#dc2626" />
+  <text x="364" y="102" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">F</text>
+
+  <text x="297" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Bağ ısıyla zayıflar,</text>
+  <text x="297" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">pad soyulup kalkar.</text>
+</svg>

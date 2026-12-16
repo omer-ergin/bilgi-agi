@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>I2C SDA kanalı osiloskop yakalaması</title>
+  <desc>Osiloskop ızgarası, dikey ölçek 1 V/bölme, yatay ölçek 2 µs/bölme, sol kenarda 0 V ile 4 V arası işaretli. Dalga keskin dik düşüşlerle 0 V'a iniyor, 2 µs tabanda kaldıktan sonra yaklaşık 5 µs boyunca yuvarlak eğriyle yavaşça tırmanıp 2,5 V civarına ulaştığında yeniden dik biçimde 0 V'a düşüyor.</desc>
+
+  
+  <text x="52" y="20" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">CH1 (SDA): 1 V/div</text>
+  <text x="380" y="20" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2 µs/div</text>
+
+  
+  <rect x="52" y="32" width="328" height="160" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <line x1="93" y1="32" x2="93" y2="192" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="134" y1="32" x2="134" y2="192" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="175" y1="32" x2="175" y2="192" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="216" y1="32" x2="216" y2="192" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="257" y1="32" x2="257" y2="192" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="298" y1="32" x2="298" y2="192" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="339" y1="32" x2="339" y2="192" stroke="#cbd5e1" stroke-width="1" />
+
+  <line x1="52" y1="72" x2="380" y2="72" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="52" y1="112" x2="380" y2="112" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="52" y1="152" x2="380" y2="152" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <text x="44" y="37" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">4V</text>
+  <text x="44" y="77" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">3V</text>
+  <text x="44" y="117" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">2V</text>
+  <text x="44" y="157" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">1V</text>
+  <text x="44" y="197" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">0V</text>
+
+  
+  <path d="M 52 92 L 72 92 L 74 192 L 115 192 C 134 140 172 106 218 92 L 220 192 L 261 192 C 280 140 318 106 364 92 L 366 192 L 380 192" fill="none" stroke="#1d4ed8" stroke-width="2.8" stroke-linejoin="round" />
+</svg>

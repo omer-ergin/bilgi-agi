@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236" width="400" height="236">
+  <rect width="400" height="236" fill="#ffffff" />
+  <title>I2C iki aşamalı register okuma akışı</title>
+  <desc>Birinci aşamada MCU START, adres+W ve register adresini yazar; sensör ACK döner. İkinci aşamada MCU Tekrarlanan START ve adres+R gönderir; sensör veri baytını yollar, MCU NACK ve STOP ile kapatır.</desc>
+
+  
+  <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Aşama: Register adresini yaz</text>
+
+  <rect x="16" y="38" width="28" height="38" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <text x="30" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">S</text>
+
+  <rect x="48" y="38" width="90" height="38" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="93" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Adres+W</text>
+
+  <rect x="142" y="38" width="28" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="156" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">A</text>
+
+  <rect x="174" y="38" width="90" height="38" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="219" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Reg Adr.</text>
+
+  <rect x="268" y="38" width="28" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="282" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">A</text>
+
+  <line x1="302" y1="57" x2="340" y2="57" stroke="#475569" stroke-width="2" />
+  <polygon points="340,52 348,57 340,62" fill="#475569" />
+
+  <rect x="352" y="38" width="32" height="38" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+  <text x="368" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Sr</text>
+
+  
+  <text x="16" y="108" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2. Aşama: Tekrarlanan START ile oku</text>
+
+  <rect x="16" y="120" width="32" height="38" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+  <text x="32" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Sr</text>
+
+  <rect x="52" y="120" width="90" height="38" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="97" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Adres+R</text>
+
+  <rect x="146" y="120" width="28" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="160" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">A</text>
+
+  <rect x="178" y="120" width="84" height="38" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="220" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534">Veri</text>
+
+  <rect x="266" y="120" width="28" height="38" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="280" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">N</text>
+
+  <rect x="298" y="120" width="28" height="38" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="1.5" />
+  <text x="312" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">P</text>
+
+  
+  <rect x="16" y="180" width="16" height="16" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="38" y="193" font-family="sans-serif" font-size="14" fill="#1e293b">MCU</text>
+
+  <rect x="88" y="180" width="16" height="16" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="110" y="193" font-family="sans-serif" font-size="14" fill="#1e293b">Sensör</text>
+
+  <rect x="176" y="180" width="16" height="16" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="198" y="193" font-family="sans-serif" font-size="14" fill="#1e293b">N: Son bayt NACK</text>
+
+  <text x="16" y="220" font-family="sans-serif" font-size="14" fill="#475569">S: START   Sr: Tekrar START   A: ACK   P: STOP</text>
+</svg>

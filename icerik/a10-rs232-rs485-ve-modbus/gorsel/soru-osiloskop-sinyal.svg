@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="230" fill="#ffffff" />
+  <title>Tek kanal osiloskop sinyal ölçümü</title>
+  <desc>GND referanslı tek kanalda boşta eksi 10 volt düzeyinde duran, veri darbelerinde artı 10 volta çıkan dijital sinyal.</desc>
+
+  <text x="20" y="24" font-size="15" font-weight="700" fill="#1e293b">Osiloskop ölçümü (GND referanslı)</text>
+
+  
+  <rect x="82" y="38" width="296" height="156" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <line x1="82" y1="58" x2="378" y2="58" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="82" y1="116" x2="378" y2="116" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="82" y1="174" x2="378" y2="174" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="141" y1="38" x2="141" y2="194" />
+    <line x1="200" y1="38" x2="200" y2="194" />
+    <line x1="259" y1="38" x2="259" y2="194" />
+    <line x1="318" y1="38" x2="318" y2="194" />
+  </g>
+
+  
+  <text x="74" y="63" text-anchor="end" font-size="14" fill="#334155">+10 V</text>
+  <text x="74" y="121" text-anchor="end" font-size="14" fill="#64748b">0 V</text>
+  <text x="74" y="179" text-anchor="end" font-size="14" fill="#334155">-10 V</text>
+
+  
+  <polyline fill="none" stroke="#2563eb" stroke-width="3" points="82,174 146,174 146,58 184,58 184,174 222,174 222,58 260,58 260,174 298,174 298,58 330,58 330,174 378,174" />
+
+  <text x="114" y="162" text-anchor="middle" font-size="14" fill="#475569">Boşta</text>
+  <text x="376" y="216" text-anchor="end" font-size="14" fill="#475569">Zaman →</text>
+</svg>

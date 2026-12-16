@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <title>Asit tuzağı ve 45 derecelik güvenli birleşim</title>
+  <desc>Solda yatay bakır ize dar bir iç açıyla birleşen yolun oluşturduğu asit tuzağı kırmızı kesikli çemberle gösterilir. Sağda 45 derece kırılarak 90 dereceyle birleşen yolun tüm iç açıları geniştir.</desc>
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Asit tuzağı ve güvenli birleşim</text>
+  <line x1="200" y1="38" x2="200" y2="212" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  
+  <text x="102" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Dar iç açı (&lt; 90°)</text>
+
+  <line x1="26" y1="142" x2="178" y2="142" stroke="#d97706" stroke-width="18" stroke-linecap="round" />
+  <line x1="44" y1="80" x2="142" y2="142" stroke="#d97706" stroke-width="18" stroke-linecap="round" />
+
+  
+  <circle cx="102" cy="128" r="18" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4 3" />
+
+  <text x="102" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">Asit birikir</text>
+  <text x="102" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Birleşim incelir</text>
+
+  
+  <text x="298" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">45° kırımlı geçiş</text>
+
+  <line x1="222" y1="142" x2="374" y2="142" stroke="#d97706" stroke-width="18" stroke-linecap="round" />
+  <polyline points="244,78 298,112 298,142" fill="none" stroke="#d97706" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <circle cx="298" cy="134" r="18" fill="none" stroke="#15803d" stroke-width="2.5" stroke-dasharray="4 3" />
+
+  <text x="298" y="182" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">İç açılar ≥ 90°</text>
+  <text x="298" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Düzgün aşındırma</text>
+</svg>

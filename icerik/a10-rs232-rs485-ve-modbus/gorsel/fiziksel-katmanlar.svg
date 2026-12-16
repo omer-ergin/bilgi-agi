@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="350" fill="#ffffff"/>
+  <title>TTL, RS-232 ve RS-485 fiziksel katman sinyalleri</title>
+  <desc>Aynı 1 0 1 0 bit dizisinin TTL 3,3 V tek uçlu, RS-232 ters kutuplu artı eksi 10 V ve RS-485 A ile B diferansiyel çift olarak gösterimi.</desc>
+
+  <!-- Bit headers -->
+  <text x="150" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">1</text>
+  <text x="210" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">0</text>
+  <text x="270" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">1</text>
+  <text x="330" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">0</text>
+
+  <!-- Vertical bit guides -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="120" y1="36" x2="120" y2="332"/>
+    <line x1="180" y1="36" x2="180" y2="332"/>
+    <line x1="240" y1="36" x2="240" y2="332"/>
+    <line x1="300" y1="36" x2="300" y2="332"/>
+    <line x1="360" y1="36" x2="360" y2="332"/>
+  </g>
+
+  <!-- Band 1: TTL -->
+  <text x="16" y="76" font-size="15" font-weight="700" fill="#1e293b">TTL</text>
+  <text x="16" y="96" font-size="14" fill="#475569">Tek uçlu</text>
+  <text x="112" y="61" text-anchor="end" font-size="14" fill="#475569">3,3 V</text>
+  <text x="112" y="111" text-anchor="end" font-size="14" fill="#475569">0 V</text>
+  <polyline fill="none" stroke="#2563eb" stroke-width="3"
+    points="120,56 180,56 180,106 240,106 240,56 300,56 300,106 360,106"/>
+
+  <!-- Separator -->
+  <line x1="16" y1="130" x2="384" y2="130" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Band 2: RS-232 -->
+  <text x="16" y="176" font-size="15" font-weight="700" fill="#1e293b">RS-232</text>
+  <text x="16" y="196" font-size="14" fill="#475569">Ters kutup</text>
+  <text x="112" y="159" text-anchor="end" font-size="14" fill="#475569">+10 V</text>
+  <text x="112" y="185" text-anchor="end" font-size="14" fill="#64748b">0 V</text>
+  <text x="112" y="211" text-anchor="end" font-size="14" fill="#475569">-10 V</text>
+  <line x1="120" y1="180" x2="360" y2="180" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <polyline fill="none" stroke="#dc2626" stroke-width="3"
+    points="120,206 180,206 180,154 240,154 240,206 300,206 300,154 360,154"/>
+
+  <!-- Separator -->
+  <line x1="16" y1="234" x2="384" y2="234" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Band 3: RS-485 -->
+  <text x="16" y="280" font-size="15" font-weight="700" fill="#1e293b">RS-485</text>
+  <text x="16" y="300" font-size="14" fill="#475569">A - B farkı</text>
+  <text x="112" y="267" text-anchor="end" font-size="14" font-weight="700" fill="#059669">A</text>
+  <text x="112" y="315" text-anchor="end" font-size="14" font-weight="700" fill="#d97706">B</text>
+  <polyline fill="none" stroke="#059669" stroke-width="3"
+    points="120,262 180,262 180,310 240,310 240,262 300,262 300,310 360,310"/>
+  <polyline fill="none" stroke="#d97706" stroke-width="3"
+    points="120,310 180,310 180,262 240,262 240,310 300,310 300,262 360,262"/>
+  <text x="368" y="267" font-size="14" font-weight="700" fill="#d97706">B</text>
+  <text x="368" y="315" font-size="14" font-weight="700" fill="#059669">A</text>
+</svg>
+

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Proje içi göreli yollar ile proje dışı mutlak yolun karşılaştırması</title>
+  <desc>Proje klasörü içindeki kütüphane tablosu ve PCB kutusu, yeşil göreli yol okuyla aynı klasör içindeki lib/sembol, lib/footprint ve lib/3d kutusuna bağlanır. Aynı kutudan çıkan kırmızı kesikli mutlak yol oku ise proje klasörü dışındaki C:\Users\ekip\... kutusuna gider ve başka bilgisayarda kırılır notu taşır.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Kütüphane ve 3B Model Yolları</text>
+
+  <rect x="16" y="44" width="368" height="122" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="28" y="66" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Proje klasörü (Git deposu)</text>
+
+  <rect x="28" y="78" width="128" height="74" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="92" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Kütüphane</text>
+  <text x="92" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">tablosu</text>
+  <text x="92" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">ve PCB</text>
+
+  <rect x="226" y="78" width="146" height="74" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="299" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">lib/sembol</text>
+  <text x="299" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">lib/footprint</text>
+  <text x="299" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">lib/3d</text>
+
+  <line x1="156" y1="115" x2="216" y2="115" stroke="#059669" stroke-width="2.5" />
+  <polygon points="224,115 214,109 214,121" fill="#059669" />
+  <text x="190" y="104" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065f46">göreli</text>
+  <text x="190" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">taşınır</text>
+
+  <polyline points="92,152 92,226 198,226" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4" />
+  <polygon points="206,226 196,220 196,232" fill="#dc2626" />
+  <text x="104" y="214" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">mutlak yol</text>
+  <text x="104" y="248" font-family="sans-serif" font-size="14" fill="#b91c1c">depo dışı</text>
+
+  <rect x="208" y="192" width="176" height="68" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="296" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">C:\Users\ekip\...</text>
+  <text x="296" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#991b1b">Başka PC'de kırılır</text>
+</svg>

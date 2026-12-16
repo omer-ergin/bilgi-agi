@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 235" width="380" height="235">
+  <rect width="380" height="235" fill="#ffffff" />
+  <title>Kondansatör şarjı ile gerçek kısa devre karşılaştırması</title>
+  <desc>Zaman içinde direnç değişimi grafiği. Sağlam hatta kondansatör şarjı nedeniyle direnç ötme eşiğinin altından başlayıp hızla kiloohm düzeyine çıkar; gerçek kısa devrede sıfır ohm yakınında yatay kalır.</desc>
+
+  <text x="190" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Enerjisiz besleme – GND ölçümü</text>
+
+  <line x1="56" y1="44" x2="56" y2="188" stroke="#334155" stroke-width="2" />
+  <line x1="56" y1="188" x2="356" y2="188" stroke="#334155" stroke-width="2" />
+
+  <text x="44" y="58" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">kΩ</text>
+  <text x="44" y="192" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="354" y="212" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Süre (s)</text>
+
+  <line x1="56" y1="138" x2="354" y2="138" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="352" y="130" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Ötme eşiği</text>
+
+  <path d="M 62 166 C 96 156, 134 106, 204 76 S 300 60, 348 56" fill="none" stroke="#0f766e" stroke-width="3" />
+  <text x="72" y="64" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Kondansatör şarjı</text>
+
+  <line x1="62" y1="178" x2="348" y2="178" stroke="#b91c1c" stroke-width="3" />
+  <text x="218" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Gerçek kısa devre</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <title>Sıcak hava söküm hazırlığı şeması</title>
+  <desc>Üstten görünüm PCB üzerinde sol boş alan kapton bantla kapatılmış, merkezde yüzey montajlı U3 entegresi yer alıyor, sağda J2 plastik soketi bantsız açıkta duruyor ve kırmızı hava akışı oku U3 üzerinden doğrudan J2 soketine doğru yöneliyor.</desc>
+  <rect width="400" height="264" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sıcak hava söküm hazırlığı</text>
+
+  
+  <rect x="18" y="38" width="364" height="176" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+
+  
+  <rect x="32" y="54" width="88" height="144" rx="3" fill="#fde68a" fill-opacity="0.78" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 3" />
+  <text x="76" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#92400e">Boş alan</text>
+  <text x="76" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#92400e">(bantlı)</text>
+
+  
+  <rect x="156" y="96" width="68" height="60" rx="3" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+  <rect x="146" y="106" width="10" height="6" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <rect x="146" y="123" width="10" height="6" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <rect x="146" y="140" width="10" height="6" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <rect x="224" y="106" width="10" height="6" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <rect x="224" y="123" width="10" height="6" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <rect x="224" y="140" width="10" height="6" fill="#cbd5e1" stroke="#475569" stroke-width="1" />
+  <text x="190" y="131" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff">U3</text>
+  <text x="190" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Hedef SMD</text>
+
+  
+  <rect x="292" y="64" width="76" height="124" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.5" />
+  <text x="330" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">J2</text>
+  <text x="330" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">Plastik</text>
+  <text x="330" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">(açık)</text>
+
+  
+  <line x1="230" y1="126" x2="278" y2="126" stroke="#dc2626" stroke-width="3" />
+  <polygon points="288,126 274,119 274,133" fill="#dc2626" />
+  <text x="256" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Hava</text>
+
+  
+  <text x="200" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Sarı şerit: kapton bant</text>
+  <text x="200" y="256" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Kırmızı ok: sıcak hava yönü</text>
+</svg>

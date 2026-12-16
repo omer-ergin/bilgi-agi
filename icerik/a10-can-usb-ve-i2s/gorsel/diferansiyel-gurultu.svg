@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Diferansiyel hatta ortak mod gürültüsünün iptali</title>
+  <desc>CAN_H ve CAN_L hatlarına aynı anda binen yukarı yönlü gürültü sıçraması, alıcıda iki telin farkı alındığında tamamen sönümlenir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Diferansiyel hatta gürültü iptali</text>
+
+  
+  <rect x="208" y="52" width="34" height="204" fill="#fee2e2" opacity="0.65" />
+  <line x1="225" y1="52" x2="225" y2="212" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3" />
+  <text x="225" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Ortak gürültü</text>
+
+  
+  <text x="16" y="88" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">CAN_H</text>
+  <text x="16" y="148" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">CAN_L</text>
+
+  
+  <polyline points="82,111 130,111 138,83 212,83 220,57 230,57 238,83 312,83 320,111 378,111" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" />
+
+  
+  <polyline points="82,119 130,119 138,147 212,147 220,121 230,121 238,147 312,147 320,119 378,119" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" />
+
+  <text x="104" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Çekinik</text>
+  <text x="225" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Baskın</text>
+
+  
+  <line x1="16" y1="180" x2="384" y2="180" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4" />
+
+  
+  <text x="16" y="202" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">Alıcı farkı: CAN_H − CAN_L</text>
+  <text x="16" y="244" font-family="sans-serif" font-size="14" fill="#475569">Fark</text>
+
+  
+  <polyline points="82,254 130,254 138,216 312,216 320,254 378,254" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linejoin="round" />
+  <text x="225" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">Gürültü yok</text>
+</svg>

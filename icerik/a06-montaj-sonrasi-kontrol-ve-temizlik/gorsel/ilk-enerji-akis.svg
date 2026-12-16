@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 350" width="380" height="350">
+  <rect width="380" height="350" fill="#ffffff"/>
+  <title>Montaj sonrası kontrol ve temizlik akışı</title>
+  <desc>Görsel muayene, kısa devre testi, IPA ile temizlik ve akım sınırlı enerji verme adımlarını gösteren akış şeması. İlk iki adımda hata bulunursa onarım yapılıp tekrar görsel muayeneye dönülür.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="ok-hata" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <text x="190" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Montaj sonrası dört adımlı akış</text>
+
+  <rect x="18" y="46" width="212" height="54" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="124" y="69" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1. Görsel muayene</text>
+  <text x="124" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Büyüteç / mikroskop</text>
+
+  <rect x="18" y="122" width="212" height="54" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="124" y="145" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">2. Kısa devre testi</text>
+  <text x="124" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Enerjisiz Ω ölçümü</text>
+
+  <rect x="18" y="198" width="212" height="54" rx="8" fill="#ecfeff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="124" y="221" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3. IPA ile temizlik</text>
+  <text x="124" y="241" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">Durula ve tam kurut</text>
+
+  <rect x="18" y="274" width="212" height="54" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="124" y="297" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">4. Akım sınırlı enerji</text>
+  <text x="124" y="317" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#15803d">CC sınırı ve gerilim</text>
+
+  <line x1="124" y1="100" x2="124" y2="119" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="124" y1="176" x2="124" y2="195" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="124" y1="252" x2="124" y2="271" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="266" y="106" width="98" height="58" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <text x="315" y="131" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Onarım</text>
+  <text x="315" y="151" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">düzeltme</text>
+
+  <path d="M 230 84 L 248 84 L 248 124 L 263 124" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#ok-hata)"/>
+  <line x1="230" y1="148" x2="263" y2="148" stroke="#b45309" stroke-width="2" marker-end="url(#ok-hata)"/>
+  <path d="M 315 106 L 315 64 L 233 64" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#ok-hata)"/>
+
+  <text x="315" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Tekrar bak</text>
+  <text x="315" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Kusur varsa</text>
+</svg>
+

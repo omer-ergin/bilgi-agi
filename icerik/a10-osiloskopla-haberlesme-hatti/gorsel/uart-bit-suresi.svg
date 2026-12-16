@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <rect width="400" height="225" fill="#ffffff" />
+  <title>UART dalgasında birleşik bit darbesi ile tek bit süresi farkı</title>
+  <desc>Boşta yüksek duran UART dalgasında başlangıç biti (0) ile ilk veri biti (0) birleşerek 2 × T_bit genişliğinde düşük darbe oluşturur; tek bit süresi T_bit en dar darbeden ölçülür.</desc>
+
+  <text x="20" y="26" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">UART dalgasında bit süresi (T_bit)</text>
+
+  
+  <line x1="64" y1="48" x2="64" y2="168" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="108" y1="48" x2="108" y2="152" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="152" y1="48" x2="152" y2="168" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="196" y1="48" x2="196" y2="152" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="240" y1="48" x2="240" y2="168" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="284" y1="48" x2="284" y2="168" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="328" y1="48" x2="328" y2="152" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3" />
+
+  
+  <text x="42" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">Boş</text>
+  <text x="86" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">0</text>
+  <text x="130" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">0</text>
+  <text x="174" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">1</text>
+  <text x="218" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="262" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f766e">1</text>
+  <text x="306" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="350" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">1</text>
+
+  
+  <polyline points="20,76 64,76 64,138 152,138 152,76 196,76 196,138 240,138 240,76 284,76 284,138 328,138 328,76 376,76" fill="none" stroke="#1d4ed8" stroke-width="2.8" stroke-linejoin="round" />
+
+  
+  <line x1="64" y1="162" x2="152" y2="162" stroke="#dc2626" stroke-width="2" />
+  <line x1="64" y1="156" x2="64" y2="168" stroke="#dc2626" stroke-width="2" />
+  <line x1="152" y1="156" x2="152" y2="168" stroke="#dc2626" stroke-width="2" />
+  <text x="108" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">2 × T_bit</text>
+  <text x="108" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#dc2626">(başlangıç + bit 0)</text>
+
+  
+  <line x1="240" y1="162" x2="284" y2="162" stroke="#0f766e" stroke-width="2" />
+  <line x1="240" y1="156" x2="240" y2="168" stroke="#0f766e" stroke-width="2" />
+  <line x1="284" y1="156" x2="284" y2="168" stroke="#0f766e" stroke-width="2" />
+  <text x="262" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f766e">T_bit</text>
+  <text x="262" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0f766e">(en dar darbe)</text>
+</svg>

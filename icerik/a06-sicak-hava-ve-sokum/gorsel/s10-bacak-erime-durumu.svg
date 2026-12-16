@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <title>Isıtma anında U4 entegresinin bacak görünümü</title>
+  <desc>Üstten görünüm 8 bacaklı U4 entegresi: soldaki 4 bacağın lehimi parlak ve sıvı görünümde, sağdaki 4 bacağın lehimi mat ve katı görünümde; aynı anda kırmızı ok entegreyi yukarı doğru çekme yönünü gösteriyor.</desc>
+  <rect width="400" height="264" fill="#ffffff" />
+
+  <text x="200" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Isıtma anında U4 bacak görünümü</text>
+
+  
+  <rect x="20" y="38" width="360" height="168" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+
+  
+  <rect x="154" y="92" width="92" height="94" rx="4" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+  <text x="200" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">U4</text>
+
+  
+  <rect x="114" y="100" width="40" height="12" rx="4" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="114" y="122" width="40" height="12" rx="4" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="114" y="144" width="40" height="12" rx="4" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="114" y="166" width="40" height="12" rx="4" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" />
+  <text x="68" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0369a1">Parlak</text>
+  <text x="68" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#0369a1">(sıvı)</text>
+
+  
+  <rect x="246" y="100" width="40" height="12" fill="#64748b" stroke="#334155" stroke-width="1.5" />
+  <rect x="246" y="122" width="40" height="12" fill="#64748b" stroke="#334155" stroke-width="1.5" />
+  <rect x="246" y="144" width="40" height="12" fill="#64748b" stroke="#334155" stroke-width="1.5" />
+  <rect x="246" y="166" width="40" height="12" fill="#64748b" stroke="#334155" stroke-width="1.5" />
+  <text x="332" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155">Mat</text>
+  <text x="332" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">(katı)</text>
+
+  
+  <line x1="200" y1="90" x2="200" y2="56" stroke="#dc2626" stroke-width="3" />
+  <polygon points="200,46 193,60 207,60" fill="#dc2626" />
+  <text x="278" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Yukarı çekiş</text>
+
+  
+  <text x="200" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Sol bacaklar parlak ve sıvı; sağ bacaklar mat.</text>
+  <text x="200" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e293b">Kırmızı ok: bu anda cımbızla çekme yönü.</text>
+</svg>

@@ -3,6 +3,16 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.71',
+    tarih: '2026-12-16',
+    baslik: '11 yeni ders, düzeltmeler',
+    maddeler: [
+      'Haberleşme: I2C, SPI, 1-Wire (DS18B20), RS-232/RS-485 ve Modbus, CAN/USB/I2S, osiloskopla haberleşme hattına bakma.',
+      'Kart ve montaj: atölye için tek katman tasarım, EDA kütüphane yönetimi, yüksek gerilim yalıtım mesafesi, sıcak hava ile söküm, montaj sonrası kontrol ve temizlik.',
+      'Altı derste teknik düzeltme: hücreleri paralel bağlama, seviye dönüştürme, optokuplör, yol çizme, ölçüm belirsizliği, örnekleme.',
+    ],
+  },
+  {
     no: '1.70',
     tarih: '2026-12-16',
     baslik: '21 yeni ders',

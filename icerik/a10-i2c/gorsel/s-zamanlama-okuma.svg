@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206" width="400" height="206">
+  <rect width="400" height="206" fill="#ffffff" />
+  <title>SCL ve SDA sinyalleri zamanlama kaydı</title>
+  <desc>SCL hattı boşta HIGH bekler, ardından 1'den 9'a numaralı saat darbeleri üretip tekrar HIGH olur. SDA hattı ilk saat darbesinden önce SCL HIGH iken düşer. 1'den 7'ye saat darbelerinde SDA sırasıyla 1, 0, 0, 1, 0, 0, 0; 8. saat darbesinde 0; 9. saat darbesinde HIGH düzeyindedir. 9. saatten sonra SCL HIGH iken SDA yükselir.</desc>
+
+  
+  <line x1="106" y1="34" x2="106" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="136" y1="34" x2="136" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="166" y1="34" x2="166" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="196" y1="34" x2="196" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="226" y1="34" x2="226" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="256" y1="34" x2="256" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="286" y1="34" x2="286" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="316" y1="34" x2="316" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+  <line x1="346" y1="34" x2="346" y2="178" stroke="#cbd5e1" stroke-dasharray="3,3" />
+
+  
+  <text x="106" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">1</text>
+  <text x="136" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">2</text>
+  <text x="166" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">3</text>
+  <text x="196" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">4</text>
+  <text x="226" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">5</text>
+  <text x="256" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">6</text>
+  <text x="286" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">7</text>
+  <text x="316" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">8</text>
+  <text x="346" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">9</text>
+
+  
+  <text x="12" y="70" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">SCL</text>
+  <text x="12" y="154" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">SDA</text>
+
+  
+  <text x="44" y="52" font-family="sans-serif" font-size="14" fill="#64748b">H</text>
+  <text x="44" y="88" font-family="sans-serif" font-size="14" fill="#64748b">L</text>
+  <text x="44" y="134" font-family="sans-serif" font-size="14" fill="#64748b">H</text>
+  <text x="44" y="172" font-family="sans-serif" font-size="14" fill="#64748b">L</text>
+
+  
+  <polyline fill="none" stroke="#b45309" stroke-width="2.5" points="58,46 84,46 84,84 99,84 99,46 114,46 114,84 129,84 129,46 144,46 144,84 159,84 159,46 174,46 174,84 189,84 189,46 204,46 204,84 219,84 219,46 234,46 234,84 249,84 249,46 264,46 264,84 279,84 279,46 294,46 294,84 309,84 309,46 324,46 324,84 339,84 339,46 354,46 354,84 366,84 366,46 386,46" />
+
+  
+  
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.5" points="58,128 72,128 72,168 90,168 90,128 120,128 120,168 180,168 180,128 210,128 210,168 330,168 330,128 358,128 358,168 374,168 374,128 386,128" />
+</svg>

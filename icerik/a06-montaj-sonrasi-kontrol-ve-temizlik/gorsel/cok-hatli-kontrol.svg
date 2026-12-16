@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220">
+  <rect width="380" height="220" fill="#ffffff" />
+  <title>Çok hatlı kartta üç ölçüm çifti</title>
+  <desc>5 V giriş, regülatör, 3,3 V hattı ve altta GND barası gösteriliyor. 5 V ile GND arası, 3,3 V ile GND arası ve regülatör üzerinden 5 V ile 3,3 V arası olmak üzere üç ölçüm çifti işaretli.</desc>
+  <defs>
+    <marker id="cift-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+    </marker>
+    <marker id="cift-ok-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+    </marker>
+  </defs>
+
+  <text x="190" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Çok hatlı kartta üç ölçüm çifti</text>
+
+  <path d="M 68 80 Q 190 42 312 80" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#cift-ok-k)" marker-end="url(#cift-ok-k)" />
+  <text x="190" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">3) 5 V – 3,3 V arası</text>
+
+  <rect x="20" y="84" width="96" height="40" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="1.5" />
+  <text x="68" y="109" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5 V giriş</text>
+
+  <rect x="144" y="84" width="92" height="40" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="190" y="109" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a">Regülatör</text>
+
+  <rect x="264" y="84" width="96" height="40" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="1.5" />
+  <text x="312" y="109" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">3,3 V hat</text>
+
+  <line x1="116" y1="104" x2="144" y2="104" stroke="#334155" stroke-width="2" />
+  <line x1="236" y1="104" x2="264" y2="104" stroke="#334155" stroke-width="2" />
+
+  <rect x="20" y="174" width="340" height="30" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" />
+  <text x="190" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">GND</text>
+
+  <line x1="68" y1="127" x2="68" y2="171" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#cift-ok)" marker-end="url(#cift-ok)" />
+  <text x="78" y="154" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">1) 5 V–GND</text>
+
+  <line x1="312" y1="127" x2="312" y2="171" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,3" marker-start="url(#cift-ok)" marker-end="url(#cift-ok)" />
+  <text x="302" y="154" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">2) 3,3 V–GND</text>
+</svg>

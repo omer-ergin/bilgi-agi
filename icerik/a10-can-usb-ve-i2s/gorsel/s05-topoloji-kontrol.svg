@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" width="400" height="224">
+  <rect width="400" height="224" fill="#ffffff" />
+  <title>Üç düğümlü CAN hat şeması</title>
+  <desc>Ortak CAN_H ve CAN_L hatlarına bağlı üç düğüm ve hattın iki fiziksel ucunda birer RT direnci bulunur. Düğüm 1 ve Düğüm 3'te MCU ile hat arasında Alıcı-verici bloğu varken, Düğüm 2'de MCU doğrudan hatta bağlıdır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Üç düğümlü CAN hat şeması</text>
+
+  
+  <g font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#334155">
+    <text x="96" y="48">Düğüm 1</text>
+    <text x="200" y="48">Düğüm 2</text>
+    <text x="304" y="48">Düğüm 3</text>
+  </g>
+
+  
+  <rect x="58" y="56" width="76" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6" />
+  <text x="96" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">MCU</text>
+  <line x1="88" y1="84" x2="88" y2="104" stroke="#475569" stroke-width="1.8" />
+  <line x1="104" y1="84" x2="104" y2="104" stroke="#475569" stroke-width="1.8" />
+  <rect x="46" y="104" width="100" height="30" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+  <text x="96" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Alıcı-verici</text>
+  <line x1="86" y1="134" x2="86" y2="168" stroke="#1d4ed8" stroke-width="2.2" />
+  <line x1="106" y1="134" x2="106" y2="184" stroke="#c2410c" stroke-width="2.2" />
+  <circle cx="86" cy="168" r="3.5" fill="#1d4ed8" />
+  <circle cx="106" cy="184" r="3.5" fill="#c2410c" />
+
+  
+  <rect x="162" y="56" width="76" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6" />
+  <text x="200" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">MCU</text>
+  <line x1="190" y1="84" x2="190" y2="168" stroke="#1d4ed8" stroke-width="2.2" />
+  <line x1="210" y1="84" x2="210" y2="184" stroke="#c2410c" stroke-width="2.2" />
+  <circle cx="190" cy="168" r="3.5" fill="#1d4ed8" />
+  <circle cx="210" cy="184" r="3.5" fill="#c2410c" />
+
+  
+  <rect x="266" y="56" width="76" height="28" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6" />
+  <text x="304" y="75" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">MCU</text>
+  <line x1="296" y1="84" x2="296" y2="104" stroke="#475569" stroke-width="1.8" />
+  <line x1="312" y1="84" x2="312" y2="104" stroke="#475569" stroke-width="1.8" />
+  <rect x="254" y="104" width="100" height="30" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+  <text x="304" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Alıcı-verici</text>
+  <line x1="294" y1="134" x2="294" y2="168" stroke="#1d4ed8" stroke-width="2.2" />
+  <line x1="314" y1="134" x2="314" y2="184" stroke="#c2410c" stroke-width="2.2" />
+  <circle cx="294" cy="168" r="3.5" fill="#1d4ed8" />
+  <circle cx="314" cy="184" r="3.5" fill="#c2410c" />
+
+  
+  <line x1="36" y1="168" x2="364" y2="168" stroke="#1d4ed8" stroke-width="2.8" />
+  <line x1="36" y1="184" x2="364" y2="184" stroke="#c2410c" stroke-width="2.8" />
+
+  
+  <rect x="30" y="166" width="10" height="20" rx="2" fill="#0f172a" />
+  <rect x="360" y="166" width="10" height="20" rx="2" fill="#0f172a" />
+  <text x="35" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">RT</text>
+  <text x="365" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">RT</text>
+
+  
+  <line x1="108" y1="204" x2="128" y2="204" stroke="#1d4ed8" stroke-width="3" />
+  <text x="134" y="208" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">CAN_H</text>
+  <line x1="216" y1="204" x2="236" y2="204" stroke="#c2410c" stroke-width="3" />
+  <text x="242" y="208" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">CAN_L</text>
+</svg>

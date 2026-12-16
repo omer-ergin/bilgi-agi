@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Üç kanallı SPI lojik analizör dalga yakalaması</title>
+  <desc>CS, SCK ve MOSI hatlarının zamana bağlı seviye değişimleri gösterilir. CS yüksekten düşüğe iner. SCK işlem dışında yüksek bekler, iki kez düşüp yükselir. MOSI seviye değişimleri SCK düşen kenarlarıyla hizalıdır; SCK yükselen kenarlarında MOSI sabittir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Lojik analizör yakalaması</text>
+
+  
+  <line x1="148" y1="46" x2="148" y2="204" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,3" />
+  <line x1="196" y1="46" x2="196" y2="204" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,3" />
+  <line x1="244" y1="46" x2="244" y2="204" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,3" />
+  <line x1="292" y1="46" x2="292" y2="204" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3,3" />
+
+  
+  <text x="16" y="74" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">CS</text>
+  <text x="16" y="130" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">SCK</text>
+  <text x="16" y="186" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">MOSI</text>
+
+  
+  <polyline points="76,54 116,54 116,80 344,80 344,54 384,54" fill="none" stroke="#b45309" stroke-width="2.2" />
+
+  
+  <polyline points="76,110 148,110 148,136 196,136 196,110 244,110 244,136 292,136 292,110 384,110" fill="none" stroke="#1e293b" stroke-width="2.2" />
+
+  
+  <polyline points="76,192 148,192 148,166 244,166 244,192 384,192" fill="none" stroke="#2563eb" stroke-width="2.2" />
+</svg>

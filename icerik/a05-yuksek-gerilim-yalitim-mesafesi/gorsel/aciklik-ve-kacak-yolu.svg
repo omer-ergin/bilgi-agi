@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff"/>
+  <title>Havadan açıklık ve yüzeyden kaçak yolu karşılaştırması</title>
+  <desc>Baskı devre kartı yan kesitinde solda primer pedi, sağda sekonder pedi ve ortada yükselen bir yalıtım bariyeri gösterilir. Kesikli mavi çizgi bariyerin tepesinden gergin ip gibi geçen havadan açıklığı, sürekli kırmızı çizgi ise kart yüzeyi ve bariyer duvarlarını takip eden yüzeyden kaçak yolunu gösterir.</desc>
+
+  <!-- FR-4 Taban -->
+  <rect x="20" y="170" width="360" height="36" fill="#d9e6d5" stroke="#4a6b44" stroke-width="1.5"/>
+  <text x="184" y="193" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2d4229">FR-4</text>
+
+  <!-- Primer ve Sekonder Pedler -->
+  <rect x="40" y="156" width="76" height="14" fill="#d97724" stroke="#8a440c" stroke-width="1.5"/>
+  <text x="54" y="228" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2933">Primer</text>
+
+  <rect x="284" y="156" width="76" height="14" fill="#d97724" stroke="#8a440c" stroke-width="1.5"/>
+  <text x="288" y="228" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2933">Sekonder</text>
+
+  <!-- Yalıtım Bariyeri -->
+  <rect x="190" y="88" width="20" height="82" fill="#9fb3c8" stroke="#334e68" stroke-width="1.5"/>
+  <text x="176" y="228" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334e68">Bariyer</text>
+
+  <!-- Havadan Açıklık (Kesikli Mavi) -->
+  <polyline points="116,156 190,88 210,88 284,156" fill="none" stroke="#1d63b8" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="136" y="34" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1d63b8">Havadan açıklık</text>
+  <line x1="176" y1="40" x2="156" y2="115" stroke="#1d63b8" stroke-width="1.5"/>
+
+  <!-- Yüzeyden Kaçak Yolu (Sürekli Kırmızı) -->
+  <polyline points="116,167 187,167 187,85 213,85 213,167 284,167" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="120" y="60" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c0392b">Yüzeyden kaçak yolu</text>
+  <line x1="238" y1="66" x2="215" y2="132" stroke="#c0392b" stroke-width="1.5"/>
+</svg>
+

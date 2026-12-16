@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Yalıtım bölgesinde boşta bakır ada yerleşimi</title>
+  <desc>Üst görünümlü baskı devre kartında solda 230 V primer pedi ve sağda 5 V sekonder pedi yer alır. İki ped arasındaki yalıtım bölgesinin ortasında hiçbir ağa bağlı olmayan bir bakır ada bulunur. Primer pedi ile ortadaki bakır ada arasındaki mesafe 3,0 mm, ortadaki bakır ada ile sekonder pedi arasındaki mesafe 3,0 mm olarak işaretlenmiştir; yuva veya bariyer yoktur.</desc>
+
+  
+  <rect x="20" y="24" width="360" height="202" rx="6" fill="#eef4ec" stroke="#5b7a53" stroke-width="1.5" />
+
+  
+  <rect x="38" y="84" width="74" height="84" rx="3" fill="#d97724" stroke="#8a440c" stroke-width="1.5" />
+  <text x="52" y="122" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Primer</text>
+  <text x="55" y="142" font-family="sans-serif" font-size="14" fill="#ffffff">230 V</text>
+
+  
+  <rect x="288" y="84" width="74" height="84" rx="3" fill="#d97724" stroke="#8a440c" stroke-width="1.5" />
+  <text x="293" y="122" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Sekonder</text>
+  <text x="313" y="142" font-family="sans-serif" font-size="14" fill="#ffffff">5 V</text>
+
+  
+  <rect x="184" y="102" width="32" height="48" rx="3" fill="#e09f3e" stroke="#8a440c" stroke-width="1.5" />
+  <text x="144" y="62" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334e68">Boşta bakır ada</text>
+  <line x1="200" y1="68" x2="200" y2="99" stroke="#334e68" stroke-width="1.5" />
+
+  
+  <line x1="114" y1="184" x2="182" y2="184" stroke="#1d63b8" stroke-width="2" />
+  <line x1="114" y1="178" x2="114" y2="190" stroke="#1d63b8" stroke-width="2" />
+  <line x1="182" y1="178" x2="182" y2="190" stroke="#1d63b8" stroke-width="2" />
+  <text x="124" y="208" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d63b8">3,0 mm</text>
+
+  
+  <line x1="218" y1="184" x2="286" y2="184" stroke="#1d63b8" stroke-width="2" />
+  <line x1="218" y1="178" x2="218" y2="190" stroke="#1d63b8" stroke-width="2" />
+  <line x1="286" y1="178" x2="286" y2="190" stroke="#1d63b8" stroke-width="2" />
+  <text x="228" y="208" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d63b8">3,0 mm</text>
+</svg>

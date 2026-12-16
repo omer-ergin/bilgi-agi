@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="400" height="364" fill="#ffffff"/>
+  <title>RS-485 DE ve RE yön kontrolü zamanlama diyagramı</title>
+  <desc>Üstte MCU TX tam çıktığında DE/RE pininin aktarım bitince düşmesi ve A-B hattı ile MCU RX'te yanıtın görünmesi; altta MCU TX tam çıkarken DE/RE pininin erken düşmesiyle A-B hattındaki çerçevenin büyük bölümünün kesilmesi ve yanıt gelmemesi.</desc>
+
+  <!-- Top: Correct timing -->
+  <rect x="12" y="12" width="376" height="162" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="24" y="34" font-size="14" font-weight="700" fill="#166534">Doğru: Aktarım bitince DE/RE düşer</text>
+
+  <text x="22" y="60" font-size="14" font-weight="700" fill="#1e293b">TX</text>
+  <line x1="82" y1="64" x2="372" y2="64" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="88" y="44" width="126" height="22" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="151" y="60" text-anchor="middle" font-size="14" fill="#1e3a8a">İstek + CRC</text>
+
+  <text x="22" y="92" font-size="14" font-weight="700" fill="#1e293b">DE/RE</text>
+  <polyline fill="none" stroke="#16a34a" stroke-width="2.5"
+    points="82,94 86,94 86,76 218,76 218,94 372,94"/>
+
+  <text x="22" y="122" font-size="14" font-weight="700" fill="#1e293b">A–B</text>
+  <line x1="82" y1="126" x2="372" y2="126" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="88" y="106" width="126" height="22" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="151" y="122" text-anchor="middle" font-size="14" fill="#1e3a8a">İstek + CRC</text>
+  <rect x="242" y="106" width="120" height="22" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="302" y="122" text-anchor="middle" font-size="14" fill="#166534">Yanıt</text>
+
+  <text x="22" y="154" font-size="14" font-weight="700" fill="#1e293b">RX</text>
+  <line x1="82" y1="158" x2="372" y2="158" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="242" y="138" width="120" height="22" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="302" y="154" text-anchor="middle" font-size="14" fill="#166534">Yanıt</text>
+
+  <!-- Bottom: Early DE drop -->
+  <rect x="12" y="186" width="376" height="166" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="24" y="208" font-size="14" font-weight="700" fill="#991b1b">Hatalı: Erken düşen DE/RE, A–B'yi keser</text>
+
+  <text x="22" y="234" font-size="14" font-weight="700" fill="#1e293b">TX</text>
+  <line x1="82" y1="238" x2="372" y2="238" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="88" y="218" width="126" height="22" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="151" y="234" text-anchor="middle" font-size="14" fill="#1e3a8a">İstek + CRC</text>
+
+  <text x="22" y="266" font-size="14" font-weight="700" fill="#1e293b">DE/RE</text>
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.5"
+    points="82,268 86,268 86,250 138,250 138,268 372,268"/>
+  <line x1="138" y1="250" x2="138" y2="306" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <text x="22" y="296" font-size="14" font-weight="700" fill="#1e293b">A–B</text>
+  <line x1="82" y1="300" x2="372" y2="300" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="88" y="280" width="50" height="22" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="113" y="296" text-anchor="middle" font-size="14" fill="#1e3a8a">Baş</text>
+  <rect x="138" y="280" width="76" height="22" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <text x="176" y="296" text-anchor="middle" font-size="14" fill="#991b1b">Kesik</text>
+
+  <text x="22" y="330" font-size="14" font-weight="700" fill="#1e293b">RX</text>
+  <line x1="82" y1="334" x2="372" y2="334" stroke="#94a3b8" stroke-width="2"/>
+  <text x="302" y="324" text-anchor="middle" font-size="14" fill="#991b1b">Yanıt yok</text>
+</svg>
+

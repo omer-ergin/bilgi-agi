@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff"/>
+  <title>Ayrı beslemeli 1-Wire hattı</title>
+  <desc>ESP32 mikrodenetleyicisi ile iki DS18B20 sensörünün VDD, DQ ve GND hatlarıyla paralel bağlantısı ve DQ ile VDD arasına bağlı tek 4,7 kΩ pull-up direnci.</desc>
+
+  <text x="200" y="26" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">Ayrı beslemeli 1-Wire hattı</text>
+
+  <!-- ESP32 -->
+  <text x="50" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8" text-anchor="middle">ESP32</text>
+  <rect x="12" y="60" width="76" height="130" rx="6" fill="#eef4ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="76" y="89" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="end">3,3 V</text>
+  <text x="76" y="139" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="end">GPIO</text>
+  <text x="76" y="179" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="end">GND</text>
+
+  <!-- Ana hatlar -->
+  <line x1="88" y1="84" x2="322" y2="84" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="88" y1="134" x2="349" y2="134" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="88" y1="174" x2="376" y2="174" stroke="#334155" stroke-width="2.5"/>
+
+  <!-- Hat etiketleri -->
+  <text x="98" y="76" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">VDD</text>
+  <text x="98" y="126" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">DQ</text>
+  <text x="98" y="166" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">GND</text>
+
+  <!-- Tek pull-up direnci -->
+  <line x1="148" y1="84" x2="148" y2="97" stroke="#b45309" stroke-width="2"/>
+  <rect x="141" y="97" width="14" height="24" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <line x1="148" y1="121" x2="148" y2="134" stroke="#b45309" stroke-width="2"/>
+  <circle cx="148" cy="84" r="3.5" fill="#dc2626"/>
+  <circle cx="148" cy="134" r="3.5" fill="#2563eb"/>
+  <text x="162" y="114" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">4,7 kΩ</text>
+
+  <!-- Sensor 1 bağlantıları -->
+  <line x1="228" y1="84" x2="228" y2="200" stroke="#dc2626" stroke-width="2"/>
+  <line x1="255" y1="134" x2="255" y2="200" stroke="#2563eb" stroke-width="2"/>
+  <line x1="282" y1="174" x2="282" y2="200" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="84" r="3.5" fill="#dc2626"/>
+  <circle cx="255" cy="134" r="3.5" fill="#2563eb"/>
+  <circle cx="282" cy="174" r="3.5" fill="#334155"/>
+  <rect x="212" y="200" width="86" height="62" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="255" y="224" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">DS18B20</text>
+  <text x="255" y="248" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">28:4A…</text>
+
+  <!-- Sensor 2 bağlantıları -->
+  <line x1="322" y1="84" x2="322" y2="200" stroke="#dc2626" stroke-width="2"/>
+  <line x1="349" y1="134" x2="349" y2="200" stroke="#2563eb" stroke-width="2"/>
+  <line x1="376" y1="174" x2="376" y2="200" stroke="#334155" stroke-width="2"/>
+  <rect x="306" y="200" width="86" height="62" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="349" y="224" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">DS18B20</text>
+  <text x="349" y="248" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">28:9F…</text>
+</svg>
+

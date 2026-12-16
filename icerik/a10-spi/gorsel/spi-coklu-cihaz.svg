@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" width="400" height="286">
+  <rect width="400" height="286" fill="#ffffff" />
+  <title>Birden çok SPI cihazında ortak veri yolu ve ayrı CS seçimi</title>
+  <desc>Bir denetleyici iki SPI cihazına ortak SCK, MOSI ve MISO hatları ile bağlanır. CS1 düşük olduğu için Cihaz 1 aktiftir ve MISO hattını sürer; CS2 yüksek olduğu için Cihaz 2 pasiftir ve MISO çıkışı yüksek empedans (Hi-Z) durumundadır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Ortak veri yolu, ayrı CS seçimi</text>
+
+  
+  <rect x="14" y="42" width="114" height="228" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5" />
+  <text x="71" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Denetleyici</text>
+  <text x="116" y="102" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">SCK</text>
+  <text x="116" y="130" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">MOSI</text>
+  <text x="116" y="158" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#16a34a">MISO</text>
+  <text x="116" y="198" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">CS1</text>
+  <text x="116" y="238" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">CS2</text>
+
+  
+  <rect x="244" y="42" width="142" height="104" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" />
+  <text x="315" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Cihaz 1 (aktif)</text>
+  <text x="315" y="94" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">CS1 = 0</text>
+  <text x="315" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">MISO: sürülü</text>
+
+  
+  <rect x="244" y="166" width="142" height="104" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="315" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">Cihaz 2 (pasif)</text>
+  <text x="315" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">CS2 = 1</text>
+  <text x="315" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">MISO: Hi-Z</text>
+
+  
+  <polyline points="128,97 154,97 154,64 244,64" fill="none" stroke="#1e293b" stroke-width="1.8" />
+  <polyline points="154,97 154,188 244,188" fill="none" stroke="#1e293b" stroke-width="1.8" />
+  <circle cx="154" cy="97" r="3" fill="#1e293b" />
+
+  
+  <polyline points="128,125 172,125 172,84 244,84" fill="none" stroke="#2563eb" stroke-width="1.8" />
+  <polyline points="172,125 172,208 244,208" fill="none" stroke="#2563eb" stroke-width="1.8" />
+  <circle cx="172" cy="125" r="3" fill="#2563eb" />
+
+  
+  <polyline points="128,153 190,153 190,104 244,104" fill="none" stroke="#16a34a" stroke-width="2" />
+  <polyline points="190,153 190,228 244,228" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5,4" />
+  <circle cx="190" cy="153" r="3" fill="#16a34a" />
+
+  
+  <polyline points="128,193 210,193 210,126 244,126" fill="none" stroke="#15803d" stroke-width="2" />
+
+  
+  <polyline points="128,233 210,233 210,250 244,250" fill="none" stroke="#b45309" stroke-width="1.8" />
+</svg>
