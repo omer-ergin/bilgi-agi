@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="236" viewBox="0 0 400 236">
+  <rect width="400" height="236" fill="#ffffff" />
+  <title>Dört hücreli pil paketi bağlantı şeması</title>
+  <desc>Her biri 3,7 V ve 3000 mAh etiketli dört hücre. Soldaki iki hücrenin eksi kutupları birleşerek Çıkış eksi ucuna, artı kutupları birleşerek sağdaki iki hücrenin ortak eksi hattına bağlanmış. Sağdaki iki hücrenin artı kutupları birlikte Çıkış artı ucuna gidiyor.</desc>
+
+  
+  <rect x="52" y="32" width="98" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="150" y="48" width="7" height="22" rx="1" fill="#1d4ed8" />
+  <text x="101" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <text x="101" y="75" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">3000 mAh</text>
+
+  <rect x="52" y="114" width="98" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="150" y="130" width="7" height="22" rx="1" fill="#1d4ed8" />
+  <text x="101" y="137" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <text x="101" y="157" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">3000 mAh</text>
+
+  
+  <text x="41" y="51" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">−</text>
+  <text x="165" y="51" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">+</text>
+  <text x="41" y="133" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">−</text>
+  <text x="165" y="133" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">+</text>
+
+  
+  <rect x="244" y="32" width="98" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="342" y="48" width="7" height="22" rx="1" fill="#1d4ed8" />
+  <text x="293" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <text x="293" y="75" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">3000 mAh</text>
+
+  <rect x="244" y="114" width="98" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="342" y="130" width="7" height="22" rx="1" fill="#1d4ed8" />
+  <text x="293" y="137" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <text x="293" y="157" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">3000 mAh</text>
+
+  
+  <text x="233" y="51" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">−</text>
+  <text x="357" y="51" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">+</text>
+  <text x="233" y="133" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">−</text>
+  <text x="357" y="133" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">+</text>
+
+  
+  <polyline points="52,59 30,59 30,141 52,141" fill="none" stroke="#334155" stroke-width="2.5" />
+  <polyline points="157,59 178,59 178,141 157,141" fill="none" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="178" y1="100" x2="222" y2="100" stroke="#0f172a" stroke-width="2.5" />
+  <polyline points="244,59 222,59 222,141 244,141" fill="none" stroke="#0f172a" stroke-width="2.5" />
+  <polyline points="349,59 370,59 370,141 349,141" fill="none" stroke="#dc2626" stroke-width="2.5" />
+
+  
+  <line x1="30" y1="141" x2="30" y2="196" stroke="#334155" stroke-width="2.5" />
+  <circle cx="30" cy="196" r="4" fill="#334155" />
+  <text x="52" y="216" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">Çıkış −</text>
+
+  <line x1="370" y1="141" x2="370" y2="196" stroke="#dc2626" stroke-width="2.5" />
+  <circle cx="370" cy="196" r="4" fill="#dc2626" />
+  <text x="348" y="216" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">Çıkış +</text>
+</svg>

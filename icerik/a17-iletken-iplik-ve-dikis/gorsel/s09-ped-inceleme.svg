@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>Kumaşa dikilmiş iki komşu pedin üstten görünümü</title>
+  <desc>Üstten görünümde kumaş üzerinde yan yana duran Ped 1 ve Ped 2 gösterilir. Ped 1 deliğinden dört sıkı tur atılmış, yandaki düğüme yalnızca düğüm üzerinde kalacak biçimde küçük bir sabitleyici damlası uygulanmış ve uç 1–2 mm kısalıkta kesilmiştir. Ped 2 deliğinden de dört sıkı tur atılmış ve yandaki düğüme yalnızca düğüm üstünde sabitleyici sürülmüştür; ancak düğümden çıkan uzun iplik ucu ince liflere ayrılarak Ped 1 yönüne uzanıp Ped 1 halkasına değmektedir.</desc>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Üstten görünüm: Ped 1 ve Ped 2</text>
+  <rect x="20" y="42" width="360" height="142" rx="8" fill="#f4efe6" stroke="#c8bfa8" stroke-width="1.5" />
+
+  <text x="90" y="70" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Ped 1</text>
+  <circle cx="110" cy="114" r="22" fill="#d4a017" stroke="#926c08" stroke-width="2" />
+  <circle cx="110" cy="114" r="9" fill="#f4efe6" />
+  <line x1="101" y1="110" x2="86" y2="105" stroke="#334155" stroke-width="2.5" />
+  <line x1="101" y1="118" x2="86" y2="123" stroke="#334155" stroke-width="2.5" />
+  <line x1="119" y1="109" x2="133" y2="104" stroke="#334155" stroke-width="2.5" />
+  <line x1="119" y1="119" x2="133" y2="124" stroke="#334155" stroke-width="2.5" />
+  <line x1="110" y1="136" x2="110" y2="178" stroke="#334155" stroke-width="2.5" stroke-dasharray="7,5" />
+  <line x1="88" y1="114" x2="64" y2="114" stroke="#334155" stroke-width="2.5" />
+  <circle cx="64" cy="114" r="10" fill="#38bdf8" fill-opacity="0.35" stroke="#0284c7" stroke-width="1.5" />
+  <circle cx="64" cy="114" r="4.5" fill="#334155" />
+  <line x1="59" y1="114" x2="50" y2="114" stroke="#334155" stroke-width="2.5" />
+
+  <text x="258" y="70" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2937">Ped 2</text>
+  <circle cx="278" cy="114" r="22" fill="#d4a017" stroke="#926c08" stroke-width="2" />
+  <circle cx="278" cy="114" r="9" fill="#f4efe6" />
+  <line x1="269" y1="110" x2="254" y2="105" stroke="#334155" stroke-width="2.5" />
+  <line x1="269" y1="118" x2="254" y2="123" stroke="#334155" stroke-width="2.5" />
+  <line x1="287" y1="109" x2="301" y2="104" stroke="#334155" stroke-width="2.5" />
+  <line x1="287" y1="119" x2="301" y2="124" stroke="#334155" stroke-width="2.5" />
+  <line x1="278" y1="136" x2="278" y2="178" stroke="#334155" stroke-width="2.5" stroke-dasharray="7,5" />
+  <line x1="256" y1="114" x2="232" y2="114" stroke="#334155" stroke-width="2.5" />
+  <circle cx="232" cy="114" r="10" fill="#38bdf8" fill-opacity="0.35" stroke="#0284c7" stroke-width="1.5" />
+  <circle cx="232" cy="114" r="4.5" fill="#334155" />
+  <path d="M 227 114 Q 198 112 174 114" fill="none" stroke="#334155" stroke-width="2.2" />
+  <path d="M 174 114 Q 154 108 131 109" fill="none" stroke="#334155" stroke-width="1.6" />
+  <path d="M 174 114 Q 154 116 130 116" fill="none" stroke="#334155" stroke-width="1.6" />
+  <path d="M 174 114 Q 156 123 133 122" fill="none" stroke="#334155" stroke-width="1.4" />
+
+  <circle cx="32" cy="202" r="6" fill="#38bdf8" fill-opacity="0.4" stroke="#0284c7" stroke-width="1.5" />
+  <text x="46" y="207" font-family="sans-serif" font-size="14" fill="#374151">Şeffaf sabitleyici damlası (düğümlerde)</text>
+</svg>

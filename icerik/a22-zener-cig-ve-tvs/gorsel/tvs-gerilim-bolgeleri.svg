@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>TVS gerilim merdiveni ve ters akım-gerilim eğrisi</title>
+  <desc>Ters gerilim ekseninde çalışma gerilimi VRWM, delinme gerilimi VBR, anma darbe akımı Ipp'deki kelepçe gerilimi VC ve korunan devrenin üst sınırı Vmax soldan sağa sıralanır.</desc>
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">TVS gerilim merdiveni (ters bölge)</text>
+  <rect x="54" y="48" width="94" height="162" fill="#eefaf0" />
+  <rect x="336" y="48" width="40" height="162" fill="#fef2f2" />
+  <line x1="54" y1="210" x2="54" y2="48" stroke="#334155" stroke-width="2" />
+  <polygon points="54,42 49,52 59,52" fill="#334155" />
+  <line x1="54" y1="210" x2="378" y2="210" stroke="#334155" stroke-width="2" />
+  <polygon points="384,210 374,205 374,215" fill="#334155" />
+  <text x="32" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">IR</text>
+  <text x="378" y="200" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">VR</text>
+  <line x1="148" y1="48" x2="148" y2="210" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="202" y1="196" x2="202" y2="210" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="266" y1="78" x2="266" y2="210" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="54" y1="78" x2="266" y2="78" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="336" y1="48" x2="336" y2="210" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,4" />
+  <path d="M 54 208 L 148 207 C 178 206, 194 203, 202 196 C 218 180, 240 132, 266 78" fill="none" stroke="#0f172a" stroke-width="3" />
+  <circle cx="148" cy="207" r="4.5" fill="#15803d" />
+  <circle cx="202" cy="196" r="4.5" fill="#b45309" />
+  <circle cx="266" cy="78" r="5" fill="#1d4ed8" />
+  <text x="32" y="83" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Ipp</text>
+  <text x="101" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#15803d">Normal</text>
+  <text x="101" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#15803d">çalışma</text>
+  <text x="301" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#b91c1c">Entegre</text>
+  <text x="301" y="146" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#b91c1c">sınırı</text>
+  <text x="148" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#15803d">VRWM</text>
+  <text x="202" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b45309">VBR</text>
+  <text x="266" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">VC</text>
+  <text x="336" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Vmax</text>
+  <text x="200" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0f172a">Vhat ≤ VRWM &lt; VBR &lt; VC &lt; Vmax</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect width="400" height="310" fill="#ffffff"/>
+  <title>Isı aktarımının üç yolu: iletim, taşınım ve ışınım</title>
+  <desc>PCB üzerindeki bir kılıftan soğutucuya ve karta iletim, soğutucu kanatlarından havaya taşınım ve yan yüzeyden kızılötesi ışınım oklarını gösteren kesit şeması.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#263238">Isının üç aktarım yolu</text>
+
+  <!-- Taşınım başlığı ve dalgalı mavi oklar -->
+  <text x="200" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1f618d">Taşınım (hava akışı)</text>
+
+  <path d="M146,118 C140,104 152,92 146,76" fill="none" stroke="#1f618d" stroke-width="2.5"/>
+  <polygon points="146,68 140,80 152,80" fill="#1f618d"/>
+
+  <path d="M200,118 C194,104 206,92 200,76" fill="none" stroke="#1f618d" stroke-width="2.5"/>
+  <polygon points="200,68 194,80 206,80" fill="#1f618d"/>
+
+  <path d="M254,118 C248,104 260,92 254,76" fill="none" stroke="#1f618d" stroke-width="2.5"/>
+  <polygon points="254,68 248,80 260,80" fill="#1f618d"/>
+
+  <!-- Işınım etiketi ve mor kızılötesi oklar -->
+  <text x="16" y="102" font-family="sans-serif" font-size="14" font-weight="700" fill="#7d3c98">Işınım</text>
+  <text x="16" y="120" font-family="sans-serif" font-size="14" fill="#7d3c98">(kızılötesi)</text>
+
+  <line x1="112" y1="148" x2="54" y2="136" stroke="#7d3c98" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <polygon points="46,134 59,131 56,142" fill="#7d3c98"/>
+
+  <line x1="112" y1="168" x2="54" y2="168" stroke="#7d3c98" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <polygon points="46,168 58,162 58,174" fill="#7d3c98"/>
+
+  <!-- Soğutucu gövde ve kanatlar -->
+  <rect x="122" y="124" width="14" height="52" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+  <rect x="156" y="124" width="14" height="52" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+  <rect x="193" y="124" width="14" height="52" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+  <rect x="230" y="124" width="14" height="52" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+  <rect x="264" y="124" width="14" height="52" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+  <rect x="115" y="176" width="170" height="18" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+
+  <text x="294" y="156" font-family="sans-serif" font-size="14" fill="#37474f">Soğutucu</text>
+
+  <!-- Termal arayüz tabakası -->
+  <rect x="145" y="194" width="110" height="4" fill="#78909c"/>
+
+  <!-- IC Kılıf -->
+  <rect x="145" y="198" width="110" height="40" rx="2" fill="#37474f" stroke="#263238" stroke-width="1.5"/>
+  <text x="200" y="223" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#ffffff">Kılıf</text>
+
+  <!-- PCB bakır katman ve gövde -->
+  <rect x="110" y="238" width="180" height="4" fill="#d97706"/>
+  <rect x="55" y="242" width="290" height="24" rx="2" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+  <text x="72" y="259" font-family="sans-serif" font-size="14" font-weight="600" fill="#ffffff">PCB</text>
+
+  <!-- İletim okları (kılıf -> soğutucu ve kılıf -> PCB) -->
+  <line x1="164" y1="205" x2="164" y2="186" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="164,179 159,189 169,189" fill="#c0392b"/>
+
+  <line x1="236" y1="205" x2="236" y2="186" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="236,179 231,189 241,189" fill="#c0392b"/>
+
+  <line x1="164" y1="232" x2="164" y2="249" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="164,256 159,246 169,246" fill="#c0392b"/>
+
+  <line x1="236" y1="232" x2="236" y2="249" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="236,256 231,246 241,246" fill="#c0392b"/>
+
+  <!-- İletim etiketi ve işaret çizgileri -->
+  <text x="294" y="206" font-family="sans-serif" font-size="14" font-weight="700" fill="#c0392b">İletim</text>
+  <text x="294" y="224" font-family="sans-serif" font-size="14" fill="#c0392b">(katı içi)</text>
+  <line x1="290" y1="200" x2="262" y2="188" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="290" y1="214" x2="262" y2="238" stroke="#c0392b" stroke-width="1.5"/>
+
+  <text x="200" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#37474f">Üç yol aynı devrede birlikte çalışır</text>
+</svg>
+

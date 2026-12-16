@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff" />
+  <title>Üç tasarımın gerilim ve frekans çalışma noktaları</title>
+  <desc>Yatay eksende 30 kHz, 100 kHz ve 500 kHz frekansları, dikey eksende 24 V, 400 V ve 1000 V gerilimleri yer alır. X noktası 24 V ve 30 kHz kesişimindedir. Y noktası 400 V ve 500 kHz kesişimindedir. Z noktası 1000 V ve 30 kHz kesişimindedir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Üç tasarımın gerilim ve frekans noktaları</text>
+
+  <line x1="76" y1="61" x2="368" y2="61" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="76" y1="119" x2="368" y2="119" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="76" y1="177" x2="368" y2="177" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="126" y1="48" x2="126" y2="196" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="226" y1="48" x2="226" y2="196" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="326" y1="48" x2="326" y2="196" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <line x1="76" y1="196" x2="76" y2="46" stroke="#334155" stroke-width="2" />
+  <line x1="76" y1="196" x2="372" y2="196" stroke="#334155" stroke-width="2" />
+
+  <text x="14" y="42" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Gerilim</text>
+  <text x="68" y="66" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">1000 V</text>
+  <text x="68" y="124" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">400 V</text>
+  <text x="68" y="182" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">24 V</text>
+
+  <text x="126" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">30 kHz</text>
+  <text x="226" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">100 kHz</text>
+  <text x="326" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">500 kHz</text>
+  <text x="226" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Anahtarlama frekansı</text>
+
+  <circle cx="126" cy="177" r="6" fill="#1e293b" />
+  <text x="140" y="173" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">X</text>
+
+  <circle cx="326" cy="119" r="6" fill="#1e293b" />
+  <text x="340" y="115" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Y</text>
+
+  <circle cx="126" cy="61" r="6" fill="#1e293b" />
+  <text x="140" y="59" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Z</text>
+</svg>

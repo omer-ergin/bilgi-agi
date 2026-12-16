@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>RC alçak geçiren filtre şeması ve frekans davranışı</title>
+  <desc>Seri direnç R ve çıkış düğümünden toprağa bağlı kondansatör C ile kurulan RC alçak geçiren filtre şeması. Alt kısımda düşük frekansta Xc büyük olduğu için sinyalin geçtiği, yüksek frekansta Xc küçük olduğu için toprağa yöneldiği özetlenir.</desc>
+
+  <text x="16" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Vgiriş</text>
+  <circle cx="68" cy="70" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <line x1="72.5" y1="70" x2="116" y2="70" stroke="#1e293b" stroke-width="2.2" />
+
+  <rect x="116" y="58" width="72" height="24" rx="2" fill="#f8fafc" stroke="#1e293b" stroke-width="2.2" />
+  <text x="152" y="47" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">R</text>
+
+  <line x1="188" y1="70" x2="318" y2="70" stroke="#1e293b" stroke-width="2.2" />
+  <circle cx="248" cy="70" r="4" fill="#1e293b" />
+  <circle cx="322.5" cy="70" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <text x="334" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Vçıkış</text>
+
+  <line x1="248" y1="70" x2="248" y2="104" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="226" y1="104" x2="270" y2="104" stroke="#1e293b" stroke-width="2.8" />
+  <line x1="226" y1="116" x2="270" y2="116" stroke="#1e293b" stroke-width="2.8" />
+  <line x1="248" y1="116" x2="248" y2="144" stroke="#1e293b" stroke-width="2.2" />
+  <text x="279" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">C</text>
+
+  <line x1="230" y1="144" x2="266" y2="144" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="236" y1="151" x2="260" y2="151" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="243" y1="158" x2="253" y2="158" stroke="#1e293b" stroke-width="2.2" />
+  <text x="276" y="154" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">GND</text>
+
+  <rect x="16" y="176" width="178" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="105" y="199" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Düşük frekans</text>
+  <text x="105" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e3a8a">Xc büyük → geçer</text>
+
+  <rect x="206" y="176" width="178" height="58" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+  <text x="295" y="199" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Yüksek frekans</text>
+  <text x="295" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Xc küçük → toprağa</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230">
+  <rect width="400" height="230" fill="#ffffff" />
+  <title>Tam 2f hızında sıfır geçişi kaybı</title>
+  <desc>500 Hz sinüs dalgasının tam 1000 Hz hızında örneklendiğinde her 1 ms örneğinin sıfır geçişine denk gelip düz 0 V çizgisi oluşturduğunu gösteren grafik.</desc>
+
+  
+  <line x1="18" y1="22" x2="46" y2="22" stroke="#d95f02" stroke-width="2.5" stroke-dasharray="6,4" />
+  <text x="54" y="27" font-family="sans-serif" font-size="14" fill="#222222">500 Hz sinüs</text>
+
+  <line x1="185" y1="22" x2="213" y2="22" stroke="#c0392b" stroke-width="2.5" />
+  <circle cx="199" cy="22" r="4.5" fill="#c0392b" />
+  <text x="221" y="27" font-family="sans-serif" font-size="14" fill="#222222">fs = 1000 Hz → 0 V</text>
+
+  
+  <line x1="45" y1="120" x2="375" y2="120" stroke="#888888" stroke-width="1.2" />
+  <line x1="45" y1="62" x2="45" y2="178" stroke="#888888" stroke-width="1.2" />
+
+  
+  <text x="36" y="75" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">+1</text>
+  <text x="36" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">0</text>
+  <text x="36" y="175" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">-1</text>
+
+  
+  <polyline fill="none" stroke="#d95f02" stroke-width="2.4" stroke-dasharray="6,4" points="
+    45,120.0 53,104.5 61,90.6 69,79.5 77,72.4 85,70.0 93,72.4 101,79.5 109,90.6 117,104.5 125,120.0
+    133,135.5 141,149.4 149,160.5 157,167.6 165,170.0 173,167.6 181,160.5 189,149.4 197,135.5 205,120.0
+    213,104.5 221,90.6 229,79.5 237,72.4 245,70.0 253,72.4 261,79.5 269,90.6 277,104.5 285,120.0
+    293,135.5 301,149.4 309,160.5 317,167.6 325,170.0 333,167.6 341,160.5 349,149.4 357,135.5 365,120.0" />
+
+  
+  <line x1="45" y1="120" x2="365" y2="120" stroke="#c0392b" stroke-width="2.6" />
+  <circle cx="45" cy="120" r="5.2" fill="#c0392b" />
+  <circle cx="125" cy="120" r="5.2" fill="#c0392b" />
+  <circle cx="205" cy="120" r="5.2" fill="#c0392b" />
+  <circle cx="285" cy="120" r="5.2" fill="#c0392b" />
+  <circle cx="365" cy="120" r="5.2" fill="#c0392b" />
+
+  
+  <text x="45" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">0</text>
+  <text x="125" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">1</text>
+  <text x="205" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">2</text>
+  <text x="285" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">3</text>
+  <text x="365" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">4</text>
+  <text x="205" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">Zaman (ms)</text>
+</svg>

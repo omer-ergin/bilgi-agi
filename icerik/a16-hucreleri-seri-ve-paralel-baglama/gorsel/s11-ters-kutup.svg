@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="244" viewBox="0 0 400 244">
+  <rect width="400" height="244" fill="#ffffff" />
+  <title>İki hücreli bağlantı devresi</title>
+  <desc>Her biri 3,80 V ve 2500 mAh etiketli iki hücre yan yana duruyor. Soldaki Hücre 1'in artı kutbu üstte, eksi kutbu altta; sağdaki Hücre 2'nin eksi kutbu üstte, artı kutbu altta. Üst tel iki hücrenin üst uçlarını birleştirip Uç A'ya, alt tel iki hücrenin alt uçlarını birleştirip Uç B'ye bağlanıyor.</desc>
+
+  
+  <polyline points="116,64 116,38 284,38 284,68" fill="none" stroke="#334155" stroke-width="2.5" />
+  <line x1="284" y1="38" x2="348" y2="38" stroke="#334155" stroke-width="2.5" />
+  <circle cx="348" cy="38" r="4" fill="#334155" />
+  <text x="352" y="26" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Uç A</text>
+
+  
+  <rect x="104" y="62" width="24" height="7" rx="1" fill="#1d4ed8" />
+  <rect x="70" y="69" width="92" height="106" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="116" y="92" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle">+</text>
+  <text x="116" y="118" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Hücre 1</text>
+  <text x="116" y="139" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">3,80 V</text>
+  <text x="116" y="164" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle">−</text>
+
+  
+  <rect x="238" y="69" width="92" height="106" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="272" y="175" width="24" height="7" rx="1" fill="#1d4ed8" />
+  <text x="284" y="92" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle">−</text>
+  <text x="284" y="118" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Hücre 2</text>
+  <text x="284" y="139" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">3,80 V</text>
+  <text x="284" y="164" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="middle">+</text>
+
+  
+  <polyline points="116,175 116,206 284,206 284,182" fill="none" stroke="#334155" stroke-width="2.5" />
+  <line x1="284" y1="206" x2="348" y2="206" stroke="#334155" stroke-width="2.5" />
+  <circle cx="348" cy="206" r="4" fill="#334155" />
+  <text x="352" y="228" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Uç B</text>
+</svg>

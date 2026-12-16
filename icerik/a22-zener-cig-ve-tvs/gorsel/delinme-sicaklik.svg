@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff"/>
+  <title>Delinme gerilimine göre sıcaklık katsayısı değişimi</title>
+  <desc>Silisyum diyotta yaklaşık 5 V altında negatif sıcaklık katsayılı zener etkisi, yaklaşık 5 V üzerinde pozitif sıcaklık katsayılı çığ etkisi görülür; geçiş bölgesinde katsayı sıfırdan geçer.</desc>
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sıcaklık katsayısı ve delinme gerilimi</text>
+  <rect x="58" y="54" width="107" height="162" fill="#eef5fc"/>
+  <rect x="165" y="54" width="210" height="162" fill="#fff4eb"/>
+  <line x1="165" y1="54" x2="165" y2="216" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="58" y1="216" x2="58" y2="48" stroke="#334155" stroke-width="2"/>
+  <polygon points="58,42 53,52 63,52" fill="#334155"/>
+  <line x1="58" y1="148" x2="378" y2="148" stroke="#334155" stroke-width="2"/>
+  <polygon points="384,148 374,143 374,153" fill="#334155"/>
+  <text x="20" y="58" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">TC</text>
+  <text x="42" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#c2410c">+</text>
+  <text x="42" y="153" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="42" y="204" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8">−</text>
+  <text x="382" y="138" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">Vz (V)</text>
+  <path d="M 78 198 C 115 184, 142 164, 165 148 C 205 120, 275 94, 356 66" fill="none" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="165" cy="148" r="5" fill="#0f172a"/>
+  <text x="111" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Zener</text>
+  <text x="111" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1d4ed8">TC &lt; 0</text>
+  <text x="111" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Isınınca</text>
+  <text x="111" y="136" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Vz düşer</text>
+  <text x="272" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Çığ etkisi (TC &gt; 0)</text>
+  <text x="272" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Isınınca Vz artar</text>
+  <text x="78" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">3 V</text>
+  <text x="165" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">~5 V geçişi</text>
+  <text x="352" y="240" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">15 V</text>
+</svg>
+

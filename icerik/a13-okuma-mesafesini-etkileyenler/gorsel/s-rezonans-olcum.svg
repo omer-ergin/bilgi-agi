@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245">
+  <rect width="400" height="245" fill="#ffffff" />
+  <title>Serbest hava ve test yüzeyi rezonans ölçümü</title>
+  <desc>Yatay eksende frekans, dikey eksende bağıl gerilim ve ortada kesikli f_c çizgisi bulunan grafik. Düz mavi Ölçüm 1 eğrisinin tepesi tam f_c üzerindedir. Kesikli turuncu Ölçüm 2 eğrisinin tepesi f_c çizgisinin sağına yani daha yüksek frekansa kaymış, tepe yüksekliği düşmüş ve eğri genişlemiştir.</desc>
+
+  
+  <line x1="46" y1="198" x2="380" y2="198" stroke="#374151" stroke-width="1.8" />
+  <line x1="46" y1="198" x2="46" y2="34" stroke="#374151" stroke-width="1.8" />
+  <polygon points="380,198 372,194 372,202" fill="#374151" />
+  <polygon points="46,34 42,42 50,42" fill="#374151" />
+
+  <text x="26" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">V</text>
+  <text x="346" y="230" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Frekans</text>
+
+  
+  <line x1="186" y1="40" x2="186" y2="198" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="5,4" />
+  <text x="186" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#374151">f_c</text>
+
+  
+  <path d="M 94 196 C 136 194, 158 54, 186 54 C 214 54, 236 194, 278 196" fill="none" stroke="#1d5fa7" stroke-width="2.6" />
+
+  
+  <path d="M 152 196 C 208 192, 236 112, 276 112 C 316 112, 340 192, 376 196" fill="none" stroke="#d97706" stroke-width="2.6" stroke-dasharray="7,4" />
+
+  
+  <text x="120" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d5fa7">Ölçüm 1</text>
+  <text x="316" y="96" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Ölçüm 2</text>
+</svg>

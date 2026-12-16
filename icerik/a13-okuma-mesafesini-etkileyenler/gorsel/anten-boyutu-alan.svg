@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff"/>
+  <title>Sabit amper-sarım altında bobin yarıçapı ve alan şiddeti</title>
+  <desc>Yatay eksende mesafe z, dikey eksende alan şiddeti H bulunan grafikte üç bobin yarıçapı karşılaştırılır. Küçük bobin sıfır mesafede en yüksek başlar ama hızla düşerek etiket eşiğinin altına erken iner. Uygun bobin daha düşük başlar ancak eşik üstünde daha uzağa ulaşır. Çok büyük bobin ise aynı amper-sarım ile daha sıfır mesafede bile eşik altında kalır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Sabit N×I için bobin yarıçapı ve alan</text>
+
+  <!-- Eksenler -->
+  <line x1="54" y1="210" x2="380" y2="210" stroke="#374151" stroke-width="1.8"/>
+  <line x1="54" y1="210" x2="54" y2="44" stroke="#374151" stroke-width="1.8"/>
+  <polygon points="380,210 372,206 372,214" fill="#374151"/>
+  <polygon points="54,44 50,52 58,52" fill="#374151"/>
+
+  <text x="36" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">H</text>
+  <text x="216" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Mesafe (z)</text>
+  <text x="54" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4b5563">0</text>
+
+  <!-- Etiket eşiği H_min = 0.075 -> y = 175.5 -->
+  <line x1="54" y1="175" x2="376" y2="175" stroke="#15803d" stroke-width="1.8" stroke-dasharray="6,4"/>
+
+  <!-- Küçük bobin (a = 3 cm): (54,57) (86,79) (118,122) (150,156) (182,177) (214,189) (246,196) (310,204) (374,206) -->
+  <polyline points="54,57 86,79 118,122 150,156 182,177 214,189 246,196 310,204 374,206" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+
+  <!-- Uygun bobin (a = 7 cm): H(0)=0.143->144, H(2)=0.128->151, H(4)=0.095->166, H(5)=0.078->174, H(6)=0.063->181, H(8)=0.041->191, H(10)=0.027->198 -->
+  <polyline points="54,144 118,151 182,166 214,174 246,181 310,191 374,198" fill="none" stroke="#1d5fa7" stroke-width="2.6"/>
+
+  <!-- Çok büyük bobin (a = 15 cm): H(0)=0.067->179, H(4)=0.060->182, H(8)=0.046->189, H(10)=0.038->193 -->
+  <polyline points="54,179 118,180 182,182 246,185 310,189 374,193" fill="none" stroke="#6b7280" stroke-width="2.2" stroke-dasharray="4,3"/>
+
+  <!-- Kesişim noktaları ve okuma mesafesi işaretleri -->
+  <circle cx="179" cy="175" r="4" fill="#c0392b"/>
+  <line x1="179" y1="175" x2="179" y2="210" stroke="#c0392b" stroke-width="1.3" stroke-dasharray="3,3"/>
+
+  <circle cx="220" cy="175" r="4" fill="#1d5fa7"/>
+  <line x1="220" y1="175" x2="220" y2="210" stroke="#1d5fa7" stroke-width="1.3" stroke-dasharray="3,3"/>
+
+  <!-- Açıklama kutusu -->
+  <rect x="182" y="42" width="198" height="104" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.2"/>
+
+  <line x1="194" y1="62" x2="218" y2="62" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="226" y="67" font-family="sans-serif" font-size="14" fill="#111827">Küçük bobin</text>
+
+  <line x1="194" y1="86" x2="218" y2="86" stroke="#1d5fa7" stroke-width="2.6"/>
+  <text x="226" y="91" font-family="sans-serif" font-size="14" fill="#111827">Uygun bobin</text>
+
+  <line x1="194" y1="110" x2="218" y2="110" stroke="#6b7280" stroke-width="2.2" stroke-dasharray="4,3"/>
+  <text x="226" y="115" font-family="sans-serif" font-size="14" fill="#111827">Çok büyük bobin</text>
+
+  <line x1="194" y1="134" x2="218" y2="134" stroke="#15803d" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="226" y="139" font-family="sans-serif" font-size="14" fill="#15803d">Etiket eşiği</text>
+</svg>
+

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352" width="400" height="352">
+  <rect width="400" height="352" fill="#ffffff" />
+  <title>NTC direnç eğrisi ve gerilim bölücü çıkışı</title>
+  <desc>Üst grafikte 10 kΩ NTC direncinin 0 ile 100 °C arasında üstel düşüşü, alt grafikte ise 10 kΩ seri dirençli alt kol bölücünün 25 °C civarında en dik eğime sahip S biçimli Vout/Vcc çıkışı gösterilir.</desc>
+
+  
+  <text x="68" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">NTC direnci (kΩ) — 10 kΩ @ 25 °C</text>
+
+  <line x1="68" y1="42" x2="68" y2="142" stroke="#334155" stroke-width="1.5" />
+  <line x1="68" y1="142" x2="372" y2="142" stroke="#334155" stroke-width="1.5" />
+
+  <line x1="68" y1="56" x2="368" y2="56" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="68" y1="85" x2="368" y2="85" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="68" y1="113" x2="368" y2="113" stroke="#e2e8f0" stroke-width="1" />
+
+  <text x="60" y="61" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">30</text>
+  <text x="60" y="90" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">20</text>
+  <text x="60" y="118" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">10</text>
+  <text x="60" y="147" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+
+  <polyline points="68,46 98,84 143,113 188,127 218,132 263,136 308,138 368,140" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <circle cx="143" cy="113" r="4.5" fill="#1d4ed8" />
+  <text x="156" y="102" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">25 °C: 10 kΩ</text>
+
+  
+  <text x="68" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Bölücü çıkışı Vout / Vcc (Rs = 10 kΩ)</text>
+
+  <line x1="68" y1="198" x2="68" y2="298" stroke="#334155" stroke-width="1.5" />
+  <line x1="68" y1="298" x2="372" y2="298" stroke="#334155" stroke-width="1.5" />
+
+  <line x1="68" y1="198" x2="368" y2="198" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="68" y1="248" x2="368" y2="248" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+  <line x1="143" y1="198" x2="143" y2="298" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  <text x="60" y="203" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">1,0</text>
+  <text x="60" y="253" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0,5</text>
+  <text x="60" y="303" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+
+  <polyline points="68,221 98,231 143,248 188,263 218,272 263,281 308,287 368,291" fill="none" stroke="#0f766e" stroke-width="2.5" />
+  <circle cx="143" cy="248" r="4.5" fill="#0f766e" />
+  <text x="156" y="236" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">En dik eğim (Rntc = Rs)</text>
+
+  
+  <text x="68" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">0</text>
+  <text x="143" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">25</text>
+  <text x="218" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">50</text>
+  <text x="293" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">75</text>
+  <text x="368" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">100</text>
+  <text x="218" y="338" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Sıcaklık (°C)</text>
+</svg>

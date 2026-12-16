@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Sökülen konnektör çiftinin katman kesiti</title>
+  <desc>Üstteki fiş kontağında bakır alaşım, nikel ve en dışta altın katman bulunur. Alttaki soket kontağında bakır alaşım, nikel ve en dışta kalay katman bulunur. Altın ve kalay katmanlar ortada doğrudan temas hâlindedir; sağ tarafta temas hattı hizasında çift yönlü ok ve titreşim etiketi yer alır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sökülen konnektör çiftinin katman kesiti</text>
+
+  <rect x="16" y="38" width="368" height="184" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <text x="32" y="96" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Fiş</text>
+  <rect x="96" y="52" width="176" height="26" fill="#d97742" stroke="#8a3c12" stroke-width="1.2" />
+  <text x="184" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">Bakır alaşım</text>
+
+  <rect x="96" y="78" width="176" height="24" fill="#94a3b8" stroke="#475569" stroke-width="1.2" />
+  <text x="184" y="95" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Nikel</text>
+
+  <rect x="96" y="102" width="176" height="26" fill="#f6c945" stroke="#9a7200" stroke-width="1.2" />
+  <text x="184" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Altın</text>
+
+  <line x1="88" y1="128" x2="282" y2="128" stroke="#991b1b" stroke-width="2.5" stroke-dasharray="6 3" />
+
+  <text x="32" y="172" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Soket</text>
+  <rect x="96" y="128" width="176" height="26" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" />
+  <text x="184" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kalay</text>
+
+  <rect x="96" y="154" width="176" height="24" fill="#94a3b8" stroke="#475569" stroke-width="1.2" />
+  <text x="184" y="171" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Nikel</text>
+
+  <rect x="96" y="178" width="176" height="26" fill="#d97742" stroke="#8a3c12" stroke-width="1.2" />
+  <text x="184" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">Bakır alaşım</text>
+
+  <line x1="302" y1="128" x2="354" y2="128" stroke="#c2410c" stroke-width="2" />
+  <polygon points="296,128 304,123 304,133" fill="#c2410c" />
+  <polygon points="360,128 352,123 352,133" fill="#c2410c" />
+  <text x="328" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#9a3412">Titreşim</text>
+</svg>

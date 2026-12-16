@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <rect x="0" y="0" width="400" height="340" fill="#ffffff"/>
+  <title>Hareketli ortalama ve medyan filtre tepki karşılaştırması</title>
+  <desc>Aynı ham sensör sinyalindeki tekil sıçrama ve ani basamak değişimine N=5 hareketli ortalama ile N=5 medyan filtrenin verdiği tepkiler.</desc>
+
+  <!-- Legend -->
+  <line x1="18" y1="22" x2="38" y2="22" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="44" y="27" font-family="sans-serif" font-size="14" fill="#334155">Ham</text>
+
+  <line x1="92" y1="22" x2="112" y2="22" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="118" y="27" font-family="sans-serif" font-size="14" fill="#1d4ed8">Ort. (N=5)</text>
+
+  <line x1="212" y1="22" x2="232" y2="22" stroke="#0f766e" stroke-width="3"/>
+  <text x="238" y="27" font-family="sans-serif" font-size="14" fill="#0f766e">Medyan (N=5)</text>
+
+  <!-- Panel 1: Moving Average -->
+  <text x="20" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Hareketli ortalama (N=5)</text>
+  <rect x="20" y="60" width="360" height="104" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+
+  <!-- Raw signal Panel 1 -->
+  <polyline fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4,3"
+    points="36,142 55,142 74,142 93,142 112,74 131,142 150,142 169,142 188,142 207,142 226,142 245,97 264,97 283,97 302,97 321,97 340,97 359,97"/>
+
+  <!-- Moving Average N=5 Panel 1 -->
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.8"
+    points="36,142 55,142 74,142 93,142 112,128.5 131,128.5 150,128.5 169,128.5 188,128.5 207,142 226,142 245,133 264,124 283,115 302,106 321,97 340,97 359,97"/>
+
+  <text x="136" y="114" font-family="sans-serif" font-size="14" fill="#1d4ed8">Sıçrama yayılır</text>
+  <text x="304" y="148" font-family="sans-serif" font-size="14" fill="#1d4ed8">Eğim</text>
+
+  <!-- Panel 2: Median Filter -->
+  <text x="20" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Medyan filtre (N=5)</text>
+  <rect x="20" y="200" width="360" height="104" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+
+  <!-- Raw signal Panel 2 -->
+  <polyline fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4,3"
+    points="36,282 55,282 74,282 93,282 112,214 131,282 150,282 169,282 188,282 207,282 226,282 245,237 264,237 283,237 302,237 321,237 340,237 359,237"/>
+
+  <!-- Median N=5 Panel 2 -->
+  <polyline fill="none" stroke="#0f766e" stroke-width="2.8"
+    points="36,282 55,282 74,282 93,282 112,282 131,282 150,282 169,282 188,282 207,282 226,282 245,282 264,282 283,237 302,237 321,237 340,237 359,237"/>
+
+  <text x="136" y="266" font-family="sans-serif" font-size="14" fill="#0f766e">Sıçrama silinir</text>
+  <text x="294" y="286" font-family="sans-serif" font-size="14" fill="#0f766e">Dik kenar</text>
+
+  <!-- X-axis caption -->
+  <text x="200" y="324" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Zaman (örnek)</text>
+</svg>
+

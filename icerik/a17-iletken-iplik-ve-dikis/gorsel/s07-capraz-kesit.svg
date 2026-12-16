@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>Kumaş kesitinde iki dikilmiş izin kesişimi</title>
+  <desc>Yandan kesit görünümünde ortada ana kumaş tabakası bulunur. Ana kumaşın üst yüzünde yatay ilerleyen Hat A ile sayfaya dik geçen Hat B doğrudan birbirine dokunmaktadır. Yalıtkan yama ise iki hattın arasına değil ana kumaşın alt yüzüne yerleştirilmiştir.</desc>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Yandan kesit (kesişim noktası)</text>
+
+  <rect x="34" y="104" width="332" height="32" fill="#e7e0d2" stroke="#8b7d6b" stroke-width="1.5" />
+  <rect x="116" y="136" width="168" height="20" fill="#fde68a" stroke="#b45309" stroke-width="1.5" />
+
+  <line x1="42" y1="100" x2="358" y2="100" stroke="#1d4ed8" stroke-width="5" />
+  <circle cx="200" cy="91" r="7" fill="#0f766e" stroke="#134e4a" stroke-width="1.5" />
+
+  <line x1="208" y1="86" x2="224" y2="72" stroke="#0f766e" stroke-width="1.5" />
+  <text x="228" y="72" font-family="sans-serif" font-size="14" fill="#0f766e">Hat B (kesit)</text>
+  <text x="42" y="86" font-family="sans-serif" font-size="14" fill="#1d4ed8">Hat A</text>
+  <text x="42" y="125" font-family="sans-serif" font-size="14" fill="#44403c">Ana kumaş</text>
+
+  <line x1="200" y1="158" x2="200" y2="174" stroke="#92400e" stroke-width="1.5" />
+  <text x="150" y="192" font-family="sans-serif" font-size="14" fill="#92400e">Yalıtkan yama</text>
+</svg>

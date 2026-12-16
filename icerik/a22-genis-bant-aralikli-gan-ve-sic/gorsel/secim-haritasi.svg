@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+  <title>Gerilim ve frekansa göre yarı iletken çalışma bölgeleri</title>
+  <desc>Yatay eksen anahtarlama frekansını, dikey eksen gerilimi gösterir. Düşük gerilim ve düşük-orta frekansta Si MOSFET, orta gerilim ve yüksek frekansta GaN, yüksek gerilim ve orta-yüksek frekansta SiC MOSFET bölgeleri kısmen örtüşerek yer alır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Tipik gerilim ve frekans çalışma bölgeleri</text>
+
+  <line x1="68" y1="206" x2="68" y2="48" stroke="#334155" stroke-width="2" />
+  <line x1="68" y1="206" x2="376" y2="206" stroke="#334155" stroke-width="2" />
+
+  <text x="14" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Gerilim</text>
+  <text x="62" y="72" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Yüksek</text>
+  <text x="62" y="132" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Orta</text>
+  <text x="62" y="192" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Düşük</text>
+
+  <text x="96" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Düşük</text>
+  <text x="222" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Orta</text>
+  <text x="348" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Yüksek</text>
+  <text x="222" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Anahtarlama frekansı</text>
+
+  <rect x="122" y="50" width="212" height="66" rx="12" fill="#fef3c7" fill-opacity="0.88" stroke="#d97706" stroke-width="2" />
+  <text x="228" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#92400e">SiC MOSFET</text>
+  <text x="228" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">EV invertör, OBC</text>
+
+  <rect x="218" y="108" width="154" height="72" rx="12" fill="#e0f2fe" fill-opacity="0.85" stroke="#0284c7" stroke-width="2" />
+  <text x="295" y="138" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#075985">GaN</text>
+  <text x="295" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#075985">USB-C şarj, adaptör</text>
+
+  <rect x="76" y="142" width="156" height="58" rx="12" fill="#f1f5f9" fill-opacity="0.92" stroke="#475569" stroke-width="2" />
+  <text x="154" y="167" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Si MOSFET</text>
+  <text x="154" y="187" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Düşük maliyet</text>
+</svg>

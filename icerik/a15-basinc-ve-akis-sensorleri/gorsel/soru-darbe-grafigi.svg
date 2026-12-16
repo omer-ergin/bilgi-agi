@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
+  <title>Hat basıncı zaman kaydı ve sensör sınırları</title>
+  <desc>Dikey eksende 0 ile 45 bar arası basınç, yatay eksende zaman yer alır. Kesikli yatay çizgiler 10 bar ölçüm aralığını, 20 bar aşırı basınç dayanımını ve 40 bar patlama basıncını gösterir. Eğri 6 bar düzeyinde ilerler, kısa bir tepeyle 16 bar değerine çıkıp yeniden 6 bar düzeyine döner.</desc>
+
+  <text x="16" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Basınç (bar)</text>
+
+  
+  <line x1="56" y1="36" x2="56" y2="216" stroke="#334155" stroke-width="2" />
+  <line x1="56" y1="216" x2="380" y2="216" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="48" y="61" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">40</text>
+  <text x="48" y="141" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="48" y="181" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="48" y="221" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <line x1="56" y1="56" x2="380" y2="56" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="376" y="49" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">Patlama (40 bar)</text>
+
+  <line x1="56" y1="136" x2="380" y2="136" stroke="#b45309" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="376" y="129" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b45309">Aşırı basınç (20 bar)</text>
+
+  <line x1="56" y1="176" x2="380" y2="176" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="376" y="169" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#15803d">Ölçüm aralığı (10 bar)</text>
+
+  
+  <polyline points="60,192 134,192 154,152 174,192 374,192" fill="none" stroke="#1d4ed8" stroke-width="3" />
+  <circle cx="154" cy="152" r="4.5" fill="#1d4ed8" />
+  <text x="142" y="157" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">16 bar</text>
+  <text x="96" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e3a8a">6 bar</text>
+
+  <text x="218" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Zaman</text>
+</svg>

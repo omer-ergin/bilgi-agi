@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff"/>
+  <title>Aynı gerilim dayanımı için sürüklenme bölgesi karşılaştırması</title>
+  <desc>Solda silisyum transistör kalın sürüklenme katmanı, yüksek iletim direnci ve büyük kapasitans ile gösterilir. Sağda GaN ve SiC transistör aynı gerilim dayanımı için yüksek kırılma alanı sayesinde çok daha ince sürüklenme katmanı, düşük iletim direnci ve hızlı anahtarlama ile gösterilir.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Aynı gerilim dayanımı: sürüklenme katmanı</text>
+
+  <rect x="18" y="42" width="174" height="194" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="105" y="64" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155">Silisyum (Si)</text>
+
+  <rect x="47" y="76" width="116" height="14" fill="#475569"/>
+  <rect x="47" y="90" width="116" height="84" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="105" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Kalın</text>
+  <text x="105" y="146" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">katman</text>
+  <rect x="47" y="174" width="116" height="14" fill="#475569"/>
+
+  <text x="105" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Yüksek Rds(on)</text>
+  <text x="105" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Büyük kapasitans</text>
+
+  <rect x="208" y="42" width="174" height="194" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="295" y="64" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0369a1">GaN / SiC</text>
+  <text x="295" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#075985">Yüksek kırılma alanı</text>
+
+  <rect x="237" y="106" width="116" height="14" fill="#0369a1"/>
+  <rect x="237" y="120" width="116" height="28" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="295" y="139" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0c4a6e">İnce katman</text>
+  <rect x="237" y="148" width="116" height="14" fill="#0369a1"/>
+
+  <text x="295" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#075985">Düşük Rds(on)</text>
+  <text x="295" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#075985">Hızlı anahtarlama</text>
+</svg>
+

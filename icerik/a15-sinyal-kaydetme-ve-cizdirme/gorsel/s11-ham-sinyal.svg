@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Zaman ekseninde kaydedilmiş sensör gerilim grafiği</title>
+  <desc>Yatay eksen 0 ile 10 saniye arası zamanı, dikey eksen 0 ile 3,3 V arası gerilimi gösteriyor. Eğri 0 ile 3 saniye arasında 1,0 V'tan 3,3 V'a yükseliyor, 3 ile 6 saniye arasında tam 3,3 V çizgisinde tamamen düz ilerliyor ve 6 ile 10 saniye arasında 3,3 V'tan 1,2 V'a iniyor.</desc>
+
+  <text x="62" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sensör gerilimi (V)</text>
+
+  <rect x="155" y="38" width="93" height="148" fill="#f1f5f9" />
+  <rect x="62" y="38" width="310" height="148" fill="none" stroke="#94a3b8" stroke-width="1.5" />
+
+  <line x1="62" y1="48" x2="372" y2="48" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4" />
+
+  <text x="56" y="53" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3,3</text>
+  <text x="56" y="106" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">2,0</text>
+  <text x="56" y="148" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1,0</text>
+  <text x="56" y="188" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <polyline points="62,144 93,124 124,88 155,48 248,48 279,82 310,112 341,128 372,136" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+
+  <text x="62" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="155" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+  <text x="248" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">6</text>
+  <text x="372" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="217" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Zaman (s)</text>
+</svg>

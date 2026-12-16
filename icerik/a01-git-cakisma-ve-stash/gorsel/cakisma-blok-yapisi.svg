@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <title>Çakışma işaretleri ve karar</title>
+  <desc>Bir çakışma bloğunda mevcut dalı gösteren başlangıç işareti, ayırıcı çizgi ve gelen dalı gösteren bitiş işareti ile geçerli üç çözüm yolu: mevcut taraf, gelen taraf veya birleşim.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Çakışma işaretleri ve karar</text>
+
+  
+  <rect x="16" y="40" width="368" height="182" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <rect x="24" y="50" width="352" height="24" rx="4" fill="#fee2e2" />
+  <text x="34" y="67" font-family="monospace" font-size="14" font-weight="bold" fill="#991b1b">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</text>
+  <text x="366" y="67" text-anchor="end" font-family="sans-serif" font-size="14" fill="#991b1b">Mevcut başlar</text>
+
+  <rect x="24" y="77" width="352" height="30" rx="4" fill="#eff6ff" />
+  <text x="34" y="97" font-family="monospace" font-size="14" fill="#1e3a8a">sure_ms = 500; // main</text>
+
+  <rect x="24" y="110" width="352" height="24" rx="4" fill="#e2e8f0" />
+  <text x="34" y="127" font-family="monospace" font-size="14" font-weight="bold" fill="#334155">=======</text>
+  <text x="366" y="127" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Ayırıcı</text>
+
+  <rect x="24" y="137" width="352" height="30" rx="4" fill="#f0fdf4" />
+  <text x="34" y="157" font-family="monospace" font-size="14" fill="#166534">sure_ms = 200; // gelen</text>
+
+  <rect x="24" y="170" width="352" height="24" rx="4" fill="#fee2e2" />
+  <text x="34" y="187" font-family="monospace" font-size="14" font-weight="bold" fill="#991b1b">&gt;&gt;&gt;&gt;&gt;&gt;&gt; ozellik</text>
+  <text x="366" y="187" text-anchor="end" font-family="sans-serif" font-size="14" fill="#991b1b">Gelen biter</text>
+
+  <text x="200" y="213" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Üç işaret satırının hepsi silinir</text>
+
+  
+  <rect x="16" y="236" width="368" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="200" y="257" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Geçerli sonuç seçenekleri</text>
+
+  <rect x="24" y="267" width="110" height="28" rx="6" fill="#eff6ff" stroke="#3b82f6" />
+  <text x="79" y="286" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Mevcut taraf</text>
+
+  <rect x="145" y="267" width="110" height="28" rx="6" fill="#f0fdf4" stroke="#22c55e" />
+  <text x="200" y="286" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#166534">Gelen taraf</text>
+
+  <rect x="266" y="267" width="110" height="28" rx="6" fill="#fef3c7" stroke="#d97706" />
+  <text x="321" y="286" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Birleşim</text>
+</svg>

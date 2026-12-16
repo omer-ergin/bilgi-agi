@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 196" width="400" height="196">
+  <rect x="0" y="0" width="400" height="196" fill="#ffffff" />
+  <title>İki hesaplı depo katkı akış şeması</title>
+  <desc>kurum/sdk deposunun main dalı stajyer/sdk hesabına kopyalanır. stajyer/sdk içinde fix/zaman-asimi dalı açılır ve bu daldan kurum/sdk deposunun main dalına pull request okla yönlenir.</desc>
+
+  <rect x="20" y="22" width="148" height="56" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="94" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">kurum/sdk</text>
+  <text x="94" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">main</text>
+
+  <line x1="168" y1="50" x2="222" y2="50" stroke="#d97706" stroke-width="2" />
+  <polygon points="230,50 220,44 220,56" fill="#d97706" />
+  <text x="198" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">kopyala</text>
+
+  <rect x="232" y="22" width="148" height="56" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="306" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#92400e">stajyer/sdk</text>
+  <text x="306" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">main</text>
+
+  <line x1="306" y1="78" x2="306" y2="102" stroke="#475569" stroke-width="2" />
+  <polygon points="306,110 300,100 312,100" fill="#475569" />
+
+  <rect x="232" y="112" width="148" height="54" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="306" y="134" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">stajyer/sdk</text>
+  <text x="306" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">fix/zaman-asimi</text>
+
+  <polyline points="232,139 94,139 94,86" fill="none" stroke="#7c3aed" stroke-width="2" />
+  <polygon points="94,78 88,88 100,88" fill="#7c3aed" />
+  <text x="163" y="162" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#7c3aed">pull request</text>
+</svg>

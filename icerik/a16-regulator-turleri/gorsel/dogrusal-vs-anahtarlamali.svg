@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect width="400" height="296" fill="#ffffff"/>
+  <title>Doğrusal LDO ve anahtarlamalı buck ısı kaybı karşılaştırması</title>
+  <desc>12 V girişten 3,3 V ve 0,5 A (1,65 W) çıkış üretilirken doğrusal LDO girişten 6,00 W çeker, 4,35 W ısı üretir ve yüzde 27,5 verimle çalışır. Yüzde 85 verimli buck dönüştürücü girişten 1,94 W çeker ve yalnızca 0,29 W ısı üretir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a202c">12 V → 3,3 V (0,5 A / 1,65 W yük)</text>
+
+  <!-- Üst kutu: Doğrusal (LDO) -->
+  <rect x="12" y="38" width="376" height="118" rx="8" fill="#fff7f5" stroke="#e2b9b0" stroke-width="1.5"/>
+  <text x="24" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9a2c1c">Doğrusal (LDO) — η ≈ %27,5</text>
+
+  <rect x="24" y="72" width="84" height="52" rx="6" fill="#eef4ff" stroke="#3b6bc4" stroke-width="1.5"/>
+  <text x="66" y="94" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">12 V</text>
+  <text x="66" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">6,00 W</text>
+
+  <line x1="108" y1="98" x2="132" y2="98" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="132,93 140,98 132,103" fill="#4a5568"/>
+
+  <rect x="142" y="72" width="112" height="52" rx="6" fill="#fde2dc" stroke="#c94a38" stroke-width="1.5"/>
+  <text x="198" y="94" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9a2c1c">LDO</text>
+  <text x="198" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9a2c1c">Isı: 4,35 W</text>
+
+  <line x1="254" y1="98" x2="278" y2="98" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="278,93 286,98 278,103" fill="#4a5568"/>
+
+  <rect x="288" y="72" width="88" height="52" rx="6" fill="#edf8f0" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="332" y="94" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">3,3 V</text>
+  <text x="332" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">1,65 W</text>
+
+  <text x="200" y="144" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9a2c1c">Giriş gücünün %72,5'i ısıya gider</text>
+
+  <!-- Alt kutu: Anahtarlamalı (Buck) -->
+  <rect x="12" y="166" width="376" height="118" rx="8" fill="#f4faf6" stroke="#b3d9c1" stroke-width="1.5"/>
+  <text x="24" y="188" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6b43">Anahtarlamalı (Buck) — η = %85</text>
+
+  <rect x="24" y="200" width="84" height="52" rx="6" fill="#eef4ff" stroke="#3b6bc4" stroke-width="1.5"/>
+  <text x="66" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">12 V</text>
+  <text x="66" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">1,94 W</text>
+
+  <line x1="108" y1="226" x2="132" y2="226" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="132,221 140,226 132,231" fill="#4a5568"/>
+
+  <rect x="142" y="200" width="112" height="52" rx="6" fill="#dff3e6" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="198" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6b43">Buck</text>
+  <text x="198" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e6b43">Isı: 0,29 W</text>
+
+  <line x1="254" y1="226" x2="278" y2="226" stroke="#4a5568" stroke-width="2"/>
+  <polygon points="278,221 286,226 278,231" fill="#4a5568"/>
+
+  <rect x="288" y="200" width="88" height="52" rx="6" fill="#edf8f0" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="332" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">3,3 V</text>
+  <text x="332" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">1,65 W</text>
+
+  <text x="200" y="272" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e6b43">Yaklaşık 15 kat daha az ısı</text>
+</svg>
+

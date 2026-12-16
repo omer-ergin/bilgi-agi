@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 246" width="400" height="246">
+  <rect x="0" y="0" width="400" height="246" fill="#ffffff" />
+  <title>Pull request #27 inceleme ve kontrol özeti</title>
+  <desc>PR #27, fix/pwm-limiti dalından main dalına açık durumdadır. İnceleme 1 onaylandı, İnceleme 2 değişiklik istendi, otomatik derleme başarılı ve çakışma yok olarak görünür.</desc>
+
+  <rect x="16" y="14" width="368" height="218" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="32" y="42" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">PR #27: fix/pwm-limiti → main</text>
+  <line x1="32" y1="54" x2="368" y2="54" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <rect x="32" y="66" width="336" height="36" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="46" y="89" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">✓ İnceleme 1: Onaylandı</text>
+
+  <rect x="32" y="110" width="336" height="36" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="46" y="133" font-family="sans-serif" font-size="14" font-weight="700" fill="#92400e">! İnceleme 2: Değişiklik istendi</text>
+
+  <rect x="32" y="154" width="336" height="36" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="46" y="177" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">✓ Otomatik derleme: Başarılı</text>
+
+  <text x="32" y="214" font-family="sans-serif" font-size="14" font-weight="700" fill="#475569">Çakışma: Yok  |  Durum: Açık</text>
+</svg>

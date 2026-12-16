@@ -107,6 +107,7 @@ const METIN = {
       yarida: 'dersler yarıda kaldı',
       yok: 'internetsiz: bu tarayıcıda yok',
       bekle: 'internetsiz: hazırlanıyor',
+      yeniSurum: 'yeni sürüm iniyor',
     },
     hazir: 'Hazırsın: internet olmadan kullanabilirsin',
     degil: 'Henüz hazır değil',
@@ -2291,6 +2292,10 @@ function altDugmeCiz() {
   altDugme.textContent = !d.destek ? NI.alt.yok : d.hazir ? NI.alt.hazir : d.yarida ? NI.alt.yarida
     : d.iniyor ? NI.alt.iniyor(d.iniyor.bitti, d.iniyor.toplam) : NI.alt.bekle;
   altDugme.classList.toggle('hazir', d.destek && d.hazir);
+  // Hazırken yeniden inme = yeni sürüm: yazının altında kayan ince çizgi; bitince "Yeni sürüm indi" bandı çıkar.
+  const yeni = d.hazir && !!d.iniyor;
+  if (yeni) altDugme.append(' · ', el('span', 'yeni-surum', NI.alt.yeniSurum));
+  altDugme.classList.toggle('yeni-iniyor', yeni);
 }
 // Hüküm ve tek sıradaki adım: { hazir, adim, metin, dugme: [metin, işlev] }. Sıra önemlidir: ilk eksik kazanır.
 function hukum() {

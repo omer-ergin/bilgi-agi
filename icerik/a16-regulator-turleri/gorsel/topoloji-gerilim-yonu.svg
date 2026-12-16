@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268">
+  <rect width="400" height="268" fill="#ffffff" />
+  <title>Regülatör türlerine göre giriş ve çıkış gerilimi aralığı</title>
+  <desc>Dikey hedef çıkış çizgisine göre dört regülatör ailesinin geçerli giriş gerilimi aralıkları: Doğrusal/LDO çıkışın üstünde ve V_do payıyla, Buck çıkışın üstünde, Boost çıkışın altında, Buck-boost ise çıkışın hem altında hem üstünde çalışır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a202c">Giriş ve çıkış gerilimi ilişkisi</text>
+
+  
+  <text x="266" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6b43">V_çıkış</text>
+  <line x1="266" y1="54" x2="266" y2="226" stroke="#1e6b43" stroke-width="2" stroke-dasharray="5,4" />
+
+  
+  <text x="16" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">Doğrusal / LDO</text>
+  <text x="284" y="84" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9a2c1c">Vdo</text>
+  <rect x="302" y="64" width="82" height="30" rx="5" fill="#fde2dc" stroke="#c94a38" stroke-width="1.5" />
+  <text x="343" y="84" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9a2c1c">V_giriş</text>
+
+  
+  <text x="16" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">Buck</text>
+  <rect x="274" y="106" width="110" height="30" rx="5" fill="#dceeff" stroke="#1d5bbf" stroke-width="1.5" />
+  <text x="329" y="126" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d5bbf">V_giriş</text>
+
+  
+  <text x="16" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">Boost</text>
+  <rect x="156" y="148" width="102" height="30" rx="5" fill="#fff2d9" stroke="#b76e00" stroke-width="1.5" />
+  <text x="207" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#8a5200">V_giriş</text>
+
+  
+  <text x="16" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1a202c">Buck-boost</text>
+  <rect x="156" y="190" width="228" height="30" rx="5" fill="#eee8ff" stroke="#5b3cc4" stroke-width="1.5" />
+  <rect x="234" y="194" width="66" height="22" rx="4" fill="#eee8ff" />
+  <text x="267" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#43289c">V_giriş</text>
+
+  
+  <line x1="156" y1="238" x2="376" y2="238" stroke="#4a5568" stroke-width="1.5" />
+  <polygon points="376,233 384,238 376,243" fill="#4a5568" />
+  <text x="156" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">Düşük</text>
+  <text x="384" y="256" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">Yüksek</text>
+</svg>

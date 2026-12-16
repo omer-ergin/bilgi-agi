@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff" />
+  <title>10/1000 µs standart darbe akımı dalga biçimi</title>
+  <desc>Zaman ekseninde 10 µs anında %100 tepe akıma çıkan ve 1000 µs anında tepenin %50'sine düşen standart TVS darbe dalga biçimi.</desc>
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Standart 10/1000 µs darbe dalga biçimi</text>
+  <path d="M 68 196 C 84 192, 98 76, 114 70 C 136 68, 186 106, 250 133 C 296 153, 332 172, 366 184 L 366 196 Z" fill="#dbeafe" opacity="0.6" />
+  <line x1="68" y1="196" x2="68" y2="48" stroke="#334155" stroke-width="2" />
+  <polygon points="68,42 63,52 73,52" fill="#334155" />
+  <line x1="68" y1="196" x2="378" y2="196" stroke="#334155" stroke-width="2" />
+  <polygon points="384,196 374,191 374,201" fill="#334155" />
+  <line x1="68" y1="70" x2="114" y2="70" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="114" y1="70" x2="114" y2="196" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="68" y1="133" x2="250" y2="133" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="250" y1="133" x2="250" y2="196" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4" />
+  <path d="M 68 196 C 84 192, 98 76, 114 70 C 136 68, 186 106, 250 133 C 296 153, 332 172, 366 184" fill="none" stroke="#1d4ed8" stroke-width="3" />
+  <circle cx="114" cy="70" r="5" fill="#1d4ed8" />
+  <circle cx="250" cy="133" r="5" fill="#0f172a" />
+  <text x="60" y="75" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">%100</text>
+  <text x="60" y="138" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">%50</text>
+  <text x="60" y="200" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="130" y="68" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Tepe akım: Ipp</text>
+  <text x="258" y="124" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Yarı tepe</text>
+  <text x="114" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">10 µs</text>
+  <text x="250" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">1000 µs</text>
+  <text x="378" y="218" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">t</text>
+  <text x="200" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Ppp = VC × Ipp yalnız darbe tepesi içindir</text>
+</svg>

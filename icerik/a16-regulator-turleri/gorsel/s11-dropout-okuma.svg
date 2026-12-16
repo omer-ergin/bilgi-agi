@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>A ve B doğrusal regülatörlerinin giriş-çıkış ölçüm grafiği</title>
+  <desc>Yatay eksende 4 V ile 8 V arasında giriş gerilimi, dikey eksende 2 V ile 6 V arasında çıkış gerilimi gösterilir. Yatay kesikli çizgi 5,0 V hedefindedir. A eğrisi 5,4 V girişten itibaren 5,0 V çizgisinde düzleşir; B eğrisi ise 6,8 V girişten itibaren 5,0 V çizgisinde düzleşir. Dikey kesikli çizgi 6,0 V giriş değerini işaretler.</desc>
+
+  <text x="200" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a202c">A ve B regülatör ölçümü</text>
+  <text x="16" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">V_çıkış (V)</text>
+
+  
+  <line x1="60" y1="198" x2="372" y2="198" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="60" y1="54" x2="60" y2="198" stroke="#4a5568" stroke-width="1.5" />
+
+  
+  <line x1="60" y1="90" x2="366" y2="90" stroke="#718096" stroke-width="1.2" stroke-dasharray="5,4" />
+  <text x="52" y="95" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">5,0</text>
+  <text x="52" y="131" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">4,0</text>
+  <text x="52" y="167" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">3,0</text>
+  <text x="52" y="202" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">2,0</text>
+
+  
+  <line x1="210" y1="54" x2="210" y2="198" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="5,4" />
+  <text x="210" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6b43">6,0 V</text>
+
+  
+  <polyline points="60,140 165,90 360,90" fill="none" stroke="#1d5bbf" stroke-width="3" />
+  <circle cx="165" cy="90" r="4.5" fill="#1d5bbf" />
+  <text x="158" y="76" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d5bbf">A (5,4 V)</text>
+
+  
+  <polyline points="60,191 270,93 360,93" fill="none" stroke="#c9581a" stroke-width="3" />
+  <circle cx="270" cy="93" r="4.5" fill="#c9581a" />
+  <text x="296" y="116" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c9581a">B (6,8 V)</text>
+
+  
+  <text x="60" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">4</text>
+  <text x="135" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">5</text>
+  <text x="210" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e6b43">6</text>
+  <text x="285" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">7</text>
+  <text x="360" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">8</text>
+  <text x="210" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">V_giriş (V)</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#ffffff" />
+  <title>Manyetik alan çizgileri ve etiket hizalaması</title>
+  <desc>Altta yatay okuyucu bobini ve etrafında merkezde dikey yükselip dışa kıvrılan manyetik alan çizgileri yer alır. Merkezde bobine paralel (0 derece) tutulan etiket en yüksek kuplajı alır, merkezde dik (90 derece) tutulan etikette kuplaj en düşüktür. Sağ kenar bölgesindeki dik konum ise alan yönü değiştiği için değişken kuplajlı olarak işaretlenmiştir.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Alan çizgileri ve etiket hizalaması</text>
+
+  
+  <line x1="200" y1="210" x2="200" y2="48" stroke="#60a5fa" stroke-width="2" />
+  <polygon points="200,48 195,58 205,58" fill="#3b82f6" />
+
+  
+  <path d="M 166 210 C 166 126, 128 86, 78 114 C 44 136, 50 198, 108 214" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <polygon points="90,108 99,104 96,114" fill="#3b82f6" />
+
+  <path d="M 136 210 C 136 170, 92 154, 76 180 C 66 196, 84 218, 114 220" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+
+  
+  <path d="M 234 210 C 234 126, 272 86, 322 114 C 356 136, 350 198, 292 214" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <polygon points="310,108 301,104 304,114" fill="#3b82f6" />
+
+  <path d="M 264 210 C 264 170, 308 154, 324 180 C 334 196, 316 218, 286 220" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+
+  
+  <rect x="116" y="210" width="168" height="14" rx="4" fill="#1f2937" />
+  <text x="200" y="244" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">Okuyucu bobini</text>
+
+  
+  <rect x="166" y="88" width="68" height="8" rx="3" fill="#15803d" />
+  <text x="200" y="74" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">0° paralel (en yüksek)</text>
+
+  
+  <rect x="196" y="132" width="8" height="52" rx="3" fill="#c0392b" />
+  <line x1="194" y1="158" x2="146" y2="158" stroke="#c0392b" stroke-width="1.2" />
+  <text x="82" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c0392b">90° dik</text>
+  <text x="82" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#c0392b">(en düşük)</text>
+
+  
+  <rect x="284" y="144" width="8" height="46" rx="3" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="3,2" />
+  <text x="342" y="154" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4b5563">Kenar (90°)</text>
+  <text x="342" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4b5563">(değişken)</text>
+</svg>

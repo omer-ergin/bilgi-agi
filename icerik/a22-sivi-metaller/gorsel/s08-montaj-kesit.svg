@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>İşlemci soğutma montajı kesit çizimi</title>
+  <desc>Üstte nikel kaplı bakır soğutucu, altında çip kalıbı ve arada EGaIn katmanı yer alıyor. EGaIn katmanı çip kenarından her iki yana dışarı taşmış durumda. Çipin iki yanındaki devre kartı üzerinde çıplak SMD bileşenler bulunuyor; arada yalıtım bandı ya da bariyer yer almıyor.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Montaj kesiti (oda sıcaklığı: 22 °C)</text>
+
+  <rect x="14" y="42" width="372" height="194" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <rect x="46" y="58" width="308" height="34" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" />
+  <text x="200" y="80" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Nikel kaplı bakır soğutucu</text>
+
+  
+  <rect x="136" y="92" width="128" height="10" fill="#64748b" stroke="#334155" stroke-width="1" />
+  <path d="M136 92 C122 92 116 102 122 112 C126 118 134 114 136 106 Z" fill="#64748b" stroke="#334155" stroke-width="1" />
+  <path d="M264 92 C278 92 284 102 278 112 C274 118 266 114 264 106 Z" fill="#64748b" stroke="#334155" stroke-width="1" />
+
+  
+  <rect x="136" y="102" width="128" height="34" fill="#334155" />
+  <text x="200" y="124" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Çip kalıbı</text>
+
+  
+  <rect x="76" y="122" width="32" height="14" rx="1" fill="#eab308" stroke="#713f12" stroke-width="1" />
+  <rect x="292" y="122" width="32" height="14" rx="1" fill="#eab308" stroke="#713f12" stroke-width="1" />
+  <text x="92" y="115" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#713f12">SMD</text>
+  <text x="308" y="115" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#713f12">SMD</text>
+
+  
+  <rect x="46" y="136" width="308" height="28" rx="3" fill="#16a34a" stroke="#15803d" stroke-width="1" />
+  <text x="200" y="155" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Devre kartı (PCB)</text>
+
+  
+  <rect x="34" y="178" width="14" height="14" rx="2" fill="#64748b" />
+  <text x="56" y="190" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#0f172a">Arayüz: EGaIn (kenardan taşmış)</text>
+
+  <rect x="34" y="204" width="14" height="14" rx="2" fill="#eab308" />
+  <text x="56" y="216" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#0f172a">SMD bileşenler: açıkta, bariyer yok</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <rect width="360" height="240" fill="#ffffff" />
+  <title>NTC sıcaklık ölçüm devresi şeması</title>
+  <desc>Üstte Vcc beslemesi ile orta Vout düğümü arasında NTC termistör, orta Vout düğümü ile altta GND arasında sabit Rs direnci yer alır. Vout düğümü sağda ADC bloğuna bağlanır.</desc>
+
+  <text x="140" y="32" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155">Vcc</text>
+  <line x1="140" y1="38" x2="140" y2="56" stroke="#1e293b" stroke-width="2" />
+
+  
+  <rect x="126" y="56" width="28" height="48" fill="#f0fdfa" stroke="#0f766e" stroke-width="2" />
+  <polyline points="120,98 120,88 160,62" fill="none" stroke="#0f766e" stroke-width="2" />
+  <text x="110" y="85" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f766e">NTC</text>
+
+  
+  <line x1="140" y1="104" x2="140" y2="140" stroke="#1e293b" stroke-width="2" />
+  <circle cx="140" cy="122" r="4" fill="#1e293b" />
+  <line x1="140" y1="122" x2="220" y2="122" stroke="#1e293b" stroke-width="2" />
+  <text x="180" y="114" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Vout</text>
+
+  <rect x="220" y="106" width="76" height="32" rx="4" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="258" y="127" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">ADC</text>
+
+  
+  <rect x="126" y="140" width="28" height="48" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
+  <text x="110" y="169" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Rs</text>
+
+  
+  <line x1="140" y1="188" x2="140" y2="206" stroke="#1e293b" stroke-width="2" />
+  <line x1="126" y1="206" x2="154" y2="206" stroke="#1e293b" stroke-width="2" />
+  <line x1="131" y1="211" x2="149" y2="211" stroke="#1e293b" stroke-width="2" />
+  <line x1="136" y1="216" x2="144" y2="216" stroke="#1e293b" stroke-width="2" />
+  <text x="164" y="216" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">GND</text>
+</svg>

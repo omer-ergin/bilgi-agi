@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 272" width="400" height="272">
+  <rect x="0" y="0" width="400" height="272" fill="#ffffff" />
+  <title>Ham sensör verisi ve filtre çıkışı grafiği</title>
+  <desc>Örnek indeksleri 0 ile 16 arasında, kesikli gri ham sinyal n=3 noktasında 600'den 100'e tek örneklik düşüş ve n=10 noktasında 600'den 200'e ani basamak gösteriyor; mavi filtre çıkışı n=3 ile n=7 arasında 500 düzeyinde beş örneklik sığ bir çukur oluşturuyor ve n=10'dan n=14'e beş adımda doğrusal inerek 200'e oturuyor.</desc>
+
+  
+  <line x1="54" y1="22" x2="78" y2="22" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3" />
+  <text x="84" y="27" font-family="sans-serif" font-size="14" fill="#334155">Ham sinyal</text>
+
+  <line x1="196" y1="22" x2="220" y2="22" stroke="#1d4ed8" stroke-width="2.8" />
+  <text x="226" y="27" font-family="sans-serif" font-size="14" fill="#1d4ed8">Filtre çıkışı</text>
+
+  
+  <rect x="50" y="44" width="330" height="168" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <line x1="50" y1="68" x2="380" y2="68" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="50" y1="116" x2="380" y2="116" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="50" y1="164" x2="380" y2="164" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="54" y1="44" x2="54" y2="212" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="74" y1="44" x2="74" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="94" y1="44" x2="94" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="114" y1="44" x2="114" y2="212" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="134" y1="44" x2="134" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="154" y1="44" x2="154" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="174" y1="44" x2="174" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="194" y1="44" x2="194" y2="212" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="214" y1="44" x2="214" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="234" y1="44" x2="234" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="254" y1="44" x2="254" y2="212" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="274" y1="44" x2="274" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="294" y1="44" x2="294" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="314" y1="44" x2="314" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="334" y1="44" x2="334" y2="212" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="354" y1="44" x2="354" y2="212" stroke="#f1f5f9" stroke-width="1" />
+  <line x1="374" y1="44" x2="374" y2="212" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <text x="44" y="73" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">600</text>
+  <text x="44" y="121" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">400</text>
+  <text x="44" y="169" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">200</text>
+  <text x="44" y="216" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <text x="54" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="114" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">3</text>
+  <text x="194" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">7</text>
+  <text x="254" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="334" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">14</text>
+  <text x="374" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">16</text>
+
+  
+  <polyline fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3" points="54,68 74,68 94,68 114,188 134,68 154,68 174,68 194,68 214,68 234,68 254,164 274,164 294,164 314,164 334,164 354,164 374,164" />
+
+  
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.6" points="54,68 74,68 94,68 114,92 134,92 154,92 174,92 194,92 214,68 234,68 254,87.2 274,106.4 294,125.6 314,144.8 334,164 354,164 374,164" />
+
+  
+  <circle cx="54" cy="68" r="3" fill="#1d4ed8" />
+  <circle cx="74" cy="68" r="3" fill="#1d4ed8" />
+  <circle cx="94" cy="68" r="3" fill="#1d4ed8" />
+  <circle cx="114" cy="92" r="3" fill="#1d4ed8" />
+  <circle cx="134" cy="92" r="3" fill="#1d4ed8" />
+  <circle cx="154" cy="92" r="3" fill="#1d4ed8" />
+  <circle cx="174" cy="92" r="3" fill="#1d4ed8" />
+  <circle cx="194" cy="92" r="3" fill="#1d4ed8" />
+  <circle cx="214" cy="68" r="3" fill="#1d4ed8" />
+  <circle cx="234" cy="68" r="3" fill="#1d4ed8" />
+  <circle cx="254" cy="87.2" r="3" fill="#1d4ed8" />
+  <circle cx="274" cy="106.4" r="3" fill="#1d4ed8" />
+  <circle cx="294" cy="125.6" r="3" fill="#1d4ed8" />
+  <circle cx="314" cy="144.8" r="3" fill="#1d4ed8" />
+  <circle cx="334" cy="164" r="3" fill="#1d4ed8" />
+  <circle cx="354" cy="164" r="3" fill="#1d4ed8" />
+  <circle cx="374" cy="164" r="3" fill="#1d4ed8" />
+
+  
+  <text x="215" y="254" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Örnek (n)</text>
+</svg>

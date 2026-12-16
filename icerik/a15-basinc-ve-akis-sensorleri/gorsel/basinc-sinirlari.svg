@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>Ölçüm aralığı, aşırı basınç dayanımı ve patlama basıncı</title>
+  <desc>Yatay eksende üç basınç bölgesi gösterilir: ölçüm aralığı, aşırı basınç dayanımı ve patlama bölgesi. Normal çalışma ilk bölgede, kısa süreli darbe ise ikinci bölgede yer alır.</desc>
+
+  <text x="18" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Basınç sensörü çalışma ve dayanım sınırları</text>
+
+  
+  <rect x="34" y="46" width="112" height="28" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="90" y="65" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">Normal çalışma</text>
+  <line x1="90" y1="74" x2="90" y2="108" stroke="#1d4ed8" stroke-width="2" />
+  <polygon points="85,103 95,103 90,111" fill="#1d4ed8" />
+
+  <rect x="164" y="46" width="104" height="28" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" />
+  <text x="216" y="65" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#92400e">Vana darbesi</text>
+  <line x1="216" y1="74" x2="216" y2="108" stroke="#b45309" stroke-width="2" />
+  <polygon points="211,103 221,103 216,111" fill="#b45309" />
+
+  
+  <rect x="18" y="114" width="136" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+  <text x="86" y="139" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Ölçüm (FS)</text>
+
+  <rect x="154" y="114" width="120" height="40" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+  <text x="214" y="139" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Aşırı (Proof)</text>
+
+  <rect x="274" y="114" width="108" height="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="328" y="139" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#7f1d1d">Patlama</text>
+
+  
+  <text x="86" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#15803d">Doğru ölçüm</text>
+  <text x="214" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">Hasar yok</text>
+  <text x="214" y="197" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">(garanti yok)</text>
+  <text x="328" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Yırtılma</text>
+  <text x="328" y="197" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">ve sızıntı</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 276" width="400" height="276">
+  <rect width="400" height="276" fill="#ffffff" />
+  <title>Üst kabul sınırına göre dört ölçüm aralığı</title>
+  <desc>Üst kabul sınırı 5,10 V ve genişletilmiş belirsizlik ±0,04 V olarak çizilmiştir. A (5,02 V) tüm aralığıyla sınırın içinde, B (5,08 V) ve C (5,12 V) aralıkları sınırı keserek belirsiz bölgede, D (5,17 V) ise tüm aralığıyla sınırın dışında gösterilir.</desc>
+
+  <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Üst sınır: 5,10 V  |  Belirsizlik: ±0,04 V</text>
+
+  <rect x="76" y="56" width="112" height="176" fill="#eef8f0" />
+  <rect x="188" y="56" width="96" height="176" fill="#fdf0ef" />
+
+  <line x1="188" y1="56" x2="188" y2="232" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4" />
+  <text x="188" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Üst sınır</text>
+
+  <text x="16" y="87" font-family="sans-serif" font-size="14" fill="#1e293b">A 5,02</text>
+  <line x1="92" y1="82" x2="156" y2="82" stroke="#15803d" stroke-width="3" />
+  <line x1="92" y1="76" x2="92" y2="88" stroke="#15803d" stroke-width="2" />
+  <line x1="156" y1="76" x2="156" y2="88" stroke="#15803d" stroke-width="2" />
+  <circle cx="124" cy="82" r="4" fill="#15803d" />
+  <text x="294" y="87" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Kesin kabul</text>
+
+  <text x="16" y="131" font-family="sans-serif" font-size="14" fill="#1e293b">B 5,08</text>
+  <line x1="140" y1="126" x2="204" y2="126" stroke="#b45309" stroke-width="3" />
+  <line x1="140" y1="120" x2="140" y2="132" stroke="#b45309" stroke-width="2" />
+  <line x1="204" y1="120" x2="204" y2="132" stroke="#b45309" stroke-width="2" />
+  <circle cx="172" cy="126" r="4" fill="#b45309" />
+  <text x="294" y="131" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Belirsiz</text>
+
+  <text x="16" y="175" font-family="sans-serif" font-size="14" fill="#1e293b">C 5,12</text>
+  <line x1="172" y1="170" x2="236" y2="170" stroke="#b45309" stroke-width="3" />
+  <line x1="172" y1="164" x2="172" y2="176" stroke="#b45309" stroke-width="2" />
+  <line x1="236" y1="164" x2="236" y2="176" stroke="#b45309" stroke-width="2" />
+  <circle cx="204" cy="170" r="4" fill="#b45309" />
+  <text x="294" y="175" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Belirsiz</text>
+
+  <text x="16" y="217" font-family="sans-serif" font-size="14" fill="#1e293b">D 5,17</text>
+  <line x1="212" y1="212" x2="276" y2="212" stroke="#b91c1c" stroke-width="3" />
+  <line x1="212" y1="206" x2="212" y2="218" stroke="#b91c1c" stroke-width="2" />
+  <line x1="276" y1="206" x2="276" y2="218" stroke="#b91c1c" stroke-width="2" />
+  <circle cx="244" cy="212" r="4" fill="#b91c1c" />
+  <text x="294" y="217" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Kesin red</text>
+
+  <line x1="76" y1="232" x2="284" y2="232" stroke="#334155" stroke-width="1.5" />
+  <line x1="108" y1="232" x2="108" y2="238" stroke="#334155" stroke-width="1.5" />
+  <line x1="188" y1="232" x2="188" y2="238" stroke="#334155" stroke-width="1.5" />
+  <line x1="268" y1="232" x2="268" y2="238" stroke="#334155" stroke-width="1.5" />
+
+  <text x="108" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">5,00</text>
+  <text x="188" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">5,10</text>
+  <text x="268" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">5,20 V</text>
+</svg>

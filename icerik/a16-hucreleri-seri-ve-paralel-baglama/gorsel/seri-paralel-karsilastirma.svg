@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="340" viewBox="0 0 400 340">
+  <rect width="400" height="340" fill="#ffffff" />
+  <title>Seri (2S1P) ve Paralel (1S2P) hücre bağlantısı karşılaştırması</title>
+  <desc>İki özdeş 3,7 V ve 2500 mAh hücrenin seri (2S1P) bağlantıda 7,4 V ve 2500 mAh, paralel (1S2P) bağlantıda 3,7 V ve 5000 mAh verdiğini; her iki durumda toplam enerjinin 18,5 Wh olarak aynı kaldığını gösteren şema.</desc>
+
+  <text x="200" y="26" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">Seri (2S1P) ve Paralel (1S2P)</text>
+
+  
+  <rect x="12" y="42" width="182" height="286" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="103" y="64" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Seri: 2S1P</text>
+
+  
+  <line x1="103" y1="74" x2="103" y2="86" stroke="#dc2626" stroke-width="2.5" />
+  <text x="122" y="85" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+
+  
+  <rect x="93" y="86" width="20" height="6" rx="1" fill="#1d4ed8" />
+  <rect x="58" y="92" width="90" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="103" y="115" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <text x="103" y="134" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">2500 mAh</text>
+
+  
+  <line x1="103" y1="146" x2="103" y2="174" stroke="#334155" stroke-width="2.5" />
+  <text x="122" y="158" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155">−</text>
+  <text x="122" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">+</text>
+
+  
+  <rect x="93" y="174" width="20" height="6" rx="1" fill="#1d4ed8" />
+  <rect x="58" y="180" width="90" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <text x="103" y="203" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <text x="103" y="222" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">2500 mAh</text>
+
+  
+  <line x1="103" y1="234" x2="103" y2="248" stroke="#334155" stroke-width="2.5" />
+  <text x="122" y="247" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155">−</text>
+
+  
+  <line x1="24" y1="258" x2="182" y2="258" stroke="#cbd5e1" stroke-width="1" />
+  <text x="103" y="278" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Gerilim: 7,4 V</text>
+  <text x="103" y="298" font-family="Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle">Kapasite: 2500 mAh</text>
+  <text x="103" y="318" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">Enerji: 18,5 Wh</text>
+
+  
+  <rect x="206" y="42" width="182" height="286" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="297" y="64" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f766e" text-anchor="middle">Paralel: 1S2P</text>
+
+  
+  <line x1="297" y1="78" x2="297" y2="96" stroke="#dc2626" stroke-width="2.5" />
+  <text x="314" y="90" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+  <line x1="255" y1="96" x2="339" y2="96" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="255" y1="96" x2="255" y2="112" stroke="#dc2626" stroke-width="2.5" />
+  <line x1="339" y1="96" x2="339" y2="112" stroke="#dc2626" stroke-width="2.5" />
+
+  
+  <rect x="245" y="112" width="20" height="6" rx="1" fill="#0f766e" />
+  <rect x="218" y="118" width="74" height="86" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <text x="255" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#115e59" text-anchor="middle">3,7 V</text>
+  <text x="255" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">2500</text>
+  <text x="255" y="189" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">mAh</text>
+
+  
+  <rect x="329" y="112" width="20" height="6" rx="1" fill="#0f766e" />
+  <rect x="302" y="118" width="74" height="86" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" />
+  <text x="339" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#115e59" text-anchor="middle">3,7 V</text>
+  <text x="339" y="170" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">2500</text>
+  <text x="339" y="189" font-family="Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">mAh</text>
+
+  
+  <line x1="255" y1="204" x2="255" y2="224" stroke="#334155" stroke-width="2.5" />
+  <line x1="339" y1="204" x2="339" y2="224" stroke="#334155" stroke-width="2.5" />
+  <line x1="255" y1="224" x2="339" y2="224" stroke="#334155" stroke-width="2.5" />
+  <line x1="297" y1="224" x2="297" y2="244" stroke="#334155" stroke-width="2.5" />
+  <text x="314" y="242" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#334155">−</text>
+
+  
+  <line x1="218" y1="258" x2="376" y2="258" stroke="#cbd5e1" stroke-width="1" />
+  <text x="297" y="278" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">Gerilim: 3,7 V</text>
+  <text x="297" y="298" font-family="Arial, sans-serif" font-size="14" fill="#334155" text-anchor="middle">Kapasite: 5000 mAh</text>
+  <text x="297" y="318" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">Enerji: 18,5 Wh</text>
+</svg>

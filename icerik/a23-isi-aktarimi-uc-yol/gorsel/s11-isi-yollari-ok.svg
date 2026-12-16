@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Metal kutu içindeki sıcak dirençten çıkan üç ısı yolu</title>
+  <desc>Sol duvarında yatay hava üfleyen bir fan ve sağ duvarında çıkış delikleri bulunan metal kutunun içinde, katı metal ayağa bağlı sıcak dirençten çıkan üç ok görünüyor: 1 numaralı ok katı metal ayak içinden tabana iniyor; 2 numaralı ok fanın oluşturduğu hava akımıyla sağdaki çıkışa taşınıyor; 3 numaralı ok boşluktan doğrudan üst kapağa doğru yükseliyor.</desc>
+
+  
+  <rect x="36" y="24" width="328" height="222" fill="#f8fafc" stroke="#37474f" stroke-width="2.5" />
+  <text x="200" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#37474f">Kutu kapağı</text>
+
+  
+  <line x1="364" y1="118" x2="364" y2="132" stroke="#ffffff" stroke-width="4" />
+  <line x1="364" y1="142" x2="364" y2="156" stroke="#ffffff" stroke-width="4" />
+  <line x1="364" y1="166" x2="364" y2="180" stroke="#ffffff" stroke-width="4" />
+
+  
+  <text x="16" y="92" font-family="sans-serif" font-size="14" font-weight="700" fill="#1f618d">Fan</text>
+  <rect x="24" y="102" width="22" height="72" rx="2" fill="#cfd8dc" stroke="#37474f" stroke-width="1.5" />
+  <line x1="28" y1="116" x2="42" y2="124" stroke="#37474f" stroke-width="2" />
+  <line x1="28" y1="138" x2="42" y2="138" stroke="#37474f" stroke-width="2" />
+  <line x1="28" y1="160" x2="42" y2="152" stroke="#37474f" stroke-width="2" />
+
+  
+  <line x1="54" y1="126" x2="126" y2="126" stroke="#64b5f6" stroke-width="2" />
+  <polygon points="133,126 123,121 123,131" fill="#64b5f6" />
+  <line x1="54" y1="154" x2="126" y2="154" stroke="#64b5f6" stroke-width="2" />
+  <polygon points="133,154 123,149 123,159" fill="#64b5f6" />
+
+  
+  <polygon points="142,130 164,130 164,224 242,224 242,245 142,245" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5" />
+  <text x="250" y="239" font-family="sans-serif" font-size="14" fill="#37474f">Metal ayak</text>
+
+  
+  <rect x="164" y="142" width="60" height="44" rx="2" fill="#d84315" stroke="#bf360c" stroke-width="1.5" />
+  <text x="194" y="169" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#ffffff">Direnç</text>
+
+  
+  <polyline points="164,166 153,166 153,235 224,235" fill="none" stroke="#c0392b" stroke-width="2.6" />
+  <polygon points="232,235 222,230 222,240" fill="#c0392b" />
+  <circle cx="118" cy="204" r="12" fill="#37474f" />
+  <text x="118" y="209" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <line x1="130" y1="204" x2="147" y2="204" stroke="#37474f" stroke-width="1.5" />
+
+  
+  <path d="M228,158 C262,150 296,164 344,154" fill="none" stroke="#1f618d" stroke-width="2.6" />
+  <polygon points="352,152 340,149 343,159" fill="#1f618d" />
+  <path d="M228,174 C264,168 300,180 344,172" fill="none" stroke="#1f618d" stroke-width="2" />
+  <polygon points="352,170 341,167 343,177" fill="#1f618d" />
+  <circle cx="294" cy="132" r="12" fill="#37474f" />
+  <text x="294" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+
+  
+  <line x1="184" y1="138" x2="180" y2="66" stroke="#7d3c98" stroke-width="2.4" stroke-dasharray="6,4" />
+  <polygon points="180,58 175,69 185,69" fill="#7d3c98" />
+  <line x1="204" y1="138" x2="208" y2="66" stroke="#7d3c98" stroke-width="2.4" stroke-dasharray="6,4" />
+  <polygon points="208,58 203,69 213,69" fill="#7d3c98" />
+  <circle cx="234" cy="96" r="12" fill="#37474f" />
+  <text x="234" y="101" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+
+  <text x="200" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#37474f">Kutu iç kesiti (1, 2 ve 3: ısı yolları)</text>
+</svg>

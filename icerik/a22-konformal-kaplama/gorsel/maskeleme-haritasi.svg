@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>Kaplama öncesi maskeleme haritası</title>
+  <desc>Üstten kart şemasında mavi alan kaplanacak bölgeleri, turuncu taralı alanlar ise konnektör, test noktaları, ayar trimpotu ve sensör açıklığı gibi maskelenecek bölgeleri gösterir.</desc>
+  <defs>
+    <pattern id="maskHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#fef3c7" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#d97706" stroke-width="2.5" />
+    </pattern>
+  </defs>
+
+  <text x="20" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kaplama öncesi maskeleme örneği</text>
+
+  
+  <rect x="20" y="42" width="18" height="14" rx="2" fill="#dbeafe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="44" y="54" font-family="sans-serif" font-size="14" fill="#0f172a">Kaplanacak</text>
+
+  <rect x="152" y="42" width="18" height="14" rx="2" fill="url(#maskHatch)" stroke="#d97706" stroke-width="1.5" />
+  <text x="176" y="54" font-family="sans-serif" font-size="14" fill="#0f172a">Maskelenecek</text>
+
+  
+  <rect x="20" y="70" width="360" height="192" rx="8" fill="#dbeafe" stroke="#0284c7" stroke-width="2" />
+
+  
+  <rect x="30" y="84" width="96" height="76" rx="4" fill="url(#maskHatch)" stroke="#d97706" stroke-width="2" />
+  <rect x="36" y="102" width="84" height="40" rx="3" fill="#fffbeb" fill-opacity="0.92" />
+  <text x="78" y="119" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">Konnektör</text>
+  <text x="78" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">(pinler)</text>
+
+  
+  <rect x="148" y="88" width="94" height="68" rx="4" fill="#334155" stroke="#0f172a" stroke-width="1.5" />
+  <text x="195" y="119" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">MCU</text>
+  <text x="195" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e2e8f0">kaplanır</text>
+
+  
+  <rect x="262" y="84" width="106" height="76" rx="4" fill="url(#maskHatch)" stroke="#d97706" stroke-width="2" />
+  <rect x="270" y="102" width="90" height="40" rx="3" fill="#fffbeb" fill-opacity="0.92" />
+  <text x="315" y="119" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">Ayar</text>
+  <text x="315" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">(trimpot)</text>
+
+  
+  <rect x="30" y="180" width="142" height="68" rx="4" fill="url(#maskHatch)" stroke="#d97706" stroke-width="2" />
+  <circle cx="62" cy="196" r="5" fill="#d97706" stroke="#78350f" stroke-width="1" />
+  <circle cx="101" cy="196" r="5" fill="#d97706" stroke="#78350f" stroke-width="1" />
+  <circle cx="140" cy="196" r="5" fill="#d97706" stroke="#78350f" stroke-width="1" />
+  <rect x="38" y="210" width="126" height="28" rx="3" fill="#fffbeb" fill-opacity="0.92" />
+  <text x="101" y="229" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">Test noktaları</text>
+
+  
+  <rect x="190" y="190" width="52" height="16" rx="2" fill="#475569" />
+  <rect x="190" y="214" width="52" height="16" rx="2" fill="#475569" />
+  <text x="216" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">SMD</text>
+
+  
+  <rect x="262" y="180" width="106" height="68" rx="4" fill="url(#maskHatch)" stroke="#d97706" stroke-width="2" />
+  <rect x="270" y="194" width="90" height="40" rx="3" fill="#fffbeb" fill-opacity="0.92" />
+  <text x="315" y="211" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#78350f">Sensör</text>
+  <text x="315" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">açıklığı</text>
+</svg>

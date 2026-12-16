@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect x="0" y="0" width="400" height="300" fill="#ffffff" />
+  <title>Komut öncesi ve sonrası çalışma dizini ile stash durumu</title>
+  <desc>Üstte Önce kutusunda çalışma dizininde değiştirilmiş main.c ile izlenmeyen kalib.c dosyası ve boş bir stash yığını bulunur. Aşağıdaki soru işaretli okun ardından Sonra kutusunda main.c temiz HEAD durumuna dönmüş, izlenmeyen kalib.c çalışma dizininde kalmış ve stash yığınında yalnız main.c kaydını tutan stash@{0} oluşmuştur.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Komut öncesi ve sonrası durum</text>
+
+  
+  <rect x="16" y="40" width="368" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="61" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Önce</text>
+
+  <rect x="28" y="70" width="214" height="54" rx="6" fill="#ffffff" stroke="#94a3b8" />
+  <text x="38" y="92" font-family="sans-serif" font-size="14" fill="#1e3a8a">main.c (değiştirildi)</text>
+  <text x="38" y="114" font-family="sans-serif" font-size="14" fill="#b45309">kalib.c (izlenmeyen)</text>
+
+  <rect x="252" y="70" width="120" height="54" rx="6" fill="#ffffff" stroke="#94a3b8" />
+  <text x="312" y="92" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Stash</text>
+  <text x="312" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">(boş)</text>
+
+  
+  <line x1="200" y1="134" x2="200" y2="180" stroke="#2563eb" stroke-width="2.5" />
+  <polygon points="193,178 207,178 200,188" fill="#2563eb" />
+  <circle cx="200" cy="158" r="15" fill="#2563eb" />
+  <text x="200" y="164" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">?</text>
+
+  
+  <rect x="16" y="190" width="368" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="28" y="211" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sonra</text>
+
+  <rect x="28" y="220" width="214" height="54" rx="6" fill="#ffffff" stroke="#94a3b8" />
+  <text x="38" y="242" font-family="sans-serif" font-size="14" fill="#166534">main.c (temiz / HEAD)</text>
+  <text x="38" y="264" font-family="sans-serif" font-size="14" fill="#b45309">kalib.c (izlenmeyen)</text>
+
+  <rect x="252" y="220" width="120" height="54" rx="6" fill="#eff6ff" stroke="#3b82f6" />
+  <text x="312" y="242" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#1e3a8a">stash@{0}</text>
+  <text x="312" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">main.c</text>
+</svg>

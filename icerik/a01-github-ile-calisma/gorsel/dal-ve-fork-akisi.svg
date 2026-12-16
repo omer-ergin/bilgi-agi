@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344" width="400" height="344">
+  <rect x="0" y="0" width="400" height="344" fill="#ffffff" />
+  <title>Aynı depoda dal açma ve fork akışı karşılaştırması</title>
+  <desc>Üst bölümde yazma yetkisi varken ekip/proje deposunda dal açılıp main dalına pull request açıldığı, alt bölümde yazma yetkisi yokken ekip/proje deposunun sen/proje hesabına fork edilip oradaki daldan asıl depoya pull request gönderildiği gösterilir.</desc>
+
+  <text x="20" y="30" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">1. Yazma yetkin varsa (aynı depo)</text>
+
+  <rect x="20" y="42" width="360" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="34" y="62" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">ekip/proje</text>
+
+  <rect x="34" y="72" width="142" height="42" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="105" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">dal: fix/log</text>
+
+  <line x1="176" y1="93" x2="232" y2="93" stroke="#7c3aed" stroke-width="2" />
+  <polygon points="240,93 230,87 230,99" fill="#7c3aed" />
+  <text x="207" y="84" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#7c3aed">PR</text>
+
+  <rect x="242" y="72" width="124" height="42" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="304" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">main</text>
+
+  <line x1="20" y1="144" x2="380" y2="144" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="20" y="168" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">2. Yazma yetkin yoksa (fork)</text>
+
+  <rect x="20" y="182" width="146" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="93" y="205" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e40af">ekip/proje</text>
+  <text x="93" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">main (asıl)</text>
+
+  <line x1="166" y1="211" x2="224" y2="211" stroke="#d97706" stroke-width="2" />
+  <polygon points="232,211 222,205 222,217" fill="#d97706" />
+  <text x="198" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">fork</text>
+
+  <rect x="234" y="182" width="146" height="58" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="307" y="205" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#92400e">sen/proje</text>
+  <text x="307" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">kopya depo</text>
+
+  <line x1="307" y1="240" x2="307" y2="264" stroke="#475569" stroke-width="2" />
+  <polygon points="307,272 301,262 313,262" fill="#475569" />
+
+  <rect x="234" y="274" width="146" height="54" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="307" y="296" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#065f46">dal: fix/log</text>
+  <text x="307" y="316" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">fork içinde</text>
+
+  <polyline points="234,301 93,301 93,248" fill="none" stroke="#7c3aed" stroke-width="2" />
+  <polygon points="93,240 87,250 99,250" fill="#7c3aed" />
+  <text x="163" y="322" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#7c3aed">PR (asıl depoya)</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265">
+  <rect width="400" height="265" fill="#ffffff" />
+  <title>Üç farklı RC alçak geçiren filtrenin genlik eğrileri</title>
+  <desc>10 Hz ile 100 kHz arasında üç eğri: A eğrisi 100 Hz'de −3 dB ve 10 kHz'de −40 dB; B eğrisi 1 kHz'de −3 dB ve 10 kHz'de −20 dB; C eğrisi 10 kHz'de −3 dB ve 100 kHz'de −20 dB noktasından geçer.</desc>
+
+  <line x1="60" y1="45" x2="360" y2="45" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="60" y1="57" x2="360" y2="57" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="60" y1="125" x2="360" y2="125" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="60" y1="205" x2="360" y2="205" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="135" y1="45" x2="135" y2="205" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="210" y1="45" x2="210" y2="205" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="285" y1="45" x2="285" y2="205" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="360" y1="45" x2="360" y2="205" stroke="#e2e8f0" stroke-width="1" />
+
+  <line x1="60" y1="35" x2="60" y2="205" stroke="#334155" stroke-width="1.8" />
+  <line x1="60" y1="205" x2="372" y2="205" stroke="#334155" stroke-width="1.8" />
+
+  <path d="M 60.0,45.2 L 63.8,45.2 L 67.5,45.3 L 71.2,45.3 L 75.0,45.4 L 78.8,45.5 L 82.5,45.7 L 86.2,45.8 L 90.0,46.1 L 93.8,46.3 L 97.5,46.7 L 101.2,47.1 L 105.0,47.6 L 108.8,48.2 L 112.5,48.9 L 116.2,49.8 L 120.0,50.8 L 123.8,52.1 L 127.5,53.5 L 131.2,55.2 L 135.0,57.0 L 138.8,59.2 L 142.5,61.5 L 146.3,64.1 L 150.0,66.8 L 153.8,69.8 L 157.5,72.9 L 161.2,76.2 L 165.0,79.6 L 168.8,83.1 L 172.5,86.7 L 176.2,90.3 L 180.0,94.1 L 183.8,97.8 L 187.5,101.7 L 191.2,105.5 L 195.0,109.4 L 198.8,113.3 L 202.5,117.3 L 206.2,121.2 L 210.0,125.2 L 213.8,129.1 L 217.5,133.1 L 221.2,137.1 L 225.0,141.1 L 228.8,145.1 L 232.5,149.0 L 236.2,153.0 L 240.0,157.0 L 243.8,161.0 L 247.5,165.0 L 251.3,169.0 L 255.0,173.0 L 258.8,177.0 L 262.5,181.0 L 266.2,185.0 L 270.0,189.0 L 273.8,193.0 L 277.5,197.0 L 281.2,201.0 L 285.0,205.0" fill="none" stroke="#dc2626" stroke-width="2.6" />
+
+  <path d="M 60.0,45.0 L 63.8,45.0 L 67.5,45.0 L 71.2,45.0 L 75.0,45.0 L 78.8,45.0 L 82.5,45.0 L 86.2,45.0 L 90.0,45.0 L 93.8,45.0 L 97.5,45.0 L 101.2,45.0 L 105.0,45.0 L 108.8,45.0 L 112.5,45.0 L 116.2,45.1 L 120.0,45.1 L 123.8,45.1 L 127.5,45.1 L 131.2,45.1 L 135.0,45.2 L 138.8,45.2 L 142.5,45.3 L 146.3,45.3 L 150.0,45.4 L 153.8,45.5 L 157.5,45.7 L 161.2,45.8 L 165.0,46.1 L 168.8,46.3 L 172.5,46.7 L 176.2,47.1 L 180.0,47.6 L 183.8,48.2 L 187.5,48.9 L 191.2,49.8 L 195.0,50.8 L 198.8,52.1 L 202.5,53.5 L 206.2,55.2 L 210.0,57.0 L 213.8,59.2 L 217.5,61.5 L 221.2,64.1 L 225.0,66.8 L 228.8,69.8 L 232.5,72.9 L 236.2,76.2 L 240.0,79.6 L 243.8,83.1 L 247.5,86.7 L 251.3,90.3 L 255.0,94.1 L 258.8,97.8 L 262.5,101.7 L 266.2,105.5 L 270.0,109.4 L 273.8,113.3 L 277.5,117.3 L 281.2,121.2 L 285.0,125.2 L 288.8,129.1 L 292.5,133.1 L 296.2,137.1 L 300.0,141.1 L 303.8,145.1 L 307.5,149.0 L 311.2,153.0 L 315.0,157.0 L 318.8,161.0 L 322.5,165.0 L 326.3,169.0 L 330.0,173.0 L 333.8,177.0 L 337.5,181.0 L 341.2,185.0 L 345.0,189.0 L 348.8,193.0 L 352.5,197.0 L 356.2,201.0 L 360.0,205.0" fill="none" stroke="#2563eb" stroke-width="2.6" />
+
+  <path d="M 60.0,45.0 L 63.8,45.0 L 67.5,45.0 L 71.2,45.0 L 75.0,45.0 L 78.8,45.0 L 82.5,45.0 L 86.2,45.0 L 90.0,45.0 L 93.8,45.0 L 97.5,45.0 L 101.2,45.0 L 105.0,45.0 L 108.8,45.0 L 112.5,45.0 L 116.2,45.0 L 120.0,45.0 L 123.8,45.0 L 127.5,45.0 L 131.2,45.0 L 135.0,45.0 L 138.8,45.0 L 142.5,45.0 L 146.3,45.0 L 150.0,45.0 L 153.8,45.0 L 157.5,45.0 L 161.2,45.0 L 165.0,45.0 L 168.8,45.0 L 172.5,45.0 L 176.2,45.0 L 180.0,45.0 L 183.8,45.0 L 187.5,45.0 L 191.2,45.1 L 195.0,45.1 L 198.8,45.1 L 202.5,45.1 L 206.2,45.1 L 210.0,45.2 L 213.8,45.2 L 217.5,45.3 L 221.2,45.3 L 225.0,45.4 L 228.8,45.5 L 232.5,45.7 L 236.2,45.8 L 240.0,46.1 L 243.8,46.3 L 247.5,46.7 L 251.3,47.1 L 255.0,47.6 L 258.8,48.2 L 262.5,48.9 L 266.2,49.8 L 270.0,50.8 L 273.8,52.1 L 277.5,53.5 L 281.2,55.2 L 285.0,57.0 L 288.8,59.2 L 292.5,61.5 L 296.2,64.1 L 300.0,66.8 L 303.8,69.8 L 307.5,72.9 L 311.2,76.2 L 315.0,79.6 L 318.8,83.1 L 322.5,86.7 L 326.3,90.3 L 330.0,94.1 L 333.8,97.8 L 337.5,101.7 L 341.2,105.5 L 345.0,109.4 L 348.8,113.3 L 352.5,117.3 L 356.2,121.2 L 360.0,125.2" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-dasharray="7 4" />
+
+  <circle cx="135" cy="57" r="4" fill="#dc2626" />
+  <circle cx="210" cy="57" r="4" fill="#2563eb" />
+  <circle cx="285" cy="57" r="4" fill="#16a34a" />
+  <text x="364" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">−3</text>
+
+  <text x="176" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#dc2626">A</text>
+  <text x="252" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#2563eb">B</text>
+  <text x="328" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#16a34a">C</text>
+
+  <text x="52" y="50" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="52" y="130" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">−20</text>
+  <text x="52" y="210" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">−40</text>
+  <text x="16" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Kazanç (dB)</text>
+
+  <text x="60" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="135" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="210" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">1k</text>
+  <text x="285" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10k</text>
+  <text x="360" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">100k</text>
+  <text x="210" y="251" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Frekans (Hz)</text>
+</svg>

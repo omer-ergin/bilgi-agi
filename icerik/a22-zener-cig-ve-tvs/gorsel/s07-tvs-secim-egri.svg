@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 272" width="400" height="272">
+  <rect x="0" y="0" width="400" height="272" fill="#ffffff" />
+  <title>TVS koruma eşikleri grafiği</title>
+  <desc>Ters gerilim ekseninde 12 V hat gerilimi, 14 V çalışma gerilimi VRWM, 16 V delinme gerilimi VBR, 20 V entegre üst sınırı Vmax ve Ipp akımında 23 V kelepçe gerilimi VC işaretlidir.</desc>
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">TVS koruma eşikleri (ters bölge)</text>
+  <rect x="278" y="48" width="98" height="160" fill="#fef2f2" />
+  <line x1="54" y1="208" x2="54" y2="48" stroke="#334155" stroke-width="2" />
+  <polygon points="54,42 49,52 59,52" fill="#334155" />
+  <line x1="54" y1="208" x2="378" y2="208" stroke="#334155" stroke-width="2" />
+  <polygon points="384,208 374,203 374,213" fill="#334155" />
+  <text x="32" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">IR</text>
+  <text x="378" y="198" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">VR</text>
+  <line x1="96" y1="184" x2="96" y2="208" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="152" y1="184" x2="152" y2="208" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="208" y1="194" x2="208" y2="208" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="278" y1="48" x2="278" y2="208" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,4" />
+  <line x1="342" y1="76" x2="342" y2="208" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="54" y1="76" x2="342" y2="76" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <path d="M 54 206 L 152 205 C 184 204, 198 200, 208 194 C 242 174, 294 126, 342 76" fill="none" stroke="#0f172a" stroke-width="3" />
+  <circle cx="96" cy="206" r="4" fill="#475569" />
+  <circle cx="152" cy="205" r="4.5" fill="#15803d" />
+  <circle cx="208" cy="194" r="4.5" fill="#b45309" />
+  <circle cx="342" cy="76" r="5" fill="#1d4ed8" />
+  <text x="32" y="81" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Ipp</text>
+  <text x="270" y="66" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Entegre sınırı</text>
+  <text x="96" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">12 V</text>
+  <text x="152" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#15803d">14 V</text>
+  <text x="208" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#b45309">16 V</text>
+  <text x="278" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">20 V</text>
+  <text x="342" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">23 V</text>
+  <text x="96" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#475569">Vhat</text>
+  <text x="152" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#15803d">VRWM</text>
+  <text x="208" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b45309">VBR</text>
+  <text x="278" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Vmax</text>
+  <text x="342" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">VC</text>
+</svg>

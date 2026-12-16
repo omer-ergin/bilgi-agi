@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <rect width="400" height="225" fill="#ffffff" />
+  <title>Zaman ekseninde analog sinyal ve örnek noktaları</title>
+  <desc>Yatay ekseni 0 ile 4 ms arasında 1 ms aralıklarla işaretli, dikey ekseni -1 ile +1 arası bir grafik. Kesikli turuncu eğri t = 0 anında +1 tepesinden başlayarak 4 ms içinde 3 tam salınım yapıyor. Koyu mavi noktalar t = 0, 1, 2, 3 ve 4 ms anlarında sırasıyla +1, 0, -1, 0 ve +1 değerlerinde yer alıyor ve 4 ms içinde tek bir yavaş salınım çiziyor.</desc>
+
+  
+  <line x1="20" y1="22" x2="48" y2="22" stroke="#d95f02" stroke-width="2.4" stroke-dasharray="5,3" />
+  <text x="56" y="27" font-family="sans-serif" font-size="14" fill="#222222">Analog sinyal</text>
+
+  <circle cx="215" cy="22" r="5" fill="#1f4e79" />
+  <text x="228" y="27" font-family="sans-serif" font-size="14" fill="#222222">ADC örnekleri</text>
+
+  
+  <line x1="45" y1="115" x2="375" y2="115" stroke="#888888" stroke-width="1.2" />
+  <line x1="45" y1="54" x2="45" y2="176" stroke="#888888" stroke-width="1.2" />
+
+  
+  <line x1="125" y1="58" x2="125" y2="174" stroke="#e5e5e5" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="205" y1="58" x2="205" y2="174" stroke="#e5e5e5" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="285" y1="58" x2="285" y2="174" stroke="#e5e5e5" stroke-width="1" stroke-dasharray="3,3" />
+  <line x1="365" y1="58" x2="365" y2="174" stroke="#e5e5e5" stroke-width="1" stroke-dasharray="3,3" />
+
+  
+  <text x="36" y="65" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">+1</text>
+  <text x="36" y="120" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">0</text>
+  <text x="36" y="175" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">-1</text>
+
+  
+  <polyline fill="none" stroke="#d95f02" stroke-width="2.2" stroke-dasharray="5,3" points="
+    45.0,60.0 51.7,64.2 58.3,76.1 65.0,94.0 71.7,115.0 78.3,136.0 85.0,153.9 91.7,165.8 98.3,170.0 105.0,165.8 111.7,153.9 118.3,136.0 125.0,115.0 131.7,94.0 138.3,76.1 145.0,64.2
+    151.7,60.0 158.3,64.2 165.0,76.1 171.7,94.0 178.3,115.0 185.0,136.0 191.7,153.9 198.3,165.8 205.0,170.0 211.7,165.8 218.3,153.9 225.0,136.0 231.7,115.0 238.3,94.0 245.0,76.1 251.7,64.2
+    258.3,60.0 265.0,64.2 271.7,76.1 278.3,94.0 285.0,115.0 291.7,136.0 298.3,153.9 305.0,165.8 311.7,170.0 318.3,165.8 325.0,153.9 331.7,136.0 338.3,115.0 345.0,94.0 351.7,76.1 358.3,64.2 365.0,60.0" />
+
+  
+  <circle cx="45" cy="60" r="5.5" fill="#1f4e79" />
+  <circle cx="125" cy="115" r="5.5" fill="#1f4e79" />
+  <circle cx="205" cy="170" r="5.5" fill="#1f4e79" />
+  <circle cx="285" cy="115" r="5.5" fill="#1f4e79" />
+  <circle cx="365" cy="60" r="5.5" fill="#1f4e79" />
+
+  
+  <text x="45" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">0</text>
+  <text x="125" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">1</text>
+  <text x="205" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">2</text>
+  <text x="285" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">3</text>
+  <text x="365" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">4</text>
+  <text x="205" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">Zaman (ms)</text>
+</svg>

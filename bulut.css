@@ -426,6 +426,7 @@ body.panel-acik #etiketler { clip-path: inset(68px 404px 0 268px); }
 
 @media (prefers-reduced-motion: reduce) {
   .atim { display: none; }
+  .alt-dugme .yeni-surum::after { animation: none; background: var(--odak); }
   .panel, .gruplar, .sayfa, .buyutec { animation: none !important; transition: none !important; }
 }
 
@@ -633,6 +634,11 @@ body.giris-acik #kok > :not(#sahne) { visibility: hidden; }
   text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--cizgi-guclu); cursor: pointer; }
 .alt-dugme.hazir { color: var(--isik); }
 .alt-dugme:hover { color: var(--odak); }
+.alt-dugme .yeni-surum { position: relative; display: inline-block; color: var(--odak); text-decoration: none; }
+.alt-dugme .yeni-surum::after { content: ''; position: absolute; left: 0; right: 0; bottom: -3px; height: 2px; border-radius: 1px;
+  background: linear-gradient(90deg, transparent, var(--odak), transparent) 0 0 / 40% 100% no-repeat, var(--cizgi-guclu);
+  animation: yukleniyor 1.2s linear infinite; }
+@keyframes yukleniyor { from { background-position: -40% 0, 0 0; } to { background-position: 140% 0, 0 0; } }
 .internetsiz-hukum { padding: 16px 18px; }
 .internetsiz-hukum.hazir { border-color: rgba(109, 255, 176, 0.45); }
 .internetsiz-hukum.degil { border-color: rgba(255, 201, 74, 0.5); }

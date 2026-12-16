@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="296" viewBox="0 0 400 296">
+  <rect width="400" height="296" fill="#ffffff" />
+  <title>3S2P paket ve BMS dengeleme uçları şeması</title>
+  <desc>Üç adet 2P paralel hücre grubunun soldan sağa seri bağlanarak 3S2P paket oluşturduğunu ve B-, B1, B2, B+ dengeleme uçlarının 3S BMS modülüne bağlandığını gösteren şema.</desc>
+
+  <text x="200" y="24" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">3S2P paket ve BMS dengeleme uçları</text>
+
+  
+  <rect x="24" y="44" width="96" height="120" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="4 3" />
+  <text x="72" y="64" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">1. grup (2P)</text>
+  <rect x="40" y="76" width="60" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="100" y="85" width="6" height="14" rx="1" fill="#1d4ed8" />
+  <text x="70" y="97" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <rect x="40" y="120" width="60" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="100" y="129" width="6" height="14" rx="1" fill="#1d4ed8" />
+  <text x="70" y="141" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  
+  <polyline points="40,92 32,92 32,136 40,136" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="106,92 114,92 114,136 106,136" fill="none" stroke="#dc2626" stroke-width="2" />
+
+  
+  <rect x="152" y="44" width="96" height="120" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="4 3" />
+  <text x="200" y="64" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">2. grup (2P)</text>
+  <rect x="168" y="76" width="60" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="228" y="85" width="6" height="14" rx="1" fill="#1d4ed8" />
+  <text x="198" y="97" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <rect x="168" y="120" width="60" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="228" y="129" width="6" height="14" rx="1" fill="#1d4ed8" />
+  <text x="198" y="141" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  
+  <polyline points="168,92 160,92 160,136 168,136" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="234,92 242,92 242,136 234,136" fill="none" stroke="#dc2626" stroke-width="2" />
+
+  
+  <rect x="280" y="44" width="96" height="120" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="4 3" />
+  <text x="328" y="64" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">3. grup (2P)</text>
+  <rect x="296" y="76" width="60" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="356" y="85" width="6" height="14" rx="1" fill="#1d4ed8" />
+  <text x="326" y="97" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  <rect x="296" y="120" width="60" height="32" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="356" y="129" width="6" height="14" rx="1" fill="#1d4ed8" />
+  <text x="326" y="141" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a" text-anchor="middle">3,7 V</text>
+  
+  <polyline points="296,92 288,92 288,136 296,136" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="362,92 370,92 370,136 362,136" fill="none" stroke="#dc2626" stroke-width="2" />
+
+  
+  <line x1="16" y1="114" x2="32" y2="114" stroke="#334155" stroke-width="2.5" />
+  <line x1="114" y1="114" x2="160" y2="114" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="242" y1="114" x2="288" y2="114" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="370" y1="114" x2="384" y2="114" stroke="#dc2626" stroke-width="2.5" />
+
+  
+  <circle cx="16" cy="114" r="4" fill="#334155" />
+  <circle cx="137" cy="114" r="4" fill="#059669" />
+  <circle cx="265" cy="114" r="4" fill="#059669" />
+  <circle cx="384" cy="114" r="4" fill="#dc2626" />
+
+  
+  <polyline points="16,114 16,202 108,202 108,224" fill="none" stroke="#334155" stroke-width="2" />
+  <polyline points="137,114 137,202 168,202 168,224" fill="none" stroke="#059669" stroke-width="2" />
+  <polyline points="265,114 265,202 232,202 232,224" fill="none" stroke="#059669" stroke-width="2" />
+  <polyline points="384,114 384,202 292,202 292,224" fill="none" stroke="#dc2626" stroke-width="2" />
+
+  
+  <text x="36" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155">B−</text>
+  <text x="150" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065f46">B1</text>
+  <text x="236" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#065f46">B2</text>
+  <text x="348" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">B+</text>
+
+  
+  <rect x="64" y="224" width="272" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="200" y="248" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#065f46" text-anchor="middle">18650 BMS (3S dengeleme)</text>
+  <text x="200" y="270" font-family="Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="middle">Paket: 11,1 V  |  5000 mAh</text>
+</svg>

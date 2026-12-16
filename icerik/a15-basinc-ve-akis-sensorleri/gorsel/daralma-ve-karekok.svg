@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" width="400" height="390">
+  <rect x="0" y="0" width="400" height="390" fill="#ffffff" />
+  <title>Daralmada fark basıncı ve karekök debi eğrisi</title>
+  <desc>Üstte daralan borudaki akış ve iki basınç ölçüm ucu, altta ise debinin fark basıncının kareköküyle değişimini gösteren eğri yer alır.</desc>
+
+  
+  <path d="M 20 34 L 136 34 L 166 50 L 222 50 L 254 34 L 380 34 L 380 86 L 254 86 L 222 70 L 166 70 L 136 86 L 20 86 Z" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+  <line x1="36" y1="60" x2="96" y2="60" stroke="#1d4ed8" stroke-width="2.5" />
+  <polygon points="92,55 103,60 92,65" fill="#1d4ed8" />
+  <text x="66" y="51" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">Akış</text>
+
+  
+  <polyline points="114,86 114,126 130,126" fill="none" stroke="#1d4ed8" stroke-width="2" />
+  <polyline points="194,70 194,126 178,126" fill="none" stroke="#b45309" stroke-width="2" />
+  <text x="96" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">P₁</text>
+  <text x="212" y="114" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b45309">P₂</text>
+  <rect x="130" y="111" width="48" height="30" rx="5" fill="#f8fafc" stroke="#0f766e" stroke-width="2" />
+  <text x="154" y="131" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">ΔP</text>
+
+  <text x="266" y="112" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Hız artar</text>
+  <text x="266" y="133" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b45309">P₂ &lt; P₁</text>
+
+  <line x1="16" y1="152" x2="384" y2="152" stroke="#e2e8f0" stroke-width="1.5" />
+
+  
+  <text x="18" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Debi (Q/Q_maks)</text>
+
+  
+  <rect x="66" y="188" width="19" height="150" fill="#fee2e2" />
+
+  
+  <line x1="66" y1="188" x2="66" y2="338" stroke="#334155" stroke-width="2" />
+  <line x1="66" y1="338" x2="366" y2="338" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="58" y="193" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">%100</text>
+  <text x="58" y="268" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">%50</text>
+  <text x="58" y="305" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">%25</text>
+  <text x="58" y="343" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+
+  
+  <text x="141" y="357" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">%25</text>
+  <text x="216" y="357" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">%50</text>
+  <text x="362" y="357" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">%100</text>
+  <text x="216" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Fark basıncı (ΔP/ΔP_maks)</text>
+
+  
+  <line x1="66" y1="300.5" x2="85" y2="300.5" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="85" y1="300.5" x2="85" y2="338" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="66" y1="263" x2="141" y2="263" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="141" y1="263" x2="141" y2="338" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  
+  <polyline points="66,338 69,323 78,308 85,300.5 96,290.6 114,278 141,263 174,248 213,233 258,218 309,203 366,188" fill="none" stroke="#0f766e" stroke-width="3" />
+
+  
+  <circle cx="85" cy="300.5" r="4.5" fill="#b91c1c" />
+  <circle cx="141" cy="263" r="4.5" fill="#0f766e" />
+  <circle cx="366" cy="188" r="4.5" fill="#0f766e" />
+
+  <text x="102" y="321" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">%6,25 ΔP → %25 Q</text>
+  <text x="155" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f766e">%25 ΔP → %50 Q</text>
+</svg>

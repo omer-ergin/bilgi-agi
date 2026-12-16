@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Örnek numarasına göre ardışık zaman farkı grafiği</title>
+  <desc>Yatay eksen 0 ile 300 arasındaki örnek numarasını, dikey eksen ise ardışık zaman farkı dt değerini milisaniye cinsinden gösteriyor. Eğri 180. örneğe kadar +20 ms düzeyinde düz gidiyor, 180. örnekte aniden -3600 ms düzeyine düşüyor ve bir sonraki örnekte tekrar +20 ms'ye dönerek düz devam ediyor.</desc>
+
+  <text x="76" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Ardışık zaman farkı dt (ms)</text>
+  <rect x="76" y="36" width="304" height="150" fill="none" stroke="#94a3b8" stroke-width="1.5" />
+
+  <line x1="76" y1="80" x2="380" y2="80" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4" />
+
+  <text x="70" y="64" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">+20</text>
+  <text x="70" y="85" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="70" y="176" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">-3600</text>
+
+  <polyline points="78,60 254,60 258,172 262,60 378,60" fill="none" stroke="#1d4ed8" stroke-width="2.5" />
+  <circle cx="258" cy="172" r="4.5" fill="#b91c1c" />
+  <text x="270" y="176" font-family="sans-serif" font-size="14" fill="#b91c1c">-3600 ms</text>
+
+  <text x="76" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="228" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">150</text>
+  <text x="372" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">300</text>
+  <text x="228" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Örnek numarası</text>
+</svg>

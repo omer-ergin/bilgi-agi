@@ -3,7 +3,7 @@
 //   isit()     → sayfanın yüklediği dış adresleri servis çalışanına bildirir (kitaplıklar yüklendikten sonra çağrılır)
 //   dinle(fn)  → fn({ destek, hazir, guncelleme, iniyor, yarida }); destek: tarayıcı internetsiz açılışı destekler,
 //                hazir: site internetsiz açılabilir, guncelleme: yeni sürüm indi, yenileme bekliyor,
-//                iniyor: { bitti, toplam } ilk indirme sürerken, yarida: indirme yarıda kaldı (yenileyince sürer)
+//                iniyor: { bitti, toplam } indirme sürerken (hazir da true ise yeni sürüm iniyor), yarida: indirme yarıda kaldı (yenileyince sürer)
 //   guncelle() → yeni sürüm arar; true: yeni sürüm iniyor, false: yok, null: sunucuya ulaşılamadı
 //   ortam(ua, kurulu, dokunmatik) → { cihaz: 'android' | 'ios' | 'masaustu', uygulamaIci, kurulu } (DOM'suz; web/cevrimdisi.test.mjs)
 globalThis.Cevrimdisi = (() => {
@@ -30,7 +30,11 @@ globalThis.Cevrimdisi = (() => {
 
   let denetimli = !!sw.controller; // false: ilk kurulum; devralma güncelleme sayılmaz
   let kayit = null;
-  sw.register('sw.js').then(k => { kayit = k; }, e => console.warn('Çevrimdışı kullanım kurulamadı:', e));
+  sw.register('sw.js').then(k => {
+    kayit = k;
+    // Yeni sürüm inmeye başladı (ilk kurulum değil): alt şerit ilk ilerleme mesajını beklemeden gösterir.
+    k.addEventListener('updatefound', () => { if (denetimli) degisti({ iniyor: { bitti: 0, toplam: 0 }, yarida: false }); });
+  }, e => console.warn('Çevrimdışı kullanım kurulamadı:', e));
   // Tarayıcı yer açmak için önbelleği kendiliğinden silmesin (izin verilmezse de çalışır).
   navigator.storage?.persist?.().catch(() => {});
   // Kurulum ilerlemesi (sw.js install): { indirme: { bitti, toplam, hata } }.
@@ -52,7 +56,7 @@ globalThis.Cevrimdisi = (() => {
   const guncelle = () => (kayit ? kayit.update().then(() => !!(kayit.installing || kayit.waiting), () => null) : Promise.resolve(null));
   addEventListener('online', guncelle);
   document.addEventListener('visibilitychange', () => document.hidden || guncelle());
-  sw.addEventListener('controllerchange', () => { if (denetimli) degisti({ guncelleme: true }); denetimli = true; });
+  sw.addEventListener('controllerchange', () => { if (denetimli) degisti({ guncelleme: true, iniyor: null }); denetimli = true; });
 
   return { isit, dinle, guncelle, ortam };
 })();

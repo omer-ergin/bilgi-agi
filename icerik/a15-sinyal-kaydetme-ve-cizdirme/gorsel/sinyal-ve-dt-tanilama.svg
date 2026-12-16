@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#ffffff"/>
+  <title>Sensör sinyali ve ardışık zaman farkı (dt) birlikte incelemesi</title>
+  <desc>Üst grafikte 0 ile 10 saniye zaman ekseninde çizilen sensör sinyalinde solda tekil sıçrama, ortada 3,3 V üst sınırında düz kırpılma ve 6,5 ile 7,5 saniye arasında iki uç noktayı birleştiren düz köprülü 1 saniyelik veri boşluğu görülüyor. Alt grafikte aynı zaman ekseninde dt çizgisi 10 ms'de ilerlerken 7,5 saniye anında 1000 ms'ye yükseliyor.</desc>
+
+  <text x="64" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sensör sinyali (V)</text>
+
+  <rect x="272" y="34" width="32" height="120" fill="#fee2e2"/>
+  <rect x="272" y="194" width="32" height="80" fill="#fee2e2"/>
+
+  <rect x="64" y="34" width="320" height="120" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="64" y1="44" x2="384" y2="44" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <text x="58" y="49" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">3,3</text>
+  <text x="58" y="154" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+
+  <polyline points="66,128 82,120 86,116 90,66 94,115 120,104 148,82 166,44 222,44 244,88 272,110 304,106 330,96 356,112 382,104" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="272" cy="110" r="3.5" fill="#b91c1c"/>
+  <circle cx="304" cy="106" r="3.5" fill="#b91c1c"/>
+
+  <text x="98" y="72" font-family="sans-serif" font-size="14" fill="#b91c1c">sıçrama</text>
+  <text x="194" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">kırpılma</text>
+  <text x="288" y="142" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">boşluk</text>
+
+  <text x="64" y="184" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Zaman farkı dt (ms)</text>
+  <rect x="64" y="194" width="320" height="80" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <text x="58" y="211" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">1000</text>
+  <text x="58" y="270" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+
+  <polyline points="66,266 272,266 304,206 306,266 382,266" fill="none" stroke="#b91c1c" stroke-width="2.5"/>
+  <circle cx="304" cy="206" r="3.5" fill="#b91c1c"/>
+  <text x="312" y="212" font-family="sans-serif" font-size="14" fill="#b91c1c">1000 ms</text>
+
+  <text x="64" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="224" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">5</text>
+  <text x="380" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="224" y="314" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Zaman (s)</text>
+</svg>
+

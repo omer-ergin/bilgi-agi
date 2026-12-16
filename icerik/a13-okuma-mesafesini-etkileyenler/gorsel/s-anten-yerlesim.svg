@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Okuyucu bobini çevresinde üç etiket konumu</title>
+  <desc>Altta yatay bir okuyucu bobini ve etrafında merkezde dikey yükselip kenarlarda yatay bükülerek dönen mavi manyetik alan çizgileri gösterilir. 1 numaralı etiket merkez eksende yatay, 2 numaralı etiket merkez eksende dikey, 3 numaralı etiket ise sağ bobin kenarı üstünde alan çizgilerinin yatay kıvrıldığı bölgede dikey yerleştirilmiştir.</desc>
+
+  
+  <line x1="200" y1="196" x2="200" y2="26" stroke="#60a5fa" stroke-width="2" />
+  <polygon points="200,26 195,36 205,36" fill="#3b82f6" />
+
+  
+  <path d="M 166 196 C 166 102, 124 52, 74 90 C 38 118, 46 184, 108 200" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <polygon points="88,81 97,77 94,87" fill="#3b82f6" />
+  <path d="M 136 196 C 136 154, 90 138, 74 166 C 64 184, 84 204, 114 206" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+
+  
+  <path d="M 234 196 C 234 102, 276 52, 326 90 C 362 118, 354 184, 292 200" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <polygon points="312,81 303,77 306,87" fill="#3b82f6" />
+  <path d="M 264 196 C 264 154, 310 138, 326 166 C 336 184, 316 204, 286 206" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <polygon points="306,150 297,145 298,155" fill="#3b82f6" />
+
+  
+  <rect x="116" y="196" width="168" height="14" rx="4" fill="#1f2937" />
+  <text x="200" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">Okuyucu bobini</text>
+
+  
+  <rect x="166" y="68" width="68" height="8" rx="3" fill="#111827" />
+  <circle cx="252" cy="72" r="13" fill="#f3f4f6" stroke="#111827" stroke-width="1.5" />
+  <text x="252" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">1</text>
+
+  
+  <rect x="196" y="114" width="8" height="52" rx="3" fill="#111827" />
+  <circle cx="172" cy="140" r="13" fill="#f3f4f6" stroke="#111827" stroke-width="1.5" />
+  <text x="172" y="145" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">2</text>
+
+  
+  <rect x="294" y="128" width="8" height="48" rx="3" fill="#111827" />
+  <circle cx="326" cy="152" r="13" fill="#f3f4f6" stroke="#111827" stroke-width="1.5" />
+  <text x="326" y="157" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">3</text>
+</svg>

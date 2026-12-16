@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" width="400" height="248">
+  <rect width="400" height="248" fill="#ffffff"/>
+  <title>NTC gerilim bölücü bağlantı yönleri</title>
+  <desc>Solda NTC alt kolda (GND tarafında), sağda NTC üst kolda (Vcc tarafında) iki gerilim bölücü şeması. NTC altta iken sıcaklık arttıkça Vout düşer, üstte iken sıcaklık arttıkça Vout artar.</desc>
+
+  <line x1="200" y1="16" x2="200" y2="232" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Sol devre: NTC altta -->
+  <text x="100" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">NTC altta</text>
+  <text x="85" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Vcc</text>
+  <line x1="85" y1="58" x2="85" y2="74" stroke="#1e293b" stroke-width="2"/>
+
+  <rect x="73" y="74" width="24" height="44" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="64" y="101" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">Rs</text>
+
+  <line x1="85" y1="118" x2="85" y2="146" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="85" cy="132" r="3.5" fill="#1e293b"/>
+  <line x1="85" y1="132" x2="128" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="131" cy="132" r="3.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="140" y="137" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Vout</text>
+
+  <rect x="73" y="146" width="24" height="44" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <polyline points="68,184 68,176 102,152" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="64" y="173" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">NTC</text>
+
+  <line x1="85" y1="190" x2="85" y2="202" stroke="#1e293b" stroke-width="2"/>
+  <line x1="73" y1="202" x2="97" y2="202" stroke="#1e293b" stroke-width="2"/>
+  <line x1="77" y1="206" x2="93" y2="206" stroke="#1e293b" stroke-width="2"/>
+  <line x1="81" y1="210" x2="89" y2="210" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="100" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">T ↑ → Vout ↓</text>
+
+  <!-- Sağ devre: NTC üstte -->
+  <text x="300" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">NTC üstte</text>
+  <text x="285" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Vcc</text>
+  <line x1="285" y1="58" x2="285" y2="74" stroke="#1e293b" stroke-width="2"/>
+
+  <rect x="273" y="74" width="24" height="44" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <polyline points="268,112 268,104 302,80" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="264" y="101" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">NTC</text>
+
+  <line x1="285" y1="118" x2="285" y2="146" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="285" cy="132" r="3.5" fill="#1e293b"/>
+  <line x1="285" y1="132" x2="328" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="331" cy="132" r="3.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="340" y="137" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Vout</text>
+
+  <rect x="273" y="146" width="24" height="44" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <text x="264" y="173" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">Rs</text>
+
+  <line x1="285" y1="190" x2="285" y2="202" stroke="#1e293b" stroke-width="2"/>
+  <line x1="273" y1="202" x2="297" y2="202" stroke="#1e293b" stroke-width="2"/>
+  <line x1="277" y1="206" x2="293" y2="206" stroke="#1e293b" stroke-width="2"/>
+  <line x1="281" y1="210" x2="289" y2="210" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="300" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">T ↑ → Vout ↑</text>
+</svg>
+

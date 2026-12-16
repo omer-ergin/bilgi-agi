@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 172" width="400" height="172">
+  <rect width="400" height="172" fill="#ffffff" />
+  <title>Besleme giriş aralığı ve hedef çıkış gerilimi</title>
+  <desc>0 V ile 8 V arasındaki yatay gerilim ekseninde mavi giriş gerilimi çubuğu 4,0 V ile 6,0 V arasını kaplar. Dikey yeşil kesikli hedef çıkış çizgisi 5,0 V noktasından geçerek giriş çubuğunu ikiye böler.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a202c">Besleme çalışma aralığı</text>
+
+  
+  <text x="241" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e6b43">V_çıkış = 5,0 V</text>
+
+  
+  <rect x="200" y="72" width="82" height="36" rx="6" fill="#dceeff" stroke="#1d5bbf" stroke-width="2" />
+  <text x="190" y="95" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d5bbf">V_giriş: 4,0–6,0 V</text>
+
+  
+  <line x1="241" y1="62" x2="241" y2="128" stroke="#1e6b43" stroke-width="2.2" stroke-dasharray="5,4" />
+
+  
+  <line x1="36" y1="128" x2="364" y2="128" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="36" y1="123" x2="36" y2="133" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="118" y1="123" x2="118" y2="133" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="200" y1="123" x2="200" y2="133" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="282" y1="123" x2="282" y2="133" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="364" y1="123" x2="364" y2="133" stroke="#4a5568" stroke-width="1.5" />
+
+  <text x="36" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">0 V</text>
+  <text x="118" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">2 V</text>
+  <text x="200" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">4 V</text>
+  <text x="282" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">6 V</text>
+  <text x="364" y="152" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">8 V</text>
+</svg>

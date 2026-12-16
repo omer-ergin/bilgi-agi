@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <rect width="400" height="256" fill="#ffffff"/>
+  <title>Belirsizlik bileşenlerinin karekök-kareler toplamıyla birleşimi</title>
+  <desc>Tekrarlı ölçüm standart belirsizliği 9,1 mV ve cihaz doğruluğu standart belirsizliği 17,3 mV çubukları, bileşik standart belirsizlik 19,6 mV ve k=2 genişletilmiş belirsizlik 39,2 mV çubuklarıyla karşılaştırılıyor. Alt kutuda doğrusal toplamın 26,4 mV, RSS birleşiminin 19,6 mV olduğu belirtiliyor.</desc>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Bileşenlerin toplam belirsizliğe katkısı</text>
+
+  <text x="16" y="68" font-family="sans-serif" font-size="14" fill="#334155">Tekrar (uA)</text>
+  <rect x="132" y="51" width="36" height="22" rx="3" fill="#64748b"/>
+  <text x="176" y="68" font-family="sans-serif" font-size="14" fill="#1e293b">9,1 mV</text>
+
+  <text x="16" y="104" font-family="sans-serif" font-size="14" fill="#334155">Cihaz (uB)</text>
+  <rect x="132" y="87" width="69" height="22" rx="3" fill="#2563eb"/>
+  <text x="209" y="104" font-family="sans-serif" font-size="14" fill="#1e293b">17,3 mV</text>
+
+  <line x1="16" y1="124" x2="384" y2="124" stroke="#cbd5e1" stroke-width="1"/>
+
+  <text x="16" y="154" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Bileşik (uc)</text>
+  <rect x="132" y="137" width="78" height="22" rx="3" fill="#0f766e"/>
+  <text x="218" y="154" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">19,6 mV</text>
+
+  <text x="16" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Geniş (k=2)</text>
+  <rect x="132" y="175" width="157" height="22" rx="3" fill="#b45309"/>
+  <text x="297" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">39,2 mV</text>
+
+  <rect x="16" y="214" width="368" height="28" rx="4" fill="#f1f5f9"/>
+  <text x="200" y="233" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Doğrusal toplam: 26,4 mV  |  RSS: 19,6 mV</text>
+</svg>
+

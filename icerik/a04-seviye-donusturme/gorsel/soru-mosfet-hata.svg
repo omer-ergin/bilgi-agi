@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <title>Kurulan MOSFET seviye dönüştürücü şeması</title>
+  <desc>Sol tarafta 5 V besleme, R1 pull-up direnci ve Hat A doğrudan MOSFET'in source (S) ucuna bağlı. Sağ tarafta 3,3 V besleme, R2 pull-up direnci ve Hat B drain (D) ucuna bağlı. Gate (G) ucu sağdaki 3,3 V beslemeye bağlı. Gövde diyotu soldaki S ucundan sağdaki D ucuna doğru bakıyor.</desc>
+  <rect width="400" height="256" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kurulan seviye dönüştürücü şeması</text>
+
+  
+  <text x="76" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">5 V</text>
+  <line x1="56" y1="64" x2="96" y2="64" stroke="#b45309" stroke-width="2.5" />
+
+  
+  <text x="324" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">3,3 V</text>
+  <line x1="304" y1="64" x2="344" y2="64" stroke="#0369a1" stroke-width="2.5" />
+
+  
+  <line x1="324" y1="64" x2="200" y2="64" stroke="#0369a1" stroke-width="2" />
+  <circle cx="324" cy="64" r="3.5" fill="#0369a1" />
+  <line x1="200" y1="64" x2="200" y2="126" stroke="#0369a1" stroke-width="2" />
+  <text x="212" y="114" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">G</text>
+
+  
+  <line x1="76" y1="64" x2="76" y2="78" stroke="#0f172a" stroke-width="2" />
+  <rect x="58" y="78" width="36" height="40" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+  <text x="76" y="103" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R1</text>
+  <line x1="76" y1="118" x2="76" y2="152" stroke="#0f172a" stroke-width="2" />
+
+  
+  <line x1="324" y1="64" x2="324" y2="78" stroke="#0f172a" stroke-width="2" />
+  <rect x="306" y="78" width="36" height="40" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+  <text x="324" y="103" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R2</text>
+  <line x1="324" y1="118" x2="324" y2="152" stroke="#0f172a" stroke-width="2" />
+
+  
+  <text x="14" y="157" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Hat A</text>
+  <line x1="56" y1="152" x2="178" y2="152" stroke="#0f172a" stroke-width="2" />
+  <circle cx="76" cy="152" r="3.5" fill="#0f172a" />
+  <text x="152" y="144" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">S</text>
+
+  <line x1="222" y1="152" x2="344" y2="152" stroke="#0f172a" stroke-width="2" />
+  <circle cx="324" cy="152" r="3.5" fill="#0f172a" />
+  <text x="238" y="144" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">D</text>
+  <text x="386" y="157" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">Hat B</text>
+
+  
+  <rect x="166" y="120" width="68" height="72" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="178" y1="126" x2="222" y2="126" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="176" y1="134" x2="188" y2="134" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="194" y1="134" x2="206" y2="134" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="212" y1="134" x2="224" y2="134" stroke="#0f172a" stroke-width="2.5" />
+  <line x1="178" y1="134" x2="178" y2="152" stroke="#0f172a" stroke-width="2" />
+  <line x1="222" y1="134" x2="222" y2="152" stroke="#0f172a" stroke-width="2" />
+
+  
+  <line x1="178" y1="152" x2="178" y2="176" stroke="#475569" stroke-width="1.8" />
+  <line x1="222" y1="152" x2="222" y2="176" stroke="#475569" stroke-width="1.8" />
+  <line x1="178" y1="176" x2="192" y2="176" stroke="#475569" stroke-width="1.8" />
+  <polygon points="192,169 206,176 192,183" fill="#475569" />
+  <line x1="206" y1="169" x2="206" y2="183" stroke="#475569" stroke-width="2" />
+  <line x1="206" y1="176" x2="222" y2="176" stroke="#475569" stroke-width="1.8" />
+
+  <text x="200" y="212" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Gövde diyotu (S → D)</text>
+  <text x="200" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Hat A: 5 V cihaz  |  Hat B: 3,3 V cihaz</text>
+</svg>

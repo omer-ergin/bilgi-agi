@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330">
+  <title>Gerilim bölücü eşdeğer RC devresi ve dalga şekli karşılaştırması</title>
+  <desc>Üstte 5 V girişten R1, R2 ve hat kapasitansı C_hat ile kurulan gerilim bölücü devresi; altta düşük dirençle V_IH eşiğini aşan dik kenarlı dalga ile yüksek dirençle V_IH eşiğine ulaşamayan yuvarlanmış dalga karşılaştırılıyor.</desc>
+  <rect width="400" height="330" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Gerilim bölücü ve hat kapasitansı</text>
+
+  <!-- Circuit -->
+  <text x="16" y="65" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">5 V</text>
+  <line x1="46" y1="60" x2="74" y2="60" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- R1 -->
+  <rect x="74" y="48" width="60" height="24" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <text x="104" y="65" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R1</text>
+
+  <line x1="134" y1="60" x2="322" y2="60" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="170" cy="60" r="3.5" fill="#0f172a"/>
+  <circle cx="246" cy="60" r="3.5" fill="#0f172a"/>
+
+  <!-- R2 branch -->
+  <line x1="170" y1="60" x2="170" y2="76" stroke="#0f172a" stroke-width="2"/>
+  <rect x="150" y="76" width="40" height="34" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <text x="170" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">R2</text>
+  <line x1="170" y1="110" x2="170" y2="124" stroke="#0f172a" stroke-width="2"/>
+  <line x1="158" y1="124" x2="182" y2="124" stroke="#0f172a" stroke-width="2"/>
+  <line x1="163" y1="129" x2="177" y2="129" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- C_hat branch -->
+  <line x1="246" y1="60" x2="246" y2="87" stroke="#0369a1" stroke-width="2"/>
+  <line x1="232" y1="87" x2="260" y2="87" stroke="#0369a1" stroke-width="2.5"/>
+  <line x1="232" y1="95" x2="260" y2="95" stroke="#0369a1" stroke-width="2.5"/>
+  <line x1="246" y1="95" x2="246" y2="124" stroke="#0369a1" stroke-width="2"/>
+  <line x1="234" y1="124" x2="258" y2="124" stroke="#0f172a" stroke-width="2"/>
+  <line x1="239" y1="129" x2="253" y2="129" stroke="#0f172a" stroke-width="2"/>
+  <text x="268" y="97" font-family="sans-serif" font-size="14" fill="#0369a1">C_hat</text>
+
+  <!-- Output arrow & label -->
+  <polygon points="322,55 332,60 322,65" fill="#0f172a"/>
+  <text x="338" y="65" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Alıcı</text>
+
+  <line x1="16" y1="142" x2="384" y2="142" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Left waveform: low R -->
+  <rect x="16" y="154" width="176" height="160" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="104" y="177" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Düşük R (hızlı)</text>
+  <line x1="28" y1="216" x2="180" y2="216" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="176" y="210" text-anchor="end" font-family="sans-serif" font-size="14" fill="#dc2626">V_IH</text>
+  <path d="M 30,274 L 54,274 L 62,196 L 136,196 L 144,274 L 176,274" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="104" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Eşiği hızla aşar</text>
+
+  <!-- Right waveform: high R -->
+  <rect x="208" y="154" width="176" height="160" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="296" y="177" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Yüksek R (yavaş)</text>
+  <line x1="220" y1="216" x2="372" y2="216" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="368" y="210" text-anchor="end" font-family="sans-serif" font-size="14" fill="#dc2626">V_IH</text>
+  <path d="M 222,274 L 246,274 Q 272,238 322,230 Q 344,264 368,274" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <text x="296" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Eşiğe ulaşmaz</text>
+</svg>
+

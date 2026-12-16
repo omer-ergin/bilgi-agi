@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Standart doğrusal regülatör ile LDO dropout eğrisi</title>
+  <desc>3,3 V hedef çıkış için giriş gerilimine karşı çıkış gerilimi grafiği. Dropout gerilimi 0,3 V olan LDO 3,6 V girişten itibaren 3,3 V sabit çıkış verir. Dropout gerilimi 2,0 V olan standart doğrusal regülatör ise 5,3 V girişe kadar dropout bölgesinde kalır.</desc>
+
+  <text x="200" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a202c">3,3 V hedef çıkışta dropout eşiği</text>
+  <text x="16" y="46" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">V_çıkış (V)</text>
+
+  
+  <line x1="60" y1="204" x2="372" y2="204" stroke="#4a5568" stroke-width="1.5" />
+  <line x1="60" y1="54" x2="60" y2="204" stroke="#4a5568" stroke-width="1.5" />
+
+  
+  <line x1="60" y1="82" x2="366" y2="82" stroke="#718096" stroke-width="1.2" stroke-dasharray="5,4" />
+  <text x="52" y="87" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">3,3</text>
+  <text x="52" y="135" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">2</text>
+  <text x="52" y="208" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">0</text>
+
+  
+  <line x1="156" y1="82" x2="156" y2="204" stroke="#1d5bbf" stroke-width="1.2" stroke-dasharray="4,4" />
+  <line x1="258" y1="85" x2="258" y2="204" stroke="#c9581a" stroke-width="1.2" stroke-dasharray="4,4" />
+
+  
+  <polyline points="60,141 156,82 360,82" fill="none" stroke="#1d5bbf" stroke-width="3" />
+  <circle cx="156" cy="82" r="4.5" fill="#1d5bbf" />
+
+  
+  <polyline points="60,204 258,85 360,85" fill="none" stroke="#c9581a" stroke-width="3" />
+  <circle cx="258" cy="85" r="4.5" fill="#c9581a" />
+
+  
+  <text x="156" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d5bbf">LDO (3,6 V)</text>
+  <text x="312" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#c9581a">Standart (5,3 V)</text>
+  <text x="160" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#718096">Dropout</text>
+
+  
+  <text x="60" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">2</text>
+  <text x="120" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">3</text>
+  <text x="180" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">4</text>
+  <text x="240" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">5</text>
+  <text x="300" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">6</text>
+  <text x="360" y="222" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">7</text>
+  <text x="210" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#2d3748">V_giriş (V)</text>
+
+  
+  <line x1="20" y1="264" x2="40" y2="264" stroke="#1d5bbf" stroke-width="3" />
+  <text x="46" y="269" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1a202c">LDO: V_do = 0,3 V</text>
+  <line x1="196" y1="264" x2="216" y2="264" stroke="#c9581a" stroke-width="3" />
+  <text x="222" y="269" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1a202c">Standart: 2,0 V</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245">
+  <rect x="0" y="0" width="400" height="245" fill="#ffffff" />
+  <title>Ölçülen geçici akım darbesi grafiği</title>
+  <desc>Zaman ekseninde yaklaşık 8 µs anında %100 tepe akıma ulaşan ve yaklaşık 20 µs anında tepe değerin %50'sine düşen tek yönlü akım darbesi grafiği.</desc>
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Ölçülen geçici akım darbesi</text>
+  <path d="M 68 194 C 92 186, 114 72, 140 68 C 168 65, 202 104, 244 131 C 284 157, 318 178, 356 188 L 356 194 Z" fill="#dbeafe" opacity="0.6" />
+  <line x1="68" y1="194" x2="68" y2="48" stroke="#334155" stroke-width="2" />
+  <polygon points="68,42 63,52 73,52" fill="#334155" />
+  <line x1="68" y1="194" x2="378" y2="194" stroke="#334155" stroke-width="2" />
+  <polygon points="384,194 374,189 374,199" fill="#334155" />
+  <line x1="68" y1="68" x2="140" y2="68" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="140" y1="68" x2="140" y2="194" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="68" y1="131" x2="244" y2="131" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="244" y1="131" x2="244" y2="194" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4" />
+  <path d="M 68 194 C 92 186, 114 72, 140 68 C 168 65, 202 104, 244 131 C 284 157, 318 178, 356 188" fill="none" stroke="#1d4ed8" stroke-width="3" />
+  <circle cx="140" cy="68" r="5" fill="#1d4ed8" />
+  <circle cx="244" cy="131" r="5" fill="#0f172a" />
+  <text x="60" y="73" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">%100</text>
+  <text x="60" y="136" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">%50</text>
+  <text x="60" y="198" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="154" y="66" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Tepe (%100)</text>
+  <text x="254" y="126" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Yarı değer</text>
+  <text x="140" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">8 µs</text>
+  <text x="244" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">20 µs</text>
+  <text x="378" y="218" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#334155">t</text>
+</svg>

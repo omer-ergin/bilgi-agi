@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.70',
+    tarih: '2026-12-16',
+    baslik: '21 yeni ders',
+    maddeler: [
+      'Sensörler ve ölçüm: sıcaklık sensörleri, basınç ve akış sensörleri, iki nokta kalibrasyon, örnekleme teoremi ve aliasing, RC alçak geçiren filtre, yazılım filtreleri, sinyal kaydetme ve çizdirme, ölçüm belirsizliği.',
+      'Elektronik ve malzeme: regülatör türleri, seviye dönüştürme, Zener, çığ ve TVS, GaN ve SiC, hücreleri seri ve paralel bağlama, konformal kaplama, kontak ve konnektör kaplamaları, sıvı metaller, ısı aktarımının üç yolu.',
+      'Git ve diğerleri: Git çakışma ve stash, GitHub ile çalışma, RFID okuma mesafesini etkileyenler, iletken iplik ve dikiş.',
+      'Yeni sürüm inerken alt şeritte küçük bir yükleme çizgisi görünür; bitince Yenile düğmesi çıkar.',
+    ],
+  },
+  {
     no: '1.69',
     tarih: '2026-12-16',
     baslik: '26 yeni ders',

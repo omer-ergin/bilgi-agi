@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245">
+  <rect width="400" height="245" fill="#ffffff" />
+  <title>Anti-aliasing filtresi, geçiş bandı ve Nyquist katlaması</title>
+  <desc>Frekans ekseninde 0 ile fmax arasındaki yararlı sinyal bandını, fN = fs/2 etrafındaki katlama yansımasını ve analog alçak geçiren filtrenin kademeli geçiş bandını gösteren şema.</desc>
+
+  
+  <line x1="18" y1="22" x2="44" y2="22" stroke="#1b9e77" stroke-width="3" />
+  <text x="52" y="27" font-family="sans-serif" font-size="14" fill="#222222">Analog filtre</text>
+
+  <line x1="182" y1="22" x2="208" y2="22" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="5,3" />
+  <text x="216" y="27" font-family="sans-serif" font-size="14" fill="#222222">Örtüşme katlaması</text>
+
+  
+  <rect x="44" y="75" width="66" height="110" fill="#e6f0fa" />
+  <text x="77" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f4e79">Sinyal</text>
+
+  
+  <line x1="44" y1="185" x2="376" y2="185" stroke="#444444" stroke-width="1.5" />
+  <line x1="44" y1="62" x2="44" y2="185" stroke="#444444" stroke-width="1.5" />
+
+  
+  <text x="36" y="80" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">1</text>
+  <text x="36" y="189" text-anchor="end" font-family="sans-serif" font-size="14" fill="#444444">0</text>
+
+  
+  <line x1="205" y1="56" x2="205" y2="185" stroke="#666666" stroke-width="1.5" stroke-dasharray="5,4" />
+
+  
+  <path d="M 44 75 L 98 75 C 142 75, 165 112, 205 142 C 245 170, 290 179, 366 182" fill="none" stroke="#1b9e77" stroke-width="3" />
+
+  
+  <rect x="155" y="156" width="102" height="20" fill="#ffffff" />
+  <text x="206" y="171" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b7a5a">Geçiş bandı</text>
+
+  
+  <line x1="322" y1="185" x2="322" y2="96" stroke="#c0392b" stroke-width="3" />
+  <line x1="88" y1="185" x2="88" y2="118" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="4,3" />
+  <path d="M 320 92 Q 205 32 92 108" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="5,3" />
+  <polygon points="88,112 99,109 93,100" fill="#c0392b" />
+  <text x="328" y="92" font-family="sans-serif" font-size="14" fill="#c0392b">Parazit</text>
+
+  
+  <text x="44" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">0</text>
+  <text x="110" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">fmax</text>
+  <text x="205" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">fN</text>
+  <text x="366" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">fs</text>
+  <text x="205" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">Frekans</text>
+</svg>

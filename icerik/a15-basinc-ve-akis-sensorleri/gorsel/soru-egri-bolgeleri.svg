@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff" />
+  <title>Debi–fark basıncı eğrisinde A ve B bölgeleri</title>
+  <desc>Yatay eksen normalize fark basıncı, dikey eksen normalize debidir. Sıfırdan başlayıp sağa doğru yataylaşan karekök eğrisi üzerinde eşit yatay genişlikte iki bölge işaretlenmiştir: B bölgesi sol alt dik kesimde (%2 ile %12 ΔP arası), A bölgesi sağ üst yatık kesimde (%70 ile %80 ΔP arası) yer alır.</desc>
+
+  <text x="16" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Debi (Q/Q_maks)</text>
+
+  
+  <rect x="68" y="44" width="30" height="162" fill="#fee2e2" />
+  <rect x="272" y="44" width="30" height="162" fill="#dbeafe" />
+
+  
+  <line x1="62" y1="183.4" x2="68" y2="183.4" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2" />
+  <line x1="62" y1="150.6" x2="98" y2="150.6" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2" />
+  <line x1="62" y1="72.1" x2="272" y2="72.1" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="3,2" />
+  <line x1="62" y1="62.9" x2="302" y2="62.9" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="3,2" />
+
+  
+  <line x1="56" y1="150.6" x2="56" y2="183.4" stroke="#b91c1c" stroke-width="4" />
+  <line x1="56" y1="62.9" x2="56" y2="72.1" stroke="#1d4ed8" stroke-width="4" />
+
+  
+  <line x1="62" y1="44" x2="62" y2="206" stroke="#334155" stroke-width="2" />
+  <line x1="62" y1="206" x2="366" y2="206" stroke="#334155" stroke-width="2" />
+
+  
+  <polyline points="62,206 68,183.4 80,166.8 98,150.6 137,126 182,104.8 242,82.1 272,72.1 302,62.9 362,46" fill="none" stroke="#0f766e" stroke-width="3" />
+
+  
+  <text x="83" y="108" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#b91c1c">B</text>
+  <text x="287" y="132" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">A</text>
+
+  
+  <text x="83" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">ΔP</text>
+  <text x="287" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d4ed8">ΔP</text>
+
+  <text x="214" y="244" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Fark basıncı (ΔP/ΔP_maks)</text>
+</svg>
