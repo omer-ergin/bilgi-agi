@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.68',
+    tarih: '2026-12-16',
+    baslik: '26 yeni ders',
+    maddeler: [
+      'Elektronik: lityum pil temelleri, seramik kondansatör sınıfları, sinyal üreteci, diyot aileleri, LC rezonans, röle kontağında ark, buton ve debounce.',
+      'Bilgisayar ve ağ: TCP ve UDP, veri hızı birimleri ve darboğaz, DRAM aileleri, bulut temeli, HTTPS, tanımadığın kod tabanına girme.',
+      'Düşünme ve çalışma: taban oranı yanılgısı, seçilim yanlılığı, ortalamaya dönüş, insan hatasını önleme, teknik sunum, devir notu, tela ile sabitleme.',
+      'İş ve girişim: başa baş adedi, ilk müşteri ve pilot, iş modeli kanvası, önceliklendirme, pazar ve rakip analizi, devam et ya da bırak.',
+    ],
+  },
+  {
     no: '1.67',
     tarih: '2026-12-15',
     baslik: '14 ders yenilendi',

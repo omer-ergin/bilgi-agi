@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 436" width="400" height="436">
+  <rect width="400" height="436" fill="#ffffff" />
+  <title>Akıllı sulama vanası taslak iş modeli kanvası</title>
+  <desc>Dokuz kutulu taslak kanvas. Değer önerisi: Akıllı sulama vanası, uzaktan kontrol. Kilit ortaklar: Kargo firması. Kilit faaliyet: Kart dizgi, yazılım. Kilit kaynak: Gömülü ekip. Müşteri kesimi: Küçük çiftçiler. Kanal: Saha satış ekibi. Müşteri ilişkisi: Yerinde kurulum. Maliyet yapısı: Parça ve saha ekibi. Gelir akışları: Tek seferlik 900 TL.</desc>
+
+  
+  <rect x="16" y="16" width="368" height="60" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2" />
+  <text x="200" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a365d">Değer önerisi</text>
+  <text x="200" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2c5282">Akıllı sulama vanası (uzaktan kontrol)</text>
+
+  
+  <rect x="16" y="92" width="178" height="62" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="105" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kilit ortaklar</text>
+  <text x="105" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Kargo firması</text>
+
+  <rect x="16" y="164" width="178" height="62" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="105" y="188" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kilit faaliyet</text>
+  <text x="105" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Kart dizgi, yazılım</text>
+
+  <rect x="16" y="236" width="178" height="62" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="105" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kilit kaynak</text>
+  <text x="105" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Gömülü ekip</text>
+
+  
+  <rect x="206" y="92" width="178" height="62" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="295" y="116" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Müşteri kesimi</text>
+  <text x="295" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Küçük çiftçiler</text>
+
+  <rect x="206" y="164" width="178" height="62" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="295" y="188" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kanal</text>
+  <text x="295" y="210" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Saha satış ekibi</text>
+
+  <rect x="206" y="236" width="178" height="62" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5" />
+  <text x="295" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Müşteri ilişkisi</text>
+  <text x="295" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Yerinde kurulum</text>
+
+  
+  <rect x="16" y="318" width="178" height="68" rx="8" fill="#fff5f5" stroke="#c53030" stroke-width="2" />
+  <text x="105" y="344" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9b2c2c">Maliyet yapısı</text>
+  <text x="105" y="368" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9b2c2c">Parça + saha ekibi</text>
+
+  <rect x="206" y="318" width="178" height="68" rx="8" fill="#f0fff4" stroke="#2f855a" stroke-width="2" />
+  <text x="295" y="344" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#22543d">Gelir akışları</text>
+  <text x="295" y="368" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#22543d">Tek seferlik 900 TL</text>
+
+  <text x="200" y="416" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Vaka: Sulama vanası taslak kanvası</text>
+</svg>

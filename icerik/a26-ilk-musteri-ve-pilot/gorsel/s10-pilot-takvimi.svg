@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356" role="img">
+  <title>Fabrika Pilotu 16 Haftalık Akış</title>
+  <desc>Ücretin olmadığı ve başarı eşiğinin yazılı olmadığı bir fabrika pilotunun 16 haftalık akışı. Hafta 1: açık süreyle 2 ünite kuruldu. Hafta 5: müşteri ek rapor ekranı istedi. Hafta 9: eski PLC için özel ek yazıldı. Hafta 13: başka hatta 2 ünite eklendi. Hafta 16: satın alma ile ilk görüşme yapıldı.</desc>
+  <rect width="400" height="356" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Fabrika Pilotu: 16 Haftalık Akış</text>
+  <text x="200" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Ücret: Yok | Başarı eşiği: Yazılı değil</text>
+
+  <line x1="38" y1="88" x2="38" y2="312" stroke="#94a3b8" stroke-width="2.5" />
+
+  <circle cx="38" cy="88" r="7" fill="#2563eb" />
+  <rect x="58" y="68" width="326" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+  <text x="70" y="93" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Hafta 1: 2 ünite kuruldu (süre açık)</text>
+
+  <circle cx="38" cy="144" r="7" fill="#2563eb" />
+  <rect x="58" y="124" width="326" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+  <text x="70" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Hafta 5: Müşteri ek rapor ekranı istedi</text>
+
+  <circle cx="38" cy="200" r="7" fill="#2563eb" />
+  <rect x="58" y="180" width="326" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+  <text x="70" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Hafta 9: Eski PLC için özel ek yazıldı</text>
+
+  <circle cx="38" cy="256" r="7" fill="#2563eb" />
+  <rect x="58" y="236" width="326" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+  <text x="70" y="261" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Hafta 13: Başka hatta 2 ünite eklendi</text>
+
+  <circle cx="38" cy="312" r="7" fill="#2563eb" />
+  <rect x="58" y="292" width="326" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" />
+  <text x="70" y="317" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Hafta 16: Satın alma ile ilk görüşme</text>
+</svg>

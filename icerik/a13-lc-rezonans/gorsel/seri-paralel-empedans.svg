@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225">
+  <rect width="400" height="225" fill="#ffffff" />
+  <title>Seri ve paralel RLC devrelerinin rezonanstaki empedans karşılaştırması</title>
+  <desc>İki yan yana grafik gösterilmiştir. Soldaki Seri RLC grafiğinde empedans büyüklüğü |Z|, f₀ frekansında en küçük değer olan R_s noktasına iner. Sağdaki Paralel RLC grafiğinde |Z|, f₀ frekansında en büyük değer olan R_p tepesine çıkar.</desc>
+
+  <rect x="10" y="10" width="184" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="102" y="34" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Seri RLC</text>
+
+  <line x1="42" y1="160" x2="42" y2="52" stroke="#1e293b" stroke-width="1.8" />
+  <line x1="42" y1="160" x2="178" y2="160" stroke="#1e293b" stroke-width="1.8" />
+  <text x="27" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">|Z|</text>
+  <text x="178" y="178" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">f</text>
+
+  <path d="M 48 64 C 76 74, 92 144, 110 144 C 128 144, 144 74, 172 64" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+  <line x1="110" y1="144" x2="110" y2="160" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="42" y1="144" x2="110" y2="144" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" />
+  <circle cx="110" cy="144" r="3.8" fill="#1d4ed8" />
+
+  <text x="64" y="138" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">R_s</text>
+  <text x="110" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">f₀</text>
+  <text x="102" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">f₀'da en küçük |Z|</text>
+
+  <rect x="206" y="10" width="184" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="298" y="34" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Paralel RLC</text>
+
+  <line x1="238" y1="160" x2="238" y2="52" stroke="#1e293b" stroke-width="1.8" />
+  <line x1="238" y1="160" x2="374" y2="160" stroke="#1e293b" stroke-width="1.8" />
+  <text x="223" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">|Z|</text>
+  <text x="374" y="178" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">f</text>
+
+  <path d="M 244 146 C 272 138, 288 66, 306 66 C 324 66, 340 138, 368 146" fill="none" stroke="#0f766e" stroke-width="2.6" />
+  <line x1="306" y1="66" x2="306" y2="160" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="238" y1="66" x2="306" y2="66" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" />
+  <circle cx="306" cy="66" r="3.8" fill="#0f766e" />
+
+  <text x="256" y="84" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">R_p</text>
+  <text x="306" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">f₀</text>
+  <text x="298" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">f₀'da en büyük |Z|</text>
+</svg>

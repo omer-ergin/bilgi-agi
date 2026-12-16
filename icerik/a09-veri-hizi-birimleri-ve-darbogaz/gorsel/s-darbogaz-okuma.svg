@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <title>Dört halkalı veri toplama zinciri</title>
+  <desc>Yukarıdan aşağıya seri bağlı dört halka: Sensör modülü 550 MB/s, USB bağlantısı 5 Gb/s 8b/10b, PCIe ara köprü x1 8 GT/s 128b/130b ve Hedef depolama 6 Gb/s 8b/10b. Tüm birimler onluk tabandadır.</desc>
+  <rect width="400" height="264" fill="#ffffff" />
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Veri toplama zinciri (onluk taban)</text>
+
+  <rect x="20" y="40" width="360" height="42" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="34" y="66" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sensör modülü</text>
+  <text x="366" y="66" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">550 MB/s</text>
+
+  <line x1="200" y1="82" x2="200" y2="94" stroke="#334155" stroke-width="2" />
+  <polygon points="195,91 205,91 200,97" fill="#334155" />
+
+  <rect x="20" y="98" width="360" height="42" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="34" y="124" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">USB bağlantısı</text>
+  <text x="366" y="124" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">5 Gb/s (8b/10b)</text>
+
+  <line x1="200" y1="140" x2="200" y2="152" stroke="#334155" stroke-width="2" />
+  <polygon points="195,149 205,149 200,155" fill="#334155" />
+
+  <rect x="20" y="156" width="360" height="42" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="34" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">PCIe ara köprü</text>
+  <text x="366" y="182" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">x1, 8 GT/s (128b/130b)</text>
+
+  <line x1="200" y1="198" x2="200" y2="210" stroke="#334155" stroke-width="2" />
+  <polygon points="195,207 205,207 200,213" fill="#334155" />
+
+  <rect x="20" y="214" width="360" height="42" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
+  <text x="34" y="240" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Hedef depolama</text>
+  <text x="366" y="240" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">6 Gb/s (8b/10b)</text>
+</svg>

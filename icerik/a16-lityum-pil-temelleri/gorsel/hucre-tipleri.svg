@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-labelledby="t1 d1">
+  <rect x="0" y="0" width="400" height="250" fill="#ffffff"/>
+  <title id="t1">Silindirik Li-ion ve LiPo kese hücre karşılaştırması</title>
+  <desc id="d1">Solda sert metal silindir kılıflı 18650 tipi Li-ion hücre, sağda ince alüminyum laminasyonlu esnek folyo kılıflı LiPo kese hücre ve temel yapı farkları gösterilir.</desc>
+
+  <!-- Sol kart: Silindirik Li-ion -->
+  <rect x="14" y="14" width="178" height="222" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="103" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Silindirik Li-ion</text>
+
+  <!-- Silindirik hücre çizimi -->
+  <rect x="86" y="50" width="34" height="9" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+  <rect x="68" y="59" width="70" height="92" rx="6" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.8"/>
+  <rect x="74" y="65" width="10" height="80" rx="3" fill="#60a5fa" opacity="0.45"/>
+  <text x="103" y="84" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#ffffff">+</text>
+  <text x="103" y="112" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#e0f2fe">18650</text>
+  <text x="103" y="142" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#ffffff">−</text>
+
+  <!-- Sol özellikler -->
+  <text x="103" y="175" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Sert metal kılıf</text>
+  <text x="103" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Standart boyut</text>
+  <text x="103" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Yüksek dayanım</text>
+
+  <!-- Sağ kart: LiPo kese hücre -->
+  <rect x="208" y="14" width="178" height="222" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="297" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">LiPo kese hücre</text>
+
+  <!-- Kese hücre çizimi -->
+  <rect x="275" y="48" width="10" height="18" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+  <rect x="309" y="48" width="10" height="18" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+  <rect x="255" y="65" width="84" height="86" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+  <rect x="263" y="72" width="68" height="72" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="255" y1="74" x2="339" y2="74" stroke="#f59e0b" stroke-width="4" opacity="0.75"/>
+  <text x="280" y="96" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#b91c1c">+</text>
+  <text x="314" y="96" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">−</text>
+  <text x="297" y="124" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Folyo</text>
+
+  <!-- Sağ özellikler -->
+  <text x="297" y="175" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">İnce folyo kılıf</text>
+  <text x="297" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Özel ince form</text>
+  <text x="297" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Delinmeye hassas</text>
+</svg>

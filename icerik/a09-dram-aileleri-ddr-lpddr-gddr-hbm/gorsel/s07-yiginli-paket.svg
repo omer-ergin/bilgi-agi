@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256" width="400" height="256">
+  <rect width="400" height="256" fill="#ffffff" />
+  <title>Ortak pakette yan yana işlemci ve dikey bellek katmanları kesiti</title>
+  <desc>Kesikli çizgiyle gösterilen tek paket sınırının içinde altta taşıyıcı altlık, üstünde ortak ara katman yer alır. Ortak ara katmanın solunda işlemci zarı, sağında ise üst üste dizilmiş dört bellek katmanı bulunur ve iki blok ara katman üzerinden kısa yoğun paralel hatlarla birbirine bağlanır.</desc>
+
+  <rect x="18" y="16" width="364" height="200" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8" stroke-dasharray="6,4" />
+  <text x="32" y="38" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">Tek paket sınırı</text>
+
+  
+  <rect x="34" y="178" width="332" height="24" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2" />
+  <text x="200" y="195" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Taşıyıcı altlık</text>
+
+  
+  <rect x="44" y="148" width="312" height="26" rx="3" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5" />
+  <text x="200" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#312e81">Ortak ara katman</text>
+
+  
+  <rect x="58" y="68" width="112" height="78" rx="4" fill="#1e3a8a" />
+  <text x="114" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">İşlemci</text>
+  <text x="114" y="122" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">zarı</text>
+
+  
+  <line x1="170" y1="138" x2="224" y2="138" stroke="#4f46e5" stroke-width="2" />
+  <line x1="170" y1="143" x2="224" y2="143" stroke="#4f46e5" stroke-width="2" />
+  <line x1="170" y1="148" x2="224" y2="148" stroke="#4f46e5" stroke-width="2" />
+
+  
+  <text x="282" y="58" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#5b21b6">4 dikey katman</text>
+  <rect x="224" y="68" width="116" height="16" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.2" />
+  <rect x="224" y="88" width="116" height="16" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.2" />
+  <rect x="224" y="108" width="116" height="16" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.2" />
+  <rect x="224" y="128" width="116" height="16" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.2" />
+
+  
+  <line x1="254" y1="84" x2="254" y2="148" stroke="#ddd6fe" stroke-width="2.5" />
+  <line x1="282" y1="84" x2="282" y2="148" stroke="#ddd6fe" stroke-width="2.5" />
+  <line x1="310" y1="84" x2="310" y2="148" stroke="#ddd6fe" stroke-width="2.5" />
+
+  <text x="200" y="240" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Kısa ve yoğun paralel bağlantılar</text>
+</svg>

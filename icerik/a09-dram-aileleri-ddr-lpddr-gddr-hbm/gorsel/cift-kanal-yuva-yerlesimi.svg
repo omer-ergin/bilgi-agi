@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" width="400" height="316">
+  <rect width="400" height="316" fill="#ffffff"/>
+  <title>Tek kanal ve çift kanal bellek yuva yerleşimi</title>
+  <desc>Üst bölümde iki modülün aynı kanaldaki A1 ve A2 yuvalarına takılmasıyla oluşan tek kanal çalışma, alt bölümde ise farklı kanallardaki A2 ve B2 yuvalarına takılmasıyla oluşan çift kanal çalışma gösterilmektedir.</desc>
+
+  <!-- Üst kutu: Tek kanal -->
+  <rect x="14" y="14" width="372" height="132" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Tek kanal (aynı kanalda iki modül)</text>
+
+  <rect x="28" y="54" width="84" height="60" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="70" y="90" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">CPU</text>
+
+  <line x1="112" y1="74" x2="176" y2="74" stroke="#1d4ed8" stroke-width="3"/>
+  <polygon points="176,69 184,74 176,79" fill="#1d4ed8"/>
+  <text x="146" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">1× yol</text>
+
+  <line x1="112" y1="98" x2="180" y2="98" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <rect x="188" y="54" width="36" height="58" rx="4" fill="#1d4ed8"/>
+  <text x="206" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">A1</text>
+
+  <rect x="234" y="54" width="36" height="58" rx="4" fill="#1d4ed8"/>
+  <text x="252" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">A2</text>
+
+  <rect x="280" y="54" width="36" height="58" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="298" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">B1</text>
+
+  <rect x="326" y="54" width="36" height="58" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="344" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">B2</text>
+
+  <text x="229" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Kanal A</text>
+  <text x="321" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Kanal B</text>
+
+  <!-- Alt kutu: Çift kanal -->
+  <rect x="14" y="158" width="372" height="144" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Çift kanal (iki kanalda eş yuvalar)</text>
+
+  <rect x="28" y="198" width="84" height="60" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="70" y="234" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">CPU</text>
+
+  <line x1="112" y1="216" x2="176" y2="216" stroke="#047857" stroke-width="3"/>
+  <polygon points="176,211 184,216 176,221" fill="#047857"/>
+  <line x1="112" y1="240" x2="176" y2="240" stroke="#047857" stroke-width="3"/>
+  <polygon points="176,235 184,240 176,245" fill="#047857"/>
+  <text x="146" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">2× yol</text>
+
+  <rect x="188" y="198" width="36" height="58" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="206" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">A1</text>
+
+  <rect x="234" y="198" width="36" height="58" rx="4" fill="#047857"/>
+  <text x="252" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">A2</text>
+
+  <rect x="280" y="198" width="36" height="58" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="298" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">B1</text>
+
+  <rect x="326" y="198" width="36" height="58" rx="4" fill="#047857"/>
+  <text x="344" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">B2</text>
+
+  <text x="229" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">Kanal A</text>
+  <text x="321" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">Kanal B</text>
+
+  <text x="28" y="294" font-family="sans-serif" font-size="14" fill="#475569">Yuva sırası anakart kılavuzundan bakılır.</text>
+</svg>
+

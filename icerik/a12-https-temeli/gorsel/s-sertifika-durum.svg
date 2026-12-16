@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#ffffff" />
+  <title>Tarayıcı bağlantı penceresi</title>
+  <desc>Tarayıcı adres çubuğunda https://ornek-kurum-destek.test yazmaktadır. Bağlantı bilgisi kutusunda dört satır görünür: Şifreleme TLS etkin, Sertifika ornek-kurum-destek.test, Durum Geçerli ve imzalı, Tarayıcı uyarısı Yok.</desc>
+
+  <rect x="18" y="18" width="364" height="42" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="34" y="44" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">https://ornek-kurum-destek.test</text>
+
+  <rect x="18" y="74" width="364" height="148" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="34" y="100" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Bağlantı bilgisi</text>
+  <text x="34" y="128" font-family="sans-serif" font-size="14" fill="#334155">Şifreleme: TLS etkin</text>
+  <text x="34" y="154" font-family="sans-serif" font-size="14" fill="#334155">Sertifika: ornek-kurum-destek.test</text>
+  <text x="34" y="180" font-family="sans-serif" font-size="14" fill="#15803d">Durum: Geçerli ve imzalı</text>
+  <text x="34" y="206" font-family="sans-serif" font-size="14" fill="#15803d">Tarayıcı uyarısı: Yok</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>Osiloskop ekranında sinüs dalgası ölçümü</title>
+  <desc>6 dikey ve 8 yatay kareden oluşan osiloskop ekranı. Dikey ölçek 2 V/kare, yatay ölçek 500 µs/kare, kuplaj DC. 0 V referans çizgisi alttan ikinci çizgide işaretlidir. Sinüs dalgası 0 V çizgisinin 3 kare yukarısına çıkıp 1 kare aşağısına inmektedir.</desc>
+
+  
+  <rect x="68" y="20" width="304" height="180" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+
+  
+  <line x1="106" y1="20" x2="106" y2="200" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="144" y1="20" x2="144" y2="200" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="182" y1="20" x2="182" y2="200" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="220" y1="20" x2="220" y2="200" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="258" y1="20" x2="258" y2="200" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="296" y1="20" x2="296" y2="200" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="334" y1="20" x2="334" y2="200" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <line x1="68" y1="50" x2="372" y2="50" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="68" y1="80" x2="372" y2="80" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="68" y1="110" x2="372" y2="110" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="68" y1="140" x2="372" y2="140" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 3" />
+  <line x1="68" y1="170" x2="372" y2="170" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <text x="16" y="145" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">0 V</text>
+  <polygon points="50,135 62,140 50,145" fill="#0f172a" />
+
+  
+  <polyline fill="none" stroke="#0284c7" stroke-width="3" points="68.0,110.0 77.5,87.0 87.0,67.6 96.5,54.6 106.0,50.0 115.5,54.6 125.0,67.6 134.5,87.0 144.0,110.0 153.5,133.0 163.0,152.4 172.5,165.4 182.0,170.0 191.5,165.4 201.0,152.4 210.5,133.0 220.0,110.0 229.5,87.0 239.0,67.6 248.5,54.6 258.0,50.0 267.5,54.6 277.0,67.6 286.5,87.0 296.0,110.0 305.5,133.0 315.0,152.4 324.5,165.4 334.0,170.0 343.5,165.4 353.0,152.4 362.5,133.0 372.0,110.0" />
+
+  
+  <rect x="68" y="214" width="304" height="34" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <text x="220" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">2 V/kare   500 µs/kare   DC</text>
+</svg>

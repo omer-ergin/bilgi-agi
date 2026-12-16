@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 324" width="400" height="324" role="img" aria-labelledby="t1 d1">
+  <title id="t1">TCP ve UDP paket akışı karşılaştırması</title>
+  <desc id="d1">Solda TCP üçlü el sıkışma ile bağlantıyı kurar, Veri 2 kaybolunca yeniden yollar. Sağda UDP el sıkışma yapmadan Paket 1'i yollar, Paket 2 kaybolsa da beklemeden Paket 3 ile devam eder.</desc>
+  <rect width="400" height="324" fill="#ffffff"/>
+
+  <!-- Sol panel: TCP -->
+  <rect x="8" y="8" width="188" height="308" rx="8" fill="#f4f8fd" stroke="#2b5f9e" stroke-width="1.5"/>
+  <text x="102" y="30" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1b4273">TCP (bağlantılı)</text>
+
+  <!-- TCP lifelines -->
+  <text x="44" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222222">İstemci</text>
+  <text x="160" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222222">Sunucu</text>
+  <line x1="44" y1="62" x2="44" y2="274" stroke="#6c8eb8" stroke-width="2"/>
+  <line x1="160" y1="62" x2="160" y2="274" stroke="#6c8eb8" stroke-width="2"/>
+
+  <!-- Handshake -->
+  <line x1="48" y1="84" x2="152" y2="92" stroke="#2b5f9e" stroke-width="2"/>
+  <polygon points="156,92 146,87 146,97" fill="#2b5f9e"/>
+  <text x="102" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b4273">SYN</text>
+
+  <line x1="156" y1="112" x2="52" y2="120" stroke="#2b5f9e" stroke-width="2"/>
+  <polygon points="48,120 58,115 58,125" fill="#2b5f9e"/>
+  <text x="102" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b4273">SYN-ACK</text>
+
+  <line x1="48" y1="140" x2="152" y2="148" stroke="#2b5f9e" stroke-width="2"/>
+  <polygon points="156,148 146,143 146,153" fill="#2b5f9e"/>
+  <text x="102" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b4273">ACK</text>
+
+  <!-- TCP Veri 1 -->
+  <line x1="48" y1="176" x2="152" y2="184" stroke="#1e7e4f" stroke-width="2"/>
+  <polygon points="156,184 146,179 146,189" fill="#1e7e4f"/>
+  <text x="102" y="174" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#145a38">Veri #1</text>
+
+  <!-- TCP Veri 2 kayıp -->
+  <line x1="48" y1="208" x2="108" y2="213" stroke="#c0392b" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="118" y="218" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c0392b">×</text>
+  <text x="86" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#a93226">Veri #2</text>
+
+  <!-- TCP Tekrar 2 -->
+  <line x1="48" y1="244" x2="152" y2="252" stroke="#1e7e4f" stroke-width="2"/>
+  <polygon points="156,252 146,247 146,257" fill="#1e7e4f"/>
+  <text x="102" y="241" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#145a38">Tekrar #2</text>
+
+  <rect x="20" y="280" width="164" height="26" rx="5" fill="#dceafa"/>
+  <text x="102" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b4273">Sıralı, onaylı</text>
+
+  <!-- Sağ panel: UDP -->
+  <rect x="204" y="8" width="188" height="308" rx="8" fill="#fdf8f2" stroke="#b86b1b" stroke-width="1.5"/>
+  <text x="298" y="30" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#8a4c0e">UDP (bağlantısız)</text>
+
+  <!-- UDP lifelines -->
+  <text x="240" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222222">Kaynak</text>
+  <text x="356" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222222">Hedef</text>
+  <line x1="240" y1="62" x2="240" y2="274" stroke="#c9955d" stroke-width="2"/>
+  <line x1="356" y1="62" x2="356" y2="274" stroke="#c9955d" stroke-width="2"/>
+
+  <!-- No handshake badge -->
+  <rect x="242" y="72" width="112" height="24" rx="4" fill="#f7e6d0"/>
+  <text x="298" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7a4410">Kurulum yok</text>
+
+  <!-- UDP Paket 1 -->
+  <line x1="244" y1="126" x2="348" y2="134" stroke="#b86b1b" stroke-width="2"/>
+  <polygon points="352,134 342,129 342,139" fill="#b86b1b"/>
+  <text x="298" y="123" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7a4410">Paket #1</text>
+
+  <!-- UDP Paket 2 kayıp -->
+  <line x1="244" y1="168" x2="304" y2="173" stroke="#c0392b" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="314" y="178" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c0392b">×</text>
+  <text x="282" y="164" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#a93226">Paket #2</text>
+
+  <!-- UDP Paket 3 beklemeden -->
+  <line x1="244" y1="212" x2="348" y2="220" stroke="#b86b1b" stroke-width="2"/>
+  <polygon points="352,220 342,215 342,225" fill="#b86b1b"/>
+  <text x="298" y="209" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7a4410">Paket #3</text>
+
+  <text x="298" y="252" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#6b5239">Tekrar yok</text>
+
+  <rect x="216" y="280" width="164" height="26" rx="5" fill="#fae6cf"/>
+  <text x="298" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#8a4c0e">Hızlı, onay yok</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Soğumuş kupon kesit görünümü</title>
+  <desc>Soldaki Bölge A içinde tela ana kumaşa tam yapışık ve yapışkan liflere işlemiş durumda. Sağdaki kalın sert etiketin hemen yanındaki Bölge B içinde tela yukarı doğru eğimlenerek kumaştan ayrık duruyor; arada boşluk var ve yapışkan noktalar yuvarlak biçimini koruyor. Ana kumaşın dış yüzü temiz.</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">Soğumuş kupon kesit görünümü</text>
+
+  <text x="84" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#2d3748">Bölge A</text>
+  <line x1="84" y1="62" x2="84" y2="124" stroke="#718096" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  <text x="184" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#2d3748">Bölge B</text>
+  <line x1="184" y1="62" x2="184" y2="112" stroke="#718096" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  <rect x="24" y="154" width="352" height="32" rx="3" fill="#e6fffa" stroke="#2c7a7b" stroke-width="1.5" />
+  <text x="200" y="175" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#234e52">Ana kumaş (dış yüz temiz)</text>
+
+  <rect x="234" y="114" width="114" height="40" rx="3" fill="#e9d8fd" stroke="#6b46c1" stroke-width="1.5" />
+  <text x="291" y="139" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#553c9a">Sert etiket</text>
+
+  <polygon points="24,136 142,136 234,96 364,96 364,114 234,114 142,154 24,154" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.5" />
+
+  <path d="M32,154 Q46,164 60,154 Q74,164 88,154 Q102,164 116,154 Q130,164 140,154" fill="none" stroke="#2b6cb0" stroke-width="4" />
+
+  <circle cx="162" cy="150" r="3.5" fill="#2b6cb0" />
+  <circle cx="182" cy="141" r="3.5" fill="#2b6cb0" />
+  <circle cx="202" cy="132" r="3.5" fill="#2b6cb0" />
+  <circle cx="220" cy="124" r="3.5" fill="#2b6cb0" />
+
+  <text x="200" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Üst katman: tela  |  Dış yüzde sızma yok</text>
+  <text x="200" y="236" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Bölge B içinde kumaşla arada boşluk var.</text>
+</svg>

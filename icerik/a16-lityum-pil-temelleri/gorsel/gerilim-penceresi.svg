@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-labelledby="t3 d3">
+  <rect x="0" y="0" width="400" height="260" fill="#ffffff"/>
+  <title id="t3">Standart tek Li-ion veya LiPo hücrenin deşarj gerilim penceresi</title>
+  <desc id="d3">Yaygın kobalt veya NMC tabanlı tek bir lityum hücrenin 4,2 V tam dolu düzeyinden 3,6–3,7 V nominal bölge üzerinden 3,0–2,5 V kesme eşiğine doğru eğimli deşarj grafiği.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Tek hücre gerilim penceresi (LCO / NMC)</text>
+
+  <!-- Nominal bant (3,7 V -> y=94, 3,6 V -> y=102; görsel netlik için 3,55-3,75 V hafif vurgulu) -->
+  <rect x="64" y="90" width="314" height="18" fill="#dbeafe" opacity="0.75"/>
+
+  <!-- Kesme bölgesi (3,0 V -> y=150, 2,5 V -> y=190) -->
+  <rect x="64" y="150" width="314" height="40" fill="#fee2e2" opacity="0.65"/>
+
+  <!-- Yatay referans çizgileri -->
+  <line x1="64" y1="54" x2="378" y2="54" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="64" y1="98" x2="378" y2="98" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="64" y1="150" x2="378" y2="150" stroke="#fca5a5" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Eksenler -->
+  <line x1="64" y1="42" x2="64" y2="196" stroke="#334155" stroke-width="1.8"/>
+  <line x1="64" y1="196" x2="380" y2="196" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Y ekseni etiketleri -->
+  <text x="56" y="59" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">4,2 V</text>
+  <text x="56" y="103" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">3,7 V</text>
+  <text x="56" y="155" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b91c1c">3,0 V</text>
+  <text x="56" y="195" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#7f1d1d">2,5 V</text>
+
+  <!-- Deşarj eğrisi -->
+  <path d="M 68 54 C 95 72, 118 86, 160 92 C 215 99, 275 104, 315 118 C 338 128, 348 148, 360 190" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- İşaret noktaları -->
+  <circle cx="68" cy="54" r="4.5" fill="#0f766e"/>
+  <circle cx="215" cy="98" r="4.5" fill="#1d4ed8"/>
+  <circle cx="350" cy="150" r="4.5" fill="#b91c1c"/>
+
+  <!-- Grafiğin içi etiketler -->
+  <text x="82" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Tam dolu: 4,2 V</text>
+  <text x="195" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Nominal: 3,6–3,7 V</text>
+  <text x="80" y="176" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Kesme bölgesi: 2,5–3,0 V</text>
+
+  <!-- X ekseni etiketi ve alt not -->
+  <text x="222" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Deşarj ilerleyişi (Dolu → Boş)</text>
+  <text x="200" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">LiFePO4 daha düşüktür: 3,2–3,3 V / 3,65 V</text>
+</svg>

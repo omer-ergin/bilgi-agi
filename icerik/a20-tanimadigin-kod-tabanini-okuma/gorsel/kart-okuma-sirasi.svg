@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356">
+  <rect width="400" height="356" fill="#ffffff" />
+  <title>Şema ve kart okuma sırası: blok diyagram, besleme, saat ve sinyal yolu</title>
+  <desc>Bir gömülü kart şemasında okuma sırasını gösteren diyagram: 1. Blok diyagram, 2. Güç girişi ve regülatörden 3,3 V besleme hatları, 3. Kristalden MCU'ya saat sinyali, 4. Sensörden MCU üzerinden çıkışa tek sinyal yolu.</desc>
+  <defs>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+    </marker>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
+    </marker>
+  </defs>
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Şema ve kart okuma sırası</text>
+
+  
+  <rect x="16" y="40" width="368" height="244" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="30" y="62" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">1. Blok diyagram</text>
+
+  
+  <rect x="30" y="76" width="94" height="42" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.8" />
+  <text x="77" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Güç (5 V)</text>
+
+  <line x1="124" y1="97" x2="150" y2="97" stroke="#b91c1c" stroke-width="2" marker-end="url(#m-red)" />
+
+  <rect x="154" y="76" width="98" height="42" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.8" />
+  <text x="203" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Regülatör</text>
+
+  
+  <line x1="203" y1="118" x2="203" y2="136" stroke="#b91c1c" stroke-width="2" />
+  <line x1="76" y1="136" x2="324" y2="136" stroke="#b91c1c" stroke-width="2" />
+  <line x1="76" y1="136" x2="76" y2="154" stroke="#b91c1c" stroke-width="2" marker-end="url(#m-red)" />
+  <line x1="203" y1="136" x2="203" y2="154" stroke="#b91c1c" stroke-width="2" marker-end="url(#m-red)" />
+  <line x1="324" y1="136" x2="324" y2="154" stroke="#b91c1c" stroke-width="2" marker-end="url(#m-red)" />
+  <text x="272" y="128" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">3,3 V</text>
+
+  
+  <rect x="30" y="158" width="92" height="44" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8" />
+  <text x="76" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Sensör</text>
+
+  <line x1="122" y1="180" x2="150" y2="180" stroke="#15803d" stroke-width="2.2" marker-end="url(#m-green)" />
+
+  <rect x="154" y="158" width="98" height="44" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+  <text x="203" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">MCU</text>
+
+  <line x1="252" y1="180" x2="274" y2="180" stroke="#15803d" stroke-width="2.2" marker-end="url(#m-green)" />
+
+  <rect x="278" y="158" width="92" height="44" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8" />
+  <text x="324" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#14532d">Çıkış</text>
+
+  
+  <rect x="131" y="230" width="144" height="40" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8" />
+  <text x="203" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Saat (Kristal)</text>
+
+  <line x1="203" y1="230" x2="203" y2="206" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#m-blue)" />
+
+  
+  <text x="24" y="312" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">1. Blok diyagram</text>
+  <text x="204" y="312" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">2. Besleme hatları</text>
+  <text x="24" y="338" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">3. Saat sinyali</text>
+  <text x="204" y="338" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">4. Tek sinyal yolu</text>
+</svg>

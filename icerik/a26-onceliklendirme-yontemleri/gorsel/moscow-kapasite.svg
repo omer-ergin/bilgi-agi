@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 328" width="400" height="328">
+  <rect width="400" height="328" fill="#ffffff" />
+  <title>Dengeli ve kırılgan MoSCoW sürüm kapasitesi planları</title>
+  <desc>Aynı kapasite sınırı içinde dengeli planın olmazsa olmaz, olmalı ve olsa iyi olur tamponlarına ayrıldığı; kırılgan planın neredeyse tamamen olmazsa olmaz işlerle dolduğu ve kapsam dışı işlerin altta olmayacaklar listesinde ayrıldığı şema.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Aynı kapasite, iki sürüm planı</text>
+
+  <text x="20" y="54" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Dengeli kapsam</text>
+  <text x="368" y="50" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#be123c">Kapasite sınırı</text>
+
+  <rect x="20" y="64" width="180" height="44" rx="4" fill="#0f766e" />
+  <text x="110" y="91" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">Olmazsa olmaz</text>
+
+  <rect x="200" y="64" width="84" height="44" fill="#2563eb" />
+  <text x="242" y="91" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">Olmalı</text>
+
+  <rect x="284" y="64" width="84" height="44" rx="4" fill="#d97706" />
+  <text x="326" y="83" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">Olsa iyi</text>
+  <text x="326" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">olur</text>
+
+  <text x="20" y="128" font-family="sans-serif" font-size="14" fill="#334155">Gecikmede "olsa iyi olur" çıkar, tarih korunur.</text>
+
+  <text x="20" y="156" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kırılgan kapsam</text>
+
+  <rect x="20" y="166" width="326" height="44" rx="4" fill="#0f766e" />
+  <text x="183" y="193" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">Olmazsa olmaz</text>
+
+  <rect x="346" y="166" width="22" height="44" rx="3" fill="#2563eb" />
+
+  <line x1="368" y1="56" x2="368" y2="218" stroke="#be123c" stroke-width="2" stroke-dasharray="6,4" />
+
+  <text x="20" y="232" font-family="sans-serif" font-size="14" fill="#334155">Tampon yok: tek aksaklık tarihi kırar.</text>
+
+  <rect x="20" y="252" width="360" height="58" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,4" />
+  <text x="200" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Bu sürümde olmayacak (kapsam dışı)</text>
+  <text x="200" y="297" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Yazılı olarak sonraki sürüme ayrıldı</text>
+</svg>

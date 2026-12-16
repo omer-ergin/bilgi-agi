@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 272" width="400" height="272">
+  <rect x="0" y="0" width="400" height="272" fill="#ffffff" />
+  <title>DC gerilime göre etkin kapasitans ve kasa boyutu etkisi</title>
+  <desc>Temsili grafikte uygulanan DC gerilim 0 V'tan 10 V'a çıkarken C0G etkin kapasitansını %100 düzeyinde korur. Büyük kasalı X7R 1206 orta düzeyde düşerken, aynı nominal değerdeki küçük kasalı X7R 0603 5 V civarında kapasitansının yarısından fazlasını kaybeder.</desc>
+
+  <text x="200" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">DC gerilime göre etkin sığa (temsili)</text>
+
+  
+  <line x1="26" y1="42" x2="46" y2="42" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="52" y="47" font-family="sans-serif" font-size="14" fill="#0f172a">C0G</text>
+
+  <line x1="112" y1="42" x2="132" y2="42" stroke="#0f766e" stroke-width="2.5" />
+  <text x="138" y="47" font-family="sans-serif" font-size="14" fill="#0f172a">X7R 1206</text>
+
+  <line x1="242" y1="42" x2="262" y2="42" stroke="#dc2626" stroke-width="2.5" />
+  <text x="268" y="47" font-family="sans-serif" font-size="14" fill="#0f172a">X7R 0603</text>
+
+  
+  <line x1="66" y1="102" x2="366" y2="102" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="66" y1="142" x2="366" y2="142" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="66" y1="182" x2="366" y2="182" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="216" y1="62" x2="216" y2="222" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4" />
+
+  
+  <line x1="66" y1="62" x2="66" y2="222" stroke="#334155" stroke-width="1.5" />
+  <line x1="66" y1="222" x2="366" y2="222" stroke="#334155" stroke-width="1.5" />
+
+  
+  <text x="58" y="67" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">%100</text>
+  <text x="58" y="107" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">%75</text>
+  <text x="58" y="147" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">%50</text>
+  <text x="58" y="187" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">%25</text>
+  <text x="58" y="227" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">%0</text>
+
+  
+  <text x="66" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="126" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">2</text>
+  <text x="186" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">4</text>
+  <text x="246" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">6</text>
+  <text x="306" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">8</text>
+  <text x="366" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">10</text>
+  <text x="216" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">Uygulanan DC gerilim (V)</text>
+
+  
+  
+  <line x1="66" y1="62" x2="366" y2="62" stroke="#1d4ed8" stroke-width="2.5" />
+  
+  <path d="M 66 62 C 136 66 216 80 366 118" fill="none" stroke="#0f766e" stroke-width="2.5" />
+  
+  <path d="M 66 62 C 122 76 168 128 216 146 C 266 165 316 177 366 184" fill="none" stroke="#dc2626" stroke-width="2.5" />
+
+  
+  <circle cx="216" cy="85" r="3.5" fill="#0f766e" />
+  <circle cx="216" cy="146" r="3.5" fill="#dc2626" />
+  <text x="224" y="212" font-family="sans-serif" font-size="14" fill="#475569">5 V hattı</text>
+</svg>

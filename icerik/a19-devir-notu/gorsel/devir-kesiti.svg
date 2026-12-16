@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" width="400" height="322">
+  <title>Proje boyunca belgelerin rolü</title>
+  <desc>Başlangıçtan teslime uzanan proje zaman çizgisinde README kalıcı rehber, haftalık rapor dönemsel özet, devir notu devir anındaki anlık kesit ve dokümantasyon paketi teslim aşamasındaki üretim ve onay belgeleri olarak gösterilir.</desc>
+
+  <rect width="400" height="322" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Proje boyunca belgelerin rolü</text>
+
+  <text x="20" y="48" text-anchor="start" font-family="sans-serif" font-size="14" fill="#475569">Başlangıç</text>
+  <text x="235" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Devir anı</text>
+  <text x="380" y="48" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">Teslim</text>
+
+  <line x1="20" y1="58" x2="374" y2="58" stroke="#64748b" stroke-width="2" />
+  <polygon points="374,53 384,58 374,63" fill="#64748b" />
+  <circle cx="235" cy="58" r="5" fill="#dc2626" />
+
+  <line x1="235" y1="63" x2="235" y2="308" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4" />
+
+  <rect x="20" y="74" width="360" height="44" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" />
+  <text x="36" y="101" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0c4a6e">README: Nasıl kurulur ve çalışır?</text>
+
+  <rect x="20" y="128" width="360" height="52" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <circle cx="52" cy="142" r="4" fill="#475569" />
+  <circle cx="106" cy="142" r="4" fill="#475569" />
+  <circle cx="160" cy="142" r="4" fill="#475569" />
+  <circle cx="214" cy="142" r="4" fill="#475569" />
+  <circle cx="310" cy="142" r="4" fill="#475569" />
+  <text x="36" y="167" font-family="sans-serif" font-size="14" fill="#334155">Haftalık rapor: Bu hafta ne oldu?</text>
+
+  <rect x="110" y="190" width="250" height="56" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="235" y="212" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Devir notu (anlık kesit)</text>
+  <text x="235" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Nerede kaldı, ilk adım ne?</text>
+
+  <rect x="130" y="256" width="250" height="52" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="255" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065f46">Dokümantasyon paketi</text>
+  <text x="255" y="296" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#064e3b">Üretim ve onay belgeleri</text>
+</svg>

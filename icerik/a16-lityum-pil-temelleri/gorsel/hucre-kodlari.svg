@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264" role="img" aria-labelledby="t2 d2">
+  <rect x="0" y="0" width="400" height="264" fill="#ffffff"/>
+  <title id="t2">Silindirik 18650 ve kese hücre 503040 boyut kodlarının okunması</title>
+  <desc id="d2">Üst bölümde 18650 kodunun 18 mm çap, 65 mm boy ve silindirik biçimi gösterdiği; alt bölümde 503040 kese hücre kodunun 5,0 mm kalınlık, 30 mm genişlik ve 40 mm boyu gösterdiği şemalaştırılır.</desc>
+
+  <!-- Üst bölüm: 18650 -->
+  <rect x="14" y="12" width="372" height="114" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Mini silindirik diyagram -->
+  <rect x="44" y="34" width="20" height="6" rx="1.5" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+  <rect x="34" y="40" width="40" height="68" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- Çap oku -->
+  <line x1="34" y1="26" x2="74" y2="26" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="34" y1="22" x2="34" y2="30" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="74" y1="22" x2="74" y2="30" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- Boy oku -->
+  <line x1="84" y1="40" x2="84" y2="108" stroke="#0f766e" stroke-width="1.6"/>
+  <line x1="80" y1="40" x2="88" y2="40" stroke="#0f766e" stroke-width="1.6"/>
+  <line x1="80" y1="108" x2="88" y2="108" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="54" y="79" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Ø18</text>
+  <text x="108" y="79" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">65</text>
+
+  <!-- 18650 kod çözümü -->
+  <text x="148" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">
+    <tspan fill="#1d4ed8">18</tspan><tspan fill="#0f766e">65</tspan><tspan fill="#475569">0</tspan>
+  </text>
+  <text x="148" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d4ed8" font-weight="600">18 → çap (18 mm)</text>
+  <text x="148" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f766e" font-weight="600">65 → boy (65 mm)</text>
+  <text x="148" y="111" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">0 → silindirik (65,0 mm)</text>
+
+  <!-- Alt bölüm: 503040 -->
+  <rect x="14" y="138" width="372" height="114" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Mini kese hücre diyagramı (hafif 3B kenar) -->
+  <rect x="40" y="150" width="8" height="10" fill="#94a3b8"/>
+  <rect x="64" y="150" width="8" height="10" fill="#94a3b8"/>
+  <polygon points="32,162 82,162 90,156 40,156" fill="#fed7aa" stroke="#c2410c" stroke-width="1.3"/>
+  <polygon points="82,162 90,156 90,224 82,230" fill="#fdba74" stroke="#c2410c" stroke-width="1.3"/>
+  <rect x="32" y="162" width="50" height="68" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+  <text x="57" y="201" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">LiPo</text>
+  <text x="108" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#15803d">40</text>
+
+  <!-- 503040 kod çözümü -->
+  <text x="148" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">
+    <tspan fill="#c2410c">50</tspan><tspan fill="#7e22ce">30</tspan><tspan fill="#15803d">40</tspan>
+  </text>
+  <text x="148" y="191" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#c2410c" font-weight="600">50 → kalınlık (5,0 mm)</text>
+  <text x="148" y="214" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7e22ce" font-weight="600">30 → genişlik (30 mm)</text>
+  <text x="148" y="237" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#15803d" font-weight="600">40 → boy (40 mm)</text>
+</svg>

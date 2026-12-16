@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460">
+  <rect width="400" height="460" fill="#ffffff"/>
+  <title>İş modeli kanvasının dokuz kutusu ve iki kanatlı yapısı</title>
+  <desc>Merkezde değer önerisi, sol kanatta kilit ortaklar, kilit faaliyet ve kilit kaynak ile altta maliyet yapısı, sağ kanatta müşteri kesimi, kanal ve müşteri ilişkisi ile altta gelir akışları yer alır.</desc>
+
+  <!-- Merkez: Değer önerisi -->
+  <rect x="16" y="16" width="368" height="60" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="200" y="40" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a365d">Merkez: Değer önerisi</text>
+  <text x="200" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2c5282">Müşterinin çözdüğü somut iş</text>
+
+  <!-- Kanat başlıkları -->
+  <text x="105" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4a5568">Altyapı (Sol kanat)</text>
+  <text x="295" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4a5568">Pazar (Sağ kanat)</text>
+
+  <!-- Sol kanat kutuları -->
+  <rect x="16" y="114" width="178" height="58" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5"/>
+  <text x="105" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kilit ortaklar</text>
+  <text x="105" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Dış tedarik</text>
+
+  <rect x="16" y="182" width="178" height="58" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5"/>
+  <text x="105" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kilit faaliyet</text>
+  <text x="105" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Üretim ve bakım</text>
+
+  <rect x="16" y="250" width="178" height="58" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5"/>
+  <text x="105" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kilit kaynak</text>
+  <text x="105" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Ekip, araç, veri</text>
+
+  <!-- Sağ kanat kutuları -->
+  <rect x="206" y="114" width="178" height="58" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5"/>
+  <text x="295" y="138" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Müşteri kesimi</text>
+  <text x="295" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Kimin için?</text>
+
+  <rect x="206" y="182" width="178" height="58" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5"/>
+  <text x="295" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Kanal</text>
+  <text x="295" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Ulaşım ve teslim</text>
+
+  <rect x="206" y="250" width="178" height="58" rx="6" fill="#f7fafc" stroke="#718096" stroke-width="1.5"/>
+  <text x="295" y="274" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a202c">Müşteri ilişkisi</text>
+  <text x="295" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Bağ ve destek</text>
+
+  <!-- Aşağı yönlü bağlantı okları -->
+  <line x1="105" y1="312" x2="105" y2="332" stroke="#c53030" stroke-width="2"/>
+  <polygon points="100,328 110,328 105,336" fill="#c53030"/>
+  <line x1="295" y1="312" x2="295" y2="332" stroke="#2f855a" stroke-width="2"/>
+  <polygon points="290,328 300,328 295,336" fill="#2f855a"/>
+
+  <!-- Finansal taban -->
+  <rect x="16" y="340" width="178" height="62" rx="8" fill="#fff5f5" stroke="#c53030" stroke-width="2"/>
+  <text x="105" y="366" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#9b2c2c">Maliyet yapısı</text>
+  <text x="105" y="387" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9b2c2c">Sabit + değişken</text>
+
+  <rect x="206" y="340" width="178" height="62" rx="8" fill="#f0fff4" stroke="#2f855a" stroke-width="2"/>
+  <text x="295" y="366" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#22543d">Gelir akışları</text>
+  <text x="295" y="387" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#22543d">Gelir modeli, nakit</text>
+
+  <!-- Alt özet satırı -->
+  <text x="200" y="434" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Sol kanat gideri, sağ kanat geliri üretir.</text>
+</svg>
+

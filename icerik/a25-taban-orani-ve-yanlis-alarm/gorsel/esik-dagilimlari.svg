@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>Örtüşen dağılımlarda eşik ve hata alanları</title>
+  <desc>Sağlam ve arızalı birimlerin örtüşen çan eğrileri ortada kesikli bir eşik çizgisiyle ayrılır. Eşiğin solundaki arızalı kuyruk kaçan arızayı, eşiğin sağındaki sağlam kuyruk yanlış alarmı gösterir.</desc>
+
+  <defs>
+    <clipPath id="sol-alan">
+      <rect x="0" y="0" width="200" height="200" />
+    </clipPath>
+    <clipPath id="sag-alan">
+      <rect x="200" y="0" width="200" height="200" />
+    </clipPath>
+  </defs>
+
+  <path d="M 36 184 C 76 184, 96 58, 138 58 C 180 58, 200 184, 244 184 Z" fill="#0f766e" fill-opacity="0.12" stroke="none" />
+  <path d="M 156 184 C 196 184, 218 74, 260 74 C 302 74, 322 184, 364 184 Z" fill="#b91c1c" fill-opacity="0.12" stroke="none" />
+
+  <path d="M 156 184 C 196 184, 218 74, 260 74 C 302 74, 322 184, 364 184 Z" fill="#f87171" fill-opacity="0.55" clip-path="url(#sol-alan)" />
+  <path d="M 36 184 C 76 184, 96 58, 138 58 C 180 58, 200 184, 244 184 Z" fill="#fbbf24" fill-opacity="0.6" clip-path="url(#sag-alan)" />
+
+  <path d="M 36 184 C 76 184, 96 58, 138 58 C 180 58, 200 184, 244 184" fill="none" stroke="#0f766e" stroke-width="2.4" />
+  <path d="M 156 184 C 196 184, 218 74, 260 74 C 302 74, 322 184, 364 184" fill="none" stroke="#b91c1c" stroke-width="2.4" />
+
+  <line x1="24" y1="184" x2="376" y2="184" stroke="#334155" stroke-width="1.8" />
+  <line x1="200" y1="36" x2="200" y2="194" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Eşik</text>
+  <text x="116" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Sağlam</text>
+  <text x="284" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Arızalı</text>
+
+  <line x1="184" y1="168" x2="128" y2="204" stroke="#b91c1c" stroke-width="1.5" />
+  <line x1="216" y1="168" x2="272" y2="204" stroke="#b45309" stroke-width="1.5" />
+
+  <text x="96" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Kaçan arıza</text>
+  <text x="304" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Yanlış alarm</text>
+
+  <text x="200" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Ölçülen değer (ör. sızıntı akımı) →</text>
+</svg>

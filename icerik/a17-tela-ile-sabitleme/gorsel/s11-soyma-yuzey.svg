@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>İnce kumaş kuponu kesit ve dış yüzey görünümü</title>
+  <desc>İnce ana kumaşa preslenmiş soğumuş kuponun kesit ve dış yüzey görünümü. Kesitte tela iç yüze sıkıca yapışık; ancak yapışkan ince kumaşın tamamından geçip dış yüzeyde damlacıklar oluşturmuş. Dış yüzey görünümünde koyu lekeler, hafif parlama ve dalgalanma görülüyor.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a202c">İnce kumaş kuponu: kesit ve dış yüz</text>
+
+  <rect x="36" y="42" width="328" height="22" rx="3" fill="#ebf8ff" stroke="#2b6cb0" stroke-width="1.5" />
+  <text x="200" y="58" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2c5282">Tela</text>
+
+  <rect x="36" y="64" width="328" height="26" rx="2" fill="#e6fffa" stroke="#2c7a7b" stroke-width="1.5" />
+  <text x="200" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#234e52">İnce ana kumaş</text>
+
+  <rect x="64" y="64" width="12" height="33" rx="5" fill="#2b6cb0" />
+  <rect x="132" y="64" width="14" height="35" rx="5" fill="#2b6cb0" />
+  <rect x="256" y="64" width="14" height="34" rx="5" fill="#2b6cb0" />
+  <rect x="318" y="64" width="12" height="32" rx="5" fill="#2b6cb0" />
+  <path d="M38,104 Q72,98 106,104 Q140,110 174,104 Q208,98 242,104 Q276,110 310,104 Q338,99 362,104" fill="none" stroke="#b7791f" stroke-width="2" />
+
+  <text x="36" y="132" font-family="sans-serif" font-size="14" font-weight="700" fill="#2d3748">Kumaşın dış yüzünden görünüm:</text>
+
+  <rect x="36" y="142" width="328" height="64" rx="4" fill="#e6fffa" stroke="#2c7a7b" stroke-width="1.5" />
+  <ellipse cx="128" cy="174" rx="44" ry="18" fill="#fefcbf" opacity="0.85" />
+  <ellipse cx="272" cy="174" rx="48" ry="18" fill="#fefcbf" opacity="0.85" />
+  <circle cx="82" cy="164" r="5" fill="#2b6cb0" />
+  <circle cx="118" cy="184" r="6" fill="#2b6cb0" />
+  <circle cx="164" cy="166" r="5" fill="#2b6cb0" />
+  <circle cx="222" cy="182" r="6" fill="#2b6cb0" />
+  <circle cx="268" cy="162" r="5" fill="#2b6cb0" />
+  <circle cx="316" cy="182" r="6" fill="#2b6cb0" />
+  <path d="M52,194 Q90,186 128,194 Q166,202 204,194 Q242,186 280,194 Q314,200 348,194" fill="none" stroke="#b7791f" stroke-width="1.5" />
+
+  <text x="200" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">İç yüzde tela sıkıca yapışık durumda.</text>
+</svg>

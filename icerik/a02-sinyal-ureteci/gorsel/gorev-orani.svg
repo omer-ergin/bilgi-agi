@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284" width="400" height="284">
+  <rect width="400" height="284" fill="#ffffff" />
+  <title>Kare dalgada görev oranı karşılaştırması</title>
+  <desc>Aynı 1 ms periyoda sahip iki kare dalga. Üstteki %50 görev oranında 0,5 ms yüksek kalır; alttaki %25 görev oranında 0,25 ms yüksek kalır ve periyot değişmez.</desc>
+
+  
+  <line x1="40" y1="42" x2="40" y2="242" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="200" y1="42" x2="200" y2="242" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="360" y1="42" x2="360" y2="242" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  
+  <text x="20" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Görev oranı %50 (t_yüksek = 0,5 ms)</text>
+  <rect x="40" y="54" width="80" height="48" fill="#e0f2fe" />
+  <rect x="200" y="54" width="80" height="48" fill="#e0f2fe" />
+  <line x1="28" y1="102" x2="372" y2="102" stroke="#94a3b8" stroke-width="1" />
+  <path d="M 40,102 V 54 H 120 V 102 H 200 V 54 H 280 V 102 H 360" fill="none" stroke="#0284c7" stroke-width="3" />
+
+  
+  <line x1="40" y1="112" x2="120" y2="112" stroke="#0284c7" stroke-width="2" />
+  <line x1="40" y1="107" x2="40" y2="117" stroke="#0284c7" stroke-width="2" />
+  <line x1="120" y1="107" x2="120" y2="117" stroke="#0284c7" stroke-width="2" />
+  <text x="80" y="131" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0284c7">0,5 ms</text>
+
+  
+  <text x="20" y="164" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Görev oranı %25 (t_yüksek = 0,25 ms)</text>
+  <rect x="40" y="182" width="40" height="48" fill="#fef3c7" />
+  <rect x="200" y="182" width="40" height="48" fill="#fef3c7" />
+  <line x1="28" y1="230" x2="372" y2="230" stroke="#94a3b8" stroke-width="1" />
+  <path d="M 40,230 V 182 H 80 V 230 H 200 V 182 H 240 V 230 H 360" fill="none" stroke="#d97706" stroke-width="3" />
+
+  
+  <line x1="40" y1="242" x2="80" y2="242" stroke="#b45309" stroke-width="2" />
+  <line x1="40" y1="237" x2="40" y2="247" stroke="#b45309" stroke-width="2" />
+  <line x1="80" y1="237" x2="80" y2="247" stroke="#b45309" stroke-width="2" />
+  <text x="40" y="264" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">0,25 ms</text>
+
+  
+  <line x1="200" y1="242" x2="360" y2="242" stroke="#334155" stroke-width="2" />
+  <line x1="200" y1="237" x2="200" y2="247" stroke="#334155" stroke-width="2" />
+  <line x1="360" y1="237" x2="360" y2="247" stroke="#334155" stroke-width="2" />
+  <text x="280" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">T = 1 ms (değişmez)</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296">
+  <rect width="400" height="296" fill="#ffffff"/>
+  <title>AC ve DC akımında kontak arkının davranışı</title>
+  <desc>Üst panelde AC akımının sıfır geçişinde sönen ark, alt panelde sıfır geçişi olmayan DC akımında sürekli devam eden ark gösterilir.</desc>
+
+  <!-- Üst Panel: AC -->
+  <rect x="16" y="12" width="368" height="124" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">AC akım: sıfır geçişinde ark söner</text>
+
+  <!-- AC sıfır çizgisi -->
+  <line x1="40" y1="86" x2="368" y2="86" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="24" y="91" font-family="Arial, sans-serif" font-size="14" fill="#475569">0</text>
+
+  <!-- AC dalga: açılma öncesi normal, açılmadan sıfıra kadar ark, sonra kesik -->
+  <path d="M 44 86 C 54 66, 62 56, 70 52" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 70 52 C 92 42, 120 56, 144 86" fill="none" stroke="#ea580c" stroke-width="4"/>
+  <path d="M 144 86 C 174 122, 214 122, 244 86 C 274 50, 314 50, 344 86" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="144" y1="86" x2="360" y2="86" stroke="#16a34a" stroke-width="3"/>
+
+  <!-- AC açılma işareti -->
+  <line x1="70" y1="48" x2="70" y2="104" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="44" y="122" font-family="Arial, sans-serif" font-size="14" fill="#475569">Açılma</text>
+
+  <!-- Sıfır geçişi noktası -->
+  <circle cx="144" cy="86" r="6" fill="#16a34a"/>
+  <text x="158" y="68" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#15803d">I = 0: ark söner</text>
+  <text x="158" y="122" font-family="Arial, sans-serif" font-size="14" fill="#15803d">Sıfır geçişi (her 10 ms)</text>
+
+  <!-- Alt Panel: DC -->
+  <rect x="16" y="148" width="368" height="134" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="172" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#991b1b">DC akım: sıfır geçişi yok, ark sürer</text>
+
+  <!-- DC sıfır çizgisi -->
+  <line x1="40" y1="246" x2="368" y2="246" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="24" y="251" font-family="Arial, sans-serif" font-size="14" fill="#475569">0</text>
+
+  <!-- DC sabit akım ve sürekli ark -->
+  <line x1="44" y1="196" x2="108" y2="196" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 108 196 Q 138 193, 168 199 T 228 201 T 288 203 T 356 205" fill="none" stroke="#dc2626" stroke-width="4"/>
+
+  <!-- DC açılma işareti -->
+  <line x1="108" y1="186" x2="108" y2="250" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="76" y="270" font-family="Arial, sans-serif" font-size="14" fill="#475569">Açılma</text>
+
+  <!-- DC sürekli ark etiketi -->
+  <text x="148" y="230" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Sürekli ark (sıfıra inmez)</text>
+</svg>
+

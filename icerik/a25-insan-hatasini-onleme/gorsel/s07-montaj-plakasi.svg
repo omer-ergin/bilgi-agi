@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
+  <title>Üç farklı montaj plakası delik düzeni</title>
+  <desc>Üstten görünümde üç montaj plakası: Plaka 1 kare biçiminde ve dört köşesinde eşit aralıklı dört delik var; Plaka 2 dikdörtgen biçiminde ve dört delik tam dört köşede yer alıyor; Plaka 3 dikdörtgen biçiminde, üç delik köşelerde, sol üstteki dördüncü delik ise sağa doğru belirgin biçimde kaydırılmış.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Üç montaj plakası — delik düzenleri</text>
+
+  <rect x="38" y="62" width="72" height="72" rx="4" fill="#f3f4f6" stroke="#374151" stroke-width="2" />
+  <circle cx="50" cy="74" r="5.5" fill="#111827" />
+  <circle cx="98" cy="74" r="5.5" fill="#111827" />
+  <circle cx="50" cy="122" r="5.5" fill="#111827" />
+  <circle cx="98" cy="122" r="5.5" fill="#111827" />
+  <text x="74" y="170" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Plaka 1</text>
+  <text x="74" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4b5563">Kare gövde</text>
+
+  <rect x="152" y="70" width="96" height="56" rx="4" fill="#f3f4f6" stroke="#374151" stroke-width="2" />
+  <circle cx="164" cy="82" r="5.5" fill="#111827" />
+  <circle cx="236" cy="82" r="5.5" fill="#111827" />
+  <circle cx="164" cy="114" r="5.5" fill="#111827" />
+  <circle cx="236" cy="114" r="5.5" fill="#111827" />
+  <text x="200" y="170" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Plaka 2</text>
+  <text x="200" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4b5563">Dikdörtgen</text>
+
+  <rect x="278" y="70" width="96" height="56" rx="4" fill="#f3f4f6" stroke="#374151" stroke-width="2" />
+  <circle cx="310" cy="82" r="5.5" fill="#111827" />
+  <circle cx="362" cy="82" r="5.5" fill="#111827" />
+  <circle cx="290" cy="114" r="5.5" fill="#111827" />
+  <circle cx="362" cy="114" r="5.5" fill="#111827" />
+  <text x="326" y="170" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Plaka 3</text>
+  <text x="326" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4b5563">Dikdörtgen</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245">
+  <rect width="400" height="245" fill="#ffffff" />
+  <title>Bir RLC devresinin frekansa bağlı empedans büyüklüğü taraması</title>
+  <desc>Yatay ekseni 8 ile 12 MHz arasında, dikey ekseni 0 ile 2,4 kΩ empedans büyüklüğü |Z| olan grafikte eğri 8 MHz'te yaklaşık 0,3 kΩ düzeyinden yükselerek 10,0 MHz'te 2,4 kΩ tepe değerine ulaşır, ardından 12 MHz'e doğru yeniden 0,3 kΩ düzeyine iner.</desc>
+
+  <line x1="64" y1="195" x2="64" y2="34" stroke="#1e293b" stroke-width="2" />
+  <line x1="64" y1="195" x2="376" y2="195" stroke="#1e293b" stroke-width="2" />
+
+  <text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">|Z| (kΩ)</text>
+  <text x="376" y="236" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">Frekans (MHz)</text>
+
+  <text x="56" y="60" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">2,4</text>
+  <text x="56" y="130" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">1,2</text>
+  <text x="56" y="199" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">0</text>
+
+  <line x1="88" y1="195" x2="88" y2="201" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="154" y1="195" x2="154" y2="201" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="220" y1="195" x2="220" y2="201" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="286" y1="195" x2="286" y2="201" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="352" y1="195" x2="352" y2="201" stroke="#1e293b" stroke-width="1.5" />
+
+  <text x="88" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">8</text>
+  <text x="154" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">9</text>
+  <text x="220" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">10</text>
+  <text x="286" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">11</text>
+  <text x="352" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">12</text>
+
+  <line x1="64" y1="55" x2="220" y2="55" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="220" y1="55" x2="220" y2="195" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 4" />
+
+  <polyline points="88,176 154,157 187,127 202,95 211,69 216,58 220,55 224,58 229,69 238,95 253,127 286,157 352,176" fill="none" stroke="#1d4ed8" stroke-width="2.8" stroke-linejoin="round" />
+  <circle cx="220" cy="55" r="4.2" fill="#1d4ed8" />
+  <text x="234" y="52" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">2,4 kΩ</text>
+</svg>

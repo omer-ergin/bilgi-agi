@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#ffffff"/>
+  <title>Endüktif ve kapasitif reaktansın rezonans noktasında kesişimi</title>
+  <desc>Frekans yatay eksende, reaktans dikey eksende gösterilmiştir. Endüktif reaktans X_L sıfırdan başlayarak doğrusal yükselir; kapasitif reaktans X_C yüksek değerden başlayarak hiperbolik azalır. İki eğri f₀ rezonans frekansında X_L = X_C noktasında kesişir. f₀ solunda X_C &gt; X_L, sağında X_L &gt; X_C bölgesi yer alır.</desc>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <line x1="50" y1="205" x2="50" y2="34" stroke="#1e293b" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="50" y1="205" x2="378" y2="205" stroke="#1e293b" stroke-width="2" marker-end="url(#ok)"/>
+
+  <text x="14" y="22" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">Reaktans (Ω)</text>
+  <text x="382" y="238" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">Frekans (f)</text>
+
+  <line x1="50" y1="205" x2="350" y2="45" stroke="#1d4ed8" stroke-width="2.6"/>
+  <path d="M 122 38 Q 138 72 150 85 T 200 125 T 275 152 T 365 167" fill="none" stroke="#c2410c" stroke-width="2.6"/>
+
+  <line x1="200" y1="125" x2="200" y2="205" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="200" y1="94" x2="200" y2="117" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="200" cy="125" r="4.5" fill="#0f172a"/>
+
+  <text x="200" y="226" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">f₀</text>
+  <text x="200" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">X_L = X_C</text>
+
+  <text x="232" y="46" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">X_L = 2πfL</text>
+  <text x="264" y="191" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">X_C = 1/(2πfC)</text>
+
+  <text x="100" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">X_C &gt; X_L</text>
+  <text x="312" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">X_L &gt; X_C</text>
+</svg>
+

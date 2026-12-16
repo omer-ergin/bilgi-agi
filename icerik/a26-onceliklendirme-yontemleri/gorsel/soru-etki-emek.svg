@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#ffffff" />
+  <title>Dört aday işin etki ve emek konumları</title>
+  <desc>Dikey ekseni düşükten yükseğe etki, yatay ekseni düşükten yükseğe emek olan dört bölmeli şema. Sol üst bölmede L, sağ üst bölmede K, sol alt bölmede M, sağ alt bölmede N noktası işaretlidir.</desc>
+
+  <rect x="68" y="24" width="312" height="240" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <line x1="224" y1="24" x2="224" y2="264" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,4" />
+  <line x1="68" y1="144" x2="380" y2="144" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,4" />
+
+  <line x1="56" y1="264" x2="56" y2="28" stroke="#0f172a" stroke-width="2" />
+  <polygon points="56,22 51,33 61,33" fill="#0f172a" />
+  <text x="24" y="144" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" transform="rotate(-90 24 144)">ETKİ (Düşük → Yüksek)</text>
+
+  <line x1="68" y1="274" x2="376" y2="274" stroke="#0f172a" stroke-width="2" />
+  <polygon points="382,274 371,269 371,279" fill="#0f172a" />
+  <text x="224" y="302" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">EMEK (Düşük → Yüksek)</text>
+
+  <circle cx="134" cy="74" r="16" fill="#1e293b" />
+  <text x="134" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">L</text>
+
+  <circle cx="314" cy="68" r="16" fill="#1e293b" />
+  <text x="314" y="74" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">K</text>
+
+  <circle cx="144" cy="212" r="16" fill="#1e293b" />
+  <text x="144" y="218" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">M</text>
+
+  <circle cx="322" cy="218" r="16" fill="#1e293b" />
+  <text x="322" y="224" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">N</text>
+</svg>

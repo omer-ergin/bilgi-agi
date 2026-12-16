@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 292" width="400" height="292">
+  <rect width="400" height="292" fill="#ffffff" />
+  <title>Genlik ve DC ofset karşılaştırması</title>
+  <desc>Üst panelde ofseti 0 V olan 2 Vpp sinüs dalgası -1 V ile +1 V arasında salınır. Alt panelde +1 V ofset eklendiğinde aynı 2 Vpp genlik korunarak dalga 0 V ile +2 V arasına taşınır.</desc>
+
+  
+  <rect x="12" y="12" width="376" height="126" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Ofset = 0 V (simetrik)</text>
+
+  
+  <line x1="60" y1="58" x2="256" y2="58" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="60" y1="86" x2="256" y2="86" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 3" />
+  <line x1="60" y1="114" x2="256" y2="114" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <text x="52" y="63" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">+1 V</text>
+  <text x="52" y="91" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">0 V</text>
+  <text x="52" y="119" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">−1 V</text>
+
+  
+  <polyline fill="none" stroke="#0284c7" stroke-width="2.5" points="60.0,86.0 66.1,75.3 72.3,66.2 78.4,60.1 84.5,58.0 90.6,60.1 96.8,66.2 102.9,75.3 109.0,86.0 115.1,96.7 121.3,105.8 127.4,111.9 133.5,114.0 139.6,111.9 145.8,105.8 151.9,96.7 158.0,86.0 164.1,75.3 170.3,66.2 176.4,60.1 182.5,58.0 188.6,60.1 194.8,66.2 200.9,75.3 207.0,86.0 213.1,96.7 219.3,105.8 225.4,111.9 231.5,114.0 237.6,111.9 243.8,105.8 249.9,96.7 256.0,86.0" />
+
+  
+  <line x1="268" y1="58" x2="268" y2="114" stroke="#0284c7" stroke-width="2" />
+  <line x1="263" y1="58" x2="273" y2="58" stroke="#0284c7" stroke-width="2" />
+  <line x1="263" y1="114" x2="273" y2="114" stroke="#0284c7" stroke-width="2" />
+  <text x="278" y="81" font-family="sans-serif" font-size="14" font-weight="700" fill="#0284c7">Vpp = 2 V</text>
+  <text x="278" y="102" font-family="sans-serif" font-size="14" fill="#475569">−1 V … +1 V</text>
+
+  
+  <rect x="12" y="152" width="376" height="128" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="24" y="174" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Ofset = +1 V (yukarı kaymış)</text>
+
+  
+  <line x1="60" y1="198" x2="256" y2="198" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="60" y1="226" x2="256" y2="226" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5 3" />
+  <line x1="60" y1="254" x2="256" y2="254" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 3" />
+
+  
+  <text x="52" y="203" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">+2 V</text>
+  <text x="52" y="231" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">+1 V</text>
+  <text x="52" y="259" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">0 V</text>
+
+  
+  <polyline fill="none" stroke="#0284c7" stroke-width="2.5" points="60.0,226.0 66.1,215.3 72.3,206.2 78.4,200.1 84.5,198.0 90.6,200.1 96.8,206.2 102.9,215.3 109.0,226.0 115.1,236.7 121.3,245.8 127.4,251.9 133.5,254.0 139.6,251.9 145.8,245.8 151.9,236.7 158.0,226.0 164.1,215.3 170.3,206.2 176.4,200.1 182.5,198.0 188.6,200.1 194.8,206.2 200.9,215.3 207.0,226.0 213.1,236.7 219.3,245.8 225.4,251.9 231.5,254.0 237.6,251.9 243.8,245.8 249.9,236.7 256.0,226.0" />
+
+  
+  <line x1="268" y1="198" x2="268" y2="254" stroke="#0284c7" stroke-width="2" />
+  <line x1="263" y1="198" x2="273" y2="198" stroke="#0284c7" stroke-width="2" />
+  <line x1="263" y1="254" x2="273" y2="254" stroke="#0284c7" stroke-width="2" />
+  <text x="278" y="214" font-family="sans-serif" font-size="14" font-weight="700" fill="#0284c7">Vpp = 2 V</text>
+  <text x="278" y="235" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">Ofset +1 V</text>
+  <text x="278" y="256" font-family="sans-serif" font-size="14" fill="#475569">0 V … +2 V</text>
+</svg>

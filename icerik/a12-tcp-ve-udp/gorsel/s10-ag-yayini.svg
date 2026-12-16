@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 244" width="400" height="244" role="img" aria-labelledby="t4 d4">
+  <title id="t4">İki alt ağ arasında cihaz keşif paketi</title>
+  <desc id="d4">Alt ağ A içindeki bilgisayar 255.255.255.255 hedefine paket yollar. Aynı alt ağdaki Sensör 1 ve Sensör 2 paketi alır; paket ortadaki yönlendiricide durur ve Alt ağ B içindeki Sensör 3'e ulaşmaz.</desc>
+  <rect width="400" height="244" fill="#ffffff"/>
+
+  <!-- Alt ağ A -->
+  <rect x="8" y="14" width="174" height="216" rx="8" fill="#f4f8fd" stroke="#2b5f9e" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="95" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b4273">Alt ağ A</text>
+
+  <!-- Bilgisayar -->
+  <rect x="20" y="48" width="150" height="44" rx="6" fill="#dceafa" stroke="#2b5f9e" stroke-width="1.5"/>
+  <text x="95" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b4273">Bilgisayar</text>
+  <text x="95" y="85" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b4273">255.255.255.255</text>
+
+  <!-- Oklar Sensör 1 ve 2 -->
+  <line x1="64" y1="94" x2="64" y2="128" stroke="#1e7e4f" stroke-width="2"/>
+  <polygon points="64,134 59,124 69,124" fill="#1e7e4f"/>
+
+  <line x1="126" y1="94" x2="126" y2="178" stroke="#1e7e4f" stroke-width="2"/>
+  <polygon points="126,184 121,174 131,174" fill="#1e7e4f"/>
+
+  <rect x="20" y="136" width="88" height="34" rx="5" fill="#d4efdf" stroke="#1e7e4f" stroke-width="1.5"/>
+  <text x="64" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#145a38">Sensör 1</text>
+
+  <rect x="82" y="186" width="88" height="34" rx="5" fill="#d4efdf" stroke="#1e7e4f" stroke-width="1.5"/>
+  <text x="126" y="208" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#145a38">Sensör 2</text>
+
+  <!-- Router'a giden ok ve engel -->
+  <line x1="172" y1="70" x2="202" y2="70" stroke="#c0392b" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="195" y="60" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c0392b">×</text>
+
+  <!-- Router -->
+  <rect x="206" y="46" width="74" height="50" rx="6" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="243" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#922b21">Router</text>
+
+  <!-- Alt ağ B -->
+  <rect x="292" y="14" width="100" height="216" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="342" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">Alt ağ B</text>
+
+  <line x1="282" y1="70" x2="306" y2="70" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <rect x="300" y="110" width="84" height="54" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="342" y="133" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Sensör 3</text>
+  <text x="342" y="153" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Ulaşmaz</text>
+</svg>

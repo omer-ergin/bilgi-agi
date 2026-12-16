@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#ffffff" />
+  <title>10.000 kartlık doğal sıklık ağacı</title>
+  <desc>10.000 kart yüzde 0,5 taban oranıyla 50 arızalı ve 9.950 sağlam gruba ayrılır. Yüzde 96 duyarlılıkla 48 gerçek alarm ve 2 geçiş, yüzde 2 yanlış alarm oranıyla 199 yanlış alarm ve 9.751 geçiş oluşur. Kesinlik 48 bölü 247, yaklaşık yüzde 19,4 olur.</desc>
+
+  <g stroke="#64748b" stroke-width="1.8" fill="none">
+    <line x1="200" y1="52" x2="100" y2="102" />
+    <line x1="200" y1="52" x2="300" y2="102" />
+    <line x1="100" y1="148" x2="56" y2="196" />
+    <line x1="100" y1="148" x2="152" y2="196" />
+    <line x1="300" y1="148" x2="248" y2="196" />
+    <line x1="300" y1="148" x2="344" y2="196" />
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3" fill="none">
+    <line x1="56" y1="248" x2="56" y2="268" />
+    <line x1="248" y1="248" x2="248" y2="268" />
+  </g>
+
+  <rect x="110" y="16" width="180" height="36" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="39" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">10.000 kart</text>
+
+  <text x="122" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">%0,5</text>
+  <text x="278" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">%99,5</text>
+
+  <rect x="20" y="102" width="160" height="46" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="100" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">50 arızalı</text>
+  <text x="100" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">(taban oranı)</text>
+
+  <rect x="220" y="102" width="160" height="46" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" />
+  <text x="300" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#115e59">9.950 sağlam</text>
+  <text x="300" y="140" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#134e4a">(çoğunluk)</text>
+
+  <text x="54" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c">%96</text>
+  <text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">%4</text>
+  <text x="248" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309">%2</text>
+  <text x="348" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">%98</text>
+
+  <rect x="12" y="196" width="88" height="52" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
+  <text x="56" y="218" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#991b1b">48</text>
+  <text x="56" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Alarm</text>
+
+  <rect x="108" y="196" width="88" height="52" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="152" y="218" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155">2</text>
+  <text x="152" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Geçer</text>
+
+  <rect x="204" y="196" width="88" height="52" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+  <text x="248" y="218" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#92400e">199</text>
+  <text x="248" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Alarm</text>
+
+  <rect x="300" y="196" width="88" height="52" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" />
+  <text x="344" y="218" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#115e59">9.751</text>
+  <text x="344" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#134e4a">Geçer</text>
+
+  <rect x="20" y="268" width="360" height="38" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Kesinlik: 48 ÷ (48 + 199) ≈ %19,4</text>
+</svg>

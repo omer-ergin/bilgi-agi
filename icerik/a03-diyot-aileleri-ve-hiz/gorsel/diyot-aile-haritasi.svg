@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+  <rect width="400" height="284" fill="#ffffff" />
+  <title>Diyot ailelerinin gerilim ve hız bölgeleri</title>
+  <desc>Ters gerilim ve anahtarlama hızı eksenlerinde dört temel diyot ailesinin tipik kullanım alanları gösterilir.</desc>
+  <text x="16" y="24" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Gerilim ve hız ekseninde aileler</text>
+
+  <line x1="48" y1="242" x2="384" y2="242" stroke="#334155" stroke-width="2" />
+  <line x1="48" y1="242" x2="48" y2="42" stroke="#334155" stroke-width="2" />
+  <polygon points="384,242 374,237 374,247" fill="#334155" />
+  <polygon points="48,42 43,52 53,52" fill="#334155" />
+
+  <text x="132" y="268" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">Ters gerilim (VRRM) →</text>
+  <text x="22" y="188" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155" transform="rotate(-90 22 188)">Anahtarlama hızı →</text>
+
+  <rect x="62" y="46" width="160" height="54" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <text x="142" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#065f46">1N4148</text>
+  <text x="142" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46">Küçük sinyal</text>
+
+  <rect x="62" y="112" width="144" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
+  <text x="134" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e40af">Schottky</text>
+  <text x="134" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">1N5819, SS34</text>
+
+  <rect x="216" y="106" width="168" height="58" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+  <text x="300" y="129" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">FR10x / UF400x</text>
+  <text x="300" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#92400e">Hızlı toparlanma</text>
+
+  <rect x="216" y="176" width="168" height="54" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+  <text x="300" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">1N400x</text>
+  <text x="300" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Doğrultma (50 Hz)</text>
+</svg>

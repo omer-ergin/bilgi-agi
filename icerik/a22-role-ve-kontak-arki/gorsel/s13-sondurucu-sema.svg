@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff" />
+  <title>Röle kontağı ve endüktif yük bağlantı şeması</title>
+  <desc>Solda 230 V AC kaynak, üst kolda seri bağlı röle kontağı, sağda endüktif bobin ve bobinin iki ucuna paralel bağlanmış tek bir diyot içeren devre şeması.</desc>
+
+  <rect x="16" y="16" width="368" height="188" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <circle cx="96" cy="116" r="20" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <path d="M 85 116 Q 90.5 106, 96 116 T 107 116" fill="none" stroke="#1e293b" stroke-width="2" />
+  <text x="28" y="112" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">230 V</text>
+  <text x="38" y="132" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">AC</text>
+
+  
+  <line x1="96" y1="96" x2="96" y2="58" stroke="#1e293b" stroke-width="2" />
+  <line x1="96" y1="58" x2="154" y2="58" stroke="#1e293b" stroke-width="2" />
+  <line x1="204" y1="58" x2="334" y2="58" stroke="#1e293b" stroke-width="2" />
+  <line x1="96" y1="136" x2="96" y2="174" stroke="#1e293b" stroke-width="2" />
+  <line x1="96" y1="174" x2="334" y2="174" stroke="#1e293b" stroke-width="2" />
+
+  
+  <circle cx="154" cy="58" r="3.5" fill="#1e293b" />
+  <circle cx="204" cy="58" r="3.5" fill="#1e293b" />
+  <line x1="154" y1="58" x2="200" y2="42" stroke="#1e293b" stroke-width="2.5" />
+  <text x="179" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Kontak</text>
+
+  
+  <circle cx="272" cy="58" r="3.5" fill="#1e293b" />
+  <circle cx="272" cy="174" r="3.5" fill="#1e293b" />
+  <line x1="272" y1="58" x2="272" y2="88" stroke="#1e293b" stroke-width="2" />
+  <path d="M 272 88 A 9 9 0 0 1 272 106 A 9 9 0 0 1 272 124 A 9 9 0 0 1 272 142" fill="none" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="272" y1="142" x2="272" y2="174" stroke="#1e293b" stroke-width="2" />
+  <text x="218" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Bobin</text>
+
+  
+  <line x1="334" y1="58" x2="334" y2="104" stroke="#1e293b" stroke-width="2" />
+  <line x1="322" y1="104" x2="346" y2="104" stroke="#1e293b" stroke-width="2.5" />
+  <polygon points="334,104 322,126 346,126" fill="#1e293b" />
+  <line x1="334" y1="126" x2="334" y2="174" stroke="#1e293b" stroke-width="2" />
+  <text x="352" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">D1</text>
+</svg>

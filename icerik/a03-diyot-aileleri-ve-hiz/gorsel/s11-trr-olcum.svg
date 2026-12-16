@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>İki diyodun kapanma akım ölçümü</title>
+  <desc>İki panelde 0 ile 3 mikrosaniye arasında iki farklı diyodun akım ölçümü yer alır. Üstteki Diyot A t=0 anında +1 A değerinden eksiye geçip 2,2 mikrosaniyeye kadar negatif akım taşır. Alttaki Diyot B t=0 anında 0,1 mikrosaniyeden kısa bir çentikle sıfır çizgisine oturur.</desc>
+  <text x="16" y="24" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Kapanma akımı ölçümü (1 A → 0 A)</text>
+
+  <rect x="14" y="36" width="372" height="90" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="126" y1="42" x2="126" y2="120" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="202" y1="42" x2="202" y2="120" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="278" y1="42" x2="278" y2="120" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="354" y1="42" x2="354" y2="120" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="62" y1="84" x2="374" y2="84" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3" />
+  <text x="22" y="68" font-family="sans-serif" font-size="14" fill="#475569">+1 A</text>
+  <text x="26" y="89" font-family="sans-serif" font-size="14" fill="#475569">0 A</text>
+  <text x="30" y="114" font-family="sans-serif" font-size="14" fill="#475569">-I</text>
+  <text x="372" y="58" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Diyot A</text>
+  <path d="M 64 64 L 114 64 L 126 84 L 150 114 C 192 114 242 92 293 84 L 372 84" fill="none" stroke="#dc2626" stroke-width="2.5" />
+
+  <rect x="14" y="136" width="372" height="90" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+  <line x1="126" y1="142" x2="126" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="202" y1="142" x2="202" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="278" y1="142" x2="278" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="354" y1="142" x2="354" y2="220" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="62" y1="184" x2="374" y2="184" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3" />
+  <text x="22" y="168" font-family="sans-serif" font-size="14" fill="#475569">+1 A</text>
+  <text x="26" y="189" font-family="sans-serif" font-size="14" fill="#475569">0 A</text>
+  <text x="30" y="214" font-family="sans-serif" font-size="14" fill="#475569">-I</text>
+  <text x="372" y="158" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Diyot B</text>
+  <path d="M 64 164 L 114 164 L 126 184 L 130 196 L 134 184 L 372 184" fill="none" stroke="#2563eb" stroke-width="2.5" />
+
+  <text x="126" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="202" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">1 µs</text>
+  <text x="278" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">2 µs</text>
+  <text x="354" y="248" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">3 µs</text>
+</svg>

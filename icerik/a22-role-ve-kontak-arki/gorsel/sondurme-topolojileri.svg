@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect width="400" height="280" fill="#ffffff" />
+  <title>Endüktif yüklerde serbest geçiş diyodu ve RC söndürücü bağlantıları</title>
+  <desc>Solda DC bobine ters paralel bağlı serbest geçiş diyodu, sağda AC veya DC devrede kontak uçlarına seri R ve C olarak bağlı RC söndürücü şeması yer alır.</desc>
+
+  
+  <rect x="12" y="12" width="182" height="256" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="103" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Serbest geçiş diyodu</text>
+  <text x="103" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#15803d">(Yalnız DC)</text>
+
+  
+  <line x1="36" y1="96" x2="54" y2="96" stroke="#1e293b" stroke-width="2" />
+  <line x1="84" y1="96" x2="152" y2="96" stroke="#1e293b" stroke-width="2" />
+  <line x1="36" y1="96" x2="36" y2="146" stroke="#1e293b" stroke-width="2" />
+  <line x1="36" y1="160" x2="36" y2="210" stroke="#1e293b" stroke-width="2" />
+  <line x1="36" y1="210" x2="152" y2="210" stroke="#1e293b" stroke-width="2" />
+
+  
+  <line x1="26" y1="146" x2="46" y2="146" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="30" y1="160" x2="42" y2="160" stroke="#1e293b" stroke-width="2.5" />
+  <text x="20" y="140" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">+</text>
+  <text x="22" y="180" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a">-</text>
+
+  
+  <circle cx="54" cy="96" r="3" fill="#1e293b" />
+  <circle cx="84" cy="96" r="3" fill="#1e293b" />
+  <line x1="54" y1="96" x2="82" y2="82" stroke="#1e293b" stroke-width="2.5" />
+  <text x="69" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Kontak</text>
+
+  
+  <line x1="106" y1="96" x2="106" y2="124" stroke="#1e293b" stroke-width="2" />
+  <path d="M 106 124 A 9 9 0 0 1 106 142 A 9 9 0 0 1 106 160 A 9 9 0 0 1 106 178" fill="none" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="106" y1="178" x2="106" y2="210" stroke="#1e293b" stroke-width="2" />
+  <circle cx="106" cy="96" r="3" fill="#1e293b" />
+  <circle cx="106" cy="210" r="3" fill="#1e293b" />
+  <text x="86" y="156" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">L</text>
+
+  
+  <line x1="152" y1="96" x2="152" y2="140" stroke="#15803d" stroke-width="2" />
+  <line x1="142" y1="140" x2="162" y2="140" stroke="#15803d" stroke-width="2.5" />
+  <polygon points="152,140 142,160 162,160" fill="#15803d" />
+  <line x1="152" y1="160" x2="152" y2="210" stroke="#15803d" stroke-width="2" />
+  <text x="168" y="156" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#15803d">D</text>
+
+  <text x="103" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Yüke ters paralel</text>
+
+  
+  <rect x="206" y="12" width="182" height="256" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="297" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">RC söndürücü</text>
+  <text x="297" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">(AC ve DC)</text>
+
+  
+  <line x1="232" y1="96" x2="262" y2="96" stroke="#1e293b" stroke-width="2" />
+  <line x1="302" y1="96" x2="352" y2="96" stroke="#1e293b" stroke-width="2" />
+  <line x1="232" y1="96" x2="232" y2="139" stroke="#1e293b" stroke-width="2" />
+  <line x1="232" y1="167" x2="232" y2="210" stroke="#1e293b" stroke-width="2" />
+  <line x1="232" y1="210" x2="352" y2="210" stroke="#1e293b" stroke-width="2" />
+
+  
+  <circle cx="232" cy="153" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
+  <text x="232" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1e293b">~</text>
+
+  
+  <circle cx="262" cy="96" r="3" fill="#1e293b" />
+  <circle cx="302" cy="96" r="3" fill="#1e293b" />
+  <line x1="262" y1="96" x2="298" y2="82" stroke="#1e293b" stroke-width="2.5" />
+  <text x="282" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Kontak</text>
+
+  
+  <circle cx="252" cy="96" r="3" fill="#1d4ed8" />
+  <circle cx="314" cy="96" r="3" fill="#1d4ed8" />
+  <line x1="252" y1="96" x2="252" y2="142" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="252" y1="142" x2="262" y2="142" stroke="#1d4ed8" stroke-width="2" />
+  <rect x="262" y="135" width="22" height="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="284" y1="142" x2="296" y2="142" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="296" y1="131" x2="296" y2="153" stroke="#1d4ed8" stroke-width="2.5" />
+  <line x1="304" y1="131" x2="304" y2="153" stroke="#1d4ed8" stroke-width="2.5" />
+  <line x1="304" y1="142" x2="314" y2="142" stroke="#1d4ed8" stroke-width="2" />
+  <line x1="314" y1="142" x2="314" y2="96" stroke="#1d4ed8" stroke-width="2" />
+  <text x="273" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">R</text>
+  <text x="300" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">C</text>
+
+  
+  <line x1="352" y1="96" x2="352" y2="124" stroke="#1e293b" stroke-width="2" />
+  <path d="M 352 124 A 9 9 0 0 1 352 142 A 9 9 0 0 1 352 160 A 9 9 0 0 1 352 178" fill="none" stroke="#1e293b" stroke-width="2.2" />
+  <line x1="352" y1="178" x2="352" y2="210" stroke="#1e293b" stroke-width="2" />
+  <text x="368" y="156" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">L</text>
+
+  <text x="297" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Kontağa paralel</text>
+</svg>

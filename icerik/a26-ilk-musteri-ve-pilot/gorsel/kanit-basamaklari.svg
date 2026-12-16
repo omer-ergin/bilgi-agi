@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 336" width="400" height="336" role="img">
+  <title>Satın Alma Kanıtı Basamakları</title>
+  <desc>Zayıftan güçlüye dört satın alma kanıtı basamağı: sözlü övgü, niyet mektubu, ücretli pilot ve kapora veya ön sipariş ile her basamakta müşterinin üstlendiği risk.</desc>
+  <rect width="400" height="336" fill="#ffffff" />
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Satın Alma Kanıtı Basamakları</text>
+  <text x="200" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Zayıf sözden güçlü taahhüde</text>
+
+  <rect x="20" y="62" width="360" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="36" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#334155">1. Sözlü övgü</text>
+  <text x="36" y="104" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Risk: Yok ("Çıkınca haber verin")</text>
+
+  <line x1="200" y1="116" x2="200" y2="126" stroke="#64748b" stroke-width="2" />
+  <polygon points="195,123 205,123 200,130" fill="#64748b" />
+
+  <rect x="20" y="130" width="360" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+  <text x="36" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">2. Niyet mektubu (LOI)</text>
+  <text x="36" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">Risk: Yazılı beyan (bağlayıcılığı sınırlı)</text>
+
+  <line x1="200" y1="184" x2="200" y2="194" stroke="#64748b" stroke-width="2" />
+  <polygon points="195,191 205,191 200,198" fill="#64748b" />
+
+  <rect x="20" y="198" width="360" height="54" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5" />
+  <text x="36" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#065f46">3. Ücretli pilot</text>
+  <text x="36" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#047857">Risk: Bütçe, saha erişimi ve ekip zamanı</text>
+
+  <line x1="200" y1="252" x2="200" y2="262" stroke="#64748b" stroke-width="2" />
+  <polygon points="195,259 205,259 200,266" fill="#64748b" />
+
+  <rect x="20" y="266" width="360" height="54" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="36" y="288" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14532d">4. Kapora veya ön sipariş</text>
+  <text x="36" y="308" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">Risk: Doğrudan ödeme ya da kesin sipariş</text>
+</svg>

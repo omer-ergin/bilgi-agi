@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265">
+  <rect width="400" height="265" fill="#ffffff" />
+  <title>Kalite faktörünün (Q) -3 dB bant genişliğine etkisi</title>
+  <desc>Aynı f₀ frekansında tepe yapan iki normalize rezonans eğrisi gösterilmiştir. Mavi Yüksek Q eğrisi diktir ve -3 dB (0,71) çizgisinde dar bir bant genişliği (Dar BW) bırakır. Turuncu Düşük Q eğrisi daha yayvandır ve aynı -3 dB düzeyinde çok daha geniş bir bant genişliği (Geniş BW) oluşturur.</desc>
+  <defs>
+    <marker id="okm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="okt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c" />
+    </marker>
+  </defs>
+
+  <line x1="64" y1="20" x2="88" y2="20" stroke="#1d4ed8" stroke-width="3" />
+  <text x="94" y="25" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Yüksek Q</text>
+  <line x1="214" y1="20" x2="238" y2="20" stroke="#c2410c" stroke-width="3" />
+  <text x="244" y="25" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">Düşük Q</text>
+
+  <line x1="62" y1="210" x2="62" y2="42" stroke="#1e293b" stroke-width="2" />
+  <line x1="62" y1="210" x2="378" y2="210" stroke="#1e293b" stroke-width="2" />
+
+  <text x="54" y="53" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">1,0</text>
+  <text x="54" y="100" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">0,71</text>
+  <text x="54" y="214" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1e293b">0</text>
+
+  <line x1="62" y1="95" x2="372" y2="95" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" />
+  <text x="372" y="88" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="600" fill="#475569">-3 dB</text>
+
+  <line x1="218" y1="48" x2="218" y2="210" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4" />
+  <text x="218" y="230" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">f₀</text>
+  <text x="378" y="252" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="600" fill="#1e293b">Frekans (f)</text>
+
+  <polyline points="78,141 108,126 133,111 152,95 173,76 193,59 208,51 218,48 228,51 243,59 263,76 284,95 303,111 328,126 358,141" fill="none" stroke="#c2410c" stroke-width="2.6" stroke-linejoin="round" />
+  <polyline points="78,187 118,178 148,166 173,144 188,120 198,95 208,65 214,52 218,48 222,52 228,65 238,95 248,120 263,144 288,166 318,178 358,187" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round" />
+
+  <line x1="198" y1="95" x2="198" y2="122" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="3 3" />
+  <line x1="238" y1="95" x2="238" y2="122" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="3 3" />
+  <line x1="201" y1="116" x2="235" y2="116" stroke="#1d4ed8" stroke-width="1.8" marker-start="url(#okm)" marker-end="url(#okm)" />
+  <rect x="188" y="124" width="60" height="20" rx="3" fill="#ffffff" />
+  <text x="218" y="139" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Dar BW</text>
+
+  <line x1="152" y1="95" x2="152" y2="180" stroke="#c2410c" stroke-width="1.4" stroke-dasharray="3 3" />
+  <line x1="284" y1="95" x2="284" y2="180" stroke="#c2410c" stroke-width="1.4" stroke-dasharray="3 3" />
+  <line x1="156" y1="174" x2="280" y2="174" stroke="#c2410c" stroke-width="1.8" marker-start="url(#okt)" marker-end="url(#okt)" />
+  <rect x="180" y="182" width="76" height="20" rx="3" fill="#ffffff" />
+  <text x="218" y="197" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">Geniş BW</text>
+</svg>

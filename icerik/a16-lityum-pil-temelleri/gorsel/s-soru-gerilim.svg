@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245" width="400" height="245" role="img" aria-labelledby="ts2 ds2">
+  <rect x="0" y="0" width="400" height="245" fill="#ffffff"/>
+  <title id="ts2">Tek hücre geriliminin kısa süreli yük darbesindeki değişimi</title>
+  <desc id="ds2">Zaman ekseni 0 ile 25 saniye arasında olan grafikte hücre gerilimi 0–10 s aralığında 3,85 V düzeyinde sabit kalır, 10–15 s arasındaki yük darbesinde 3,25 V'a iner, 15–25 s aralığında yeniden 3,83 V düzeyine toparlanır.</desc>
+
+  <text x="200" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Tek hücre gerilim kaydı (0–25 s)</text>
+
+  <!-- Yük darbesi bandı (10-15 s -> x=194..254) -->
+  <rect x="194" y="42" width="60" height="150" fill="#fef3c7" opacity="0.85"/>
+  <text x="224" y="59" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#92400e">Yük</text>
+
+  <!-- Yatay kılavuzlar: y(V) = 48 + (4.2 - V)*100 -> 4.2->48, 3.85->83, 3.25->143, 3.0->168 -->
+  <line x1="72" y1="48" x2="376" y2="48" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="72" y1="83" x2="376" y2="83" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="72" y1="143" x2="376" y2="143" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="72" y1="168" x2="376" y2="168" stroke="#fca5a5" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Eksenler -->
+  <line x1="72" y1="40" x2="72" y2="192" stroke="#334155" stroke-width="1.8"/>
+  <line x1="72" y1="192" x2="378" y2="192" stroke="#334155" stroke-width="1.8"/>
+
+  <!-- Y etiketleri -->
+  <text x="64" y="53" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">4,2 V</text>
+  <text x="64" y="88" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">3,85 V</text>
+  <text x="64" y="148" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#b45309">3,25 V</text>
+  <text x="64" y="173" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">3,0 V</text>
+
+  <!-- X etiketleri -->
+  <text x="72" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="194" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">10 s</text>
+  <text x="254" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">15 s</text>
+  <text x="372" y="212" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">25 s</text>
+  <text x="224" y="235" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Zaman (saniye)</text>
+
+  <!-- Gerilim izi -->
+  <polyline points="74,83 192,83 198,143 250,143 258,87 282,85 372,85" fill="none" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="132" cy="83" r="4" fill="#1d4ed8"/>
+  <circle cx="224" cy="143" r="4" fill="#b45309"/>
+  <circle cx="322" cy="85" r="4" fill="#0f766e"/>
+
+  <!-- Grafik içi etiketler -->
+  <text x="322" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f766e">3,83 V</text>
+</svg>

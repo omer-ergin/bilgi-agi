@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#ffffff" />
+  <title>Ölçüm dağılımları ve eşik konumu</title>
+  <desc>Yatay eksende solda Sağlam, sağda Arızalı dağılımı yer alır ve iki eğri ortada örtüşür. Kesikli düşey eşik çizgisi sağa, Arızalı eğrisinin tepe noktasına yakın konumdadır; Sağlam eğrisinin çok küçük ucu sağda, Arızalı eğrisinin yaklaşık yarısı solda kalır.</desc>
+
+  <defs>
+    <clipPath id="s-sol">
+      <rect x="0" y="0" width="256" height="190" />
+    </clipPath>
+    <clipPath id="s-sag">
+      <rect x="256" y="0" width="144" height="190" />
+    </clipPath>
+  </defs>
+
+  <path d="M 28 180 C 66 180, 82 54, 126 54 C 170 54, 206 180, 272 180 Z" fill="#0f766e" fill-opacity="0.12" stroke="none" />
+  <path d="M 162 180 C 202 180, 222 68, 264 68 C 306 68, 326 180, 368 180 Z" fill="#b91c1c" fill-opacity="0.12" stroke="none" />
+
+  <path d="M 162 180 C 202 180, 222 68, 264 68 C 306 68, 326 180, 368 180 Z" fill="#f87171" fill-opacity="0.5" clip-path="url(#s-sol)" />
+  <path d="M 28 180 C 66 180, 82 54, 126 54 C 170 54, 206 180, 272 180 Z" fill="#fbbf24" fill-opacity="0.7" clip-path="url(#s-sag)" />
+
+  <path d="M 28 180 C 66 180, 82 54, 126 54 C 170 54, 206 180, 272 180" fill="none" stroke="#0f766e" stroke-width="2.4" />
+  <path d="M 162 180 C 202 180, 222 68, 264 68 C 306 68, 326 180, 368 180" fill="none" stroke="#b91c1c" stroke-width="2.4" />
+
+  <line x1="20" y1="180" x2="380" y2="180" stroke="#334155" stroke-width="1.8" />
+  <line x1="256" y1="34" x2="256" y2="190" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4" />
+
+  <text x="256" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Eşik</text>
+  <text x="116" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f766e">Sağlam</text>
+  <text x="312" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Arızalı</text>
+
+  <text x="196" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">← Geçer</text>
+  <text x="316" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Alarm →</text>
+
+  <text x="200" y="234" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Ölçülen sinyal →</text>
+</svg>

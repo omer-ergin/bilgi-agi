@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+  <rect width="400" height="264" fill="#ffffff" />
+  <title>2.000 sensörlük test sıklık ağacı</title>
+  <desc>En üstte 2.000 sensör yer alır. Sol dalda 10 arızalı sensör 9 Alarm ve 1 Geçer olarak ayrılır. Sağ dalda 1.990 sağlam sensör 60 Alarm ve 1.930 Geçer olarak ayrılır.</desc>
+
+  <g stroke="#64748b" stroke-width="1.8" fill="none">
+    <line x1="200" y1="54" x2="100" y2="98" />
+    <line x1="200" y1="54" x2="300" y2="98" />
+    <line x1="100" y1="138" x2="56" y2="188" />
+    <line x1="100" y1="138" x2="152" y2="188" />
+    <line x1="300" y1="138" x2="248" y2="188" />
+    <line x1="300" y1="138" x2="344" y2="188" />
+  </g>
+
+  <rect x="110" y="18" width="180" height="36" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5" />
+  <text x="200" y="41" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">2.000 sensör</text>
+
+  <rect x="24" y="98" width="152" height="40" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+  <text x="100" y="123" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">10 arızalı</text>
+
+  <rect x="224" y="98" width="152" height="40" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" />
+  <text x="300" y="123" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#115e59">1.990 sağlam</text>
+
+  <rect x="12" y="188" width="88" height="54" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8" />
+  <text x="56" y="211" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#991b1b">9</text>
+  <text x="56" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Alarm</text>
+
+  <rect x="108" y="188" width="88" height="54" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="152" y="211" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155">1</text>
+  <text x="152" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Geçer</text>
+
+  <rect x="204" y="188" width="88" height="54" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+  <text x="248" y="211" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#92400e">60</text>
+  <text x="248" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#78350f">Alarm</text>
+
+  <rect x="300" y="188" width="88" height="54" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" />
+  <text x="344" y="211" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#115e59">1.930</text>
+  <text x="344" y="231" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#134e4a">Geçer</text>
+</svg>

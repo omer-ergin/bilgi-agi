@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" role="img">
+  <title>İlk Müşteri İsteğini Süzme Matrisi</title>
+  <desc>İki eksenli karar matrisi: dikey eksende değer önerisine uygun veya dışı, yatay eksende tek firmaya özgü veya genel ihtiyaç. Uygun ve genel istekler çekirdek ürüne eklenir; uygun ama tekil istekler ayrı ücretli uyarlama yapılır; dışı ama genel istekler sonraki sürüm listesine alınır; dışı ve tekil istekler reddedilir.</desc>
+  <rect width="400" height="330" fill="#ffffff" />
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">İlk Müşteri İsteğini Süzme</text>
+  <text x="248" y="50" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#475569">Kimin işine yarar?</text>
+
+  <text x="179" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Tek firmaya özgü</text>
+  <text x="317" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Genel ihtiyaç</text>
+
+  <text x="58" y="118" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Değer</text>
+  <text x="58" y="136" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">önerisine</text>
+  <text x="58" y="154" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">uygun</text>
+
+  <text x="58" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Değer</text>
+  <text x="58" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">önerisi</text>
+  <text x="58" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">dışı</text>
+
+  <rect x="112" y="84" width="134" height="96" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="179" y="126" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Ayrı ücretli</text>
+  <text x="179" y="148" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e40af">uyarlama yap</text>
+
+  <rect x="252" y="84" width="134" height="96" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="319" y="126" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">Çekirdek ürüne</text>
+  <text x="319" y="148" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#14532d">ekle</text>
+
+  <rect x="112" y="190" width="134" height="96" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+  <text x="179" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Kibarca reddet</text>
+  <text x="179" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">(proje tuzağı)</text>
+
+  <rect x="252" y="190" width="134" height="96" rx="8" fill="#fefce8" stroke="#eab308" stroke-width="1.5" />
+  <text x="319" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#713f12">Sonraki sürüm</text>
+  <text x="319" y="254" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#854d0e">listesine al</text>
+
+  <text x="200" y="314" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Ürünü korumak için özel işi çekirdekten ayır.</text>
+</svg>

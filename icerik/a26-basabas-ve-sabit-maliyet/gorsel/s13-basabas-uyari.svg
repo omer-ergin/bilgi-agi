@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>Gelir, maliyet ve pazar sınırı grafiği</title>
+  <desc>Gelir doğrusu sıfırdan 600 adette 240 bin TL'ye, maliyet doğrusu 0 adette 100 bin TL'den 600 adette 220 bin TL'ye uzanır. İki doğru 500 adette 200 bin TL düzeyinde kesişir. 300 adet hizasında dikey kesikli çizgiyle pazar sınırı işaretlenmiştir.</desc>
+
+  <text x="200" y="22" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">Gelir, maliyet ve satış sınırı</text>
+  <text x="16" y="38" font-family="sans-serif" font-size="14" fill="#475569">bin TL</text>
+
+  
+  <line x1="64" y1="146" x2="364" y2="146" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="76" x2="364" y2="76" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="48" x2="364" y2="48" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="364" y1="48" x2="364" y2="216" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="314" y1="76" x2="314" y2="216" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <line x1="214" y1="48" x2="214" y2="216" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="206" y="64" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Pazar sınırı</text>
+
+  
+  <line x1="64" y1="48" x2="64" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="64" y1="216" x2="364" y2="216" stroke="#334155" stroke-width="1.5" />
+
+  
+  <text x="56" y="221" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="56" y="151" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="56" y="81" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">200</text>
+  <text x="56" y="53" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">240</text>
+
+  
+  <text x="64" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="214" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#b91c1c">300</text>
+  <text x="314" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">500</text>
+  <text x="364" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">600</text>
+  <text x="214" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Satış adedi</text>
+
+  
+  <line x1="64" y1="216" x2="364" y2="48" stroke="#0284c7" stroke-width="2.5" />
+  <line x1="64" y1="146" x2="364" y2="62" stroke="#d97706" stroke-width="2.5" />
+
+  
+  <circle cx="314" cy="76" r="4.5" fill="#0f172a" />
+
+  
+  <line x1="74" y1="84" x2="94" y2="84" stroke="#0284c7" stroke-width="2.5" />
+  <text x="100" y="89" font-family="sans-serif" font-size="14" fill="#0284c7">Gelir</text>
+  <line x1="74" y1="104" x2="94" y2="104" stroke="#d97706" stroke-width="2.5" />
+  <text x="100" y="109" font-family="sans-serif" font-size="14" fill="#d97706">Maliyet</text>
+</svg>

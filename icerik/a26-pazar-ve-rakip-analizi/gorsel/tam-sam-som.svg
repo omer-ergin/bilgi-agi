@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect x="0" y="0" width="400" height="310" fill="#ffffff" />
+  <title>TAM, SAM ve SOM pazar halkaları</title>
+  <desc>İç içe üç kutu ile TAM, SAM ve SOM ilişkisi: en dışta TAM (kategorinin teorik tavanı), ortada SAM (teknik, mevzuat ve coğrafya sınırı), en içte SOM (kısa vadede kapasite, kanal ve rekabet altında gerçekçi pay). Altta SOM ≤ SAM ≤ TAM kuralı yer alır.</desc>
+
+  <rect x="14" y="14" width="372" height="254" rx="14" fill="#eef4fb" stroke="#2b5c8f" stroke-width="2" />
+  <text x="28" y="40" font-family="sans-serif" font-size="15" font-weight="700" fill="#102a43">TAM — Toplam erişilebilir pazar</text>
+  <text x="28" y="61" font-family="sans-serif" font-size="14" fill="#334e68">Kategorinin tüm teorik tavanı</text>
+
+  <rect x="30" y="78" width="340" height="174" rx="12" fill="#d7e7f7" stroke="#1f6aa5" stroke-width="2" />
+  <text x="44" y="104" font-family="sans-serif" font-size="15" font-weight="700" fill="#102a43">SAM — Hizmet verilebilir pazar</text>
+  <text x="44" y="125" font-family="sans-serif" font-size="14" fill="#243b53">Teknik, mevzuat ve coğrafya sınırı</text>
+
+  <rect x="46" y="142" width="308" height="94" rx="10" fill="#b5d4f1" stroke="#164b78" stroke-width="2" />
+  <text x="60" y="168" font-family="sans-serif" font-size="15" font-weight="700" fill="#0b2545">SOM — Elde edilebilir pazar</text>
+  <text x="60" y="191" font-family="sans-serif" font-size="14" fill="#102a43">Kısa vadede kapasite, kanal ve</text>
+  <text x="60" y="211" font-family="sans-serif" font-size="14" fill="#102a43">rekabet altında gerçekçi pay</text>
+
+  <text x="200" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">SOM ≤ SAM ≤ TAM (aynı birim ve zaman)</text>
+</svg>

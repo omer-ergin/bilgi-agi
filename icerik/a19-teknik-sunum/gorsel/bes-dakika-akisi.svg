@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <title>Beş dakikalık sunumda dedektif kurgusu ile mühendislik akışının karşılaştırması</title>
+  <desc>Üstte dedektif kurgusu geçmiş ve ayrıntılarla zamanı tüketir, sonuç beş dakika çizgisini aşar. Altta mühendislik akışı 270 saniyelik beş blok ve 30 saniyelik tampon payıyla beş dakikaya sığar.</desc>
+
+  <text x="16" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Beş dakikalık akış: iki farklı kurgu</text>
+
+  <text x="16" y="56" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Dedektif kurgusu (sonuç sonda)</text>
+  <text x="316" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">5 dk</text>
+
+  <rect x="16" y="66" width="124" height="34" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="78" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Geçmiş</text>
+
+  <rect x="140" y="66" width="160" height="34" fill="#fecaca" stroke="#f87171" stroke-width="1.2"/>
+  <text x="220" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7f1d1d">Ayrıntılar</text>
+
+  <rect x="300" y="66" width="84" height="34" fill="#dc2626" stroke="#991b1b" stroke-width="1.2"/>
+  <text x="350" y="88" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Sonuç?</text>
+
+  <line x1="316" y1="62" x2="316" y2="106" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="16" y="124" font-family="sans-serif" font-size="14" fill="#475569">Asıl bulgu sona kalır, süre aşılır</text>
+
+  <line x1="16" y1="140" x2="384" y2="140" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="16" y="164" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Mühendislik akışı (5 blok + tampon)</text>
+  <text x="316" y="164" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">5 dk</text>
+
+  <rect x="16" y="174" width="45" height="34" fill="#1d4ed8"/>
+  <text x="38" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+
+  <rect x="61" y="174" width="60" height="34" fill="#2563eb"/>
+  <text x="91" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+
+  <rect x="121" y="174" width="75" height="34" fill="#0f766e"/>
+  <text x="158" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">3</text>
+
+  <rect x="196" y="174" width="45" height="34" fill="#0369a1"/>
+  <text x="218" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">4</text>
+
+  <rect x="241" y="174" width="45" height="34" fill="#15803d"/>
+  <text x="263" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">5</text>
+
+  <rect x="286" y="174" width="30" height="34" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <line x1="316" y1="170" x2="316" y2="214" stroke="#15803d" stroke-width="2" stroke-dasharray="5,3"/>
+
+  <rect x="16" y="226" width="10" height="10" fill="#1d4ed8"/>
+  <text x="32" y="236" font-family="sans-serif" font-size="14" fill="#0f172a">1 Sorun + mesaj (45 s)</text>
+
+  <rect x="202" y="226" width="10" height="10" fill="#0369a1"/>
+  <text x="218" y="236" font-family="sans-serif" font-size="14" fill="#0f172a">4 Sınırlar (45 s)</text>
+
+  <rect x="16" y="250" width="10" height="10" fill="#2563eb"/>
+  <text x="32" y="260" font-family="sans-serif" font-size="14" fill="#0f172a">2 Yöntem (60 s)</text>
+
+  <rect x="202" y="250" width="10" height="10" fill="#15803d"/>
+  <text x="218" y="260" font-family="sans-serif" font-size="14" fill="#0f172a">5 Sıradaki adım (45 s)</text>
+
+  <rect x="16" y="274" width="10" height="10" fill="#0f766e"/>
+  <text x="32" y="284" font-family="sans-serif" font-size="14" fill="#0f172a">3 Ölçüm sonucu (75 s)</text>
+
+  <rect x="202" y="274" width="10" height="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="218" y="284" font-family="sans-serif" font-size="14" fill="#0f172a">Tampon payı (30 s)</text>
+</svg>
+

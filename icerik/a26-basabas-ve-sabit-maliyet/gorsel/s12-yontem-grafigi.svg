@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
+  <rect x="0" y="0" width="400" height="280" fill="#ffffff" />
+  <title>Seçenek X ve Y toplam maliyet grafiği</title>
+  <desc>X doğrusu 0 adette 20 bin TL'den başlayıp 600 adette 140 bin TL'ye çıkar. Y doğrusu 0 adette 60 bin TL'den başlayıp 600 adette 120 bin TL'ye çıkar. İki doğru 400 adette 100 bin TL düzeyinde kesişir.</desc>
+
+  <text x="200" y="22" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">Seçenek X ve Y: toplam maliyet</text>
+  <text x="16" y="38" font-family="sans-serif" font-size="14" fill="#475569">bin TL</text>
+
+  
+  <line x1="64" y1="192" x2="364" y2="192" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="144" x2="364" y2="144" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="96" x2="364" y2="96" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="64" y1="48" x2="364" y2="48" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="164" y1="48" x2="164" y2="216" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="364" y1="48" x2="364" y2="216" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <line x1="264" y1="96" x2="264" y2="216" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,4" />
+  <line x1="64" y1="96" x2="264" y2="96" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  
+  <line x1="64" y1="48" x2="64" y2="216" stroke="#334155" stroke-width="1.5" />
+  <line x1="64" y1="216" x2="364" y2="216" stroke="#334155" stroke-width="1.5" />
+
+  
+  <text x="56" y="221" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="56" y="197" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">20</text>
+  <text x="56" y="149" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">60</text>
+  <text x="56" y="101" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">100</text>
+  <text x="56" y="53" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">140</text>
+
+  
+  <text x="64" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">0</text>
+  <text x="164" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">200</text>
+  <text x="264" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">400</text>
+  <text x="364" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">600</text>
+  <text x="214" y="264" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Üretim adedi</text>
+
+  
+  <line x1="64" y1="192" x2="364" y2="48" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="64" y1="144" x2="364" y2="72" stroke="#dc2626" stroke-width="2.5" />
+
+  
+  <circle cx="264" cy="96" r="4.5" fill="#0f172a" />
+
+  
+  <text x="372" y="53" font-family="sans-serif" font-size="14" font-weight="700" fill="#2563eb">X</text>
+  <text x="372" y="77" font-family="sans-serif" font-size="14" font-weight="700" fill="#dc2626">Y</text>
+</svg>

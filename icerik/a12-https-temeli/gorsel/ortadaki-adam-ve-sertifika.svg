@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
+  <rect width="400" height="310" fill="#ffffff" />
+  <title>Sertifika uyarısı geçildiğinde ortadaki adam saldırısı</title>
+  <desc>İstemci sertifika uyarısını geçtiğinde saldırganla birinci şifreli hattı kurar. Ortadaki saldırgan veriyi çözer, okur ve değiştirebilir; ardından gerçek sunucuyla kurduğu ikinci şifreli hattan iletir.</desc>
+
+  <text x="18" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Sertifika uyarısı geçilirse ne olur?</text>
+  <text x="18" y="50" font-family="sans-serif" font-size="14" fill="#475569">Hedef: api.ornek.test</text>
+
+  <rect x="20" y="64" width="360" height="46" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
+  <text x="200" y="92" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">İstemci (sertifika uyarısını geçti)</text>
+
+  <line x1="68" y1="112" x2="68" y2="144" stroke="#d97706" stroke-width="2" />
+  <polygon points="68,146 63,139 73,139" fill="#d97706" />
+  <polygon points="68,110 63,117 73,117" fill="#d97706" />
+  <text x="86" y="133" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Şifreli hat 1 (saldırganla)</text>
+
+  <rect x="20" y="148" width="360" height="64" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="200" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#991b1b" text-anchor="middle">Ortadaki saldırgan (sahte sertifika)</text>
+  <text x="200" y="198" font-family="sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle">Veriyi çözer, okur ve değiştirebilir</text>
+
+  <line x1="68" y1="214" x2="68" y2="246" stroke="#16a34a" stroke-width="2" />
+  <polygon points="68,248 63,241 73,241" fill="#16a34a" />
+  <polygon points="68,212 63,219 73,219" fill="#16a34a" />
+  <text x="86" y="235" font-family="sans-serif" font-size="14" font-weight="bold" fill="#15803d">Şifreli hat 2 (gerçek sunucuyla)</text>
+
+  <rect x="20" y="250" width="360" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+  <text x="200" y="278" font-family="sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle">Gerçek sunucu (api.ornek.test)</text>
+</svg>
