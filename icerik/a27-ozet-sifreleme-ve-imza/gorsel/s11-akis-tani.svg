@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 286" role="img">
+  <rect width="400" height="286" fill="#ffffff" />
+  <title>İki yönlü anahtarsız aktarım akışı</title>
+  <desc>Üst bölümde veri, anahtar kullanmayan dönüşüm kutusundan geçerek çıktı kutusuna ulaşır; alt bölümde aynı çıktı yine anahtar kullanmayan ters dönüşüm kutusundan geçerek özgün veriye geri döner.</desc>
+
+  <defs>
+    <marker id="arr-q" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    
+    <rect x="14" y="14" width="372" height="106" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="38" font-size="15" font-weight="700" fill="#0f172a">Gönderici tarafı</text>
+
+    <rect x="28" y="54" width="76" height="44" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+    <text x="66" y="81" text-anchor="middle" font-size="14" fill="#0f172a">Veri</text>
+
+    <line x1="106" y1="76" x2="124" y2="76" stroke="#334155" stroke-width="2" marker-end="url(#arr-q)" />
+
+    <rect x="130" y="50" width="128" height="54" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+    <text x="194" y="72" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Dönüşüm</text>
+    <text x="194" y="92" text-anchor="middle" font-size="14" fill="#b45309">Anahtar yok</text>
+
+    <line x1="260" y1="76" x2="278" y2="76" stroke="#334155" stroke-width="2" marker-end="url(#arr-q)" />
+
+    <rect x="284" y="54" width="88" height="44" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+    <text x="328" y="81" text-anchor="middle" font-size="14" fill="#0f172a">Çıktı</text>
+
+    
+    <line x1="194" y1="122" x2="194" y2="158" stroke="#334155" stroke-width="2" marker-end="url(#arr-q)" />
+    <text x="210" y="146" font-size="14" font-weight="600" fill="#334155">Çıktı iletilir</text>
+
+    
+    <rect x="14" y="164" width="372" height="108" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="188" font-size="15" font-weight="700" fill="#0f172a">Alıcı tarafı</text>
+
+    <rect x="28" y="204" width="76" height="44" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+    <text x="66" y="231" text-anchor="middle" font-size="14" fill="#0f172a">Çıktı</text>
+
+    <line x1="106" y1="226" x2="124" y2="226" stroke="#334155" stroke-width="2" marker-end="url(#arr-q)" />
+
+    <rect x="130" y="200" width="128" height="54" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+    <text x="194" y="222" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Ters dönüşüm</text>
+    <text x="194" y="242" text-anchor="middle" font-size="14" fill="#b45309">Anahtar yok</text>
+
+    <line x1="260" y1="226" x2="278" y2="226" stroke="#334155" stroke-width="2" marker-end="url(#arr-q)" />
+
+    <rect x="284" y="204" width="88" height="44" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+    <text x="328" y="231" text-anchor="middle" font-size="14" fill="#0f172a">Veri</text>
+  </g>
+</svg>

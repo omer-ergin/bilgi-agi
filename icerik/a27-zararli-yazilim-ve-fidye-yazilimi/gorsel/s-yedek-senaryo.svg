@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 374" role="img">
+  <rect x="0" y="0" width="400" height="374" fill="#ffffff"/>
+  <title>Dört yedek kopyasının bağlantı ve deneme durumu</title>
+  <desc>Solda Çalışma PC kutusu vardır. Kopya 1 tek yönlü düz çizgiyle bağlı takılı USB disktir ve denemesi yapılmıştır. Kopya 2 çift yönlü düz çizgiyle bağlı bulut eşitlemedir ve denemesi yapılmıştır. Kopya 3 kesik ve çarpı işaretli bağlantısız ayrı disktir ve denemesi yapılmamıştır. Kopya 4 kesik ve çarpı işaretli bağlantısız ayrı disktir ve denemesi yapılmıştır.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111827">Yedek kopyalarının durumu</text>
+
+  <rect x="14" y="48" width="76" height="308" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+  <text x="52" y="196" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Çalışma</text>
+  <text x="52" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">PC</text>
+
+  <line x1="90" y1="80" x2="132" y2="80" stroke="#475569" stroke-width="2"/>
+  <polygon points="128,74 128,86 138,80" fill="#475569"/>
+  <rect x="138" y="48" width="248" height="64" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="152" y="74" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kopya 1: Takılı USB</text>
+  <text x="152" y="98" font-family="sans-serif" font-size="14" fill="#334155">Deneme: yapıldı</text>
+
+  <line x1="96" y1="160" x2="132" y2="160" stroke="#475569" stroke-width="2"/>
+  <polygon points="98,154 98,166 90,160" fill="#475569"/>
+  <polygon points="128,154 128,166 138,160" fill="#475569"/>
+  <rect x="138" y="128" width="248" height="64" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="152" y="154" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kopya 2: Bulut eşitleme</text>
+  <text x="152" y="178" font-family="sans-serif" font-size="14" fill="#334155">Deneme: yapıldı</text>
+
+  <line x1="90" y1="240" x2="105" y2="240" stroke="#475569" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="109" y1="233" x2="121" y2="247" stroke="#475569" stroke-width="2"/>
+  <line x1="121" y1="233" x2="109" y2="247" stroke="#475569" stroke-width="2"/>
+  <rect x="138" y="208" width="248" height="64" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="152" y="234" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kopya 3: Ayrı disk</text>
+  <text x="152" y="258" font-family="sans-serif" font-size="14" fill="#334155">Deneme: yapılmadı</text>
+
+  <line x1="90" y1="320" x2="105" y2="320" stroke="#475569" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="109" y1="313" x2="121" y2="327" stroke="#475569" stroke-width="2"/>
+  <line x1="121" y1="313" x2="109" y2="327" stroke="#475569" stroke-width="2"/>
+  <rect x="138" y="288" width="248" height="64" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="152" y="314" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Kopya 4: Ayrı disk</text>
+  <text x="152" y="338" font-family="sans-serif" font-size="14" fill="#334155">Deneme: yapıldı</text>
+</svg>

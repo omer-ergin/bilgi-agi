@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 326" role="img" aria-labelledby="title-cia desc-cia">
+  <rect width="400" height="326" fill="#ffffff"/>
+  <title id="title-cia">CIA üçlüsü: üç güvenlik özelliği, kırılma biçimi ve temel önlem</title>
+  <desc id="desc-cia">Gizlilik, bütünlük ve erişilebilirlik özelliklerini, her birinin nasıl bozulduğunu ve karşılık gelen temel önlemleri gösteren üç kartlı şema.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">CIA Üçlüsü: Ne Kırılır, Ne Korur?</text>
+
+  <rect x="16" y="44" width="368" height="82" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="32" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Gizlilik (Confidentiality)</text>
+  <text x="32" y="91" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Sorun: Yetkisiz kişi veriyi okur</text>
+  <text x="32" y="112" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1d4ed8">Önlem: Şifreleme ve erişim izni</text>
+
+  <rect x="16" y="138" width="368" height="82" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="32" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#065f46">Bütünlük (Integrity)</text>
+  <text x="32" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Sorun: Veri ya da kod sessizce değişir</text>
+  <text x="32" y="206" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#047857">Önlem: Dijital imza, korunan özet</text>
+
+  <rect x="16" y="232" width="368" height="82" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="32" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#92400e">Erişilebilirlik (Availability)</text>
+  <text x="32" y="279" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">Sorun: Sistem gereken anda çalışmaz</text>
+  <text x="32" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b45309">Önlem: Yedekleme ve yedekli yapı</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 314" width="400" height="314" role="img">
+  <rect x="0" y="0" width="400" height="314" fill="#ffffff" />
+  <title>Dört bulgunun risk matrisindeki yeri</title>
+  <desc>3×3 risk matrisi; düşey eksen alttan üste olasılık (Düşük, Orta, Yüksek), yatay eksen soldan sağa etki (Düşük, Orta, Yüksek). Dört bulgu: P yüksek olasılık ve yüksek etki hücresinde (Yüksek), R yüksek olasılık ve orta etki hücresinde (Yüksek), S orta olasılık ve orta etki hücresinde (Orta), T düşük olasılık ve yüksek etki hücresinde (Orta).</desc>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2937">Dört bulgunun matristeki yeri</text>
+
+  <text x="22" y="150" text-anchor="middle" transform="rotate(-90 22 150)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">Olasılık</text>
+
+  <text x="90" y="87" text-anchor="end" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Yüksek</text>
+  <text x="90" y="155" text-anchor="end" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Orta</text>
+  <text x="90" y="223" text-anchor="end" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Düşük</text>
+
+  
+  <rect x="98" y="48" width="92" height="68" fill="#fef3c7" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="144" y="72" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#92400e">Orta</text>
+
+  <rect x="190" y="48" width="92" height="68" fill="#fee2e2" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="236" y="72" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#991b1b">Yüksek</text>
+  <circle cx="236" cy="96" r="13" fill="#1f2937" />
+  <text x="236" y="101" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">R</text>
+
+  <rect x="282" y="48" width="92" height="68" fill="#fee2e2" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="328" y="72" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#991b1b">Yüksek</text>
+  <circle cx="328" cy="96" r="13" fill="#1f2937" />
+  <text x="328" y="101" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">P</text>
+
+  
+  <rect x="98" y="116" width="92" height="68" fill="#dcfce7" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="144" y="140" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#166534">Düşük</text>
+
+  <rect x="190" y="116" width="92" height="68" fill="#fef3c7" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="236" y="140" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#92400e">Orta</text>
+  <circle cx="236" cy="164" r="13" fill="#1f2937" />
+  <text x="236" y="169" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">S</text>
+
+  <rect x="282" y="116" width="92" height="68" fill="#fee2e2" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="328" y="140" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#991b1b">Yüksek</text>
+
+  
+  <rect x="98" y="184" width="92" height="68" fill="#dcfce7" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="144" y="208" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#166534">Düşük</text>
+
+  <rect x="190" y="184" width="92" height="68" fill="#dcfce7" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="236" y="208" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#166534">Düşük</text>
+
+  <rect x="282" y="184" width="92" height="68" fill="#fef3c7" stroke="#9ca3af" stroke-width="1.5" />
+  <text x="328" y="208" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="600" fill="#92400e">Orta</text>
+  <circle cx="328" cy="232" r="13" fill="#1f2937" />
+  <text x="328" y="237" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">T</text>
+
+  <text x="144" y="272" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Düşük</text>
+  <text x="236" y="272" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Orta</text>
+  <text x="328" y="272" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Yüksek</text>
+  <text x="236" y="296" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">Etki (zarar büyüklüğü)</text>
+</svg>

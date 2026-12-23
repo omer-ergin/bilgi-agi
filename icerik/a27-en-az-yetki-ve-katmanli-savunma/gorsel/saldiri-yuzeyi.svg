@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="264" viewBox="0 0 400 264">
+  <rect x="0" y="0" width="400" height="264" fill="#ffffff" />
+  <title>Geniş ve daraltılmış saldırı yüzeyi karşılaştırması</title>
+  <desc>Soldaki kutuda yönetici paneli, açık test portu, dosya paylaşımı ve gerekli API açık gösterilir; sağdaki kutuda ilk üçü kapalı, yalnızca gerekli API açıktır.</desc>
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1a202c">Açık noktalar ve saldırı yüzeyi</text>
+
+  <rect x="14" y="44" width="178" height="206" rx="8" fill="#fff5f5" stroke="#c53030" stroke-width="1.5" />
+  <text x="103" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9b2c2c">Geniş yüzey</text>
+
+  <rect x="28" y="82" width="150" height="28" rx="5" fill="#fed7d7" stroke="#c53030" stroke-width="1.2" />
+  <text x="103" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9b2c2c">Yönetici paneli</text>
+
+  <rect x="28" y="118" width="150" height="28" rx="5" fill="#fed7d7" stroke="#c53030" stroke-width="1.2" />
+  <text x="103" y="137" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9b2c2c">Açık test portu</text>
+
+  <rect x="28" y="154" width="150" height="28" rx="5" fill="#fed7d7" stroke="#c53030" stroke-width="1.2" />
+  <text x="103" y="173" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9b2c2c">Dosya paylaşımı</text>
+
+  <rect x="28" y="190" width="150" height="28" rx="5" fill="#fed7d7" stroke="#c53030" stroke-width="1.2" />
+  <text x="103" y="209" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#9b2c2c">Gerekli API</text>
+
+  <text x="103" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#9b2c2c">4 açık nokta</text>
+
+  <rect x="208" y="44" width="178" height="206" rx="8" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5" />
+  <text x="297" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#22543d">Dar yüzey</text>
+
+  <rect x="222" y="82" width="150" height="28" rx="5" fill="#edf2f7" stroke="#718096" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="297" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">Kapalı: Panel</text>
+
+  <rect x="222" y="118" width="150" height="28" rx="5" fill="#edf2f7" stroke="#718096" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="297" y="137" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">Kapalı: Test</text>
+
+  <rect x="222" y="154" width="150" height="28" rx="5" fill="#edf2f7" stroke="#718096" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="297" y="173" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#4a5568">Kapalı: Paylaşım</text>
+
+  <rect x="222" y="190" width="150" height="28" rx="5" fill="#c6f6d5" stroke="#2f855a" stroke-width="1.2" />
+  <text x="297" y="209" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#22543d">Gerekli API</text>
+
+  <text x="297" y="236" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#22543d">1 açık nokta</text>
+</svg>

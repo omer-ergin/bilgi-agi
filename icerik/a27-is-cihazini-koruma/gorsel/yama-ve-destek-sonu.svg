@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" width="400" height="296" role="img" aria-labelledby="t d">
+  <title id="t">Güvenlik yaması penceresi ve destek sonu karşılaştırması</title>
+  <desc id="d">Üst bölümde desteklenen bir sistemde açık bulunup yama çıktıktan sonra güncelleyen cihazın korunduğu, erteleyen cihazın açıkta kaldığı gösterilir. Alt bölümde destek sonuna ulaşmış sistemde yeni açık bulunduğunda standart yama gelmediği için riskin sürdüğü gösterilir.</desc>
+  <rect width="400" height="296" fill="#ffffff"/>
+
+  <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Yama penceresi ve destek sonu</text>
+
+  <!-- Üst Panel: Desteklenen sistem -->
+  <rect x="16" y="40" width="368" height="124" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Desteklenen sistem</text>
+
+  <line x1="42" y1="104" x2="150" y2="104" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="58" cy="104" r="6" fill="#d97706"/>
+  <text x="58" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Açık</text>
+  <text x="58" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">bulunur</text>
+
+  <circle cx="142" cy="104" r="6" fill="#2563eb"/>
+  <text x="142" y="128" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yama</text>
+  <text x="142" y="146" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">çıkar</text>
+
+  <!-- Dallanma çizgileri -->
+  <path d="M 148 104 L 184 104 L 184 86 L 204 86" fill="none" stroke="#059669" stroke-width="2"/>
+  <path d="M 148 104 L 184 104 L 184 132 L 204 132" fill="none" stroke="#dc2626" stroke-width="2"/>
+
+  <!-- Sonuç kutuları -->
+  <rect x="204" y="68" width="168" height="36" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="288" y="91" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#065f46">Güncel: korundu</text>
+
+  <rect x="204" y="114" width="168" height="36" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="288" y="137" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Erteleyen: açıkta</text>
+
+  <!-- Alt Panel: Destek sonu -->
+  <rect x="16" y="178" width="368" height="102" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Destek sonu (EOS)</text>
+
+  <line x1="42" y1="234" x2="92" y2="234" stroke="#475569" stroke-width="2.5"/>
+  <line x1="92" y1="221" x2="92" y2="247" stroke="#0f172a" stroke-width="3"/>
+  <line x1="96" y1="234" x2="216" y2="234" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+  <text x="76" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yama biter</text>
+
+  <circle cx="168" cy="234" r="6" fill="#dc2626"/>
+  <text x="168" y="266" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yeni açık</text>
+
+  <rect x="220" y="212" width="152" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="296" y="233" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Yama kesilir</text>
+  <text x="296" y="252" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#991b1b">Açık kapanmaz</text>
+</svg>

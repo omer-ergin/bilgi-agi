@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" role="img">
+  <rect width="400" height="356" fill="#ffffff" />
+  <title>Özet, şifreleme ve Base64 karşılaştırması</title>
+  <desc>Üç ayrı kutuda özetin anahtarsız ve tek yönlü, şifrelemenin anahtarlı ve çift yönlü, Base64 kodlamanın ise anahtarsız ve çift yönlü olduğunu karşılaştırır.</desc>
+
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#b45309" />
+    </marker>
+  </defs>
+
+  <g font-family="system-ui, -apple-system, sans-serif">
+    
+    <rect x="14" y="12" width="372" height="102" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="28" y="36" font-size="15" font-weight="700" fill="#0f172a">1. Özet (SHA-256)</text>
+
+    <rect x="28" y="50" width="84" height="36" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+    <text x="70" y="73" text-anchor="middle" font-size="14" fill="#0f172a">Veri</text>
+
+    <text x="185" y="58" text-anchor="middle" font-size="14" fill="#334155">anahtarsız</text>
+    <line x1="120" y1="68" x2="248" y2="68" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)" />
+    <text x="185" y="96" text-anchor="middle" font-size="14" font-weight="600" fill="#b91c1c">geri dönülmez</text>
+
+    <rect x="258" y="50" width="114" height="36" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" />
+    <text x="315" y="73" text-anchor="middle" font-size="14" fill="#0f172a">Sabit özet</text>
+
+    
+    <rect x="14" y="126" width="372" height="102" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" />
+    <text x="28" y="150" font-size="15" font-weight="700" fill="#0f172a">2. Şifreleme</text>
+
+    <rect x="28" y="164" width="84" height="36" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" />
+    <text x="70" y="187" text-anchor="middle" font-size="14" fill="#0f172a">Düz veri</text>
+
+    <text x="185" y="166" text-anchor="middle" font-size="14" fill="#1e3a8a">anahtarla</text>
+    <line x1="120" y1="176" x2="248" y2="176" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)" />
+    <line x1="250" y1="188" x2="122" y2="188" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)" />
+    <text x="185" y="212" text-anchor="middle" font-size="14" font-weight="600" fill="#1d4ed8">gizli tutar</text>
+
+    <rect x="258" y="164" width="114" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5" />
+    <text x="315" y="187" text-anchor="middle" font-size="14" fill="#0f172a">Şifreli veri</text>
+
+    
+    <rect x="14" y="240" width="372" height="102" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5" />
+    <text x="28" y="264" font-size="15" font-weight="700" fill="#0f172a">3. Base64 (kodlama)</text>
+
+    <rect x="28" y="278" width="84" height="36" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5" />
+    <text x="70" y="301" text-anchor="middle" font-size="14" fill="#0f172a">Veri</text>
+
+    <text x="185" y="280" text-anchor="middle" font-size="14" fill="#92400e">anahtarsız</text>
+    <line x1="120" y1="290" x2="248" y2="290" stroke="#b45309" stroke-width="2" marker-end="url(#arr-amber)" />
+    <line x1="250" y1="302" x2="122" y2="302" stroke="#b45309" stroke-width="2" marker-end="url(#arr-amber)" />
+    <text x="185" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="#b45309">herkes açar</text>
+
+    <rect x="258" y="278" width="114" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" />
+    <text x="315" y="301" text-anchor="middle" font-size="14" fill="#0f172a">Metin dizisi</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350">
+  <title>Giriş denemesi akış şeması</title>
+  <desc>Açık sayfanın bulut-giris.example olduğu, tarayıcının bu adresi doğrulayıcıya ilettiği, kayıtlı bulut.example adresiyle eşleşmediği için imza üretilmediği ve oturumun açılmadığı akış şeması.</desc>
+  <rect x="0" y="0" width="400" height="350" fill="#ffffff"/>
+
+  <rect x="14" y="14" width="372" height="322" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="28" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Giriş denemesi akışı</text>
+
+  <rect x="28" y="56" width="344" height="44" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="42" y="83" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#991b1b">Açık sayfa: bulut-giris.example</text>
+
+  <line x1="44" y1="102" x2="44" y2="124" stroke="#475569" stroke-width="2"/>
+  <polygon points="39,121 49,121 44,129" fill="#475569"/>
+  <text x="58" y="120" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Tarayıcı sayfa adresini iletir</text>
+
+  <rect x="28" y="132" width="344" height="56" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="42" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Doğrulayıcı denetimi</text>
+  <text x="42" y="177" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kayıtlı adres: bulut.example</text>
+
+  <line x1="44" y1="190" x2="44" y2="212" stroke="#15803d" stroke-width="2"/>
+  <polygon points="39,209 49,209 44,217" fill="#15803d"/>
+  <text x="58" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#166534">İki adres eşleşmedi</text>
+
+  <rect x="28" y="220" width="344" height="44" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="42" y="247" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#166534">Doğrulayıcı imza üretmeyi reddetti</text>
+
+  <rect x="28" y="280" width="344" height="40" rx="6" fill="#15803d"/>
+  <text x="200" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Sonuç: Oturum açılmadı</text>
+</svg>

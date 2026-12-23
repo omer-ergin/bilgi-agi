@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 284" width="380" height="284" font-family="Arial, Helvetica, sans-serif">
+  <title>Atölye Wi-Fi ağ kurulumu şeması</title>
+  <desc>Üstte İnternet ve ona bağlı, üzerinde Güncel, WPA3 ve WPS Kapalı yazılı yönlendirici kutusu. Altta solda iş bilgisayarı, ölçüm sunucusu ve yönetim panelinin bulunduğu Atolye-Ana kutusu; sağda konuk telefonu ve akıllı kameranın bulunduğu Atolye-Konuk kutusu. Alttan sağdaki kutudan soldaki kutuya doğru uzanan okun altında İki ağ arasında erişim: AÇIK yazmaktadır.</desc>
+  <rect width="380" height="284" fill="#ffffff"/>
+
+  <rect x="130" y="12" width="120" height="32" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="190" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d4ed8">İnternet</text>
+
+  <line x1="190" y1="44" x2="190" y2="60" stroke="#475569" stroke-width="2"/>
+
+  <rect x="66" y="60" width="248" height="48" rx="8" fill="#1e293b"/>
+  <text x="190" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Yönlendirici (Güncel)</text>
+  <text x="190" y="99" text-anchor="middle" font-size="14" fill="#e2e8f0">WPA3 • WPS: Kapalı</text>
+
+  <line x1="140" y1="108" x2="93" y2="128" stroke="#0284c7" stroke-width="2"/>
+  <line x1="240" y1="108" x2="287" y2="128" stroke="#16a34a" stroke-width="2"/>
+
+  <rect x="16" y="128" width="154" height="96" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="93" y="150" text-anchor="middle" font-size="14" font-weight="bold" fill="#0369a1">Atolye-Ana</text>
+  <text x="28" y="173" font-size="14" fill="#1e293b">• İş bilgisayarı</text>
+  <text x="28" y="194" font-size="14" fill="#1e293b">• Ölçüm sunucusu</text>
+  <text x="28" y="215" font-size="14" fill="#1e293b">• Yönetim paneli</text>
+
+  <rect x="210" y="128" width="154" height="96" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="287" y="150" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">Atolye-Konuk</text>
+  <text x="222" y="176" font-size="14" fill="#1e293b">• Konuk telefonu</text>
+  <text x="222" y="200" font-size="14" fill="#1e293b">• Akıllı kamera</text>
+
+  <polyline points="287,224 287,246 93,246 93,230" fill="none" stroke="#b45309" stroke-width="2.4"/>
+  <polygon points="87,234 99,234 93,224" fill="#b45309"/>
+
+  <text x="190" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="#b45309">İki ağ arasında erişim: AÇIK</text>
+</svg>

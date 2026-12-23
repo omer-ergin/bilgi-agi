@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 296" width="380" height="296" font-family="Arial, Helvetica, sans-serif">
+  <title>Misafir ağı ile ana ağ arasındaki erişim sınırı</title>
+  <desc>Yönlendirici üzerinden İnternet'e bağlanan iki ayrı kutu: solda iş bilgisayarı, test kartı, dosya sunucusu ve yönetim panelinin bulunduğu Ana Ağ; sağda konuk telefonu ve akıllı cihazın bulunduğu, yalnızca İnternet'e çıkan yalıtımlı Misafir Ağı. İki kutu arasında yerel erişimi kapatan kırmızı kesikli sınır çizgisi vardır.</desc>
+  <rect width="380" height="296" fill="#ffffff"/>
+
+  <rect x="130" y="14" width="120" height="34" rx="17" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="190" y="36" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d4ed8">İnternet</text>
+
+  <line x1="190" y1="48" x2="190" y2="68" stroke="#475569" stroke-width="2"/>
+
+  <rect x="112" y="68" width="156" height="36" rx="8" fill="#1e293b"/>
+  <text x="190" y="91" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Yönlendirici</text>
+
+  <line x1="145" y1="104" x2="93" y2="132" stroke="#0284c7" stroke-width="2"/>
+  <line x1="235" y1="104" x2="287" y2="132" stroke="#16a34a" stroke-width="2"/>
+
+  <rect x="16" y="132" width="154" height="128" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="93" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#0369a1">Ana Ağ</text>
+  <text x="28" y="180" font-size="14" fill="#1e293b">• İş bilgisayarı</text>
+  <text x="28" y="202" font-size="14" fill="#1e293b">• Test kartı</text>
+  <text x="28" y="224" font-size="14" fill="#1e293b">• Dosya sunucusu</text>
+  <text x="28" y="246" font-size="14" fill="#1e293b">• Yönetim paneli</text>
+
+  <rect x="210" y="132" width="154" height="128" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="287" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">Misafir Ağı</text>
+  <text x="222" y="182" font-size="14" fill="#1e293b">• Konuk telefonu</text>
+  <text x="222" y="206" font-size="14" fill="#1e293b">• Akıllı cihaz</text>
+  <text x="287" y="242" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">Yalnız internet</text>
+
+  <line x1="190" y1="136" x2="190" y2="256" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <circle cx="190" cy="196" r="14" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="190" y="202" text-anchor="middle" font-size="15" font-weight="bold" fill="#dc2626">✕</text>
+
+  <text x="190" y="282" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">Yalıtımlı misafir ağı yerel erişimi keser</text>
+</svg>

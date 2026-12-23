@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460">
+  <title>Sahte giriş sayfasında kod tabanlı yöntem ile alan adına bağlı anahtarın farkı</title>
+  <desc>Üst bölümde TOTP veya SMS kodunun sahte sayfaya yazılıp saldırgan tarafından gerçek siteye iletilerek oturumun açıldığı, alt bölümde ise geçiş veya güvenlik anahtarının sahte alan adını reddederek girişi durdurduğu gösterilir.</desc>
+  <rect x="0" y="0" width="400" height="460" fill="#ffffff"/>
+
+  <rect x="14" y="14" width="372" height="208" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="28" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#991b1b">1. Kod yöntemi (TOTP veya SMS)</text>
+
+  <rect x="28" y="54" width="344" height="38" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="42" y="78" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Sahte sayfa: giris-depo.example</text>
+
+  <line x1="44" y1="94" x2="44" y2="115" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="39,112 49,112 44,120" fill="#dc2626"/>
+  <text x="58" y="111" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#7f1d1d">Kodu okuyup sayfaya yazarsın</text>
+
+  <rect x="28" y="122" width="344" height="38" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="42" y="146" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Saldırgan kodu gerçek siteye iletir</text>
+
+  <rect x="28" y="172" width="344" height="36" rx="6" fill="#dc2626"/>
+  <text x="200" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Sonuç: Oturum saldırgana açılır</text>
+
+  <rect x="14" y="238" width="372" height="208" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <text x="28" y="264" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#166534">2. Geçiş veya güvenlik anahtarı</text>
+
+  <rect x="28" y="278" width="344" height="38" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="42" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Sahte sayfa: giris-depo.example</text>
+
+  <line x1="44" y1="318" x2="44" y2="339" stroke="#15803d" stroke-width="2"/>
+  <polygon points="39,336 49,336 44,344" fill="#15803d"/>
+  <text x="58" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">Tarayıcı alan adını anahtara iletir</text>
+
+  <rect x="28" y="346" width="344" height="38" rx="6" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="42" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Kayıtlı depo.example ile uyuşmaz</text>
+
+  <rect x="28" y="396" width="344" height="36" rx="6" fill="#15803d"/>
+  <text x="200" y="419" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Sonuç: İmza yok, giriş durur</text>
+</svg>

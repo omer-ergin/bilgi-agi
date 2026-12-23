@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 368" width="400" height="368" role="img">
+  <rect x="0" y="0" width="400" height="368" fill="#ffffff" />
+  <title>Tehdit, zafiyet, risk ve önlem ilişkisi</title>
+  <desc>Üstte solda Tehdit (zarar verecek kişi veya olay) ve sağda Zafiyet (kullanılabilir açık, zayıflık) kutuları bir artı işaretiyle birleşir. Aşağıdaki ok Risk kutusuna iner; Risk olasılık çarpı etki olarak gösterilir. En alttaki Önlem kutusu kesikli yukarı okla Risk kutusunu azaltır ve olasılığı veya etkiyi düşürdüğünü belirtir.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2937">Üç kavram nasıl bağlanır?</text>
+
+  <rect x="14" y="46" width="170" height="86" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+  <text x="99" y="72" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="15" font-weight="700" fill="#92400e">Tehdit</text>
+  <text x="99" y="95" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#1f2937">Zarar verecek</text>
+  <text x="99" y="115" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#1f2937">kişi veya olay</text>
+
+  <text x="200" y="97" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="22" font-weight="700" fill="#374151">+</text>
+
+  <rect x="216" y="46" width="170" height="86" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2" />
+  <text x="301" y="72" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="15" font-weight="700" fill="#991b1b">Zafiyet</text>
+  <text x="301" y="95" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#1f2937">Kullanılabilir</text>
+  <text x="301" y="115" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#1f2937">açık, zayıflık</text>
+
+  <path d="M99 132 L99 152 L301 152 L301 132" fill="none" stroke="#4b5563" stroke-width="2" />
+  <line x1="200" y1="152" x2="200" y2="169" stroke="#4b5563" stroke-width="2" />
+  <polygon points="194,164 206,164 200,174" fill="#4b5563" />
+
+  <rect x="36" y="174" width="328" height="82" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2" />
+  <text x="200" y="200" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b21b6">Risk</text>
+  <text x="200" y="222" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937">Olasılık × Etki</text>
+  <text x="200" y="243" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#374151">Örn: veri sızması veya duruş</text>
+
+  <line x1="200" y1="292" x2="200" y2="262" stroke="#15803d" stroke-width="2" stroke-dasharray="5,4" />
+  <polygon points="194,267 206,267 200,256" fill="#15803d" />
+  <text x="212" y="280" text-anchor="start" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d">azaltır</text>
+
+  <rect x="24" y="292" width="352" height="60" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+  <text x="200" y="316" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="15" font-weight="700" fill="#166534">Önlem (mitigation)</text>
+  <text x="200" y="338" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="14" fill="#1f2937">Olasılığı veya etkiyi düşürür</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" width="400" height="268" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Tarayıcı giriş ekranı ve parola yöneticisi durumu</title>
+  <desc id="d3">Üst kutuda açık tarayıcı sekmesinde https://depo.ekip-alani.net/giris adresi ve yöneticinin bu adres için kayıt yok bildirimi görünür. Alt kutuda kasanın kilidinin açık olduğu ve Ekip Deposu kaydının https://depo.ekip-alani.org adresine bağlı olduğu gösterilir.</desc>
+  <rect width="400" height="268" fill="#ffffff"/>
+
+  <!-- Üst kutu: Tarayıcı -->
+  <rect x="12" y="12" width="376" height="114" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text x="26" y="34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#334155">Açık tarayıcı sekmesi</text>
+
+  <rect x="26" y="44" width="348" height="30" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="38" y="64" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#0f172a">https://depo.ekip-alani.net/giris</text>
+
+  <rect x="26" y="84" width="348" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="38" y="104" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155">Yönetici: Bu adres için kayıt yok</text>
+
+  <!-- Alt kutu: Kasa görünümü -->
+  <rect x="12" y="138" width="376" height="118" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="26" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1e40af">Kasa durumu: Açık (kilidi açılmış)</text>
+
+  <rect x="26" y="172" width="348" height="70" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="38" y="197" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kayıtlı giriş: Ekip Deposu</text>
+  <text x="38" y="225" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1e293b">Adres: https://depo.ekip-alani.org</text>
+</svg>

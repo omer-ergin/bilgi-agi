@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 264" width="380" height="264" font-family="Arial, Helvetica, sans-serif">
+  <title>Aynı SSID ile yayın yapan gerçek ve sahte erişim noktası</title>
+  <desc>Solda dizüstü veya telefon, sağda aynı Kafe-WiFi adını yayınlayan iki erişim noktası: üstte −68 dBm ile doğrudan ağa çıkan gerçek AP, altta −45 dBm daha güçlü sinyalle araya giren sahte AP.</desc>
+  <rect width="380" height="264" fill="#ffffff"/>
+
+  <text x="190" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Aynı SSID, iki ayrı erişim noktası</text>
+
+  <rect x="16" y="102" width="90" height="60" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+  <text x="61" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Dizüstü /</text>
+  <text x="61" y="148" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">Telefon</text>
+
+  <line x1="106" y1="116" x2="146" y2="86" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <polygon points="140,83 151,82 146,92" fill="#16a34a"/>
+
+  <rect x="152" y="48" width="212" height="68" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="166" y="73" font-size="14" font-weight="bold" fill="#15803d">Gerçek AP: Kafe-WiFi</text>
+  <text x="166" y="97" font-size="14" fill="#334155">−68 dBm → Doğrudan ağ</text>
+
+  <line x1="106" y1="146" x2="146" y2="176" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="145,169 151,180 139,178" fill="#dc2626"/>
+
+  <rect x="152" y="136" width="212" height="88" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="166" y="160" font-size="14" font-weight="bold" fill="#991b1b">Sahte AP: Kafe-WiFi</text>
+  <text x="166" y="183" font-size="14" fill="#7f1d1d">−45 dBm (daha güçlü)</text>
+  <text x="166" y="206" font-size="14" fill="#7f1d1d">Saldırgan araya girer</text>
+
+  <text x="190" y="248" text-anchor="middle" font-size="14" font-weight="bold" fill="#334155">Güçlü sinyal, güvenli ağ demek değildir</text>
+</svg>

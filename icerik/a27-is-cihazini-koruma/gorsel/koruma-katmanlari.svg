@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 294" width="400" height="294" role="img" aria-labelledby="t d">
+  <title id="t">İş cihazında katmanlı koruma haritası</title>
+  <desc id="d">Üç farklı durumun hangi güvenlik katmanıyla korunduğunu gösteren şema: açık ve başıboş cihazda ekran kilidi, kapalı cihazda veya sökülen diskte disk şifreleme, kayıp veya çalıntı cihazda erken bildirim ile erişim iptali ve ağa bağlandığında yerleşik uzaktan silme.</desc>
+  <rect width="400" height="294" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Hangi önlem hangi durumu korur?</text>
+
+  <!-- Kart 1: Açık ve başıboş cihaz -->
+  <rect x="16" y="44" width="368" height="72" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <rect x="16" y="44" width="8" height="72" rx="4" fill="#d97706"/>
+  <text x="36" y="67" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#92400e">1. Açık ve başıboş cihaz</text>
+  <text x="36" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Koruyan: Ekran kilidi</text>
+  <text x="36" y="107" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Disk şifreleme oturum açıkken korumaz</text>
+
+  <!-- Kart 2: Kapalı cihaz veya sökülen disk -->
+  <rect x="16" y="128" width="368" height="72" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="16" y="128" width="8" height="72" rx="4" fill="#2563eb"/>
+  <text x="36" y="151" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e40af">2. Kapalı cihaz / sökülen disk</text>
+  <text x="36" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Koruyan: Disk şifreleme</text>
+  <text x="36" y="191" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Sökülen diskte ekran kilidi çalışmaz</text>
+
+  <!-- Kart 3: Kayıp veya çalıntı cihaz -->
+  <rect x="16" y="212" width="368" height="72" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <rect x="16" y="212" width="8" height="72" rx="4" fill="#0f766e"/>
+  <text x="36" y="235" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#115e59">3. Kayıp veya çalıntı cihaz</text>
+  <text x="36" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Hemen bildirim + erişim iptali</text>
+  <text x="36" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Yerleşik silme ağ bağlantısı ister</text>
+</svg>

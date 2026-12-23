@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" width="400" height="248" role="img" aria-labelledby="t d">
+  <title id="t">Bir iş bilgisayarının yıllık takvim ve ağ durumu şeması</title>
+  <desc id="d">Ocak ile Ekim arasındaki iki paralel çizgiyi gösteren şema. Üstteki üretici yama takvimi çizgisi Ocak ile Haziran arasında düz yeşil ve Aktif etiketli, Haziran hizasında dikey bir çizgiyle kesiliyor ve Ekim ayına kadar kesik gri ve Kesildi etiketli ilerliyor. Alttaki iş ağı bağlantısı çizgisi Ocak ayından Ekim ayına kadar kesintisiz mavi sürüyor ve Ağustos hizasında Açık bulundu etiketli kırmızı üçgen işareti bulunuyor.</desc>
+  <rect width="400" height="248" fill="#ffffff"/>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">İş bilgisayarı zaman çizelgesi</text>
+
+  <!-- Ay kılavuz çizgileri -->
+  <line x1="40" y1="54" x2="40" y2="208" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="190" y1="54" x2="190" y2="208" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="275" y1="54" x2="275" y2="208" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="360" y1="54" x2="360" y2="208" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Üst hat: Üretici yama takvimi -->
+  <text x="24" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#065f46">Üretici yama takvimi</text>
+  <line x1="40" y1="88" x2="190" y2="88" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+  <line x1="190" y1="74" x2="190" y2="102" stroke="#0f172a" stroke-width="3"/>
+  <line x1="194" y1="88" x2="360" y2="88" stroke="#94a3b8" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="115" y="112" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#065f46">Aktif</text>
+  <text x="275" y="112" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Kesildi</text>
+
+  <!-- Alt hat: İş ağı bağlantısı -->
+  <text x="24" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">İş ağı bağlantısı</text>
+  <line x1="40" y1="170" x2="360" y2="170" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="275,153 264,173 286,173" fill="#dc2626"/>
+  <text x="275" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#991b1b">Açık bulundu</text>
+
+  <!-- Ay etiketleri -->
+  <text x="40" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Oca</text>
+  <text x="190" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Haz</text>
+  <text x="275" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Ağu</text>
+  <text x="360" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">Eki</text>
+</svg>

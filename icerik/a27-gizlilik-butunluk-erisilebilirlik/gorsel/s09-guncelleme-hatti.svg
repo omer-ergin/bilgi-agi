@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-labelledby="title-s09 desc-s09">
+  <rect width="400" height="280" fill="#ffffff"/>
+  <title id="title-s09">Cihaz güncelleme hattı ve etkin önlemler</title>
+  <desc id="desc-s09">Üç aşamalı güncelleme hattı şeması: üstte Tek Güncelleme Sunucusu kutusunda Yedek sunucu ve yedek disk: Yok; ortada Aktarım Hattı kutusunda Şifreleme: Var; altta Sahadaki Cihaz kutusunda Dijital imza kontrolü: Var yazmaktadır.</desc>
+
+  <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Güncelleme Hattı Durumu</text>
+
+  <rect x="24" y="44" width="352" height="58" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="40" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Tek Güncelleme Sunucusu</text>
+  <text x="40" y="89" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yedek sunucu ve yedek disk: Yok</text>
+
+  <line x1="200" y1="102" x2="200" y2="118" stroke="#475569" stroke-width="2"/>
+  <polygon points="200,124 195,116 205,116" fill="#475569"/>
+
+  <rect x="24" y="124" width="352" height="58" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="40" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Aktarım Hattı</text>
+  <text x="40" y="169" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Şifreleme: Var</text>
+
+  <line x1="200" y1="182" x2="200" y2="198" stroke="#475569" stroke-width="2"/>
+  <polygon points="200,204 195,196 205,196" fill="#475569"/>
+
+  <rect x="24" y="204" width="352" height="58" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="40" y="228" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Sahadaki Cihaz</text>
+  <text x="40" y="249" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Dijital imza kontrolü: Var</text>
+</svg>

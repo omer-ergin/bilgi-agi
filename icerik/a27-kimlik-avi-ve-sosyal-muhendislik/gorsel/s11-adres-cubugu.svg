@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 205" width="400" height="205">
+  <rect width="400" height="205" fill="#ffffff"/>
+  <title>Tarayıcı adres çubuğu ve giriş ekranı</title>
+  <desc>Tarayıcı adres çubuğunda kapalı kilit simgesi ile https://arge-depo.com.giris-al.net/id adresi görünüyor. Altındaki beyaz kartta Kurumsal Depo Girişi başlığı, E-posta ve Parola alanları ile Giriş Yap düğmesi bulunuyor.</desc>
+
+  <!-- Tarayıcı üst çubuğu -->
+  <rect x="14" y="14" width="372" height="177" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="14" y="14" width="372" height="46" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Adres kutusu -->
+  <rect x="24" y="23" width="352" height="28" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <!-- Kilit simgesi -->
+  <rect x="33" y="36" width="10" height="8" rx="1.5" fill="#475569"/>
+  <path d="M35 36 V33 A3 3 0 0 1 41 33 V36" fill="none" stroke="#475569" stroke-width="1.6"/>
+
+  <text x="50" y="42" font-family="Consolas, monospace" font-size="14" fill="#0f172a">https://arge-depo.com.giris-al.net/id</text>
+
+  <!-- Giriş kartı -->
+  <rect x="64" y="72" width="272" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="200" y="96" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#1e293b">Kurumsal Depo Girişi</text>
+
+  <rect x="82" y="106" width="236" height="24" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="92" y="123" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#64748b">E-posta ve Parola</text>
+
+  <rect x="136" y="140" width="128" height="28" rx="6" fill="#2563eb"/>
+  <text x="200" y="159" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Giriş Yap</text>
+</svg>

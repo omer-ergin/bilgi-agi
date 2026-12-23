@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+  <title>Gece gelen tekrarlı giriş bildirimi ekranı</title>
+  <desc>Saat 02:18'de kilit ekranında Kod Deposu hesabı için yeni bir cihaz ve farklı şehirden gelen Reddet ve Onayla düğmeli bir giriş isteği ile hemen altında 02:17, 02:16 saatli ve 5 ek benzer bildirim görülür.</desc>
+  <rect x="0" y="0" width="400" height="340" fill="#ffffff"/>
+
+  <rect x="18" y="14" width="364" height="312" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text x="34" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">02:18</text>
+  <text x="366" y="40" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Kilit ekranı</text>
+  <line x1="18" y1="52" x2="382" y2="52" stroke="#cbd5e1" stroke-width="1"/>
+
+  <rect x="30" y="64" width="340" height="116" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="44" y="88" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kod Deposu • şimdi</text>
+  <text x="44" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Giriş onayı bekleniyor</text>
+  <text x="44" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Yeni cihaz • Farklı şehir</text>
+
+  <rect x="44" y="142" width="144" height="28" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+  <text x="116" y="161" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">Reddet</text>
+
+  <rect x="206" y="142" width="144" height="28" rx="6" fill="#2563eb"/>
+  <text x="278" y="161" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Onayla</text>
+
+  <rect x="30" y="190" width="340" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="44" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kod Deposu • 02:17</text>
+  <text x="356" y="215" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Giriş onayı</text>
+
+  <rect x="30" y="238" width="340" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="44" y="263" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Kod Deposu • 02:16</text>
+  <text x="356" y="263" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748b">Giriş onayı</text>
+
+  <rect x="74" y="288" width="252" height="26" rx="13" fill="#e2e8f0"/>
+  <text x="200" y="306" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#334155">+ 5 benzer bildirim daha</text>
+</svg>

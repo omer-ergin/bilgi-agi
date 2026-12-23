@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.74',
+    tarih: '2026-12-23',
+    baslik: 'Yeni alan: siber güvenlik',
+    maddeler: [
+      'Siber güvenliğin temelleri: 11 yeni ders, Seviye 1\'de.',
+      'Hesap ve cihaz: parola yöneticisi, çok adımlı doğrulama, kimlik avı, iş cihazını koruma, zararlı yazılım.',
+      'Temel kavramlar: gizlilik, bütünlük ve erişilebilirlik; tehdit, zafiyet ve risk; en az yetki; özet, şifreleme ve imza.',
+      'Ağ ve sınırlar: Wi-Fi güvenliği, güvenlik denemesinde yetki ve yasal sınır.',
+    ],
+  },
+  {
     no: '1.73',
     tarih: '2026-12-16',
     baslik: '14 yeni ders',
