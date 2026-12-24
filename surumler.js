@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.76',
+    tarih: '2026-12-24',
+    baslik: 'Kaynak doğrulaması',
+    maddeler: [
+      'Derslerde "doğrulanacak" diye işaretli kalan bilgilerin hepsi elden geçti: kaynağı eklendi, düzeltildi ya da çıkarıldı.',
+      'Pil saklama, Linux imajı yazma ve ESP32-CAM derslerinde yanlış ya da eksik bilgiler düzeltildi.',
+    ],
+  },
+  {
     no: '1.75',
     tarih: '2026-12-24',
     baslik: 'Ders düzeltmeleri',

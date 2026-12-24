@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
   <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
   <title>Kumaşa dikilmiş iki komşu pedin üstten görünümü</title>
-  <desc>Üstten görünümde kumaş üzerinde yan yana duran Ped 1 ve Ped 2 gösterilir. Ped 1 deliğinden dört sıkı tur atılmış, yandaki düğüme yalnızca düğüm üzerinde kalacak biçimde küçük bir sabitleyici damlası uygulanmış ve uç 1–2 mm kısalıkta kesilmiştir. Ped 2 deliğinden de dört sıkı tur atılmış ve yandaki düğüme yalnızca düğüm üstünde sabitleyici sürülmüştür; ancak düğümden çıkan uzun iplik ucu ince liflere ayrılarak Ped 1 yönüne uzanıp Ped 1 halkasına değmektedir.</desc>
+  <desc>Üstten görünümde kumaş üzerinde yan yana duran Ped 1 ve Ped 2 gösterilir. Ped 1 deliğinden dört sıkı tur atılmış, yandaki düğüme yalnızca düğüm üzerinde kalacak biçimde küçük bir sabitleyici damlası uygulanmış ve uç çok kısa kesilmiştir. Ped 2 deliğinden de dört sıkı tur atılmış ve yandaki düğüme yalnızca düğüm üstünde sabitleyici sürülmüştür; ancak düğümden çıkan uzun iplik ucu ince liflere ayrılarak Ped 1 yönüne uzanıp Ped 1 halkasına değmektedir.</desc>
 
   <text x="20" y="28" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Üstten görünüm: Ped 1 ve Ped 2</text>
   <rect x="20" y="42" width="360" height="142" rx="8" fill="#f4efe6" stroke="#c8bfa8" stroke-width="1.5" />

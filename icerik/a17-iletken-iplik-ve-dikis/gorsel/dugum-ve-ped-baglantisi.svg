@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
   <rect x="0" y="0" width="400" height="310" fill="#ffffff" />
   <title>Ped sargısı, düğüm sabitleme ve iplik ucu karşılaştırması</title>
-  <desc>Üç kutuda sırasıyla doğru uygulama (sıkı 3–4 tur sargı, sabitleyici yalnız düğümde, 1–2 mm uç), sabitleyicinin metal pede taşması hatası ve uzun saçaklanan kuyruğun yan pede değmesi hatası gösterilir.</desc>
+  <desc>Üç kutuda sırasıyla doğru uygulama (sıkı 3–4 tur sargı, sabitleyici yalnız düğümde, çok kısa uç), sabitleyicinin metal pede taşması hatası ve uzun saçaklanan kuyruğun yan pede değmesi hatası gösterilir.</desc>
 
   <rect x="14" y="12" width="372" height="90" rx="8" fill="#f2fbf5" stroke="#86c59c" stroke-width="1.5" />
   <circle cx="58" cy="58" r="18" fill="#d4a017" stroke="#926c08" stroke-width="2" />
@@ -15,7 +15,7 @@
   <circle cx="104" cy="58" r="4.5" fill="#334155" />
   <line x1="108" y1="58" x2="119" y2="58" stroke="#334155" stroke-width="2.5" />
   <text x="150" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#166534">Doğru sabitleme</text>
-  <text x="150" y="60" font-family="sans-serif" font-size="14" fill="#333333">3–4 sıkı tur, 1–2 mm uç</text>
+  <text x="150" y="60" font-family="sans-serif" font-size="14" fill="#333333">3–4 sıkı tur, çok kısa uç</text>
   <text x="150" y="82" font-family="sans-serif" font-size="14" fill="#333333">Sabitleyici yalnız düğümde</text>
 
   <rect x="14" y="110" width="372" height="90" rx="8" fill="#fff5f5" stroke="#e0a0a0" stroke-width="1.5" />
