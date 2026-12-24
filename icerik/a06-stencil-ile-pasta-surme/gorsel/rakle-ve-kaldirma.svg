@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
   <rect width="400" height="230" fill="#ffffff" />
   <title>Rakle ile tek geçiş ve stencil'in dik kaldırılması</title>
-  <desc>İki panelli kesit şeması: solda 45–60 derece açıyla sağa ilerleyen rakle, önünde yuvarlanarak stencil açıklığını dolduran pasta; sağda ise kart yüzeyine dik yukarı kaldırılan stencil ve pedlerin üstünde kalan keskin kenarlı pasta baskıları.</desc>
+  <desc>İki panelli kesit şeması: solda üst kenarı ilerleme yönüne (sağa) yatık, 45–60 derece açıyla ilerleyen rakle, önünde yuvarlanarak stencil açıklığını dolduran pasta; sağda ise kart yüzeyine dik yukarı kaldırılan stencil ve pedlerin üstünde kalan keskin kenarlı pasta baskıları.</desc>
 
   
   <rect x="8" y="10" width="188" height="210" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
@@ -19,17 +19,18 @@
 
   
   <rect x="52" y="131" width="36" height="14" fill="#64748b" />
-  <polygon points="116,131 140,131 132,145 116,145" fill="#64748b" />
-  <circle cx="131" cy="117" r="14" fill="#64748b" />
-  <path d="M 126 111 A 7 7 0 1 1 126 123" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
-  <polygon points="124,125 130,124 126,119" fill="#ffffff" />
+  <polygon points="116,131 150,131 140,145 116,145" fill="#64748b" />
+  <polygon points="116,131 132.8,108.6 144,131" fill="#64748b" />
+  <circle cx="144" cy="117" r="14" fill="#64748b" />
+  <path d="M 139 111 A 7 7 0 1 1 139 123" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+  <polygon points="137,125 143,124 139,119" fill="#ffffff" />
 
   
-  <polygon points="116,131 107,131 65,75 74,75" fill="#334155" />
+  <polygon points="107,131 116,131 158,75 149,75" fill="#334155" />
 
   
-  <line x1="94" y1="68" x2="146" y2="68" stroke="#0f172a" stroke-width="2" />
-  <polygon points="154,68 144,63 144,73" fill="#0f172a" />
+  <line x1="94" y1="58" x2="146" y2="58" stroke="#0f172a" stroke-width="2" />
+  <polygon points="154,58 144,53 144,63" fill="#0f172a" />
 
   <text x="102" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Pasta yuvarlanır</text>
 

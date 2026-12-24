@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="348" viewBox="0 0 400 348">
   <rect x="0" y="0" width="400" height="348" fill="#ffffff" />
   <title>Prototipte PoE ayırıcı ve seri üretimde kart içi PoE yapısı</title>
-  <desc>Üstte PSE'den en çok 100 m kabloyla gelen veri ve 48 V gücün PoE ayırıcı ile veri ucu ve 5 V ya da 12 V güç ucuna ayrılması; altta seri üretim kartının içinde RJ45 girişi, PD denetleyici ve 1500 V izolasyonlu DC-DC dönüştürücü sıralaması gösteriliyor.</desc>
+  <desc>Üstte PSE'den en çok 100 m kabloyla gelen veri ve 48 V gücün PoE ayırıcı ile veri ucu ve 5 V ya da 12 V güç ucuna ayrılması; altta seri üretim kartının içinde diyot köprülü RJ45 girişi, PD denetleyici ve 1500 V izolasyonlu DC-DC dönüştürücü sıralaması gösteriliyor.</desc>
 
   <rect x="12" y="12" width="376" height="176" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
   <text x="24" y="36" font-family="sans-serif" font-size="15" font-weight="700" fill="#1e293b">1. Prototip: hazır PoE ayırıcı ile</text>
@@ -38,7 +38,7 @@
 
   <rect x="24" y="238" width="66" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" />
   <text x="57" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">RJ45</text>
-  <text x="57" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">~48 V</text>
+  <text x="57" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e40af">+ köprü</text>
 
   <line x1="90" y1="267" x2="97" y2="267" stroke="#334155" stroke-width="2" />
   <polygon points="97,262 104,267 97,272" fill="#334155" />

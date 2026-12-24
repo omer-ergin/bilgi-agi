@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" width="400" height="392">
   <rect width="400" height="392" fill="#ffffff"/>
   <title>Sıvı metalin farklı metal yüzeylerle etkileşimi</title>
-  <desc>Üç satırda galyum tabanlı sıvı metalin alüminyum, çıplak bakır ve nikel kaplı bakır yüzeylerdeki davranışı gösterilir. Alüminyumda galyum tane sınırlarına işleyip çatlak oluşturur, çıplak bakırda yüzeyde ince gri bir ara katman oluşur, nikel kaplı bakırda nikel katmanı temiz bir bariyer kurar.</desc>
+  <desc>Üç satırda galyum tabanlı sıvı metalin alüminyum, çıplak bakır ve nikel kaplı bakır yüzeylerdeki davranışı gösterilir. Alüminyumda galyum tane sınırlarına işleyip çatlak oluşturur, çıplak bakırda yüzeyde ince bir ara katman oluşur, nikel kaplı bakırda nikel katmanı bariyer kurar.</desc>
 
   <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Sıvı metalin metal yüzeylerle etkileşimi</text>
 
@@ -39,8 +39,8 @@
 
   <text x="158" y="188" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#b45309">Çıplak bakır (Sınırlı)</text>
   <text x="158" y="210" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#1f2937">Bloğu dağıtmaz, ama</text>
-  <text x="158" y="230" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#1f2937">gri ara katman oluşur;</text>
-  <text x="158" y="250" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#1f2937">arayüz zamanla kurur.</text>
+  <text x="158" y="230" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#1f2937">ara katman oluşur;</text>
+  <text x="158" y="250" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#1f2937">arayüz kuru görünebilir.</text>
 
   <!-- Kart 3: Nikel kaplı bakır -->
   <rect x="14" y="276" width="372" height="102" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>

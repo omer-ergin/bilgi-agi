@@ -31,5 +31,5 @@
 
   
   <rect x="14" y="198" width="352" height="46" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
-  <text x="190" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Denge bozulursa 48 V doğrudan uca biner</text>
+  <text x="190" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#92400e">Denge bozulursa mikrofondan akım geçer</text>
 </svg>

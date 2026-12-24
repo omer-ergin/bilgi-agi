@@ -93,5 +93,5 @@
   <text x="330" y="233" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#64748b">8 NC</text>
 
   <!-- Alt özet -->
-  <text x="200" y="272" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">Pin 1 ve VDD her iki kılıfta farklı yerde</text>
+  <text x="200" y="272" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">Pin 1'in işlevi ve VDD'nin yeri kılıfa göre değişir</text>
 </svg>

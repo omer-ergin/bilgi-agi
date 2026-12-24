@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
   <rect x="0" y="0" width="400" height="260" fill="#ffffff" />
   <title>Gerilim ve frekansa göre yarı iletken çalışma bölgeleri</title>
-  <desc>Yatay eksen anahtarlama frekansını, dikey eksen gerilimi gösterir. Düşük gerilim ve düşük-orta frekansta Si MOSFET, orta gerilim ve yüksek frekansta GaN, yüksek gerilim ve orta-yüksek frekansta SiC MOSFET bölgeleri kısmen örtüşerek yer alır.</desc>
+  <desc>Yatay eksen anahtarlama frekansını, dikey eksen gerilimi gösterir. Düşük-orta gerilim ve düşük-orta frekansta Si MOSFET, orta gerilim ve yüksek frekansta GaN, yüksek gerilim ve orta-yüksek frekansta SiC MOSFET bölgeleri kısmen örtüşerek yer alır.</desc>
 
   <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Tipik gerilim ve frekans çalışma bölgeleri</text>
 
@@ -26,7 +26,7 @@
   <text x="295" y="138" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#075985">GaN</text>
   <text x="295" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#075985">USB-C şarj, adaptör</text>
 
-  <rect x="76" y="142" width="156" height="58" rx="12" fill="#f1f5f9" fill-opacity="0.92" stroke="#475569" stroke-width="2" />
-  <text x="154" y="167" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Si MOSFET</text>
-  <text x="154" y="187" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Düşük maliyet</text>
+  <rect x="76" y="108" width="150" height="92" rx="12" fill="#f1f5f9" fill-opacity="0.92" stroke="#475569" stroke-width="2" />
+  <text x="151" y="152" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">Si MOSFET</text>
+  <text x="151" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Düşük maliyet</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 386" font-family="sans-serif" font-size="14">
   <title>Kart takılıyken ve çıkarılmışken Aygıt Yöneticisi listesi</title>
-  <desc>Üst üste iki Aygıt Yöneticisi penceresi. Üstteki Kart takılı penceresinde Bağlantı Noktaları (COM ve LPT) altında üç satır var: İletişim Bağlantı Noktası (COM1), USB-SERIAL CH340 (COM4) ve FT232R USB UART (COM11). Alttaki Kart çıkarılmış penceresinde aynı başlık altında iki satır kalmıştır: İletişim Bağlantı Noktası (COM1) ve FT232R USB UART (COM11).</desc>
+  <desc>Üst üste iki Aygıt Yöneticisi penceresi. Üstteki Kart takılı penceresinde Bağlantı noktaları (COM ve LPT) altında üç satır var: İletişim Bağlantı Noktası (COM1), USB-SERIAL CH340 (COM4) ve FT232R USB UART (COM11). Alttaki Kart çıkarılmış penceresinde aynı başlık altında iki satır kalmıştır: İletişim Bağlantı Noktası (COM1) ve FT232R USB UART (COM11).</desc>
   <rect width="380" height="386" fill="#ffffff"/>
 
   <text x="16" y="26" font-size="15" font-weight="bold" fill="#1e293b">Kart takılı</text>
@@ -8,7 +8,7 @@
   <rect x="17" y="37" width="346" height="30" rx="5" fill="#f1f5f9"/>
   <text x="28" y="57" font-weight="bold" fill="#1e293b">Aygıt Yöneticisi</text>
 
-  <text x="28" y="92" fill="#1e293b">▾ Bağlantı Noktaları (COM ve LPT)</text>
+  <text x="28" y="92" fill="#1e293b">▾ Bağlantı noktaları (COM ve LPT)</text>
   <rect x="42" y="108" width="14" height="11" fill="none" stroke="#64748b" stroke-width="1.5"/>
   <text x="64" y="119" fill="#334155">İletişim Bağlantı Noktası (COM1)</text>
   <rect x="42" y="138" width="14" height="11" fill="none" stroke="#64748b" stroke-width="1.5"/>
@@ -21,7 +21,7 @@
   <rect x="17" y="243" width="346" height="30" rx="5" fill="#f1f5f9"/>
   <text x="28" y="263" font-weight="bold" fill="#1e293b">Aygıt Yöneticisi</text>
 
-  <text x="28" y="298" fill="#1e293b">▾ Bağlantı Noktaları (COM ve LPT)</text>
+  <text x="28" y="298" fill="#1e293b">▾ Bağlantı noktaları (COM ve LPT)</text>
   <rect x="42" y="314" width="14" height="11" fill="none" stroke="#64748b" stroke-width="1.5"/>
   <text x="64" y="325" fill="#334155">İletişim Bağlantı Noktası (COM1)</text>
   <rect x="42" y="344" width="14" height="11" fill="none" stroke="#64748b" stroke-width="1.5"/>

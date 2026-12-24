@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 235">
   <rect width="400" height="235" fill="#ffffff" />
   <title>Mikrofon frekans tepkisi grafiği</title>
-  <desc>20 Hz ile 20 kHz ekseninde 1 kHz noktasında 0 dB'den geçen eğri 250 Hz ile 6 kHz arasında ±1 dB içinde kalır; 200 Hz altında düşerek 60 Hz'de -10 dB'ye iner; 12 kHz civarında +7 dB'ye yükselir.</desc>
+  <desc>20 Hz ile 20 kHz ekseninde 1 kHz noktasında 0 dB'den geçen eğri 250 Hz ile 6 kHz arasında ±2 dB içinde kalır; 200 Hz altında düşerek 60 Hz'de -10 dB'ye iner; 12 kHz civarında +7 dB'ye yükselir.</desc>
 
   <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a">Frekans tepkisi (1 kHz = 0 dB)</text>
 

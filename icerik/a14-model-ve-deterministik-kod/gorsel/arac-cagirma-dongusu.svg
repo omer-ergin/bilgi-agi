@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" width="400" height="330" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
   <rect x="0" y="0" width="400" height="330" fill="#ffffff" />
   <title>Araç çağırma (tool calling) döngüsü</title>
-  <desc>Üç basamaklı araç çağırma akışı. 1. Dil modeli araç çağrısı yazar ve bunu 2. Çalıştırıcı programa iletir. Çalıştırıcı program çağrıyı okuyup parametrelerle 3. Deterministik aracı çalıştırır. Deterministik araç kesin sayıyı (0,118 mA) üretir ve sağdaki dönüş okuyla modele geri iletir. En altta raporun sayıyı araç çıktısıyla doğruladığı belirtilir.</desc>
+  <desc>Üç basamaklı araç çağırma akışı. 1. Dil modeli araç çağrısı yazar ve bunu 2. Çalıştırıcı programa iletir. Çalıştırıcı program çağrıyı okuyup parametrelerle 3. Deterministik aracı çalıştırır. Deterministik araç kesin sayıyı (0,118 mA) üretir. Sağdaki dönüş okları bu sonucu önce çalıştırıcı programa, oradan modele götürür. En altta raporun sayıyı araç çıktısıyla doğruladığı belirtilir.</desc>
   <defs>
     <marker id="ok-gri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
@@ -29,11 +29,12 @@
   <text x="144" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">3. Deterministik araç</text>
   <text x="144" y="244" text-anchor="middle" font-size="14" fill="#0f172a">Kesin sayı: 0,118 mA</text>
 
-  <polyline points="272,228 334,228 334,158" fill="none" stroke="#2b6cb0" stroke-width="2" />
-  <rect x="286" y="114" width="96" height="44" rx="7" fill="#eef5ff" stroke="#2b6cb0" stroke-width="1.5" />
-  <text x="334" y="133" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Kesin</text>
-  <text x="334" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">sonuç</text>
-  <polyline points="334,114 334,44 276,44" fill="none" stroke="#2b6cb0" stroke-width="2" marker-end="url(#ok-mavi)" />
+  <polyline points="272,228 326,228 326,148 276,148" fill="none" stroke="#2b6cb0" stroke-width="2" marker-end="url(#ok-mavi)" />
+  <text x="336" y="184" text-anchor="start" font-size="14" font-weight="700" fill="#1e3a8a">Kesin</text>
+  <text x="336" y="201" text-anchor="start" font-size="14" font-weight="700" fill="#1e3a8a">sonuç</text>
+  <polyline points="272,124 326,124 326,44 276,44" fill="none" stroke="#2b6cb0" stroke-width="2" marker-end="url(#ok-mavi)" />
+  <text x="336" y="80" text-anchor="start" font-size="14" font-weight="700" fill="#1e3a8a">Kesin</text>
+  <text x="336" y="97" text-anchor="start" font-size="14" font-weight="700" fill="#1e3a8a">sonuç</text>
 
   <rect x="16" y="274" width="368" height="42" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
   <text x="200" y="300" text-anchor="middle" font-size="14" fill="#0f172a">Rapor sayıyı araç çıktısıyla doğrular</text>

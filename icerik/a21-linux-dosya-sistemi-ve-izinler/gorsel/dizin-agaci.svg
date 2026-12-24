@@ -23,7 +23,7 @@
   <rect x="74" y="137" width="94" height="30" rx="6" fill="#fef3c7"/>
   <text x="121" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#b45309">/var/log</text>
   <text x="180" y="149" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Günlük dosyaları</text>
-  <text x="180" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Servis hata kayıtları</text>
+  <text x="180" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Dosyaya yazılan kayıtlar</text>
 
   <!-- /home -->
   <rect x="66" y="188" width="318" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 416" font-family="sans-serif" font-size="14">
   <title>3,3 V girişin lojik bölgeleri ve 5 V çıkışın üst sınırı aşması</title>
-  <desc>Dikey gerilim ekseni 0 V ile 5,5 V arasını gösterir. Soldaki 3,3 V giriş sütunu dört bölgeye ayrılır: 0–0,8 V LOW, 0,8–2,0 V garanti yok, 2,0–3,6 V HIGH, 3,6 V üstü üst sınır aşımı. Sağdaki 5 V çıkışın 4,4–5,0 V aralığındaki HIGH seviyesi okla üst sınır aşımı bölgesine yönelir.</desc>
+  <desc>Dikey gerilim ekseni 0 V ile 5,5 V arasını gösterir. Soldaki 3,3 V giriş sütunu dört bölgeye ayrılır: 0–0,8 V LOW, 0,8–2,0 V garanti yok, 2,0–3,6 V HIGH, 3,6 V üstü üst sınır aşımı. Sağdaki 5 V çıkışın hafif yükte 4,4–5,0 V aralığındaki HIGH seviyesi okla üst sınır aşımı bölgesine yönelir.</desc>
   <rect width="380" height="416" fill="#ffffff"/>
   <!-- Dikey gerilim ekseni (0 V = y372, 62 px/V) -->
   <line x1="64" y1="372" x2="64" y2="22" stroke="#334155" stroke-width="2"/>
@@ -34,6 +34,7 @@
   <rect x="276" y="62" width="90" height="37" rx="4" fill="#1f2937"/>
   <text x="321" y="78" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">HIGH</text>
   <text x="321" y="94" text-anchor="middle" fill="#ffffff" font-size="14">4,4–5,0 V</text>
+  <text x="321" y="116" text-anchor="middle" fill="#334155" font-size="14">hafif yükte</text>
   <text x="321" y="398" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="bold">5 V çıkış</text>
   <!-- Bağlantı oku -->
   <line x1="274" y1="80" x2="210" y2="80" stroke="#991b1b" stroke-width="2.5"/>

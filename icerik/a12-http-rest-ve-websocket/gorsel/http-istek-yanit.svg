@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 376" width="400" height="376">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 396" width="400" height="396">
   <title>HTTP istek ve yanıt mesajının dört parçalı yapısı</title>
-  <desc>Üstte istemciden sunucuya giden POST isteği, altta sunucudan istemciye dönen 201 Created yanıtı gösterilir. Her iki mesajda da ilk satır, başlık satırı, boş satır ve JSON gövde sırayla yer alır.</desc>
-  <rect width="400" height="376" fill="#ffffff" />
+  <desc>Üstte istemciden sunucuya giden POST isteği, altta sunucudan istemciye dönen 201 Created yanıtı gösterilir. Her iki mesajda da ilk satır, başlık, boş satır ve JSON gövde sırayla yer alır; isteğin başlıkları Content-Type ve Content-Length satırlarıdır.</desc>
+  <rect width="400" height="396" fill="#ffffff" />
 
   
-  <rect x="16" y="16" width="368" height="154" rx="8" fill="#f4f7fb" stroke="#2b5b84" stroke-width="1.5" />
+  <rect x="16" y="16" width="368" height="174" rx="8" fill="#f4f7fb" stroke="#2b5b84" stroke-width="1.5" />
   <rect x="16" y="16" width="368" height="30" rx="8" fill="#2b5b84" />
   <rect x="16" y="34" width="368" height="12" fill="#2b5b84" />
   <text x="28" y="37" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1. İSTEK (İstemci → Sunucu)</text>
@@ -16,13 +16,16 @@
   <text x="28" y="100" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4d72">Başlık</text>
   <text x="108" y="100" font-family="sans-serif" font-size="14" fill="#1a1a1a">Content-Type: application/json</text>
 
+  <text x="108" y="120" font-family="sans-serif" font-size="14" fill="#1a1a1a">Content-Length: 34</text>
+
+  <g transform="translate(0 20)">
   <line x1="28" y1="111" x2="372" y2="111" stroke="#d5e0ec" stroke-width="1" />
   <text x="28" y="131" font-family="sans-serif" font-size="14" font-weight="bold" fill="#6b7280">Boş satır</text>
   <text x="108" y="131" font-family="sans-serif" font-size="14" fill="#6b7280">(başlık ile gövdeyi ayırır)</text>
 
   <line x1="28" y1="142" x2="372" y2="142" stroke="#d5e0ec" stroke-width="1" />
   <text x="28" y="161" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4d72">Gövde</text>
-  <text x="108" y="161" font-family="sans-serif" font-size="14" fill="#1a1a1a">{"yazici":"Y2","parca":"kapak"}</text>
+  <text x="108" y="161" font-family="sans-serif" font-size="14" fill="#1a1a1a">{"yazici": "Y2", "parca": "kapak"}</text>
 
   
   <line x1="200" y1="170" x2="200" y2="198" stroke="#374151" stroke-width="2" />
@@ -49,4 +52,5 @@
   <line x1="28" y1="332" x2="372" y2="332" stroke="#cce5d6" stroke-width="1" />
   <text x="28" y="351" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1b5436">Gövde</text>
   <text x="108" y="351" font-family="sans-serif" font-size="14" fill="#1a1a1a">{"id": 409}</text>
+  </g>
 </svg>

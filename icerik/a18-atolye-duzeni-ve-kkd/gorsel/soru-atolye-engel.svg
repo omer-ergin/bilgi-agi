@@ -8,7 +8,7 @@
 
   <!-- Üst duvar: Acil çıkış -->
   <line x1="156" y1="16" x2="224" y2="16" stroke="#ffffff" stroke-width="6"/>
-  <path d="M156 16 A68 68 0 0 0 224 84" fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="158" y1="16" x2="222" y2="16" stroke="#15803d" stroke-width="5"/>
   <text x="190" y="54" text-anchor="middle" fill="#15803d" font-weight="bold">ÇIKIŞ</text>
 
   <!-- Sol duvar: Elektrik panosu -->

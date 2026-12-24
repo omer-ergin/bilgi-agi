@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 252">
   <title>Anahtarlama anında EN, V_OUT ve V_BUS dalga şekilleri</title>
-  <desc>Üç zaman grafiği alt alta verilmiştir. EN sinyali aniden yükseldiği anda V_OUT gerilimi neredeyse dikey biçimde 0 V'tan 3,3 V'a çıkar. Tam aynı anda ana besleme V_BUS çizgisi 3,3 V'tan aşağı doğru keskin bir çukur yapıp kısa süre sonra yeniden 3,3 V'a döner.</desc>
+  <desc>Üç zaman grafiği alt alta verilmiştir. EN sinyali aniden yükseldiği anda V_OUT gerilimi 0 V'tan neredeyse dikey biçimde yaklaşık 1,6 V'a sıçrar. Tam aynı anda ana besleme V_BUS çizgisi 3,3 V'tan yaklaşık 1,8 V'a keskin bir çukur yapar. Kısa süre sonra ikisi birlikte 3,3 V'a ulaşır.</desc>
   <rect width="400" height="252" fill="#ffffff" />
 
   
@@ -14,13 +14,13 @@
   
   <text x="16" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#2563eb">V_OUT</text>
   <line x1="74" y1="146" x2="380" y2="146" stroke="#cbd5e1" stroke-width="1" />
-  <polyline points="74,142 164,142 168,100 378,100" fill="none" stroke="#2563eb" stroke-width="2.5" />
+  <polyline points="74,142 164,142 168,122 204,100 378,100" fill="none" stroke="#2563eb" stroke-width="2.5" />
   <text x="334" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">3,3 V</text>
 
   
   <text x="16" y="198" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#dc2626">V_BUS</text>
   <line x1="74" y1="224" x2="380" y2="224" stroke="#cbd5e1" stroke-width="1" />
-  <polyline points="74,176 164,176 169,218 204,176 378,176" fill="none" stroke="#dc2626" stroke-width="2.5" />
+  <polyline points="74,176 164,176 168,195 204,176 378,176" fill="none" stroke="#dc2626" stroke-width="2.5" />
   <text x="334" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">3,3 V</text>
 
   

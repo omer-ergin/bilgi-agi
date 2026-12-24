@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 336" width="400" height="336">
   <title>Aynı dijital hattan alınan iki farklı ekran görüntüsü</title>
-  <desc>Üstte Ekran 1 etiketli kutuda gerilim ekseni olmadan birbirinin aynı iki yüksek darbeli 0-1-0-1 çizgisi yer alır. Altta Ekran 2 etiketli kutuda dikey ekseni 0 V ile 3,3 V arasında, yatay ekseni zaman olan bir grafik bulunur; 1,6 V hizasında kesikli Eşik çizgisi vardır. İlk darbe keskin biçimde 3,3 V'a çıkarken ikinci darbe eğri biçimde yavaş yükselir, 1,6 V kesikli çizgisini geçer ve yaklaşık 2,1 V tepede kalır.</desc>
+  <desc>Üstte Ekran 1 etiketli kutuda gerilim ekseni olmadan, aynı yükseklikte iki darbeli 0-1-0-1-0 çizgisi yer alır; ikinci darbe daha geç başlar ve daha dardır. Altta Ekran 2 etiketli kutuda dikey ekseni 0 V ile 3,3 V arasında, yatay ekseni zaman olan bir grafik bulunur; 1,6 V hizasında kesikli Eşik çizgisi vardır. İlk darbe keskin biçimde 3,3 V'a çıkarken ikinci darbe eğri biçimde yavaş yükselir, 1,6 V kesikli çizgisini geçer ve yaklaşık 2,1 V tepede kalır.</desc>
   <rect width="400" height="336" fill="#ffffff"/>
 
   <!-- Ekran 1 -->
   <rect x="14" y="16" width="372" height="118" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.3"/>
   <text x="28" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Ekran 1</text>
-  <polyline points="36,110 86,110 86,64 170,64 170,110 232,110 232,64 316,64 316,110 368,110" fill="none" stroke="#0f766e" stroke-width="2.5"/>
-  <text x="61" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
-  <text x="128" y="90" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
-  <text x="201" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
-  <text x="274" y="90" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
-  <text x="342" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <polyline points="36,110 107,110 107,64 177,64 177,110 274,110 274,64 307,64 307,110 368,110" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="72" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="142" y="90" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
+  <text x="225" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="290" y="90" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
+  <text x="338" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
 
   <!-- Ekran 2 -->
   <rect x="14" y="148" width="372" height="172" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.3"/>
@@ -30,6 +30,6 @@
   <text x="366" y="234" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#dc2626">Eşik</text>
 
   <!-- Waveform -->
-  <path d="M 78 286 L 106 286 L 108 192 L 176 192 L 178 286 L 232 286 C 248 276 266 226 306 222 L 308 286 L 364 286" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-  <text x="292" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">2,1 V</text>
+  <path d="M 78 286 L 106 286 L 108 192 L 176 192 L 178 286 L 232 286 C 248 276 266 230 306 226 L 308 286 L 364 286" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="292" y="218" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">2,1 V</text>
 </svg>

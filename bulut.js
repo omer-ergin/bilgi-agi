@@ -1067,12 +1067,14 @@ function aramaYap() {
   const q = katla(ara.value.trim());
   bulunan = [];
   if (q) {
+    const kelimeler = q.split(/\s+/);
     for (const a of aranacak) {
       let puan = 0;
       if (a.ad.startsWith(q)) puan = 4;
       else if (a.ad.includes(q)) puan = 3;
       else if (a.terim.some(t => t.includes(q))) puan = 2;
       else if (a.id.includes(q)) puan = 1;
+      else if (kelimeler.every(k => a.ad.includes(k) || a.terim.some(t => t.includes(k)))) puan = 1;
       if (puan) bulunan.push({ d: a.d, puan });
     }
     bulunan.sort((x, y) => y.puan - x.puan || y.d.icerik - x.d.icerik || y.d.acar - x.d.acar);
@@ -1359,7 +1361,8 @@ function tekrarDugumleri() {
   const sorulur = d => d && d.icerik && d.soru_sayisi > 0;
   const tekrarlar = Ilerleme.tekrarlar();
   const vadeliIdler = Tekrar.vadeliler(Tekrar.durumlar(kayitlar, tekrarlar), Date.now());
-  const acik = Tekrar.acikHatalar(kayitlar, Ilerleme.gecmis().denemeler, tekrarlar);
+  const acik = Tekrar.acikHatalar(kayitlar, Ilerleme.gecmis().denemeler, tekrarlar,
+    s => { const [id, no] = s.split('/'); return !!dugumById.get(id)?.soru_no?.includes(no); });
   const bugun = new Date().toDateString();
   for (const [s, t] of acik) if (new Date(t).toDateString() === bugun) acik.delete(s);
   const vadesiz = !Tekrar.vadesizHakki(tekrarlar, Date.now()) ? [] : [...acik].map(([s, t]) => [s.split('/')[0], t]).filter(([id]) => !vadeliIdler.includes(id) && sorulur(dugumById.get(id)))
@@ -1954,7 +1957,10 @@ function dersCiz(d, c) {
 function cevapMetni(o, cevap) {
   const s = o.soru;
   if (cevap === null) return METIN.bilinmedi;
-  if (s.tur === 'sayisal') return s.birim === '%' ? `%${M.sayiYaz(cevap)}` : `${M.sayiYaz(cevap)} ${s.birim}`;
+  if (s.tur === 'sayisal') {
+    const m = o.degerler && cevap === o.dogru ? M.doldur('{cevap}', o) : M.sayiYaz(cevap); // doğru cevap toleransa yuvarlanır
+    return s.birim === '%' ? `%${m}` : `${m} ${s.birim}`;
+  }
   if (s.tur === 'sirala') return cevap.map(k => s.secenekler[k]).join(' → ');
   return s.secenekler[cevap];
 }

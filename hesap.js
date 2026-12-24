@@ -6,6 +6,15 @@ import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 export const SUPABASE_URL = 'https://enhbyxjmjubluteuivxp.supabase.co';
 export const SUPABASE_ANAHTAR = 'sb_publishable_FPn7Zah3jNzAk722tXOdyA_fFbjmU0E';
 export const sb = createClient(SUPABASE_URL, SUPABASE_ANAHTAR);
+// signOut sunucuya ulaşamazsa (internet yok, 5xx) oturumu bu cihazda bırakır; ortak bilgisayarda sonraki kişi o hesaba girerdi.
+// Önce silinir ki beklemeden çıkılsın, sonra yine: o sırada süren bir yenileme oturumu geri yazmış olabilir.
+// shortcut: storageKey kitaplığın iç alanı (2.45.4); sürüm yükseltilince denenmeli.
+async function cihazdanCik() {
+  sonSil();
+  localStorage.removeItem(sb.auth.storageKey);
+  await sb.auth.signOut({ scope: 'local' });
+  localStorage.removeItem(sb.auth.storageKey);
+}
 
 const AD_RE = /^[a-z0-9_.-]{3,32}$/;
 export const eposta = ad => `${ad}@bilgi-agi.invalid`;
@@ -193,8 +202,7 @@ function hesapCipi(profil) {
   const c = document.createElement('button');
   c.type = 'button';
   c.textContent = METIN.cikis;
-  // local: sunucuya ulaşılamasa da bu cihazdaki oturum silinir (ortak bilgisayar).
-  c.onclick = async () => { sonSil(); await sb.auth.signOut({ scope: 'local' }); location.reload(); };
+  c.onclick = async () => { await cihazdanCik(); location.reload(); };
   kap.append(c);
   return kap;
 }
@@ -249,15 +257,11 @@ async function oturumuKur(oturum) {
     // '*': 05-veri.sql'in eklediği sütunlar (kurum, aydinlatma_surumu) varsa gelir, yoksa sorgu bozulmaz.
     sb.from('profiller').select('*').eq('id', uid).single(),
     hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih, ayrinti').eq('kullanici_id', uid).order('tarih')),
-    hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis'))
-      .then(data => ({ data }), error => ({ error })),
-    // Tekrar kayıtları (olay: tekrar). Tablo yoksa (05-veri.sql) boş gelir; giriş bozulmaz.
-    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).eq('tur', 'tekrar').order('zaman'))
-      .catch(() => []),
-  ]);
+    hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis')),
+    // Tekrar kayıtları (olay: tekrar).
+    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).eq('tur', 'tekrar').order('zaman')),
+  ]); // biri okunamazsa giriş başarısız sayılır: boş saymak bu cihazdaki okuma ve tekrar geçmişini silerdi
   if (p.error) throw p.error;
-  // Okuma tablosu yoksa (supabase/04-profil.sql çalıştırılmadı) okumalar tarayıcıda bekler; giriş bozulmaz.
-  if (o.error) console.warn('Okuma kayıtları sunucudan okunamadı:', o.error.message);
   // Metin yürürlükteyse ve sütun varsa (05-veri.sql), onaylamamış kullanıcı önce onaylar.
   if (AYDINLATMA_SURUMU && 'aydinlatma_surumu' in p.data && p.data.aydinlatma_surumu !== AYDINLATMA_SURUMU) {
     document.getElementById('giris')?.remove();
@@ -297,14 +301,13 @@ function hesabiBagla(uid, profil, veri) {
       if (error) throw new Error(/hesabimi_sil|PGRST202/i.test(`${error.message} ${error.code}`)
         ? 'Silme sunucuda henüz açık değil; yöneticine yaz.' : hataMetni(error));
       try { Object.keys(localStorage).filter(a => a.endsWith(uid)).forEach(a => localStorage.removeItem(a)); } catch { /* yok say */ }
-      sonSil();
-      await sb.auth.signOut();
+      await cihazdanCik();
     },
   };
   const baglandi = globalThis.Ilerleme.baglan(veri ? {
     kayitlar: kayitlariTopla(veri.d),
     denemeler: veri.d,
-    okumalar: veri.o.error ? null : veri.o.data,
+    okumalar: veri.o,
     tekrarlar: veri.g.filter(x => x.tur === 'tekrar'),
     kimlik: uid,
     yazicilar,

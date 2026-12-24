@@ -30,7 +30,7 @@
   <text x="122" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">GND</text>
 
   <text x="102" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e40af">Vgs = Vpin</text>
-  <text x="102" y="264" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Vg &gt; 0 → Açık</text>
+  <text x="102" y="264" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yeterli +Vgs → Açık</text>
 
   
   <rect x="206" y="12" width="184" height="264" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
@@ -58,5 +58,5 @@
   <text x="318" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#334155">GND</text>
 
   <text x="298" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#92400e">Vgs = Vg − Vbes</text>
-  <text x="298" y="264" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Vg &lt; Vbes → Açık</text>
+  <text x="298" y="264" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">Yeterli −Vgs → Açık</text>
 </svg>

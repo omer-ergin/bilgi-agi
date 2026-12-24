@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364" font-family="system-ui, -apple-system, sans-serif">
   <title>Scrum sprint döngüsü ve iki geri bildirim halkası</title>
-  <desc>Üstte sıralı Ürün Birikimi, ortada en çok bir ay süren Sprint çerçevesi içinde Sprint Planlama, Günlük Scrum, Gözden Geçirme ve Retrospektif kutuları, altta Çalışan Parça kutusu yer alır. Gözden Geçirme hem Çalışan Parça çıktısına hem de Ürün Birikimini güncelleyen geri bildirim okuna bağlanır; Retrospektif yeni sprinte dönüş okunu verir.</desc>
+  <desc>Üstte sıralı Ürün Birikimi, ortada en çok bir ay süren Sprint çerçevesi içinde Sprint Planlama, Günlük Scrum, Gözden Geçirme ve Retrospektif kutuları, altta Çalışan Parça kutusu yer alır. Çalışan Parçadan çıkan ok, incelendiği Gözden Geçirmeye gider; Gözden Geçirmeden çıkan geri bildirim oku Ürün Birikimini günceller; Retrospektif yeni sprinte dönüş okunu verir.</desc>
   <rect width="400" height="364" fill="#ffffff"/>
 
   <defs>
@@ -66,8 +66,8 @@
   <path d="M 354 243 L 384 243 L 384 38 L 230 38" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#ok-yesil)"/>
   <text x="307" y="30" text-anchor="middle" font-size="14" fill="#047857">birikimi güncelle</text>
 
-  <!-- Gözden Geçirme -> Çalışan Parça -->
-  <path d="M 281 270 L 281 300" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#ok-yesil)"/>
+  <!-- Çalışan Parça -> Gözden Geçirme -->
+  <path d="M 281 304 L 281 274" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#ok-yesil)"/>
   <rect x="208" y="304" width="146" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
   <text x="281" y="331" text-anchor="middle" font-size="14" font-weight="700" fill="#065f46">Çalışan Parça</text>
 </svg>

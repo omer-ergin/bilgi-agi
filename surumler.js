@@ -3,6 +3,17 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.75',
+    tarih: '2026-12-24',
+    baslik: 'Ders düzeltmeleri',
+    maddeler: [
+      'Yayındaki dersler baştan denetlendi; yanlış ya da eksik koşullu bilgiler, sorular ve görseller düzeltildi.',
+      'Güvenlik uyarıları netleşti; okuduğun bir derse yeniden göz atmaya değer.',
+      'Arama artık birden çok kelimeyi farklı sırada yazınca da buluyor.',
+      'İnternet yokken de hesaptan tam olarak çıkılıyor.',
+    ],
+  },
+  {
     no: '1.74',
     tarih: '2026-12-23',
     baslik: 'Yeni alan: siber güvenlik',

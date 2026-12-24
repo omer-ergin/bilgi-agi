@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
   <rect width="400" height="280" fill="#ffffff" />
   <title>Kuadratür dört durumlu geçiş halkası</title>
-  <desc>00, 10, 11 ve 01 durumları arasında saat yönündeki tek bitlik geçişler +1, saat yönünün tersindeki tek bitlik geçişler -1 olarak sayılır. 00 ile 11 veya 10 ile 01 arasındaki çapraz geçişler iki bit birden değiştiği için geçersizdir.</desc>
+  <desc>00, 10, 11 ve 01 durumları arasında ileri yöndeki (00, 10, 11, 01 sırası) tek bitlik geçişler +1, geri yöndeki tek bitlik geçişler -1 olarak sayılır. 00 ile 11 veya 10 ile 01 arasındaki çapraz geçişler iki bit birden değiştiği için geçersizdir.</desc>
 
   <defs>
     <marker id="ok-ileri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -49,7 +49,7 @@
   <text x="200" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">+1</text>
 
   
-  <text x="16" y="264" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Saat yönü: +1</text>
-  <text x="148" y="264" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Tersi: -1</text>
+  <text x="16" y="264" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">İleri: +1</text>
+  <text x="148" y="264" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b45309">Geri: -1</text>
   <text x="246" y="264" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Çapraz: hata</text>
 </svg>

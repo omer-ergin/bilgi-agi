@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" width="400" height="282">
-  <rect width="400" height="282" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 306" width="400" height="306">
+  <rect width="400" height="306" fill="#ffffff" />
   <title>ERC'den temiz geçmiş I2C sensör kartı şeması</title>
-  <desc>J1 konnektöründen gelen 5V ve GND netlerinde birer PWR_FLAG vardır. U1 regülatörünün NC pininde ve U2 sensörünün INT pininde mavi X bayrağı bulunur. U1 çıkışındaki 3V3 etiketi U2 üstündeki 3V3 etiketiyle eşleşir; U2 sağından I2C_SDA ve I2C_SCL etiketleri çıkar.</desc>
+  <desc>J1 konnektöründen gelen 5V ve GND netlerinde birer PWR_FLAG vardır. U1 regülatörünün NC pininde ve U2 sensörünün INT pininde mavi X bayrağı bulunur. U1 çıkışındaki 3V3 etiketi U2 üstündeki 3V3 etiketiyle eşleşir; U2 sağından I2C_SDA ve I2C_SCL etiketleri çıkar. R1, R2 ve I2C konnektörü gösterilmemiştir.</desc>
 
   
   <text x="31" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">J1</text>
@@ -82,4 +82,5 @@
   <line x1="196" y1="252" x2="208" y2="264" stroke="#2563eb" stroke-width="2.5" />
   <line x1="208" y1="252" x2="196" y2="264" stroke="#2563eb" stroke-width="2.5" />
   <text x="216" y="263" font-family="sans-serif" font-size="14" fill="#334155">= Kullanılmayan pin</text>
+  <text x="200" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">R1, R2 ve I2C konnektörü gösterilmedi.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 185" font-family="sans-serif" font-size="15">
   <title>Kart silkscreen yerleşim incelemesi</title>
-  <desc>Yeşil devre kartı bölümünde üç parça yeri. Solda R2 çerçevesi ve iki altın pad, R2 yazısı üstteki yeşil boşlukta. Ortada C7 çerçevesi ve iki altın pad, beyaz C7 yazısı sağ altın pad'in üstünden geçiyor. Sağda altı pad'li U2 çerçevesi, sol üst pad kare ve dışında beyaz nokta, U2 yazısı üstteki yeşil boşlukta.</desc>
+  <desc>Yeşil devre kartı bölümünde üç parça yeri. Solda R2 çerçevesi ve iki altın pad, R2 yazısı üstteki yeşil boşlukta. Ortada C7 çerçevesi ve iki altın pad, beyaz C7 yazısı sağ altın pad'in üstünden geçiyor. Sağda altı pad'li U2 çerçevesi, sol üst pad'in dışında beyaz nokta, U2 yazısı üstteki yeşil boşlukta.</desc>
   <rect width="400" height="185" fill="#ffffff"/>
   <rect x="14" y="14" width="372" height="157" rx="8" fill="#1e5638"/>
   <!-- R2 temiz -->
@@ -16,7 +16,7 @@
   <!-- U2 temiz -->
   <text x="314" y="46" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">U2</text>
   <rect x="284" y="60" width="60" height="80" fill="none" stroke="#ffffff" stroke-width="2"/>
-  <rect x="266" y="68" width="16" height="12" fill="#e0b238"/>
+  <rect x="266" y="68" width="16" height="12" rx="3" fill="#e0b238"/>
   <rect x="266" y="93" width="16" height="12" rx="3" fill="#e0b238"/>
   <rect x="266" y="118" width="16" height="12" rx="3" fill="#e0b238"/>
   <rect x="346" y="68" width="16" height="12" rx="3" fill="#e0b238"/>

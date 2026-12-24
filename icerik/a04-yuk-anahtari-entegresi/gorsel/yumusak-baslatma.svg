@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
   <title>Sert açma ve yumuşak başlatma dalga şekilleri karşılaştırması</title>
-  <desc>Sol sütundaki sert açmada V_OUT dikey olarak yükselir, aynı anda ana besleme V_BUS keskin bir çökme yaşar ve giriş akımı I_IN yüksek bir tepe yapar. Sağ sütundaki yumuşak başlatmada V_OUT rampa biçiminde yükselir, V_BUS sabit kalır ve I_IN düşük, yayvan bir tepe oluşturur.</desc>
+  <desc>Sol sütundaki sert açmada V_OUT dik biçimde sıçrar, aynı anda ana besleme V_BUS keskin bir çökme yaşar, ardından ikisi birlikte toparlanır; giriş akımı I_IN yüksek bir tepe yapar. Sağ sütundaki yumuşak başlatmada V_OUT rampa biçiminde yükselir, V_BUS sabit kalır ve I_IN düşük, yayvan bir tepe oluşturur.</desc>
   <rect width="400" height="260" fill="#ffffff" />
 
   
@@ -16,9 +16,9 @@
   <text x="16" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">V</text>
 
   
-  <polyline points="38,56 76,56 82,94 106,56 184,56" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5 3" />
+  <polyline points="38,56 76,56 79,88 106,56 184,56" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5 3" />
   
-  <polyline points="38,118 76,118 79,60 184,60" fill="none" stroke="#2563eb" stroke-width="2.5" />
+  <polyline points="38,118 76,118 79,92 106,60 184,60" fill="none" stroke="#2563eb" stroke-width="2.5" />
   <text x="136" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#dc2626">V_BUS çökme</text>
 
   

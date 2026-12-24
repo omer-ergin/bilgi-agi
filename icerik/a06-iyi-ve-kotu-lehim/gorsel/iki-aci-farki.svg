@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296">
   <title>Üstten görünüm ile eğik kesit görünümünün farkı</title>
-  <desc>Aynı A ve B bağlantılarının üstte üstten görünümü, altta eğik kesit görünümü yer alır. Üstten görünümde iki bağlantı arasındaki kart boşluğu açık ve ikisi benzer dairesel şekildedir. Eğik kesitte A bağlantısının içbükey filetoya sahip olduğu, B bağlantısının ise bacağı örten dışbükey fazla lehim yığını taşıdığı görülür.</desc>
+  <desc>Aynı A ve B bağlantılarının üstte üstten görünümü, altta eğik kesit görünümü yer alır. Üstten görünümde iki bağlantı arasındaki kart boşluğu açık, ikisi benzer dairesel şekildedir ama B'de bacak ucu görünmez. Eğik kesitte A bağlantısının içbükey filetoya sahip olduğu, B bağlantısının ise bacağı örten dışbükey fazla lehim yığını taşıdığı görülür.</desc>
   <rect width="400" height="296" fill="#ffffff"/>
   <!-- Üst panel: Üstten görünüm -->
   <text x="200" y="26" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">Üstten görünüm (aralık açık)</text>

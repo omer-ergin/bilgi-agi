@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" width="400" height="470">
-  <rect x="0" y="0" width="400" height="470" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" width="400" height="490">
+  <rect x="0" y="0" width="400" height="490" fill="#ffffff"/>
   <title>C ve C++ derleme zinciri akışı</title>
   <desc>main.c ve fan.c dosyalarının fan.h başlığını ayrı ayrı alıp ön işlemci, derleyici ve bağlayıcı aşamalarından geçerek çalıştırılabilir programa dönüşmesini gösterir.</desc>
 
@@ -51,18 +51,20 @@
   <polygon points="296,267 291,258 301,258" fill="#1f7a4c"/>
 
   <!-- Nesne dosyaları -->
-  <rect x="16" y="268" width="176" height="86" rx="6" fill="#eefbf3" stroke="#1f7a4c" stroke-width="1.5"/>
+  <rect x="16" y="268" width="176" height="106" rx="6" fill="#eefbf3" stroke="#1f7a4c" stroke-width="1.5"/>
   <text x="104" y="290" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#114b2d">main.o</text>
   <line x1="26" y1="298" x2="182" y2="298" stroke="#a7d7bd" stroke-width="1"/>
   <text x="28" y="319" font-family="sans-serif" font-size="14" fill="#1e293b">Tanımlı: main</text>
   <text x="28" y="341" font-family="sans-serif" font-size="14" fill="#b42318">Aranan: fan_ayarla</text>
 
-  <rect x="208" y="268" width="176" height="86" rx="6" fill="#eefbf3" stroke="#1f7a4c" stroke-width="1.5"/>
+  <rect x="208" y="268" width="176" height="106" rx="6" fill="#eefbf3" stroke="#1f7a4c" stroke-width="1.5"/>
   <text x="296" y="290" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#114b2d">fan.o</text>
   <line x1="218" y1="298" x2="374" y2="298" stroke="#a7d7bd" stroke-width="1"/>
-  <text x="220" y="319" font-family="sans-serif" font-size="14" fill="#114b2d">Tanımlı: fan_ayarla</text>
-  <text x="220" y="341" font-family="sans-serif" font-size="14" fill="#475569">Aranan: yok</text>
+  <text x="220" y="319" font-family="sans-serif" font-size="14" fill="#114b2d">Tanımlı: fan_ayarla,</text>
+  <text x="276" y="339" font-family="sans-serif" font-size="14" fill="#114b2d">hedef_rpm</text>
+  <text x="220" y="361" font-family="sans-serif" font-size="14" fill="#475569">Aranan: yok</text>
 
+  <g transform="translate(0,20)">
   <!-- Bağlayıcıya oklar -->
   <line x1="104" y1="354" x2="164" y2="377" stroke="#5b3cc4" stroke-width="2"/>
   <polygon points="170,380 160,381 164,372" fill="#5b3cc4"/>
@@ -75,5 +77,6 @@
   <text x="32" y="404" font-family="sans-serif" font-size="14" font-weight="bold" fill="#311b92">3. Bağlayıcı (ld)</text>
   <text x="32" y="424" font-family="sans-serif" font-size="14" fill="#334155">Aranan sembolü tanımlıyla eşleştirir</text>
   <text x="32" y="444" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Çıktı: çalıştırılabilir dosya (kontrol)</text>
+  </g>
 </svg>
 

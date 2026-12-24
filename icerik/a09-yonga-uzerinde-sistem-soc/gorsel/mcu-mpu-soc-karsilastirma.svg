@@ -22,7 +22,7 @@
   <rect x="14" y="244" width="372" height="96" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
   <text x="26" y="264" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">3. Uygulama SoC (Telefon / SBC)</text>
   <rect x="26" y="274" width="192" height="52" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
-  <text x="122" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">MPU + GPU + NPU</text>
+  <text x="122" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">CPU + GPU + NPU</text>
   <text x="122" y="315" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e3a8a">Bellek Den. + G/Ç</text>
   <line x1="218" y1="300" x2="236" y2="300" stroke="#c2410c" stroke-width="2.5" />
   <rect x="236" y="274" width="138" height="52" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.8" />

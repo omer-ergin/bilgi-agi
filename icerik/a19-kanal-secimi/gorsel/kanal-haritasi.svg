@@ -8,7 +8,7 @@
 
   <!-- Sütun başlıkları -->
   <text x="105" y="58" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0369a1">Eşzamansız</text>
-  <text x="105" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">işi bölmez</text>
+  <text x="105" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">uygun anda bakılır</text>
 
   <text x="301" y="58" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309">Eşzamanlı</text>
   <text x="301" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#475569">anında konuşma</text>

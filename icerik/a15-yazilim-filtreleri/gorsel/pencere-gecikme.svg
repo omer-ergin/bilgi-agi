@@ -26,15 +26,15 @@
   <polyline fill="none" stroke="#d97706" stroke-width="2.4" points="34,191 46,189 58,193 70,189 82,195 94,187 106,191 118,187 126,154 136,118 148,91 160,85 172,93 184,83 196,91 208,85 220,92 232,84 244,91 256,87 268,93 280,85 292,91 304,86 316,92 328,85 340,91 352,85 364,92" />
 
   
-  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.8" points="34,190 58,190 82,190 106,190 118,189 136,177 154,163 172,148 190,134 208,119 226,105 244,94 262,89 286,88 310,88 334,88 364,88" />
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.8" points="34,191 46,189 58,190 70,189 82,191 94,190 106,190 118,190 124,184 136,176 148,170 160,162 172,157 184,149 196,143 208,135 220,130 232,121 244,116 256,108 268,103 280,95 292,89 304,88 316,89 328,88 340,89 352,88 364,89" />
 
   
-  <line x1="120" y1="138" x2="184" y2="138" stroke="#1d4ed8" stroke-width="2" />
-  <polygon points="184,133 192,138 184,143" fill="#1d4ed8" />
+  <line x1="120" y1="138" x2="190" y2="138" stroke="#1d4ed8" stroke-width="2" />
+  <polygon points="190,133 198,138 190,143" fill="#1d4ed8" />
 
   
   <text x="148" y="64" font-family="sans-serif" font-size="14" fill="#b45309">Hızlı, dalgalı</text>
-  <text x="200" y="143" font-family="sans-serif" font-size="14" fill="#1d4ed8">Gecikme</text>
+  <text x="212" y="161" font-family="sans-serif" font-size="14" fill="#1d4ed8">Gecikme</text>
   <text x="278" y="114" font-family="sans-serif" font-size="14" fill="#1d4ed8">Düzgün</text>
 
   

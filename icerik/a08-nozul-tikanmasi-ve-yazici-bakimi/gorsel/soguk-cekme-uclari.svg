@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
   <title>Soğuk çekme sonrası üç farklı filament ucu profili</title>
-  <desc>Solda temiz konik uç işlemin tamamlandığını, ortada koyu parçacıklar taşıyan konik uç işlemin tekrarlanması gerektiğini, sağda ince ip gibi uzayıp kopan uç ise çekme sıcaklığının fazla yüksek olduğunu gösterir.</desc>
+  <desc>Solda temiz konik uç işlemin tamamlandığını, ortada koyu parçacıklar taşıyan konik uç işlemin tekrarlanması gerektiğini, sağda ince ip gibi uzayıp kopan uç ise filamentin fazla yumuşakken çekilmiş olabileceğini gösterir.</desc>
   <rect x="0" y="0" width="400" height="250" fill="#ffffff" />
 
   <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Soğuk çekme sonrası uç görünümleri</text>
@@ -25,5 +25,5 @@
   <rect x="270" y="42" width="118" height="196" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
   <path d="M317,58 L341,58 L341,100 C341,116 332,126 331,144 C330,154 333,160 329,168 C326,158 327,148 326,138 C325,124 317,114 317,100 Z" fill="#fffbeb" stroke="#475569" stroke-width="2" />
   <text x="329" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Uzayıp koptu</text>
-  <text x="329" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Çok sıcaktı</text>
+  <text x="329" y="216" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Fazla yumuşak</text>
 </svg>

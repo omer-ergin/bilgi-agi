@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=ad9626c3b2';
+import { sb, kayitlariTopla, hepsi } from './hesap.js?v=436f78cd70';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -273,13 +273,13 @@ if (!session) {
     durum('Bu sayfa yalnız yöneticiler içindir.', true);
   } else {
     try {
-      const profiller = await kullanicilariGoster();
       $('icerik').hidden = false;
-      durum('');
       icgoruGoster().catch(e => $('icgoru').replaceChildren(paragraf(e.message)));
+      kodlariGoster().catch(e => { $('davetDurum').textContent = `Kodlar okunamadı (supabase/02-yonetici.sql çalıştırıldı mı?): ${e.message}`; });
+      const profiller = await kullanicilariGoster(); // bütün denemeleri çeker: en yavaş bölüm, ötekileri bekletmesin
+      durum('');
       bildirimleriGoster(profiller).catch(e => $('bildirimler').replaceChildren(paragraf(e.message)));
       sb.rpc('eski_olaylari_temizle').then(({ error }) => { if (error && !semaYok(error)) console.warn('olay temizliği:', error.message); });
-      await kodlariGoster().catch(e => { $('davetDurum').textContent = `Kodlar okunamadı (supabase/02-yonetici.sql çalıştırıldı mı?): ${e.message}`; });
     } catch (e) {
       durum(`Yüklenemedi: ${e.message}`, true);
     }

@@ -19,7 +19,7 @@
 
   <!-- Kart 3: Kişisel veri -->
   <rect x="26" y="198" width="348" height="60" rx="8" fill="#ffffff" stroke="#4a7bb5" stroke-width="1.5"/>
-  <text x="40" y="221" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">Kişisel veri (ad, e-posta, seri no)</text>
+  <text x="40" y="221" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a5f">Kişisel veri (ad, e-posta, telefon)</text>
   <text x="40" y="244" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#374151">Dışa gönderme; gerekirse anonimleştir</text>
 
   <!-- Şirket sınırı çizgisi -->

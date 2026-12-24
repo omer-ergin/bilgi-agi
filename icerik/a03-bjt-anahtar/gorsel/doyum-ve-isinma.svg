@@ -3,7 +3,7 @@
   <title>10 V besleme ve 200 Ω yükte kesim, yarı açık ve doyum güç karşılaştırması</title>
   <desc>Üç sütunlu karşılaştırma: Kesimde Vce = 10 V, Ic = 0 mA, güç 0 mW. Yarı açık durumda Vce = 5 V, Ic = 25 mA, güç 125 mW. Doyumda Vce en çok 0,3 V, Ic yaklaşık 50 mA, güç en çok 15 mW.</desc>
 
-  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">10 V besleme, 200 Ω yükte transistör gücü</text>
+  <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#212529">10 V besleme, 200 Ω yükte kolektör–emitör gücü</text>
 
   
   <rect x="12" y="42" width="118" height="224" rx="8" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.5" />

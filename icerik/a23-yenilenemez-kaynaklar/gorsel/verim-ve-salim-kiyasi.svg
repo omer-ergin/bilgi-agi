@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
   <rect width="400" height="340" fill="#ffffff" />
   <title>Santral türlerine göre elektrik verimi ve ömür boyu karbon salımı</title>
-  <desc>Üst panelde nükleer (%30–32), kömür (%35–38) ve kombine çevrim (%60–64 tam yük) elektrik verimleri; alt panelde aynı kaynakların IPCC 2014 ömür boyu medyan karbon salımları (kömür 820, kombine çevrim 490, nükleer 12 g CO₂ eşdeğeri / kWh) yatay çubuklarla karşılaştırılıyor.</desc>
+  <desc>Üst panelde nükleer (%30–32), tipik kömür (%35–38) ve kombine çevrim (%60–64 tam yük) elektrik verimleri; alt panelde aynı kaynakların IPCC 2014 ömür boyu medyan karbon salımları (kömür 820, kombine çevrim 490, nükleer 12 g CO₂ eşdeğeri / kWh) yatay çubuklarla karşılaştırılıyor.</desc>
 
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#1e293b">
     
@@ -13,7 +13,7 @@
 
     <text x="16" y="94" font-size="14">Kömür</text>
     <rect x="104" y="78" width="74" height="22" rx="4" fill="#64748b" />
-    <text x="186" y="94" font-size="14" font-weight="600">%35–38</text>
+    <text x="186" y="94" font-size="14" font-weight="600">%35–38 (tipik)</text>
 
     <text x="16" y="126" font-size="14">Kombine*</text>
     <rect x="104" y="110" width="124" height="22" rx="4" fill="#15803d" />

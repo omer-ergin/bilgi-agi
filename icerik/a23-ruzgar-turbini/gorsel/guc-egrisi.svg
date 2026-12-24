@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290">
   <rect x="0" y="0" width="400" height="290" fill="#ffffff" />
   <title>Rüzgâr türbini güç eğrisi ve çalışma bölgeleri</title>
-  <desc>Yatay eksende rüzgâr hızı, düşey eksende elektriksel güç gösterilen güç eğrisi. Devreye girme hızına kadar çıkış sıfırdır, devreye girme ile anma hızı arasında eğri hızın küpüne yakın biçimde yükselir, anma hızı ile kesme hızı arasında anma gücünde yatay sabit kalır ve kesme hızında fırtına korumasıyla sıfıra düşer. Kesikli eğri rüzgârın kübik ham gücünün anma hızından sonra da büyümeyi sürdürdüğünü gösterir.</desc>
+  <desc>Yatay eksende rüzgâr hızı, düşey eksende elektriksel güç gösterilen güç eğrisi. Devreye girme hızına kadar çıkış sıfırdır, devreye girme ile anma hızı arasında eğri hızın küpüne yakın biçimde yükselir, anma hızı ile kesme hızı arasında anma gücünde yatay sabit kalır ve kesme hızında fırtına korumasıyla sıfıra düşer. Kesikli eğri, çıkış anma hızından sonra kısılmasaydı elektriksel gücün hızın küpüne yakın biçimde yükselmeyi sürdüreceğini gösterir.</desc>
 
   
   <text x="200" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Rüzgâr türbini güç eğrisi</text>
@@ -26,8 +26,8 @@
   <line x1="54" y1="96" x2="202" y2="96" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4" />
 
   
-  <path d="M 202,96 C 216,74 226,60 236,48" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4" />
-  <text x="242" y="62" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Rüzgâr ∝ v³</text>
+  <path d="M 202,96 C 207.4,81.7 212.9,65.7 218.3,48" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4" />
+  <text x="226" y="62" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Kısılmasaydı ≈ v³</text>
 
   
   <path d="M 54,226 L 104,226 C 145,222 170,165 202,96 L 306,96" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" />

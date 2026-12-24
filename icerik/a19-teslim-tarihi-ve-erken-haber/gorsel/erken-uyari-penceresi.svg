@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
   <title>Haber zamanı ve ekibin manevra alanı</title>
-  <desc>Zaman çizelgesi üzerinde erken uyarı ile son an haberi karşılaştırılır: erken uyarıda kapsam bölme, engel açma, iş paylaşma ve sıra kaydırma seçenekleri açıkken, teslim anında plan kuracak vakit kalmaz ve yalnızca sonuç bildirilir.</desc>
+  <desc>Zaman çizelgesi üzerinde erken uyarı ile son an haberi karşılaştırılır: erken uyarıda kapsam bölme, engel açma, iş paylaşma ve sıra kaydırma seçenekleri açıkken, teslim anında plan kuracak vakit azdır ve çoğu seçenek kapanmıştır.</desc>
   <rect width="400" height="280" fill="#ffffff"/>
 
   <text x="200" y="30" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Haber zamanı ve ekibin manevra alanı</text>
@@ -38,7 +38,7 @@
   <rect x="240" y="114" width="144" height="150" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
   <text x="254" y="138" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Son anda:</text>
   <text x="254" y="168" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">Plan kuracak</text>
-  <text x="254" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">vakit kalmaz;</text>
-  <text x="254" y="212" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">yalnız sonuç</text>
-  <text x="254" y="234" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">bildirilir.</text>
+  <text x="254" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">vakit azdır;</text>
+  <text x="254" y="212" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">çoğu seçenek</text>
+  <text x="254" y="234" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#7f1d1d">kapanmıştır.</text>
 </svg>

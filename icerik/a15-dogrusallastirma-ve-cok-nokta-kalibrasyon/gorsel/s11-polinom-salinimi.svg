@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248">
   <rect width="400" height="248" fill="#ffffff" />
   <title>Altı ölçüm noktasından geçen aday kalibrasyon modeli</title>
-  <desc>Yatay eksende 100 ile 600 arasında düzenli yükselen altı ölçüm noktası bulunuyor. Çizilen aday model bu altı noktanın tamamından geçiyor; ancak 100 ile 200 arasında noktaların belirgin biçimde altına sarkıyor, 500 ile 600 arasında ise yukarı doğru büyük bir kabarıklık yapıp 600'ün sağında hızla aşağı iniyor.</desc>
+  <desc>Yatay eksende 100 ile 600 arasında yükselen altı ölçüm noktası bulunuyor. Çizilen aday model bu altı noktanın tamamından geçiyor; ancak 100 ile 200 arasında noktaların belirgin biçimde altına sarkıyor, 500 ile 600 arasında ise yukarı doğru büyük bir kabarıklık yapıp 600'ün sağında hızla aşağı iniyor.</desc>
 
   <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Ölçüm noktaları ve aday model</text>
 
@@ -12,14 +12,14 @@
   <text x="44" y="134" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">50</text>
   <text x="44" y="199" text-anchor="end" font-family="sans-serif" font-size="14" fill="#475569">0</text>
 
-  <path d="M 74,163 C 90,192 110,188 126,152 C 142,122 160,136 178,139 C 196,142 214,128 230,124 C 248,119 264,126 282,106 C 298,86 312,38 334,85 C 348,116 360,154 370,188" fill="none" stroke="#dc2626" stroke-width="2.5" />
+  <path d="M 74,171.9 L 78,178.3 L 82,182.8 L 86,185.6 L 90,187.0 L 94,187.2 L 98,186.4 L 102,184.8 L 106,182.5 L 110,179.6 L 114,176.4 L 118,172.9 L 122,169.2 L 126,165.4 L 130,161.6 L 134,157.9 L 138,154.3 L 142,150.9 L 146,147.7 L 150,144.8 L 154,142.1 L 158,139.6 L 162,137.5 L 166,135.6 L 170,134.0 L 174,132.7 L 178,131.6 L 182,130.7 L 186,130.0 L 190,129.5 L 194,129.1 L 198,128.7 L 202,128.5 L 206,128.2 L 210,128.0 L 214,127.6 L 218,127.2 L 222,126.7 L 226,126.0 L 230,125.1 L 234,124.0 L 238,122.7 L 242,121.1 L 246,119.2 L 250,117.1 L 254,114.6 L 258,111.9 L 262,109.0 L 266,105.8 L 270,102.4 L 274,98.8 L 278,95.1 L 282,91.3 L 286,87.5 L 290,83.8 L 294,80.3 L 298,77.1 L 302,74.2 L 306,71.9 L 310,70.3 L 314,69.5 L 318,69.7 L 322,71.1 L 326,73.9 L 330,78.4 L 334,84.8 L 335,86.7 L 336,88.8 L 337,91.0 L 338,93.3 L 339,95.8 L 340,98.5 L 341,101.3 L 342,104.3 L 343,107.5 L 344,110.8 L 345,114.3 L 346,118.0 L 347,121.9 L 348,126.0 L 349,130.3 L 350,134.8 L 351,139.5 L 352,144.4 L 353,149.6 L 354,155.0 L 355,160.6 L 356,166.5 L 357,172.6 L 358,178.9 L 359,185.6" fill="none" stroke="#dc2626" stroke-width="2.5" />
 
-  <circle cx="74" cy="163" r="4.5" fill="#0f172a" />
-  <circle cx="126" cy="152" r="4.5" fill="#0f172a" />
-  <circle cx="178" cy="139" r="4.5" fill="#0f172a" />
-  <circle cx="230" cy="124" r="4.5" fill="#0f172a" />
-  <circle cx="282" cy="106" r="4.5" fill="#0f172a" />
-  <circle cx="334" cy="85" r="4.5" fill="#0f172a" />
+  <circle cx="74" cy="171.9" r="4.5" fill="#0f172a" />
+  <circle cx="126" cy="165.4" r="4.5" fill="#0f172a" />
+  <circle cx="178" cy="131.6" r="4.5" fill="#0f172a" />
+  <circle cx="230" cy="125.1" r="4.5" fill="#0f172a" />
+  <circle cx="282" cy="91.3" r="4.5" fill="#0f172a" />
+  <circle cx="334" cy="84.8" r="4.5" fill="#0f172a" />
 
   <text x="74" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">100</text>
   <text x="178" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">300</text>

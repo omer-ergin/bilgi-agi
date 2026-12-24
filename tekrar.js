@@ -1,5 +1,5 @@
 // "Bugünün tekrarı"nın saf mantığı (DOM yok): düğüm durumu, vadeliler, oturum seçimi (docs/02 §3'ün en küçük hali).
-// Tarayıcıda düz betik olarak, Node'da `import './tekrar.js?v=ad9626c3b2'` ile yüklenir; ikisinde de globalThis.Tekrar. TestMotoru önce yüklenir.
+// Tarayıcıda düz betik olarak, Node'da `import './tekrar.js?v=436f78cd70'` ile yüklenir; ikisinde de globalThis.Tekrar. TestMotoru önce yüklenir.
 // Hata önceliği: en son cevabı yanlış olan soru ("açık hata") oturuma önce girer; doğru cevaplanınca kapanır.
 // shortcut: FSRS yok, sabit [1, 7, 30] gün basamakları, soru düzeyinde zamanlama yok (açık hata yalnız sıra önceliği);
 // kapsar üzerinden örtük tekrar, günlük tavan ayarı, karistirilir çiftleri, "önce görülmemiş soru" tercihi ve yönetici
@@ -43,13 +43,14 @@ globalThis.Tekrar = (() => {
 
   // Açık hata: en son cevabı yanlış olan soru. denemeler: [{ dugum_id, tarih, ayrinti: [{ soru, dogru }] }];
   // tekrarlar: [{ dugum_id, tarih, sonuc: [{ soru, dogru }] }] (sonuc'suz eski tekrar sayılmaz). Yalnız geçilen düğümler.
+  // varMi: soru hâlâ sorulabiliyor mu (kaldırılan ya da devre dışı soru kartta sonsuza dek kalmasın).
   // Döner: Map(soruId → son yanlış tarihi).
-  function acikHatalar(kayit, denemeler, tekrarlar) {
+  function acikHatalar(kayit, denemeler, tekrarlar, varMi = () => true) {
     const acik = new Map();
     const cevaplar = [...denemeler.map(d => [d, d.ayrinti]), ...tekrarlar.map(t => [t, t.sonuc])]
       .filter(([x, s]) => Array.isArray(s) && kayit[x.dugum_id]?.gecti)
       .sort((a, b) => Date.parse(a[0].tarih) - Date.parse(b[0].tarih));
-    for (const [x, sonuc] of cevaplar) for (const { soru, dogru } of sonuc) if (dogru) acik.delete(soru); else acik.set(soru, x.tarih);
+    for (const [x, sonuc] of cevaplar) for (const { soru, dogru } of sonuc) if (dogru) acik.delete(soru); else if (varMi(soru)) acik.set(soru, x.tarih);
     return acik;
   }
 

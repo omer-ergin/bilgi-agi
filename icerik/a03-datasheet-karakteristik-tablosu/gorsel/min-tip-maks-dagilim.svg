@@ -6,7 +6,7 @@
   <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Üretim dağılımı ve sınırlar</text>
 
   <!-- Dağılım eğrisi -->
-  <path d="M 44 172 C 96 172, 128 60, 200 60 C 272 60, 304 172, 356 172 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M 68 172 C 112 172, 138 60, 200 60 C 262 60, 288 172, 332 172 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
 
   <!-- Taban ekseni -->
   <line x1="28" y1="172" x2="372" y2="172" stroke="#334155" stroke-width="2"/>
@@ -34,8 +34,8 @@
   <circle cx="225" cy="153" r="5" fill="#ea580c"/>
 
   <!-- Prototip çağrısı -->
-  <line x1="229" y1="149" x2="278" y2="86" stroke="#c2410c" stroke-width="1.5"/>
-  <text x="284" y="82" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">5 prototip</text>
-  <text x="284" y="100" font-family="sans-serif" font-size="14" fill="#c2410c">ortada kalır</text>
+  <line x1="229" y1="149" x2="276" y2="82" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="324" y="56" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="700" fill="#c2410c">5 prototip</text>
+  <text x="324" y="74" text-anchor="end" font-family="sans-serif" font-size="14" fill="#c2410c">ortada kalır</text>
 </svg>
 

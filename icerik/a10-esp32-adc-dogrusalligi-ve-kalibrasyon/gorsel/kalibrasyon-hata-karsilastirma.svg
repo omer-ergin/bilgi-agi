@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284" width="400" height="284">
   <rect x="0" y="0" width="400" height="284" fill="#ffffff" />
   <title>Ham hesap ile kalibre milivolt okumasının hata karşılaştırması</title>
-  <desc>Multimetre referansına göre mutlak hata (mV). 0,2–2,4 V doğrusal aralıkta kalibre milivolt okuması düşük hatada kalırken ham doğrusal hesap 135–250 mV sapar; 2,45 V üst sınırının ötesinde kalibre okumanın hatası da hızla büyür.</desc>
+  <desc>Temsili örnek. Multimetre referansına göre mutlak hata (mV). 0,2–2,4 V doğrusal aralıkta kalibre milivolt okuması düşük hatada kalırken ham doğrusal hesap 135–250 mV sapar; 2,45 V üst sınırının ötesinde kalibre okumanın hatası da hızla büyür.</desc>
   <rect x="302.9" y="48" width="73.1" height="166" fill="#ffedd5" />
   <line x1="64" y1="71.7" x2="376" y2="71.7" stroke="#e2e8f0" stroke-width="1" />
   <line x1="64" y1="119.1" x2="376" y2="119.1" stroke="#e2e8f0" stroke-width="1" />

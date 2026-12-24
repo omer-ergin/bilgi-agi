@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
   <rect width="400" height="250" fill="#ffffff" />
   <title>I2S zamanlama sinyalleri: SCK, WS ve SD</title>
-  <desc>SCK düzenli bit saatini, WS düşükte sol ve yüksekte sağ kanalı, SD ise WS geçişinden bir SCK döngüsü sonra başlayan ses verisi bitlerini gösterir.</desc>
+  <desc>SCK düzenli bit saatini, WS düşükte sol ve yüksekte sağ kanalı, SD ise WS geçişinden bir SCK döngüsü sonra başlayan ses verisi bitlerini gösterir. WS ve SD, SCK'nin düşen kenarında değişir; bitler yükselen kenarda okunur.</desc>
 
   <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">I2S zamanlama sinyalleri</text>
 
@@ -25,7 +25,7 @@
   <text x="16" y="196" font-family="sans-serif" font-size="14" font-weight="700" fill="#b45309">SD</text>
 
   
-  <polyline points="76,78 76,50 101,50 101,78 126,78 126,50 151,50 151,78 176,78 176,50 201,50 201,78 226,78 226,50 251,50 251,78 276,78 276,50 301,50 301,78 326,78 326,50 351,50 351,78 376,78" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="miter" />
+  <polyline points="76,50 76,78 101,78 101,50 126,50 126,78 151,78 151,50 176,50 176,78 201,78 201,50 226,50 226,78 251,78 251,50 276,50 276,78 301,78 301,50 326,50 326,78 351,78 351,50 376,50 376,78" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="miter" />
 
   
   <text x="151" y="106" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f766e">Sol kanal (0)</text>

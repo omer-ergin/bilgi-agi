@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 330" font-family="sans-serif">
   <title>PLA için sıcaklık basamakları</title>
-  <desc>0 ile 220 °C arasındaki dikey sıcaklık çubuğu PLA'nın üç bölgesini gösterir: 0-60 °C sert kullanım aralığı (mavi), 60-150 °C yumuşama aralığı (turuncu), 150-220 °C erime ve baskı aralığı (kırmızı). Sağda 25 °C oda, 47 °C araç kabin havası, 60-65 °C Tg yumuşama eşiği, 69 °C güneşte torpido, 150-160 °C erime aralığı ve 210 °C baskı ucu işaretlidir.</desc>
+  <desc>0 ile 220 °C arasındaki dikey sıcaklık çubuğu PLA'nın üç bölgesini gösterir: 0-60 °C sert kullanım aralığı (mavi), 60-150 °C yumuşama aralığı (turuncu), 150-220 °C erime ve baskı aralığı (kırmızı). Sağda 25 °C oda, çok sıcak yaz gününde güneşte bir saat kalan araçta 47 °C kabin havası, 60-65 °C Tg yumuşama eşiği, aynı araçta 69 °C torpido, 150-160 °C erime aralığı ve 210 °C baskı ucu işaretlidir.</desc>
   <rect width="380" height="330" fill="#ffffff"/>
 
   <text x="190" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">PLA sıcaklık basamakları</text>
@@ -37,7 +37,7 @@
   <!-- 69 °C Güneşte torpido -->
   <polyline points="76,226 88,226 88,172 108,172" fill="none" stroke="#64748b" stroke-width="1.2"/>
   <circle cx="76" cy="226" r="3" fill="#ea580c"/>
-  <text x="114" y="177" font-size="14" fill="#1f2937">~69 °C  Güneşte torpido</text>
+  <text x="114" y="177" font-size="14" fill="#1f2937">~69 °C  Güneşte torpido (sıcak gün)</text>
 
   <!-- 60-65 °C Tg yumuşama eşiği (vurgulu) -->
   <polyline points="76,234 98,234 98,217 108,217" fill="none" stroke="#c2410c" stroke-width="1.5"/>
@@ -48,7 +48,7 @@
   <!-- 47 °C Kabin havası -->
   <polyline points="76,253 98,253 98,262 108,262" fill="none" stroke="#64748b" stroke-width="1.2"/>
   <circle cx="76" cy="253" r="3" fill="#2563eb"/>
-  <text x="114" y="267" font-size="14" fill="#1f2937">~47 °C  Araç kabin havası</text>
+  <text x="114" y="267" font-size="14" fill="#1f2937">~47 °C  Araç kabin havası (sıcak gün)</text>
 
   <!-- 25 °C Oda -->
   <polyline points="76,279 88,279 88,303 108,303" fill="none" stroke="#64748b" stroke-width="1.2"/>

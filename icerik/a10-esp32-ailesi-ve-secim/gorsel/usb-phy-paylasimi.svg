@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
   <rect width="400" height="310" fill="#ffffff" />
   <title>ESP32 ailesinde sabit USB ve ortak PHY yapısı</title>
-  <desc>Üst panelde C3, C6 ve H2 çiplerindeki sabit işlevli USB Serial/JTAG biriminin doğrudan USB portuna bağlandığı, alt panelde ise ESP32-S3 çipindeki USB OTG ve Serial/JTAG birimlerinin tek fiziksel katmanı (PHY) paylaştığı ve aynı anda yalnız birinin çalıştığı gösterilir.</desc>
+  <desc>Üst panelde C3, C6 ve H2 çiplerindeki sabit işlevli USB Serial/JTAG biriminin doğrudan USB portuna bağlandığı, alt panelde ise ESP32-S3 çipindeki USB OTG ve Serial/JTAG birimlerinin tek fiziksel katmanı (PHY) paylaştığı ve harici PHY yoksa aynı anda yalnız birinin çalıştığı gösterilir.</desc>
 
   <rect x="14" y="14" width="372" height="106" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
   <text x="26" y="38" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">C3, C6, H2: Sabit USB birimi</text>
@@ -39,5 +39,5 @@
   <rect x="282" y="195" width="92" height="34" rx="5" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
   <text x="328" y="217" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1e293b">USB portu</text>
 
-  <text x="26" y="282" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Aynı anda yalnız biri etkin olur</text>
+  <text x="26" y="282" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Harici PHY yoksa aynı anda yalnız biri çalışır</text>
 </svg>

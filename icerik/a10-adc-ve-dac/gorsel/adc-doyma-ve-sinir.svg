@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 245">
   <title>ESP32 12 bit ADC doyma ve 3,6 V pin koruma sınırı</title>
-  <desc>Giriş gerilimi artarken 12 bit ADC kodunun 4095 değerinde düzleşip doyuma girdiğini ve 3,6 V sonrasında kırmızı pin hasar riski bölgesine geçildiğini gösteren grafik.</desc>
+  <desc>İdeal çizimde giriş gerilimi artarken 12 bit ADC kodunun 4095 değerinde düzleşip doyuma girdiğini ve 3,6 V sonrasında kırmızı pin hasar riski bölgesine geçildiğini gösteren grafik.</desc>
   <rect width="400" height="245" fill="#ffffff" />
 
   
@@ -36,5 +36,5 @@
   <text x="276" y="204" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#dc2626">3,6 V</text>
   <text x="360" y="204" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#334155">5 V</text>
 
-  <text x="210" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Giriş gerilimi (ESP32 ADC pini)</text>
+  <text x="210" y="230" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#0f172a">Giriş gerilimi (ESP32 ADC pini, ideal çizim)</text>
 </svg>

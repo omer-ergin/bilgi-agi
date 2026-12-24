@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 436">
   <rect width="380" height="436" fill="#ffffff"/>
   <title>KiCad çok sayfalı şemada üç etiket kapsamı</title>
-  <desc>Üst sayfa ve alt sayfa iki sütunda gösteriliyor. İlk satırda iki sayfadaki yerel DATA etiketleri kırmızı çarpı ile ayrılmış ve iki ayrı net oluşturuyor. İkinci satırda genel RST etiket bayrakları kesikli mavi çizgiyle birbirine bağlanıyor. Üçüncü satırda üst sayfadaki alt sayfa kutusunun SDA pini, alt sayfadaki hiyerarşik SDA etiketiyle kesikli çizgi üzerinden eşleşiyor. En altta EasyEDA'da tüm etiketlerin genel olduğu notu yer alıyor.</desc>
+  <desc>Üst sayfa ve alt sayfa iki sütunda gösteriliyor. İlk satırda iki sayfadaki yerel DATA etiketleri kırmızı çarpı ile ayrılmış ve iki ayrı net oluşturuyor. İkinci satırda genel RST etiket bayrakları kesikli mavi çizgiyle birbirine bağlanıyor. Üçüncü satırda üst sayfadaki alt sayfa kutusunun SDA pini, alt sayfadaki hiyerarşik SDA etiketiyle kesikli çizgi üzerinden eşleşiyor. En altta EasyEDA Std'de tüm etiketlerin genel olduğu notu yer alıyor.</desc>
 
   <!-- Sayfa sütunu başlıkları -->
   <rect x="16" y="14" width="166" height="32" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
@@ -68,5 +68,5 @@
 
   <!-- Araç farkı notu -->
   <rect x="16" y="378" width="348" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-  <text x="190" y="405" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Not: EasyEDA'da tüm etiketler geneldir.</text>
+  <text x="190" y="405" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Not: EasyEDA Std'de tüm etiketler geneldir.</text>
 </svg>

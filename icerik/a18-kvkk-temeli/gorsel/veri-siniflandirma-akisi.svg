@@ -54,7 +54,7 @@
   <text x="298" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Özel nitelikli veri</text>
   <line x1="222" y1="310" x2="374" y2="310" stroke="#fecaca" stroke-width="1.2"/>
   <text x="298" y="334" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Aydınlatma zorunlu</text>
-  <text x="298" y="356" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Dar istisna ya da</text>
-  <text x="298" y="378" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">açık rıza + ek önlem</text>
+  <text x="298" y="356" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">Dar istisna / açık rıza;</text>
+  <text x="298" y="378" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1e293b">her durumda ek önlem</text>
 </svg>
 

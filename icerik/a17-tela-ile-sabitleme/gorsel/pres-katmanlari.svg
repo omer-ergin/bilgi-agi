@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350">
   <rect width="400" height="350" fill="#ffffff" />
   <title>Isı presinde katman dizilimi</title>
-  <desc>Üstten alta ısı presi üst plakası, koruyucu tabaka, yapışkanlı tela ve alta bakan yapışkan noktalar, sabitlenen etiket veya ince devre, ana kumaş ve alt silikon ped sıralanışı.</desc>
+  <desc>Üstten alta ısı presi üst plakası, koruyucu tabaka, yapışkanlı tela ve alta bakan yapışkan noktalar, sabitlenen etiket veya ince devre, ana kumaş ve alttaki yumuşak ped sıralanışı.</desc>
 
   <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#1a202c">Isı presinde katman dizilimi</text>
 
@@ -42,7 +42,7 @@
   <text x="200" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#234e52">Ana kumaş (iç yüz üstte, dış yüz altta)</text>
 
   <rect x="24" y="276" width="352" height="34" rx="4" fill="#edf2f7" stroke="#4a5568" stroke-width="1.5" />
-  <text x="200" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Alt silikon ped ve pres tablası</text>
+  <text x="200" y="298" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Alt yumuşak ped ve pres tablası</text>
 
   <text x="200" y="334" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5568">Yumuşak ped, sert kenar çevresini destekler.</text>
 </svg>

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" width="400" height="186">
   <rect width="400" height="186" fill="#ffffff" />
   <title>Nozül sıcaklığı ve iki ters kusur</title>
-  <desc>Yatay sıcaklık çubuğu üç bölgeye ayrılmıştır: solda soğuk nozül ve katman ayrılması, ortada etiket aralığı ve sağlam kaynaşma, sağda fazla sıcak nozül ve ipliklenme.</desc>
+  <desc>Yatay sıcaklık çubuğu üç bölgeye ayrılmıştır: solda soğuk nozül ve katman ayrılması, ortada uygun sıcaklık penceresi ve sağlam kaynaşma, sağda fazla sıcak nozül ve ipliklenme.</desc>
 
   <text x="200" y="26" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Nozül sıcaklığı ve iki ters kusur</text>
 
   <text x="77" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">← Soğut</text>
-  <text x="200" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Etiket aralığı</text>
+  <text x="200" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Sıcaklık penceresi</text>
   <text x="323" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Isıt →</text>
 
   <rect x="16" y="62" width="122" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />

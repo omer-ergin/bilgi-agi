@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
   <rect width="400" height="280" fill="#ffffff"/>
   <title>SOIC-8 ve TSSOP-8 bacak aralığı ile gövde eni uyumsuzluğu</title>
-  <desc>Üst bölümde 1,27 mm aralıklı dört SOIC-8 bakır pad'i üzerine yerleştirilmiş 0,65 mm aralıklı dört TSSOP-8 bacağı görülüyor; bacaklar pad'lerle hizalanmıyor. Alt bölümde aynı 0,65 mm aralıkta 4,4 mm gövdeli pad sıraları arasına yerleştirilen 3,0 mm gövdeli entegrenin bacakları pad merkezlerine ulaşmıyor.</desc>
+  <desc>Üst bölümde 1,27 mm aralıklı dört SOIC-8 bakır pad'i üzerine yerleştirilmiş 0,65 mm aralıklı dört TSSOP-8 bacağı görülüyor; bacaklar pad'lerle hizalanmıyor. Alt bölümde aynı 0,65 mm aralıkta 4,4 mm gövde için çizilmiş pad sıraları arasına yerleştirilen 3,0 mm gövdeli entegrenin bacakları pad merkezlerine ulaşmıyor.</desc>
 
   <text x="16" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2328">1. Aralık farkı: SOIC-8 pad, TSSOP-8 bacak</text>
 
@@ -55,10 +55,12 @@
   <text x="200" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f3b5c">gövde</text>
 
   <text x="16" y="200" font-family="sans-serif" font-size="14" fill="#7a450b">4,4 mm</text>
-  <text x="16" y="218" font-family="sans-serif" font-size="14" fill="#7a450b">pad sırası</text>
+  <text x="16" y="218" font-family="sans-serif" font-size="14" fill="#7a450b">gövde için</text>
+  <text x="16" y="236" font-family="sans-serif" font-size="14" fill="#7a450b">pad</text>
 
   <text x="304" y="200" font-family="sans-serif" font-size="14" fill="#7a450b">4,4 mm</text>
-  <text x="304" y="218" font-family="sans-serif" font-size="14" fill="#7a450b">pad sırası</text>
+  <text x="304" y="218" font-family="sans-serif" font-size="14" fill="#7a450b">gövde için</text>
+  <text x="304" y="236" font-family="sans-serif" font-size="14" fill="#7a450b">pad</text>
 
   <text x="200" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1f2328">Bacaklar pad merkezine ulaşmıyor</text>
 </svg>

@@ -39,5 +39,5 @@
 
   <!-- Alt özet şeridi -->
   <rect x="18" y="308" width="364" height="28" rx="6" fill="#f3f6fa" stroke="#c5d6ea" stroke-width="1.5"/>
-  <text x="200" y="327" text-anchor="middle" font-size="14" fill="#1a1a1a">Üçü aynı noktada: arada yük farkı yok</text>
+  <text x="200" y="327" text-anchor="middle" font-size="14" fill="#1a1a1a">Üçü aynı noktada: arada potansiyel farkı yok</text>
 </svg>

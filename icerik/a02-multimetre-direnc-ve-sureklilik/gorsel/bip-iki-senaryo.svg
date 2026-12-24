@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" font-family="system-ui, -apple-system, sans-serif">
   <rect x="0" y="0" width="400" height="280" fill="#ffffff"/>
   <title>Süreklilik kipinde aynı hat ve iki ayrı hat karşılaştırması</title>
-  <desc>Üst kutuda aynı bakır izin A ve B uçlarına problar değdirilmiş: bip var yol sağlam, bip yok kopuk hat. Alt kutuda 3,3 V ve GND gibi iki ayrı hatta problar değdirilmiş: sürekli bip kısa devre, bip yok hatlar ayrı.</desc>
+  <desc>Üst kutuda aynı bakır izin A ve B uçlarına problar değdirilmiş: bip var yol sağlam, bip yok kopuk hat. Alt kutuda 3,3 V ve GND gibi iki ayrı hatta problar değdirilmiş: sürekli bip kısa devre şüphesi, bip yok düşük dirençli yol yok.</desc>
 
   <!-- Üst panel: Aynı hat -->
   <rect x="14" y="12" width="372" height="122" rx="8" fill="#f4f8f5" stroke="#2e7d32" stroke-width="1.5"/>
@@ -31,7 +31,7 @@
   <text x="46" y="258" font-size="14" font-weight="700" fill="#334155">GND</text>
 
   <rect x="184" y="184" width="188" height="68" rx="6" fill="#ffffff" stroke="#c62828" stroke-width="1.2"/>
-  <text x="278" y="210" font-size="14" font-weight="700" fill="#991b1b" text-anchor="middle">Bip var → Kısa devre</text>
-  <text x="278" y="236" font-size="14" fill="#1b5e20" text-anchor="middle">Bip yok → Hatlar ayrı</text>
+  <text x="278" y="210" font-size="14" font-weight="700" fill="#991b1b" text-anchor="middle">Bip var → Kısa devre?</text>
+  <text x="278" y="236" font-size="14" fill="#1b5e20" text-anchor="middle">Bip yok → Düşük direnç yok</text>
 </svg>
 

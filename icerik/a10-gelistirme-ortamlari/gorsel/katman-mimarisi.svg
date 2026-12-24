@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
   <rect width="400" height="320" fill="#ffffff" />
-  <title>Gömülü geliştirme ortamının dört katmanı</title>
-  <desc>Sağda yukarıdan aşağıya Uygulama kodu, Çerçeve ve SDK, Toolchain ve Donanım (MCU) olmak üzere dört katman; solda ise ilk üç katmanı yöneten IDE veya Editör kutusu gösterilir.</desc>
+  <title>Gömülü geliştirme ortamının katmanları</title>
+  <desc>Sağda yukarıdan aşağıya Uygulama kodu, Çerçeve ve SDK, Toolchain katmanları ve en altta kodun yüklendiği Donanım (MCU); solda ise bu üç katmanı yöneten IDE veya Editör kutusu gösterilir.</desc>
 
   <text x="200" y="26" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Geliştirme ortamı katmanları</text>
 
@@ -46,6 +46,6 @@
 
   
   <rect x="138" y="248" width="250" height="54" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5" />
-  <text x="263" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">4. Donanım (MCU)</text>
+  <text x="263" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a">Donanım (MCU)</text>
   <text x="263" y="290" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">ESP32 / STM32 flash</text>
 </svg>

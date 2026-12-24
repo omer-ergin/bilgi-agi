@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="system-ui, -apple-system, sans-serif">
   <rect width="400" height="320" fill="#ffffff" />
   <title>DC gerilimle seramik kondansatör kapasitans değişimi</title>
-  <desc>0 ile 8 V DC gerilim aralığında C0G, 10 µF 16 V X7R 1206 ve 10 µF 10 V X7R 0603 eğrilerinin yüzde kapasitans değişimini karşılaştıran grafik. 5 V noktasında 1206 X7R −%25, 0603 X7R −%60 değerindedir; C0G %0 çizgisinde düz ilerler.</desc>
+  <desc>0 ile 8 V DC gerilim aralığında C0G, 10 µF 16 V X7R 1206 ve 10 µF 10 V X7R 0603 eğrilerinin yüzde kapasitans değişimini karşılaştıran temsili grafik. 5 V noktasında 1206 X7R −%25, 0603 X7R −%60 değerindedir; C0G %0 çizgisinde düz ilerler.</desc>
 
-  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">DC gerilimle kapasitans değişimi</text>
+  <text x="200" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">DC gerilimle kapasitans değişimi (temsili)</text>
 
   
   <g stroke="#e2e8f0" stroke-width="1">

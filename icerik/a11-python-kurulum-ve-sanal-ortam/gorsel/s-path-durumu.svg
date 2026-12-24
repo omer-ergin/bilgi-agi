@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
   <title>PATH arama sırası ve ortamlardaki paket durumu</title>
-  <desc>Üstte PATH arama sırası soldan sağa iki sütunla gösterilir. Soldaki birinci sütunda 1. .venv ve Scripts / bin yazılıdır; altındaki paket kutusunda (boş) ifadesi vardır. Sağ okla bağlanan ikinci sütunda 2. Ana Python yazılıdır; altındaki paket kutusunda pyyaml 6.0.2 yazılıdır.</desc>
+  <desc>Üstte PATH arama sırası soldan sağa iki sütunla gösterilir. Soldaki birinci sütunda 1. .venv ve Scripts / bin yazılıdır; altındaki paket kutusunda (boş) ifadesi vardır. Sağ okla bağlanan ikinci sütunda 2. Ana Python yazılıdır; altındaki paket kutusunda pyyaml 6.0.4 yazılıdır.</desc>
   <rect x="0" y="0" width="400" height="220" fill="#ffffff" />
 
   <text x="20" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">PATH arama sırası (soldan sağa)</text>
@@ -23,5 +23,5 @@
 
   <rect x="232" y="124" width="136" height="64" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5,4" />
   <text x="300" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#334155">Paketler:</text>
-  <text x="300" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">pyyaml 6.0.2</text>
+  <text x="300" y="172" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">pyyaml 6.0.4</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206" width="400" height="206">
   <title>Getir–çöz–yürüt döngüsü</title>
-  <desc>Soldan sağa üç aşama: 1. Getir kutusunda PC ile bellekten komut okunur, 2. Çöz kutusunda kontrol birimi sinyal üretir, 3. Yürüt kutusunda ALU işlemi yapar ve sonuç yazılır. Alttan 3. kutudan 1. kutuya dönen ok döngünün sürdüğünü ve atlama varsa PC'ye yeni adres yazıldığını gösterir.</desc>
+  <desc>Soldan sağa üç aşama: 1. Getir kutusunda PC ile bellekten komut okunur ve PC ilerler, 2. Çöz kutusunda kontrol birimi sinyal üretir, 3. Yürüt kutusunda ALU işlemi yapar ve sonuç yazılır. Alttan 3. kutudan 1. kutuya dönen ok sıradaki komuta geçildiğini ve atlama varsa PC'ye yeni adres yazıldığını gösterir.</desc>
   <rect width="400" height="206" fill="#ffffff" />
   <defs>
     <marker id="ok-akis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -13,8 +13,9 @@
   
   <rect x="14" y="46" width="108" height="84" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
   <text x="68" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">1. Getir</text>
-  <text x="68" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">PC → RAM</text>
-  <text x="68" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">komut oku</text>
+  <text x="68" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">PC → RAM</text>
+  <text x="68" y="107" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">komut oku</text>
+  <text x="68" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">PC ilerler</text>
 
   
   <rect x="146" y="46" width="108" height="84" rx="8" fill="#d1fae5" stroke="#047857" stroke-width="2" />
@@ -34,5 +35,5 @@
 
   
   <path d="M 332 130 L 332 158 L 68 158 L 68 132" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok-akis)" />
-  <text x="200" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">PC ilerler; atlama varsa yeni adres yazılır</text>
+  <text x="200" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">Sıradaki komut; atlama varsa PC'ye yeni adres yazılır</text>
 </svg>

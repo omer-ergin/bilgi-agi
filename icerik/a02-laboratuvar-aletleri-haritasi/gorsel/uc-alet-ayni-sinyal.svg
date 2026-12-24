@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400" height="456">
   <title>Aynı sinyalin multimetre, lojik analizör ve osiloskop ekranlarındaki görünümü</title>
-  <desc>Hızlı bir 0–5 V darbe dizisinin üç farklı aletten okunuşu. Multimetre DC gerilim kademesinde yalnızca ortalama 2,05 V tek sayısını gösterir. Lojik analizör 0 ve 1 dizisini temiz kareler olarak çizer ve ikinci darbedeki yavaş yükselmeyi gizler. Osiloskop ise gerilimi zamana göre çizerek birinci darbenin 5 V'a keskin çıkışını, ikinci darbenin ise eşik çizgisini geçmesine rağmen yavaş yükselip düşük tepede kalışını gösterir.</desc>
+  <desc>Hızlı bir 0–5 V darbe dizisinin üç farklı aletten okunuşu. Multimetre DC gerilim kademesinde yalnızca ortalama 2,05 V tek sayısını gösterir. Lojik analizör 0 ve 1 dizisini temiz kareler olarak çizer; ikinci darbedeki yavaş yükselmenin şeklini gizler, darbe yalnızca daha geç başlar ve daha dar görünür. Osiloskop ise gerilimi zamana göre çizerek birinci darbenin 5 V'a keskin çıkışını, ikinci darbenin ise eşik çizgisini geçmesine rağmen yavaş yükselip düşük tepede kalışını gösterir.</desc>
   <rect width="400" height="456" fill="#ffffff"/>
 
   <text x="200" y="28" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Aynı sinyal, üç farklı ekran</text>
@@ -17,11 +17,11 @@
   <!-- Panel 2: Lojik analizör -->
   <rect x="14" y="166" width="372" height="118" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
   <text x="28" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">2. Lojik analizör</text>
-  <polyline points="34,244 84,244 84,206 160,206 160,244 224,244 224,206 300,206 300,244 364,244" fill="none" stroke="#0f766e" stroke-width="2.5"/>
-  <text x="58" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
-  <text x="122" y="229" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
-  <text x="192" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
-  <text x="262" y="229" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
+  <polyline points="34,244 93,244 93,206 165,206 165,244 252,244 252,206 299,206 299,244 364,244" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="64" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="129" y="229" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
+  <text x="208" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
+  <text x="275" y="229" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">1</text>
   <text x="332" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#0f766e">0</text>
   <text x="28" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b91c1c">Yalnız 0 ve 1; kusurlu kenar gizli</text>
 

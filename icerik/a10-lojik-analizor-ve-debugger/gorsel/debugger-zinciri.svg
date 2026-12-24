@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 332">
   <rect width="400" height="332" fill="#ffffff" />
   <title>Gömülü sistemde debugger iletişim zinciri</title>
-  <desc>Yukarıdan aşağıya dört katmanlı hata ayıklama zinciri: IDE veya terminal, GDB, OpenOCD ve mikrodenetleyici. Aralarında komutlar, TCP GDB sunucusu ve USB ile SWD/JTAG prob bağlantısı bulunur.</desc>
+  <desc>Yukarıdan aşağıya dört katmanlı hata ayıklama zinciri: IDE veya terminal, GDB, köprü sunucu (örneğin OpenOCD) ve mikrodenetleyici. Aralarında komutlar, TCP GDB sunucusu ve USB ile SWD/JTAG prob bağlantısı bulunur.</desc>
 
   <rect x="24" y="16" width="352" height="54" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
   <text x="200" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">IDE veya Terminal</text>
@@ -20,7 +20,7 @@
   <text x="112" y="171" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">TCP (GDB sunucusu)</text>
 
   <rect x="24" y="180" width="352" height="54" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5" />
-  <text x="200" y="202" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">OpenOCD (Köprü Sunucu)</text>
+  <text x="200" y="202" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#78350f">Köprü Sunucu (ör. OpenOCD)</text>
   <text x="200" y="221" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#92400e">Komutları prob protokolüne çevirir</text>
 
   <line x1="96" y1="234" x2="96" y2="256" stroke="#475569" stroke-width="2" />

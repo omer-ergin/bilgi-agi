@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 376">
   <rect width="400" height="376" fill="#ffffff" />
   <title>Yükleme hatasını dıştan içe ayırma akışı</title>
-  <desc>Dört katmanlı arıza ayırma akışı: derleme hatası varsa kodu düzelt; derleme temiz ama port ve yeni aygıt satırı yoksa veri kablosu ile bilgisayarın kendi yuvasını dene; aygıt sarı ünlemle duruyorsa köprü sürücüsünü kur; COM port var ama Timed out hatası çıkıyorsa portu ve TX/RX pinlerini kontrol edip BOOT düğmesini basılı tut.</desc>
+  <desc>Dört katmanlı arıza ayırma akışı: derleme hatası varsa kodu ya da kart seçimini düzelt; derleme temiz ama port ve yeni aygıt satırı yoksa veri kablosu ile bilgisayarın kendi yuvasını dene; aygıt sarı ünlemle duruyorsa köprü sürücüsünü kur; COM port var ama Timed out hatası çıkıyorsa portu ve TX/RX pinlerini kontrol edip BOOT düğmesini basılı tut.</desc>
 
   <defs>
     <marker id="ok2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -16,7 +16,7 @@
   <line x1="186" y1="48" x2="210" y2="48" stroke="#475569" stroke-width="2" marker-end="url(#ok2)" />
 
   <rect x="212" y="16" width="174" height="64" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" />
-  <text x="299" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Kodu düzelt</text>
+  <text x="299" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#1e293b">Kod/kart seçimine bak</text>
   <text x="299" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Kablo/port ilgisiz</text>
 
   <line x1="100" y1="80" x2="100" y2="106" stroke="#475569" stroke-width="2" marker-end="url(#ok2)" />

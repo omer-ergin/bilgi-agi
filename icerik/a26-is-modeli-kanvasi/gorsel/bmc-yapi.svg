@@ -6,7 +6,7 @@
   <!-- Merkez: Değer önerisi -->
   <rect x="16" y="16" width="368" height="60" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
   <text x="200" y="40" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a365d">Merkez: Değer önerisi</text>
-  <text x="200" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2c5282">Müşterinin çözdüğü somut iş</text>
+  <text x="200" y="61" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2c5282">Müşteri için çözülen sorun</text>
 
   <!-- Kanat başlıkları -->
   <text x="105" y="102" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4a5568">Altyapı (Sol kanat)</text>
@@ -54,6 +54,6 @@
   <text x="295" y="387" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#22543d">Gelir modeli, nakit</text>
 
   <!-- Alt özet satırı -->
-  <text x="200" y="434" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Sol kanat gideri, sağ kanat geliri üretir.</text>
+  <text x="200" y="434" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2d3748">Gider iki kanattan da doğar; gelir pazardan gelir.</text>
 </svg>
 

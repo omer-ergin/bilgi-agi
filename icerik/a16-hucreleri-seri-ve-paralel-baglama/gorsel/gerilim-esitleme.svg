@@ -27,7 +27,7 @@
   
   <text x="200" y="82" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">I_ilk ≈ 5,0 A</text>
   <text x="200" y="104" font-family="Arial, sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle">ΔV = 0,60 V</text>
-  <text x="200" y="150" font-family="Arial, sans-serif" font-size="14" fill="#991b1b" text-anchor="middle">Aşırı şarj akımı, ısınma ve hasar riski</text>
+  <text x="200" y="150" font-family="Arial, sans-serif" font-size="14" fill="#991b1b" text-anchor="middle">Kontrolsüz şarj akımı, ısınma ve hasar riski</text>
 
   
   <rect x="12" y="172" width="376" height="152" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />

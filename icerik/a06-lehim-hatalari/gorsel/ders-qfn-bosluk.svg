@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
   <rect width="400" height="260" fill="#ffffff" />
   <title>QFN alt pad röntgen karşılaştırması: tek açıklık ve bölünmüş açıklık</title>
-  <desc>İki röntgen görüntüsü yan yana: solda tek parça geniş açıklıkla basılan QFN alt ekleminde açık renkli boşluk kabarcıkları kalmış; sağda bölünmüş açıklık kanalları sayesinde gaz kaçmış ve eklem düzgün dolmuş.</desc>
+  <desc>İki röntgen görüntüsü yan yana: solda tek parça geniş açıklıkla basılan QFN alt ekleminde açık renkli boşluk kabarcıkları kalmış; sağda bölünmüş açıklık kanalları sayesinde gazın çoğu kaçmış; eklem tek parça dolmuş, yalnız iki küçük boşluk kalmış.</desc>
 
   <text x="200" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">QFN alt pad'i (röntgen)</text>
 
@@ -56,10 +56,9 @@
   <rect x="344" y="118" width="12" height="10" fill="#475569" />
   <rect x="344" y="140" width="12" height="10" fill="#475569" />
   
-  <rect x="258" y="76" width="34" height="34" rx="2" fill="#1e293b" />
-  <rect x="300" y="76" width="34" height="34" rx="2" fill="#1e293b" />
-  <rect x="258" y="118" width="34" height="34" rx="2" fill="#1e293b" />
-  <rect x="300" y="118" width="34" height="34" rx="2" fill="#1e293b" />
+  <rect x="258" y="76" width="76" height="76" rx="2" fill="#1e293b" />
+  <circle cx="284" cy="104" r="3" fill="#f8fafc" />
+  <circle cx="312" cy="128" r="3" fill="#f8fafc" />
 
   <text x="296" y="202" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Bölünmüş açıklık</text>
   <text x="296" y="224" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Gaz dışarı kaçar</text>
