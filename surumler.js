@@ -3,6 +3,16 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.77',
+    tarih: '2026-12-24',
+    baslik: 'Telefonda kaynaklar',
+    maddeler: [
+      'Derslerin sonundaki uzun kaynak adresleri telefonda artık kesilmiyor, alt satıra geçiyor.',
+      'Bazı derslerde eksik kalan kaynaklar eklendi, birkaç cümle daha açık yazıldı.',
+      'İki çizimde üst üste binen yazılar ayrıldı.',
+    ],
+  },
+  {
     no: '1.76',
     tarih: '2026-12-24',
     baslik: 'Kaynak doğrulaması',

@@ -4,7 +4,7 @@
   <desc>Üst panelde 100 ile 900 ADC arasında yukarı doğru bükülen gerçek sensör eğrisi ile uç noktaları bağlayan iki noktalı düz doğru görülüyor. Alt panelde ise aynı modelin kalan hatası uçlarda sıfır, 500 ve 700 ADC dolayında +2,1 N tepe yapan bir yay oluşturuyor.</desc>
 
   <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">Sensör tepkisi ve iki noktalı doğru</text>
-  <text x="14" y="46" font-family="sans-serif" font-size="14" fill="#475569">Kuvvet (N)</text>
+  <text x="14" y="40" font-family="sans-serif" font-size="14" fill="#475569">Kuvvet (N)</text>
 
   <line x1="60" y1="50" x2="60" y2="158" stroke="#64748b" stroke-width="1.5"/>
   <line x1="60" y1="158" x2="370" y2="158" stroke="#64748b" stroke-width="1.5"/>
