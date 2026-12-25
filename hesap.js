@@ -1,7 +1,10 @@
 // Hesap: davet kodlu kayıt, kullanıcı adı + şifre girişi, ilerlemenin Supabase'e bağlanması.
 // Kimlik: Supabase Auth e-posta ister; kullanıcı adından yapay bir adres üretilir (doğrulama kapalı, posta gitmez).
 // Yetki sunucuda: satır düzeyi güvenlik (supabase/kurulum.sql). Buradaki anahtar herkese açık "publishable" anahtardır.
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm';
+// supabase-js 2.45.4 (dist/umd, MIT: supabase-lisans.txt) site içinde durur; dosya kendini globalThis.supabase'e yazar.
+import './supabase.js?v=7bb0a99ade';
+
+const { createClient } = globalThis.supabase;
 
 export const SUPABASE_URL = 'https://enhbyxjmjubluteuivxp.supabase.co';
 export const SUPABASE_ANAHTAR = 'sb_publishable_FPn7Zah3jNzAk722tXOdyA_fFbjmU0E';
@@ -32,7 +35,8 @@ function sonSil() {
   try { localStorage.removeItem(SON_ANAHTAR); } catch { /* yok say */ }
 }
 
-// Supabase bir istekte en çok 1000 satır döndürür; sayfa sayfa çeker.
+// Supabase bir istekte en çok 1000 satır döndürür; sayfa sayfa çeker. Sorgu tek anlamlı sıralanmalı (sonda id):
+// aynı tarihli satırların sırası sayfalar arasında değişirse satır atlanır ya da iki kez gelir.
 export async function hepsi(sorgu) {
   const satirlar = [];
   for (let bas = 0; ; bas += 1000) {
@@ -84,16 +88,6 @@ function hataMetni(e) {
   if (/password/i.test(m)) return METIN.hata.sifre;
   if (/fetch|network/i.test(m)) return METIN.hata.ag;
   return m || METIN.hata.ag;
-}
-
-// Aynı düğümde: geçen deneme geçmeyenle ezilmez (bulut.js'teki kuralla aynı).
-export function kayitlariTopla(satirlar) {
-  const k = {};
-  for (const s of satirlar) {
-    const o = k[s.dugum_id];
-    if (!o || !o.gecti || s.gecti) k[s.dugum_id] = { dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih };
-  }
-  return k;
 }
 
 function girisEkrani() {
@@ -256,10 +250,10 @@ async function oturumuKur(oturum) {
   const [p, d, o, g] = await Promise.all([
     // '*': 05-veri.sql'in eklediği sütunlar (kurum, aydinlatma_surumu) varsa gelir, yoksa sorgu bozulmaz.
     sb.from('profiller').select('*').eq('id', uid).single(),
-    hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih, ayrinti').eq('kullanici_id', uid).order('tarih')),
-    hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis')),
+    hepsi(() => sb.from('denemeler').select('dugum_id, dogru, toplam, gecti, tarih, ayrinti').eq('kullanici_id', uid).order('tarih').order('id')),
+    hepsi(() => sb.from('okumalar').select('dugum_id, acilis, sure_sn').eq('kullanici_id', uid).order('acilis').order('id')),
     // Tekrar kayıtları (olay: tekrar).
-    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).eq('tur', 'tekrar').order('zaman')),
+    hepsi(() => sb.from('olaylar').select('tur, dugum_id, veri, zaman, istemci_zamani').eq('kullanici_id', uid).eq('tur', 'tekrar').order('zaman').order('id')),
   ]); // biri okunamazsa giriş başarısız sayılır: boş saymak bu cihazdaki okuma ve tekrar geçmişini silerdi
   if (p.error) throw p.error;
   // Metin yürürlükteyse ve sütun varsa (05-veri.sql), onaylamamış kullanıcı önce onaylar.
@@ -291,7 +285,7 @@ function hesabiBagla(uid, profil, veri) {
     // KVKK md. 11: sunucudaki bütün kayıtlar (soru ayrıntısı ve olaylar dahil); okumalar ya da olaylar tablosu yoksa o bölüm boş gelir.
     // denemeler okunamazsa (internet yok, oturum düştü) hata fırlar; bulut.js o zaman yerel geçmişi indirir.
     async verilerim() {
-      const al = (t, sira) => hepsi(() => sb.from(t).select('*').eq('kullanici_id', uid).order(sira));
+      const al = (t, sira) => hepsi(() => sb.from(t).select('*').eq('kullanici_id', uid).order(sira).order('id'));
       const [denemeler, okumalar, olaylar] = await Promise.all([al('denemeler', 'tarih'), al('okumalar', 'acilis').catch(() => null), al('olaylar', 'zaman').catch(() => null)]);
       return { hesap: profil, denemeler, okumalar, olaylar };
     },
@@ -305,7 +299,7 @@ function hesabiBagla(uid, profil, veri) {
     },
   };
   const baglandi = globalThis.Ilerleme.baglan(veri ? {
-    kayitlar: kayitlariTopla(veri.d),
+    kayitlar: globalThis.Ilerleme.kayitlariTopla(veri.d),
     denemeler: veri.d,
     okumalar: veri.o,
     tekrarlar: veri.g.filter(x => x.tur === 'tekrar'),

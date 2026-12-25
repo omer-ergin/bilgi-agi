@@ -2127,13 +2127,8 @@ function testKaydet(t) {
   const p = M.puanla(t.sonuclar);
   aktifTest = null;
   // Her deneme geçmişe yazılır; geçilmiş düğümün geri kapanmaması kuralı Ilerleme'de.
-  // ayrinti: hangi soru, hangi sürüm, verilen cevap, şık sırası ve üretilen değerler; sonradan yeniden üretilemez.
-  const ayrinti = t.sonuclar.map(x => ({
-    soru: x.o.soru.id, hash: x.o.soru.soru_hash || null, cevap: x.cevap, dogru: x.dogru, sure_ms: x.sure_ms,
-    ...(x.o.sira ? { sira: x.o.sira } : {}), ...(x.o.degerler ? { degerler: x.o.degerler } : {}),
-  }));
   Ilerleme.dugumSonucuYaz(t.d.id, {
-    ...p, tarih: new Date().toISOString(), ayrinti, icerik_surumu: V.surum || null,
+    ...p, tarih: new Date().toISOString(), ayrinti: M.ayrinti(t.sonuclar), icerik_surumu: V.surum || null,
     sure_sn: Math.min(86400, Math.round((performance.now() - t.basla) / 1000)), istemci: istemciSinifi(),
   });
 }

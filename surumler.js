@@ -3,6 +3,15 @@
 // Yalnız öğrencinin fark edeceği değişiklik girer; yönetici sayfası, altyapı, test seçimi gibi teknik işler yazılmaz.
 window.SURUMLER = [
   {
+    no: '1.78',
+    tarih: '2026-12-25',
+    baslik: 'Giriş ve geçmiş',
+    maddeler: [
+      'Giriş ekranı artık sitenin kendi dosyalarıyla açılıyor; başka bir sitenin yavaşlaması girişi engellemiyor.',
+      'Çok sayıda testi olanlarda geçmiş sonuçlar eksiksiz yükleniyor.',
+    ],
+  },
+  {
     no: '1.77',
     tarih: '2026-12-24',
     baslik: 'Telefonda kaynaklar',

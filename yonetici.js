@@ -1,5 +1,5 @@
 // Yönetici sayfası: kullanıcıların ilerlemesi ve davet kodları. Yetki sunucuda (RLS); bu sayfa yalnız gösterir.
-import { sb, kayitlariTopla, hepsi } from './hesap.js?v=60f521f048';
+import { sb, hepsi } from './hesap.js?v=7bb0a99ade';
 
 const V = window.VERI;
 const dugumAdi = new Map(V.dugumler.map(d => [d.id, d.ad]));
@@ -56,14 +56,14 @@ const semaMetni = e => (semaYok(e) ? 'Sunucuda yok: supabase/05-veri.sql çalı�
 
 async function kullanicilariGoster() {
   const [profiller, denemeler] = await Promise.all([
-    hepsi(() => sb.from('profiller').select('id, kullanici_adi, rol, olusturma').order('olusturma')),
-    hepsi(() => sb.from('denemeler').select('kullanici_id, dugum_id, dogru, toplam, gecti, tarih').order('tarih')),
+    hepsi(() => sb.from('profiller').select('id, kullanici_adi, rol, olusturma').order('olusturma').order('id')),
+    hepsi(() => sb.from('denemeler').select('kullanici_id, dugum_id, dogru, toplam, gecti, tarih').order('tarih').order('id')),
   ]);
   const kisiye = new Map(profiller.map(p => [p.id, []]));
   denemeler.forEach(d => kisiye.get(d.kullanici_id)?.push(d));
   const satirlar = profiller.map(p => {
     const ds = kisiye.get(p.id);
-    const k = kayitlariTopla(ds);
+    const k = globalThis.Ilerleme.kayitlariTopla(ds);
     const gecilen = Object.values(k).filter(x => x.gecti).length;
     return {
       p, k,

@@ -6,6 +6,7 @@
 //   olayYaz(tur, dugum_id, veri)   → olay günlüğü (yalnız hesapla; supabase/05-veri.sql)
 //   tekrarYaz(dugum_id, dogru, sorular, sonuc?, vadesiz?) → "Bugünün tekrarı" sonucu (olay: tekrar; hesapsızken bu tarayıcıda)
 //   tekrarlar()                    → [{ dugum_id, tarih, dogru, sonuc?, vadesiz? }]
+//   kayitlariTopla(satirlar)      → deneme satırlarından (eskiden yeniye) düğüm başına geçerli sonuç; oku() ile aynı kural
 //   gecmis()                       → { denemeler: [...], okumalar: [...], okumaSunucuda }
 //   dinle(fn)                      → fn(oku()) her değişimde; dönen işlev aboneliği bitirir
 //   bekleyenDinle(fn)              → fn(n): sunucuya gönderilemeyip bekleyen kayıt sayısı (gönderim denemesinden sonra)
@@ -84,11 +85,11 @@ globalThis.Ilerleme = (() => {
   // ayrinti burada yalnız soru ve doğru olarak tutulur (açık hata hesabı, web/tekrar.js); tamamı sunucuya gider.
   const kisaAyrinti = a => a?.map(({ soru, dogru }) => ({ soru, dogru }));
   const gecmisSatiri = s => ({ dugum_id: s.dugum_id, dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih, ayrinti: kisaAyrinti(s.ayrinti) });
-  // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5; hesap.js kayitlariTopla aynı kural).
+  // Geçilmiş düğüm sonraki kötü denemeyle geri kapanmaz (docs/01 §2.4 kural 5).
   // Hesapsız geçmiş kayit'tan kurulur; ayrinti bu yüzden kayit'ta da durur.
-  function kayitIsle(s) {
-    const o = kayit[s.dugum_id];
-    if (!o || !o.gecti || s.gecti) kayit[s.dugum_id] = { dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih, ayrinti: kisaAyrinti(s.ayrinti) };
+  function kayitIsle(s, k = kayit) {
+    const o = k[s.dugum_id];
+    if (!o || !o.gecti || s.gecti) k[s.dugum_id] = { dogru: s.dogru, toplam: s.toplam, gecti: s.gecti, tarih: s.tarih, ayrinti: kisaAyrinti(s.ayrinti) };
   }
 
   function kuyrugaEkle(tablo, satir) {
@@ -150,6 +151,7 @@ globalThis.Ilerleme = (() => {
 
   return {
     oku,
+    kayitlariTopla: satirlar => { const k = {}; for (const s of satirlar) kayitIsle(s, k); return k; },
     gecmis: () => ({ denemeler: kopya(denemeler), okumalar: kopya(okumalar), okumaSunucuda: !!yazicilar?.okumalar }),
     dugumSonucuYaz(id, sonuc) {
       const satir = { ...sonuc, dugum_id: id };

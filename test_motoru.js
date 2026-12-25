@@ -1,5 +1,5 @@
 // Düğüm testinin saf mantığı (DOM yok): soru seçimi, karıştırma, parametre üretimi, formül, denetim, puan.
-// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=60f521f048'` ile yüklenir; ikisinde de globalThis.TestMotoru.
+// Tarayıcıda düz betik olarak, Node'da `import './test_motoru.js?v=7bb0a99ade'` ile yüklenir; ikisinde de globalThis.TestMotoru.
 globalThis.TestMotoru = (() => {
   'use strict';
   const SORU_SAYISI = 10; // docs/01 §2.4: varsayılan 10 soru, 8 doğru geçer (≥ %80)
@@ -169,5 +169,13 @@ globalThis.TestMotoru = (() => {
     return { dogru, toplam, gecti: toplam > 0 && dogru * 5 >= toplam * 4 };
   }
 
-  return { SORU_SAYISI, sorulabilir, karistir, soruSec, formulHesapla, parametreUret, sayiYaz, doldur, cakisiyor, hazirla, sayiOku, denetle, puanla };
+  // Deneme kaydı: hangi soru, hangi sürüm, verilen cevap, şık sırası ve üretilen değerler; sonradan yeniden üretilemez.
+  function ayrinti(sonuclar) {
+    return sonuclar.map(x => ({
+      soru: x.o.soru.id, hash: x.o.soru.soru_hash || null, cevap: x.cevap, dogru: x.dogru, sure_ms: x.sure_ms,
+      ...(x.o.sira ? { sira: x.o.sira } : {}), ...(x.o.degerler ? { degerler: x.o.degerler } : {}),
+    }));
+  }
+
+  return { SORU_SAYISI, sorulabilir, karistir, soruSec, formulHesapla, parametreUret, sayiYaz, doldur, cakisiyor, hazirla, sayiOku, denetle, puanla, ayrinti };
 })();
